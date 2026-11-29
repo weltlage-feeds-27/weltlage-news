@@ -1,10 +1,10 @@
 {
- "fetchedAt": "2026-11-29T06:06:47+00:00",
+ "fetchedAt": "2026-11-29T07:20:56+00:00",
  "topics": {
   "Welt & Politik": [
    {
     "sourceCount": 4,
-    "score": 6.82,
+    "score": 6.71,
     "items": [
      {
       "title": "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
@@ -31,7 +31,7 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.79,
+    "score": 5.69,
     "items": [
      {
       "title": "Zehntausende demonstrieren in Georgien für EU-Annäherung",
@@ -58,7 +58,7 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.78,
+    "score": 5.68,
     "items": [
      {
       "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry",
@@ -85,7 +85,7 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.22,
+    "score": 5.12,
     "items": [
      {
       "title": "Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns",
@@ -112,7 +112,107 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.88,
+    "score": 3.99,
+    "items": [
+     {
+      "title": "Versorgungskrise: WHO ruft USA zu Aufhebung der Kuba-Sanktionen auf",
+      "url": "https://www.faz.net/aktuell/politik/ausland/who-ruft-usa-zu-aufhebung-der-kuba-sanktionen-auf-accg-201726789.html",
+      "source": "FAZ",
+      "date": "2026-11-29T03:46+00:00",
+      "teaser": "Nach einer Kuba-Reise berichtet WHO-Chef Tedros von Krankenhausgängen voller Kinder, die Hilfe brauchten. Er appelliert an die USA: „Kinder sollten niemals für politische Auseinandersetzungen bezahlen.“"
+     },
+     {
+      "title": "Kuba: WHO-Chef ruft USA zur Aufhebung von Sanktionen gegen Kuba auf",
+      "url": "https://www.zeit.de/politik/ausland/2026-11/who-tedros-kuba-sanktionen-usa-versorgungskrise-gxe",
+      "source": "Zeit",
+      "date": "2026-11-29T07:16+00:00",
+      "teaser": "Nach einem Besuch in Kuba zeigt sich WHO-Chef Tedros schockiert über den Zustand vor Ort. Besonders Kinder litten unter den Sanktionen der USA, kritisierte er."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.98,
+    "items": [
+     {
+      "title": "US musician and Beach Boys co-founder Mike Love dies at 85",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376173/us-musician-and-beach-boys-co-founder-mike-love-dies-85",
+      "source": "South China Morning Post",
+      "date": "2026-11-29T07:07+00:00",
+      "teaser": "Mike Love, a founding member of the Beach Boys who co-wrote and sang lead on such classics as “Surfin’ USA” and “California Girls” and was the group’s long-time frontman on stage, has died. He was 85. Love, who had called off numerous Beach Boys shows this year, died on Saturday, his publicist Katie"
+     },
+     {
+      "title": "Beach Boys frontman and co-founder Mike Love dies at 85",
+      "url": "https://www.france24.com/en/americas/20261129-beach-boy-frontman-and-co-founder-mike-love-dies-at-85",
+      "source": "France 24",
+      "date": "2026-11-29T06:55+00:00",
+      "teaser": "Longtime Beach Boys frontman Mike Love died on Saturday at the age of 85, his publicist said in a statement. No cause of death has yet been given."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.93,
+    "items": [
+     {
+      "title": "Was die Wahl in Spanien entscheiden könnte",
+      "url": "https://www.tagesschau.de/ausland/europa/spanien-parlamentswahl-116.html",
+      "source": "Tagesschau",
+      "date": "2026-11-29T07:04+01:00",
+      "teaser": "Die Parlamentswahl in Spanien scheint ein knappes Rennen zu werden. Wirtschaftswachstum, Wohnungsnot, Zugunglücke und Migration: Vier Themen, die die Wahl heute entscheiden könnten. Von Sebastian Kisters."
+     },
+     {
+      "title": "Spanien vor der Wahl: Wie viel Franco steckt in Santiago Abascal?",
+      "url": "https://www.spiegel.de/ausland/spanien-vor-der-wahl-wie-gefaehrlich-ist-vox-chef-santiago-abascal-a-43d1646c-c1df-4092-818a-7a5fbc2af4a6#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-11-29T07:28+01:00",
+      "teaser": "Spanien wählt. Liegen die Umfragen richtig, hat der Chef der rechtsradikalen Partei Vox eine Chance auf eine Regierungsbeteiligung, zwölf Jahre nach ihrer Gründung. Wer ist dieser Santiago Abascal?"
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.91,
+    "items": [
+     {
+      "title": "Spain votes in election that could see far-right Vox enter government",
+      "url": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
+      "source": "France 24",
+      "date": "2026-11-29T06:14+00:00",
+      "teaser": "Spaniards are voting Sunday in a closely watched election that looks likely to bring a coalition of conservatives and the country's rising far right to power. But Socialist Prime Minister Pedro Sanchez has said his party's internal polling still gives it a clear pathway to forming government."
+     },
+     {
+      "title": "Spain votes as far right eyes first government role in half a century",
+      "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-11-29T04:50+00:00",
+      "teaser": "Socialist PM seeks new term, but polls suggest victory for conservative party, which needs far-right party to govern."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.9,
+    "items": [
+     {
+      "title": "Kommunalwahlen in Taiwan: Regierungspartei gewinnt dazu - scheitert aber in Taipeh",
+      "url": "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
+      "source": "Tagesschau",
+      "date": "2026-11-29T07:12+01:00",
+      "teaser": "Zugewinne für die Regierungspartei - doch der größte Erfolg blieb ihr verwehrt. Bei den Kommunalwahlen in Taiwan konnte sie den Bürgermeisterposten in Taipeh nicht zurückgewinnen. Genau beobachtet wurde die Wahl in Peking. Von C. Kober."
+     },
+     {
+      "title": "Lokalwahlen in Taiwan: Regierungspartei gewinnt hinzu – verliert aber in Taipeh",
+      "url": "https://www.faz.net/aktuell/politik/ausland/lokalwahlen-in-taiwan-regierungspartei-gewinnt-hinzu-verliert-aber-in-taipeh-accg-201725935.html",
+      "source": "FAZ",
+      "date": "2026-11-28T14:47+00:00",
+      "teaser": "Taiwans regierende DPP gewinnt bei den Lokalwahlen deutlich hinzu. Doch die oppositionelle KMT kann die Hauptstadt verteidigen."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.78,
     "items": [
      {
       "title": "France and seven other countries call for Palestinian elections in early 2027",
@@ -132,7 +232,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.87,
+    "score": 3.77,
     "items": [
      {
       "title": "China says ‘reunification' cannot be stopped, after Taiwan election",
@@ -152,7 +252,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.74,
+    "score": 3.64,
     "items": [
      {
       "title": "Liveblog Nahost: Iran nutzte offenbar Starlink bei Angriffen auf US-Truppen",
@@ -169,112 +269,12 @@
       "teaser": "Elon Musks Satellitendienst wurde laut »Washington Post« vom iranischen Militär für Attacken auf US-Ziele eingesetzt. Demnach soll der Techmogul äußerst ungehalten auf diese Neuigkeit reagiert haben."
      }
     ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.66,
-    "items": [
-     {
-      "title": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
-      "source": "Tagesschau",
-      "date": "2026-11-28T19:08+01:00",
-      "teaser": "Bei russischen Angriffen in der Ukraine sind mindestens acht Menschen getötet worden. Auch Russland meldet zwei Tote in den besetzten Gebieten - und mehr als 1.200 abgefangene ukrainische Drohnen."
-     },
-     {
-      "title": "Krieg gegen die Ukraine: Selenskyj schränkt Nachrichten über russische Angriffe ein",
-      "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-      "source": "Zeit",
-      "date": "2026-11-29T02:05+00:00",
-      "teaser": "Der ukrainische Präsident hat ein Dekret erlassen, das die Berichterstattung über Kriegsschäden im Land zensiert. Autokonzern Saab soll Radarsysteme liefern. Das Liveblog"
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.63,
-    "items": [
-     {
-      "title": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
-      "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
-      "source": "Tagesschau",
-      "date": "2026-11-29T02:43+01:00",
-      "teaser": "In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass dieser bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Heute wollen sich die beiden Politiker treffen."
-     },
-     {
-      "title": "Israel: Netanjahu bietet Eisenkot abwechselnde Regierungsführung an",
-      "url": "https://www.zeit.de/politik/ausland/2026-11/einheitsregierung-israel-benjamin-netanjahu-gadi-eisenkot-gxe",
-      "source": "Zeit",
-      "date": "2026-11-28T22:10+00:00",
-      "teaser": "In Israel drängt Benjamin Netanjahu bei Gadi Eisenkot auf eine Einheitsregierung. Derweil erhöht die arabische Ra’am-Partei ihre Chancen auf eine Regierungsbeteiligung."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.62,
-    "items": [
-     {
-      "title": "Mahmoud Abbas: Acht Staaten fordern Palästinenserwahl bis Ende März",
-      "url": "https://www.spiegel.de/ausland/mahmoud-abbas-acht-staaten-fordern-palaestinenserwahl-bis-ende-maerz-a-275c215b-1f4f-4227-a1a8-0a75867aef44#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-11-28T22:12+01:00",
-      "teaser": "Eigentlich hätten die Palästinenser am Samstag nach 20 Jahren ein neues Parlament wählen sollen. Doch Präsident Mahmoud Abbas verschob die Wahlen erneut. Jetzt fordern mehrere Staaten Neuwahlen."
-     },
-     {
-      "title": "Mahmud Abbas: Acht Staaten fordern früheren Wahltermin in Palästinensergebieten",
-      "url": "https://www.zeit.de/politik/ausland/2026-11/mahmud-abbas-palaestinensische-wahlen-verschiebung-kritik",
-      "source": "Zeit",
-      "date": "2026-11-29T01:33+00:00",
-      "teaser": "Palästinenser haben seit 20 Jahren nicht mehr gewählt. Der Präsident der Autonomiebehörde hat Wahlen jüngst erneut verschoben. Frankreich und andere Länder machen Druck."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.59,
-    "items": [
-     {
-      "title": "France holds nationwide protests against violence towards women",
-      "url": "https://www.france24.com/en/bill-at-the-heart-of-gender-based-violence-protests",
-      "source": "France 24",
-      "date": "2026-11-28T14:00+00:00",
-      "teaser": "Demonstrations condemning violence against women drew thousands across France on Saturday, with feminist organisations, labour unions, students and Yellow Vest activists joining in. The marches come amid a broader wave of social unrest, with cost-of-living protests entering their seventh consecutive"
-     },
-     {
-      "title": "Men in Vienna rally against violence towards women",
-      "url": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
-      "source": "Al Jazeera",
-      "date": "2026-11-29T01:08+00:00",
-      "teaser": "Organisers say 2,500 people joined the rally, Austria's second male-led protest against gender-based violence this year."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.45,
-    "items": [
-     {
-      "title": "At risk of losing power, Israel's Netanyahu offers to form unity government with rival",
-      "url": "https://www.cbc.ca/news/world/netanyahu-eisenkot-israel-unity-government-9.7440662?cmp=rss",
-      "source": "CBC",
-      "date": "2026-11-28T17:40-05:00",
-      "teaser": "Israeli Prime ‌Minister Benjamin Netanyahu said on Saturday he would be willing to temporarily relinquish power in a unity government led first by Gadi Eisenkot, the latest sign that the former ​military chief may be close to forming ​an opposition-backed coalition intent on ousting Netanyahu."
-     },
-     {
-      "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
-      "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
-      "source": "New York Times",
-      "date": "2026-11-28T23:27+00:00",
-      "teaser": "Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together."
-     }
-    ]
    }
   ],
   "Deutschland": [
    {
     "sourceCount": 2,
-    "score": 3.91,
+    "score": 3.81,
     "items": [
      {
       "title": "Rentenreform: Klingbeil verteidigt Schweitzers Rentenpläne gegen Kritik aus der Union",
@@ -294,7 +294,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.35,
+    "score": 3.25,
     "items": [
      {
       "title": "AfD und Grüne kritisieren BSW für Parteitagsbeschluss",
@@ -314,7 +314,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 2.93,
+    "score": 2.83,
     "items": [
      {
       "title": "Bundesparteitag: BSW gegen Abgrenzung von AfD - mehrere Austritte",
@@ -334,7 +334,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 2.85,
+    "score": 2.74,
     "items": [
      {
       "title": "BSW-Parteitag: BSW-Chef De Masi warnt vor Spaltung der Partei über AfD-Streit",
@@ -354,7 +354,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 2.8,
+    "score": 2.7,
     "items": [
      {
       "title": "AfD: BSW lehnt Antrag auf schärfere Abgrenzung von AfD ab",
@@ -374,7 +374,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 2.53,
+    "score": 2.43,
     "items": [
      {
       "title": "BSW-Chef Fabio de Masi wirbt für Zusammenarbeit mit der AfD",
@@ -394,7 +394,20 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.97,
+    "score": 1.88,
+    "items": [
+     {
+      "title": "Gefrierender Regen: Hier droht am Sonntag Glättegefahr",
+      "url": "https://www.zdfheute.de/panorama/wetter-dwd-gefrierender-regen-glaette-100.html",
+      "source": "ZDF",
+      "date": "2026-11-29T06:53+01:00",
+      "teaser": "Am Adventssonntag kann es in Teilen Deutschlands rutschig werden. Grund ist überfrierende Nässe, warnt der Deutsche Wetterdienst."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.86,
     "items": [
      {
       "title": "Schlagzeilen",
@@ -407,7 +420,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.97,
+    "score": 1.86,
     "items": [
      {
       "title": "\"Ugly Christmas Tree\" in Sennfeld: Ein Dorf rettet Weihnachts-Deko",
@@ -420,7 +433,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.93,
+    "score": 1.83,
     "items": [
      {
       "title": "Großbritannien: Premier Burnham hat ein Öl-Problem",
@@ -433,33 +446,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.91,
-    "items": [
-     {
-      "title": "Gerüstet für Blackouts? Diese Gemeinde probt den Ernstfall",
-      "url": "https://www.zdfheute.de/wirtschaft/blackout-test-probe-ernstfall-fuchstal-energie-100.html",
-      "source": "ZDF",
-      "date": "2026-11-29T06:00+01:00",
-      "teaser": "In Fuchstal in Bayern hat ein bislang einzigartiger Versuch stattgefunden. Er zeigt, wie gut sich eine Gemeinde im Notfall selbst mit Strom versorgen kann - und wo Grenzen liegen."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.91,
-    "items": [
-     {
-      "title": "Illegal entsorgte Autowracks in Seen im Kreis Sigmaringen - was passiert mit ihnen?",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/friedrichshafen/illegal-entsorgte-autos-im-see-was-passiert-mit-ihnen-100.html",
-      "source": "SWR",
-      "date": "2026-11-29T06:00+01:00",
-      "teaser": "Im Kreis Sigmaringen wurden seit Juli drei alte Autos aus Seen geborgen. Die Polizei ermittelt wegen unerlaubter Abfallentsorgung, kommt bei den Haltern aber nicht weiter."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.91,
+    "score": 1.81,
     "items": [
      {
       "title": "Hoffnungsschimmer Weihnachtsmarkt: Wie die Adventszeit Esslingens Geschäfte belebt",
@@ -469,12 +456,142 @@
       "teaser": "Der Weihnachtsmarkt lockt jährlich tausende Besucher nach Esslingen. Einzelhändler hoffen auf neue Impulse für das angeschlagene Geschäftsleben in ihrer Stadt."
      }
     ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.8,
+    "items": [
+     {
+      "title": "Gerüstet für Blackouts? Diese Gemeinde probt den Ernstfall",
+      "url": "https://www.zdfheute.de/wirtschaft/blackout-test-probe-ernstfall-fuchstal-energie-100.html",
+      "source": "ZDF",
+      "date": "2026-11-29T06:00+01:00",
+      "teaser": "In Fuchstal in Bayern hat ein bislang einzigartiger Versuch stattgefunden. Er zeigt, wie gut sich eine Gemeinde im Notfall selbst mit Strom versorgen kann - und wo Grenzen liegen."
+     }
+    ]
    }
   ],
   "Polen": [
    {
     "sourceCount": 1,
-    "score": 1.99,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "Silne trzęsienie ziemi w rejonie Los Angeles. Dziesiątki wstrząsów wtórnych",
+      "url": "https://www.rp.pl/kleski-zywiolowe/art45558471-silne-trzesienie-ziemi-w-rejonie-los-angeles-dziesiatki-wstrzasow-wtornych",
+      "source": "Rzeczpospolita",
+      "date": "2026-11-29T08:01+01:00",
+      "teaser": "Trzęsienie ziemi o magnitudzie 5 nawiedziło południową Kalifornię. Epicentrum znajdowało się w pobliżu Los Angeles, a po głównym wstrząsie nastąpiły dziesiątki wstrząsów wtórnych. Było to najsilniejsze trzęsienie ziemi w regionie od 2014 roku."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "Historycy z PAN miażdżą projekt Lewicy. „To osłabia zaufanie do zawodu historyka”",
+      "url": "https://www.rp.pl/polityka/art45553871-historycy-z-pan-miazdza-projekt-lewicy-to-oslabia-zaufanie-do-zawodu-historyka",
+      "source": "Rzeczpospolita",
+      "date": "2026-11-29T08:00+01:00",
+      "teaser": "Czołowa organizacja skupiająca polskich historyków krytykuje projekt Lewicy o powołania Instytutu im. Ignacego Daszyńskiego. W opinii, do której dotarła „Rzeczpospolita”, Komitet Nauk Historycznych PAN ostrzega przed politycznymi naciskami na badaczy i krytykuje sposób organizacji nowej placówki."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "Wojciech Solak: Podatni na propagandę, otwarci na autorytaryzm. Co się dzieje z młodymi Polakami?",
+      "url": "https://www.rp.pl/opinie-polityczno-spoleczne/art45539081-wojciech-solak-podatni-na-propagande-otwarci-na-autorytaryzm-co-sie-dzieje-z-mlodymi-polakami",
+      "source": "Rzeczpospolita",
+      "date": "2026-11-29T08:00+01:00",
+      "teaser": "W postawach młodych Polaków widać niebezpieczną mieszankę: mniej lęku przed zagrożeniem z zewnątrz, mniej wiary w demokrację i przekonanie, że polityka nie daje realnego wyboru. A kto nie widzi sensu w głosie wrzuconym do urny wyborczej, ten szuka sprawczości gdzie indziej – pisze Wojciech Solak, dy"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.96,
+    "items": [
+     {
+      "title": "\"WaPo\": Iran wykorzystał Starlinka do ataków na siły USA. Musk był \"wściekły\"",
+      "url": "https://wiadomosci.gazeta.pl/polityka/7,198013,33155518,wapo-iran-wykorzystal-starlinka-do-atakow-na-sily-usa-musk.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "source": "Gazeta Wyborcza",
+      "date": "2026-11-29T06:50+00:00",
+      "teaser": "Szef Pentagonu otrzymał latem tajne sprawozdanie dotyczące wojny, które zawierało krótką wzmiankę o wykorzystaniu przez Iran systemu Starlink m.in. do nadzorowania operacji z użyciem dronów uderzeniowych jednokrotnego użycia - podał dziennik \"The Washington Post\"."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.95,
+    "items": [
+     {
+      "title": "Rosyjski statek wykorzystywany do transportu broni dotarł na Svalbard",
+      "url": "https://www.rp.pl/konflikty-zbrojne/art45558461-rosyjski-statek-wykorzystywany-do-transportu-broni-dotarl-na-svalbard",
+      "source": "Rzeczpospolita",
+      "date": "2026-11-29T07:42+01:00",
+      "teaser": "Rosyjski statek „Tambey”, wykorzystywany do transportu broni i sprzętu wojskowego, zawinął na norweski Svalbard. Objęta ukraińskimi sankcjami jednostka przypłynęła z Murmańska na archipelag, którego nie wolno wykorzystywać do celów wojennych. Nie wiadomo, co przewoziła."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.93,
+    "items": [
+     {
+      "title": "Jest nowy plan na reset TK. Sędziów wybierałby m.in. prezydent",
+      "url": "https://www.rp.pl/sady-i-trybunaly/art45528341-jest-nowy-plan-na-reset-tk-sedziow-wybieralby-m-in-prezydent",
+      "source": "Rzeczpospolita",
+      "date": "2026-11-29T07:33+01:00",
+      "teaser": "Wygaszenie obecnego składu Trybunału Konstytucyjnego, wybór nowych sędziów przez Sejm, Senat i prezydenta oraz ślubowanie w siedem dni. To założenia projektu zmiany konstytucji prowadzącego do resetu TK, który przedstawia Fundacja im. Stefana Batorego."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.93,
+    "items": [
+     {
+      "title": "Fala zatruć alkoholem w Iranie. Najsilniejsze od 12 lat trzęsienie ziemi w Kalifornii",
+      "url": "https://www.rp.pl/przeglad-wydarzen-z-nocy/art45558431-fala-zatruc-alkoholem-w-iranie-najsilniejsze-od-12-lat-trzesienie-ziemi-w-kalifornii",
+      "source": "Rzeczpospolita",
+      "date": "2026-11-29T07:29+01:00",
+      "teaser": "Przedstawiamy przegląd najważniejszych wydarzeń mijającej nocy: w Iranie ponad 20 osób zmarło po wypiciu alkoholu skażonego metanolem; objęty sankcjami rosyjski statek zawinął na zdemilitaryzowany Svalbard; południową Kalifornię nawiedziło trzęsienie ziemi o magnitudzie 5; lider arabskiej partii Raa"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.92,
+    "items": [
+     {
+      "title": "Sondaż: Niemal co drugi Polak chce zerwania relacji dyplomatycznych z Rosją",
+      "url": "https://www.rp.pl/polityka/art45558421-sondaz-niemal-co-drugi-polak-chce-zerwania-relacji-dyplomatycznych-z-rosja",
+      "source": "Rzeczpospolita",
+      "date": "2026-11-29T07:23+01:00",
+      "teaser": "Blisko połowa Polaków uważa, że Polska powinna zerwać relacje dyplomatyczne z Rosją ze względu na naruszanie polskiej przestrzeni powietrznej przez rosyjskie pociski."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.89,
+    "items": [
+     {
+      "title": "Zaufany człowiek Romana Giertycha oskarżony za handel gruntami w aferze Polnordu",
+      "url": "https://www.rp.pl/przestepczosc/art45529131-zaufany-czlowiek-romana-giertycha-oskarzony-za-handel-gruntami-w-aferze-polnordu",
+      "source": "Rzeczpospolita",
+      "date": "2026-11-29T07:04+01:00",
+      "teaser": "Kupiona w Wielkopolsce działka w ciągu ośmiu dni podrożała o ponad 19 mln zł, a różnicę – zdaniem prokuratury – pokrył notowany na giełdzie Polnord. Za obrót gruntami, na którym spółka miała stracić ponad 20 mln zł, przed Sądem Okręgowym w Warszawie odpowie dziesięć osób. Wśród oskarżonych są Sebast"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.89,
     "items": [
      {
       "title": "Rosja „zniszczyła” 674 ukraińskie samoloty. Ukraina nie miała nawet 150",
@@ -487,20 +604,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.99,
-    "items": [
-     {
-      "title": "Wybrano najlepszą piosenkę rockową w historii. Nie miała prawa zostać hitem",
-      "url": "https://www.rp.pl/muzyka-popularna/art45538651-wybrano-najlepsza-piosenke-rockowa-w-historii-nie-miala-prawa-zostac-hitem",
-      "source": "Rzeczpospolita",
-      "date": "2026-11-29T06:58+01:00",
-      "teaser": "Nie ma refrenu, trwa ponad osiem minut i nie wyszedł na singlu. Nagrywając utwór „Stairway to Heaven”, brytyjski zespół Led Zeppelin złamał niemal wszystkie zasady komercyjnego rynku muzycznego. Mimo to stał się hitem wszech czasów."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.99,
+    "score": 1.89,
     "items": [
      {
       "title": "Pedro Sanchez walczy o utrzymanie władzy w Hiszpanii. Nowi obywatele bez prawa wyborczego",
@@ -513,118 +617,14 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.97,
+    "score": 1.88,
     "items": [
      {
-      "title": "Robert Lewandowski poszedł w ślady Lionela Messiego. Nie wygra MLS",
-      "url": "https://sport.rp.pl/pilka-nozna/art45558401-robert-lewandowski-poszedl-w-slady-lionela-messiego-nie-wygra-mls",
+      "title": "Wybrano najlepszą piosenkę rockową w historii. Nie miała prawa zostać hitem",
+      "url": "https://www.rp.pl/muzyka-popularna/art45538651-wybrano-najlepsza-piosenke-rockowa-w-historii-nie-miala-prawa-zostac-hitem",
       "source": "Rzeczpospolita",
-      "date": "2026-11-29T06:47+01:00",
-      "teaser": "Chicago Fire odpadło w pierwszej rundzie fazy playoff przegrywając po raz drugi 1:2 z Charlotte FC po golu w doliczonym czasie gry. Robert Lewandowski swój pierwszy sezon w MLS skończył w tym samym momencie co Lionel Messi, którego Inter Miami został wyeliminowany w tej samej fazie rozgrywek przez C"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.95,
-    "items": [
-     {
-      "title": "\"Miasteczko\" zostaje przed TK, marsz kobiet przeszedł przez Warszawę [NA POCZĄTEK DNIA]",
-      "url": "https://wiadomosci.gazeta.pl/polska/7,198072,33155354,miasteczko-zostaje-przed-tk-marsz-kobiet-przeszedl-przez.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "source": "Gazeta Wyborcza",
-      "date": "2026-11-29T05:30+00:00",
-      "teaser": "Dla tych, którzy w sobotę 28 listopada nie mieli czasu śledzić wiadomości, przygotowaliśmy skróconą wersję najważniejszych informacji."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.91,
-    "items": [
-     {
-      "title": "Budują własną markę w polskiej branży architektonicznej. „Nigdy się nie pokłóciliśmy”",
-      "url": "https://sukces.rp.pl/sukces-story/art45554941-buduja-wlasna-marke-w-polskiej-branzy-architektonicznej-nigdy-sie-nie-poklocilismy",
-      "source": "Rzeczpospolita",
-      "date": "2026-11-29T06:00+01:00",
-      "teaser": "Są „na fali” – ich projekty budzą emocje, przyciągają uwagę i zdobywają nagrody. Założona przez nich pracownia Noke Architects zdobyła rozpoznawalność, choć zdecydowali, że nie chcą zakładać jej pod własnymi nazwiskami. – Nie zgadzaliśmy się z „nazwiskowaniem” – podkreślają Piotr Maciaszek i Karol P"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.91,
-    "items": [
-     {
-      "title": "Najwięksi eksporterzy CO2 w historii. Na czele rankingu Rosja",
-      "url": "https://klimat.rp.pl/klimat/art45555281-najwieksi-eksporterzy-co2-w-historii-na-czele-rankingu-rosja",
-      "source": "Rzeczpospolita",
-      "date": "2026-11-29T06:00+01:00",
-      "teaser": "Nowa analiza autorstwa ekspertów Carbon Brief pokazuje skalę szkód klimatycznych wyrządzonych poprzez eksport paliw kopalnych na przestrzeni ostatnich blisko 200 lat."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.91,
-    "items": [
-     {
-      "title": "Podlizywanie się prawicowym wyborcom przez Koalicję Obywatelską to absolutny błąd",
-      "url": "https://www.rp.pl/plus-minus/art45557131-podlizywanie-sie-prawicowym-wyborcom-przez-koalicje-obywatelska-to-absolutny-blad",
-      "source": "Rzeczpospolita",
-      "date": "2026-11-29T06:00+01:00",
-      "teaser": "Jeżeli koalicja rządząca chce zmobilizować swoich potencjalnych wyborców, musi grać na rozróżnienie, a nie zbieżności z prawicą. Próba zbliżania się do prawicy z nadzieją, że w ten sposób przejmiemy część jej głosów, jest z góry skazana na niepowodzenie. Rozmowa z Andrzejem Machowskim, psychologiem,"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.85,
-    "items": [
-     {
-      "title": "Naukowcy właśnie stworzyli materiał „twardszy od diamentu”. To rekordowa ilość",
-      "url": "https://www.rp.pl/nauka/art45551911-naukowcy-wlasnie-stworzyli-material-twardszy-od-diamentu-to-rekordowa-ilosc",
-      "source": "Rzeczpospolita",
-      "date": "2026-11-29T05:22+01:00",
-      "teaser": "Naukowcy w Chinach po raz pierwszy uzyskali znaczne ilości lonsdaleitu, zwanego diamentem heksagonalnym. Jak podaje BBC Science Focus, według niektórych symulacji może on być o ponad 50 proc. twardszy od zwykłego minerału."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.52,
-    "items": [
-     {
-      "title": "Od karocy, przez dzwon po żyrafę – nowe Muzeum Londynu otwarte dla zwiedzających",
-      "url": "https://turystyka.rp.pl/zanim-wyjedziesz/art45558341-od-karocy-przez-dzwon-po-zyrafe-nowe-muzeum-londynu-otwarte-dla-zwiedzajacych",
-      "source": "Rzeczpospolita",
-      "date": "2026-11-29T01:24+01:00",
-      "teaser": "Pozłacana karoca, neony, punkowa gitara, naczynia nadtopione w Wielkim Pożarze, ale także model... żyrafy – wszystko to opowiada historię Londynu w nowym muzeum miasta, które w sobotę otworzyło drzwi dla zwiedzających w dawnej wiktoriańskiej hali targowej."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.3,
-    "items": [
-     {
-      "title": "Polacy ocenili weto ustawy o blokowaniu treści w sieci. Nowy sondaż o decyzji Nawrockiego",
-      "url": "https://www.rp.pl/polityka/art45558321-polacy-ocenili-weto-ustawy-o-blokowaniu-tresci-w-sieci-nowy-sondaz-o-decyzji-nawrockiego",
-      "source": "Rzeczpospolita",
-      "date": "2026-11-28T22:42+01:00",
-      "teaser": "Weto Karola Nawrockiego w sprawie ustawy dotyczącej blokowania nielegalnych treści w internecie podzieliło Polaków. Z sondażu United Surveys IBRiS dla Wirtualnej Polski wynika, że nieznacznie więcej osób popiera decyzję prezydenta."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.23,
-    "items": [
-     {
-      "title": "Wołodymyr Zełenski chce zakazać mediom informowania o zniszczeniach infrastruktury",
-      "url": "https://www.rp.pl/polityka/art45558261-wolodymyr-zelenski-chce-zakazac-mediom-informowania-o-zniszczeniach-infrastruktury",
-      "source": "Rzeczpospolita",
-      "date": "2026-11-28T21:52+01:00",
-      "teaser": "Ukraińskie władze chcą ograniczyć dostęp do informacji o skutkach rosyjskich ataków na najważniejsze obiekty w kraju. Wołodymyr Zełenski podpisał dekret zobowiązujący rząd do przygotowania zakazu publikowania danych o zniszczeniach i odbudowie infrastruktury krytycznej."
+      "date": "2026-11-29T06:58+01:00",
+      "teaser": "Nie ma refrenu, trwa ponad osiem minut i nie wyszedł na singlu. Nagrywając utwór „Stairway to Heaven”, brytyjski zespół Led Zeppelin złamał niemal wszystkie zasady komercyjnego rynku muzycznego. Mimo to stał się hitem wszech czasów."
      }
     ]
    }
@@ -632,7 +632,7 @@
   "Wirtschaft & Börse": [
    {
     "sourceCount": 2,
-    "score": 3.82,
+    "score": 3.72,
     "items": [
      {
       "title": "Business-Ticker: Lies attackiert Volkswagen im Tarifstreit",
@@ -651,35 +651,15 @@
     ]
    },
    {
-    "sourceCount": 2,
-    "score": 3.16,
-    "items": [
-     {
-      "title": "Department for Work and Pensions confirms cyber-attack on its systems",
-      "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
-      "source": "The Guardian",
-      "date": "2026-11-28T20:00+00:00",
-      "teaser": "Spokesperson says DWP working to understand cause of attack after benefits and pension services taken offline The Department for Work and Pensions has confirmed it was the subject of a cyber-attack, a day after benefits and pension services were taken offline. The DWP took down several systems on Fr"
-     },
-     {
-      "title": "UK Department for Work and Pensions hit by cyber attack",
-      "url": "https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "date": "2026-11-28T17:33+00:00",
-      "teaser": "Agency says it has taken most of its online services down while it investigates"
-     }
-    ]
-   },
-   {
     "sourceCount": 1,
     "score": 1.99,
     "items": [
      {
-      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-11-29T06:00+00:00",
-      "teaser": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war."
+      "title": "Geschenke oder Festessen? Wie Deutsche an Weihnachten sparen wollen",
+      "url": "https://www.spiegel.de/wirtschaft/geschenke-oder-festessen-wie-deutsche-an-weihnachten-sparen-wollen-a-989b8435-1791-4177-967a-ac21306bd628#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-11-29T08:14+01:00",
+      "teaser": "In diesem Jahr wird das Budget für Weihnachten zusammengeschnürt. Eine Umfrage zeigt: Ein Teil der Menschen in Deutschland will beim Fest sparen. Fürs Festessen gilt aber überwiegend: Gönn dir."
      }
     ]
    },
@@ -688,115 +668,128 @@
     "score": 1.98,
     "items": [
      {
-      "title": "Tarifkonflikt bei VW: Niedersachsens Ministerpräsident übt deutliche Kritik an VW-Führung",
+      "title": "How to cut the cost of Christmas, from dinners to days out",
+      "url": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-11-29T07:08+00:00",
+      "teaser": "Three content creators from the West Midlands who post about budgeting online share their top tips."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "Interview: AfD-Chef Chrupalla: „Ich habe mich mit CEOs von Dax‑Unternehmen getroffen“",
+      "url": "https://www.handelsblatt.com/politik/deutschland/afd-chef-ich-habe-mich-mit-ceos-von-daxunternehmen-getroffen/100272717.html",
+      "source": "Handelsblatt",
+      "date": "2026-11-29T06:59+00:00",
+      "teaser": "Tino Chrupalla spricht im Handelsblatt-Interview über geheime Treffen mit der Wirtschaft, mögliche Deals mit CDU-Abgeordneten und einen „Haarriss“ im Verhältnis zu Alice Weidel."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "Teachers’ pensions stopped as transfer to new administrator unleashes chaos",
+      "url": "https://www.theguardian.com/money/2026/nov/29/teachers-pensions-stopped-new-administrator-england-wales-scheme-chaos-tata",
+      "source": "The Guardian",
+      "date": "2026-11-29T07:00+00:00",
+      "teaser": "£233m contract awarded to Tata IT firm was supposed to fix years of failures under previous administrator Capita Last month, without warning, Maria Spyrou stopped receiving her pension. The retired teacher was informed by Teachers’ Pensions that her payments were halted because she had failed to con"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "‘Something for you’ … how criminals are faking Royal Mail’s missed delivery card",
+      "url": "https://www.theguardian.com/money/2026/nov/29/something-for-you-how-criminals-are-faking-royal-mails-missed-delivery-card",
+      "source": "The Guardian",
+      "date": "2026-11-29T07:00+00:00",
+      "teaser": "Cybersecurity experts say ‘Royal Mail cards’ with QR codes seem more trustworthy than texts or emails because they are in physical format Christmas is coming, so you are stocking up on presents courtesy of the Black Friday sales. There are lots of deliveries coming to your home, so you are not surpr"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.96,
+    "items": [
+     {
+      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-11-29T06:55+00:00",
+      "teaser": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.96,
+    "items": [
+     {
+      "title": "What do people think of Translink's off-peak discount ending?",
+      "url": "https://www.bbc.co.uk/news/videos/cqly4vxekgpdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-11-29T06:50+00:00",
+      "teaser": "There will no longer be a 25% discount on fares after 09:30 due to financial pressures, Translink says."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.92,
+    "items": [
+     {
+      "title": "Olaf Lies: Niedersachsens Ministerpräsident übt deutliche Kritik an VW-Führung",
       "url": "https://www.zeit.de/wirtschaft/2026-11/tarifkonflikt-vw-olaf-lies-tarifvertraege-sparprogramm-gamechanger-gxe",
       "source": "Zeit",
-      "date": "2026-11-29T05:55+00:00",
+      "date": "2026-11-29T06:26+00:00",
       "teaser": "»Keine Art des Umgangs«: Ministerpräsident Olaf Lies geht im Tarifstreit bei VW die Konzernspitze an. Diese müsse zurück zu einer »vernünftigen Form des Miteinanders«."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.87,
+    "score": 1.92,
     "items": [
      {
-      "title": "China warns Taiwan over ‘secessionist’ forces after local elections",
-      "url": "https://www.ft.com/content/bba71644-9506-4927-860a-407e9fe9e542?syn-25a6b1a6=1",
+      "title": "Albanese under pressure after Labor wiped out in Australian state election",
+      "url": "https://www.ft.com/content/a8910dd0-d765-4038-bce2-abc997571eee?syn-25a6b1a6=1",
       "source": "Financial Times",
-      "date": "2026-11-29T04:34+00:00",
-      "teaser": "Ruling Democratic Progressive Party failed to oust Taipei mayor in blow to Taiwanese president’s re-election bid"
+      "date": "2026-11-29T06:23+00:00",
+      "teaser": "Result in Victoria makes 36-year-old Liberal leader Jess Wilson country’s first ‘millennial’ premier"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.75,
+    "score": 1.9,
     "items": [
      {
-      "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
-      "url": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
-      "source": "New York Times",
-      "date": "2026-11-29T03:06+00:00",
-      "teaser": "The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative."
+      "title": "Usedom: Hier behielt der IHK-Chef einfach mal 300 Euro des Azubigehalts ein",
+      "url": "https://www.zeit.de/wirtschaft/2026-11/ihk-praesident-neubrandenburg-hotel-azubis",
+      "source": "Zeit",
+      "date": "2026-11-29T06:09+00:00",
+      "teaser": "Ein IHK-Präsident beschäftigt junge Indonesier mit dubiosen Kautionsdeals in seinem Hotel an der Ostsee. Aus guten Gründen, sagt der. Und sieht sich als Intrigenopfer."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.6,
+    "score": 1.89,
     "items": [
      {
-      "title": "China’s green energy trading revolution",
-      "url": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "date": "2026-11-29T01:16+00:00",
-      "teaser": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.38,
-    "items": [
-     {
-      "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
-      "url": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
-      "source": "New York Times",
-      "date": "2026-11-28T22:43+00:00",
-      "teaser": "Sales rose 5.8 percent this year, with gains both online and in stores. “Consumers are indeed out there shopping,” Mastercard’s chief economist said."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.26,
-    "items": [
-     {
-      "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
-      "url": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "date": "2026-11-28T21:17+00:00",
-      "teaser": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.08,
-    "items": [
-     {
-      "title": "Police target Le Pen aide in probe over judicial leaks",
-      "url": "https://www.ft.com/content/6c0b80ea-9923-4684-bd69-dfbd37acaed3?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "date": "2026-11-28T19:01+00:00",
-      "teaser": "French far-right leader has denied involvement in allegations that her party received confidential government information"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.04,
-    "items": [
-     {
-      "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
-      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+      "title": "Help Neets into work or education to limit impact of shrinking population, experts say",
+      "url": "https://www.theguardian.com/society/2026/nov/29/help-neets-into-work-or-education-to-limit-impact-of-shrinking-population-experts-say",
       "source": "The Guardian",
-      "date": "2026-11-28T18:37+00:00",
-      "teaser": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies AI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for banks and governments in as soon as a few months, leading experts believe. Scott Aa"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.0,
-    "items": [
-     {
-      "title": "+++ Iran-Krieg +++: Netanjahu bietet Eisenkot abwechselnde Regierungsführung an",
-      "url": "https://www.handelsblatt.com/politik/international/iran-krieg-netanjahu-bietet-eisenkot-abwechselnde-regierungsfuehrung-an/100136895.html",
-      "source": "Handelsblatt",
-      "date": "2026-11-28T18:08+00:00",
-      "teaser": "US-Militär beschießt Frachter im Golf von Oman +++ Netanjahu bietet Eisenkot abwechselnde Regierungsführung an +++ Siedlerangriffe im Westjordanland +++ Der Newsblog."
+      "date": "2026-11-29T06:00+00:00",
+      "teaser": "Message follows Alan Milburn’s ambitious report designed to help young people enter the workforce Alan Milburn’s plans to tackle the Neet crisis could help mitigate concerns over shrinking populations, according to experts. In many countries there has been a decline in the average number of children"
      }
     ]
    }
@@ -804,7 +797,7 @@
   "Sport": [
    {
     "sourceCount": 1,
-    "score": 7.99,
+    "score": 7.89,
     "favorite": true,
     "items": [
      {
@@ -818,7 +811,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 7.99,
+    "score": 7.89,
     "favorite": true,
     "items": [
      {
@@ -832,7 +825,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 7.99,
+    "score": 7.89,
     "favorite": true,
     "items": [
      {
@@ -846,7 +839,7 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.36,
+    "score": 5.25,
     "items": [
      {
       "title": "Union trennt sich von Trainer Lustrinelli, Heldt muss zum Saisonende gehen",
@@ -873,7 +866,27 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.4,
+    "score": 4.0,
+    "items": [
+     {
+      "title": "Premier League: Chelsea-Profi Wesley Fofana von eigenen Fans ausgepfiffen",
+      "url": "https://www.spiegel.de/sport/fussball/premier-league-chelsea-profi-wesley-fofana-von-eigenen-fans-ausgepfiffen-a-c872d14b-6ccc-4c06-92ac-fa41bb8f9c31#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-11-28T13:35+01:00",
+      "teaser": "»Fuck off Fofana, you’re not welcome here«: Diesen Gesang musste sich Fußballer Wesley Fofana anhören – von wütenden Anhängern seines eigenen Clubs. Hintergrund ist offenbar ein umstrittenes Interview."
+     },
+     {
+      "title": "Who am I? Guess Premier League star No 132",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8r4ge25eg30o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-11-29T07:17+00:00",
+      "teaser": "Work out the identity of today's player in as few attempts as possible."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.3,
     "items": [
      {
       "title": "FC Bayern München nach dem 0:0 beim HSV: Abgelenkt vom Musiala-Fall hat man fast vergessen - Die Bayern sind in Not",
@@ -893,7 +906,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.3,
+    "score": 3.2,
     "items": [
      {
       "title": "Nach Spiel: Razzia gegen Ultras von Dynamo Dresden",
@@ -913,7 +926,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.16,
+    "score": 3.05,
     "items": [
      {
       "title": "Manchester United mauled by Brentford in Pochettino’s ugly Old Trafford debut",
@@ -933,7 +946,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 2.92,
+    "score": 2.82,
     "items": [
      {
       "title": "Fußball-Bundesliga: FC Bayern München gegen HSV 0:0, Schalke 04 geht 1:8 unter",
@@ -953,7 +966,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 2.71,
+    "score": 2.61,
     "items": [
      {
       "title": "2. Fußball-Bundesliga: Dynamo Dresden gewinnt 2:1 gegen St. Pauli, Hertha BSC und Holstein Kiel siegen",
@@ -973,42 +986,27 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.99,
+    "score": 1.97,
     "items": [
      {
-      "title": "Deporte y política",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261129/1004256807/deporte-politica.html",
-      "source": "Mundo Deportivo (Barça)",
-      "date": "2026-11-29T07:00+01:00",
-      "teaser": "Hoy es día de elecciones. Los ciudadanos mayores de 18 años, con derecho a voto, podrán elegir a sus representantes en el Congreso y en el Senado. Y esto es la base de cualquier democracia, de ahí la importancia de que los ciudadanos participen. Siempre me ha llamado la atención que, en el sector de"
+      "title": "Netzreaktionen zum 11. Bundesliga-Spieltag: „Rössing-Lelesiit hat Kimmich gefragt, ob er alleine einkaufen kann“",
+      "url": "https://www.11freunde.de/bundesliga/netzreaktionen-zum-11-bundesliga-spieltag-roessing-lelesiit-hat-kimmich-gefragt-ob-er-alleine-einkaufen-kann-a-c68c1483-2223-464b-81a7-475ae124a87b#ref=rss",
+      "source": "11 Freunde",
+      "date": "2026-11-29T08:00+01:00",
+      "teaser": "Die Bayern lassen nach einem Kimmich-Blackout auch in Hamburg Punkte liegen, Paderborn trifft achtmal gegen Schalke und Köln schießt Elversberg ab. Hat Marius Bülter schon als Kane-Ersatz auf dem Zettel: das Netz."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.99,
-    "favorite": true,
+    "score": 1.96,
     "items": [
      {
-      "title": "Marc Márquez y el Barça",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261129/1004256754/marc-marquez-barca.html",
-      "source": "Mundo Deportivo (Barça)",
-      "date": "2026-11-29T07:00+01:00",
-      "teaser": "Hoy se baja de la moto, definitivamente, uno de los mejores deportistas que ha dado este país. Y en el Camp Nou deberían tomar nota, porque pocas figuras representan tan bien los valores del Barça como el piloto de Cervera."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.99,
-    "favorite": true,
-    "items": [
-     {
-      "title": "Una 'manita' al Real Madrid para cerrar noviembre",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261129/1004256431/manita-real-madrid-cerrar-noviembre.html",
-      "source": "Mundo Deportivo (Barça)",
-      "date": "2026-11-29T07:00+01:00",
-      "teaser": "\"El Barça de Guardiola logró anoche su 'manita' particular de victorias en el clásico. Pep le ganó por quinta vez al Real Madrid. De paso, su equipo logró otro 5-0 histórico que quedará en la leyenda\". Así empezó su crónica en las páginas de Mundo Deportivo nuestro subdirector Francesc Aguilar el 30"
+      "title": "Why counter-attacks will be crucial for Man City against Arsenal - Pulis",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60md827w38mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-11-29T06:51+00:00",
+      "teaser": "BBC Sport columnist Tony Pulis explains what Arsenal and Manchester City do without the ball could decide Sunday's clash of the Premier League giants."
      }
     ]
    }
@@ -1016,7 +1014,46 @@
   "Tech & KI": [
    {
     "sourceCount": 1,
-    "score": 1.95,
+    "score": 1.93,
+    "items": [
+     {
+      "title": "Das Blade-Runner-Universum: Was Philip K. Dick schon 1968 über unsere Zukunft schrieb",
+      "url": "https://www.golem.de/news/das-blade-runner-universum-was-philip-k-dick-schon-1968-ueber-unsere-zukunft-schrieb-2611-188064.html",
+      "source": "Golem",
+      "date": "2026-11-29T07:30+01:00",
+      "teaser": "Zwei Kultfilme, mehrere Serien und ein wegweisender Roman: Zum Start von Blade Runner 2099 blicken wir auf die Ursprünge des Universums zurück. Von Peter Osteried ( Blade Runner , Film )"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.92,
+    "items": [
+     {
+      "title": "Wenn Sterne explodieren: Forscher entdecken neues Szenario für Schwarze Löcher",
+      "url": "https://t3n.de/news/schwarzes-loch-stern-explosion-neues-szenario-1775342/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "source": "t3n",
+      "date": "2026-11-29T07:25+01:00",
+      "teaser": "Der Großteil aller Materie im Kosmos bleibt für Teleskope dunkel und gibt der Physik seit Jahrzehnten Rätsel auf. Nun zeigen Berechnungen aus den USA, wie sich versteckte Überreste aus der Frühzeit des Alls doch noch aufspüren lassen. weiterlesen auf t3n.de"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.86,
+    "items": [
+     {
+      "title": "Vom Sprachkurs bis Finanzen: Das sind die erfolgreichsten Apps des Jahres",
+      "url": "https://t3n.de/news/app-ranking-2026-beliebteste-anwendungen-1773594/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "source": "t3n",
+      "date": "2026-11-29T06:40+01:00",
+      "teaser": "Vom Lernen neuer Sprachen über Zyklus-Tracking bis hin zur Steuerung des Smart Home: Für beinahe jeden Lebensbereich gibt es heute die passende App. Die IFA Berlin hat 271 davon genauer unter die Lupe genommen. weiterlesen auf t3n.de"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.85,
     "items": [
      {
       "title": "Macintosh-Taschenrechner: Wie ein Ingenieur Steve Jobs dazu brachte, selbst zu designen",
@@ -1029,7 +1066,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.92,
+    "score": 1.82,
     "items": [
      {
       "title": "iPhone-WLAN schwach? So nutzt du die Verbindungshilfe",
@@ -1042,7 +1079,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.81,
+    "score": 1.71,
     "items": [
      {
       "title": "Looking for the Formula to Stop an Apocalypse",
@@ -1055,7 +1092,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.66,
+    "score": 1.56,
     "items": [
      {
       "title": "The Best Black Friday MacBook Deals Take Up to $300 Off",
@@ -1068,7 +1105,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.66,
+    "score": 1.55,
     "items": [
      {
       "title": "The 30 Very Best Amazon Black Friday Deals (2026): Up to 60% Off",
@@ -1081,7 +1118,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.53,
+    "score": 1.43,
     "items": [
      {
       "title": "Almost every great Black Friday deal is still available",
@@ -1094,7 +1131,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.28,
+    "score": 1.18,
     "items": [
      {
       "title": "The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com",
@@ -1107,7 +1144,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.26,
+    "score": 1.16,
     "items": [
      {
       "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
@@ -1120,7 +1157,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.24,
+    "score": 1.14,
     "items": [
      {
       "title": "HexClad Pans Black Friday Sale: Save Up to $70 (2026)",
@@ -1128,45 +1165,6 @@
       "source": "Wired",
       "date": "2026-11-28T21:01+00:00",
       "teaser": "My go-to frying pan, a deep sauté pan for one-pot dinners, and a countertop-worthy pepper mill are all on sale for Black Friday."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.24,
-    "items": [
-     {
-      "title": "Oura Ring 5 Is $100 Off This Black Friday and Cyber Week (2026)",
-      "url": "https://www.wired.com/story/oura-ring-black-friday-deals-11-28-2026/",
-      "source": "Wired",
-      "date": "2026-11-28T21:00+00:00",
-      "teaser": "It’s not often that buying the newest tech is also the better bargain. This is one of those times."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.18,
-    "items": [
-     {
-      "title": "A tech girlie’s Black Friday guide to fabulous nails",
-      "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
-      "source": "The Verge",
-      "date": "2026-11-28T15:15-05:00",
-      "teaser": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, and Amazon’s v"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.16,
-    "items": [
-     {
-      "title": "People are pissed about Shrek 5’s new look",
-      "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
-      "source": "The Verge",
-      "date": "2026-11-28T15:04-05:00",
-      "teaser": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's post, showing off an extended cast of characters, has"
      }
     ]
    }
@@ -1201,7 +1199,7 @@
    "topic": "Welt & Politik",
    "source": "FAZ",
    "ok": true,
-   "items": 10
+   "items": 9
   },
   {
    "topic": "Welt & Politik",
@@ -1273,7 +1271,7 @@
    "topic": "Welt & Politik",
    "source": "CBC",
    "ok": true,
-   "items": 8
+   "items": 7
   },
   {
    "topic": "Welt & Politik",
@@ -1363,7 +1361,7 @@
    "topic": "Polen",
    "source": "Deutsche Welle (Polen)",
    "ok": true,
-   "items": 8
+   "items": 7
   },
   {
    "topic": "Wirtschaft & Börse",
@@ -1393,19 +1391,19 @@
    "topic": "Wirtschaft & Börse",
    "source": "Spiegel",
    "ok": true,
-   "items": 3
+   "items": 4
   },
   {
    "topic": "Wirtschaft & Börse",
    "source": "Zeit",
    "ok": true,
-   "items": 8
+   "items": 9
   },
   {
    "topic": "Wirtschaft & Börse",
    "source": "BBC",
    "ok": true,
-   "items": 5
+   "items": 7
   },
   {
    "topic": "Wirtschaft & Börse",
@@ -1417,7 +1415,7 @@
    "topic": "Wirtschaft & Börse",
    "source": "New York Times",
    "ok": true,
-   "items": 7
+   "items": 6
   },
   {
    "topic": "Wirtschaft & Börse",
@@ -1465,7 +1463,7 @@
    "topic": "Sport",
    "source": "11 Freunde",
    "ok": true,
-   "items": 3
+   "items": 4
   },
   {
    "topic": "Sport",
