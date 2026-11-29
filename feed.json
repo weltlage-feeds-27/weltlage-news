@@ -1,10 +1,10 @@
 {
- "fetchedAt": "2026-11-29T22:55:33+00:00",
+ "fetchedAt": "2026-11-29T23:53:58+00:00",
  "topics": {
   "Welt & Politik": [
    {
     "sourceCount": 4,
-    "score": 7.95,
+    "score": 7.86,
     "items": [
      {
       "title": "Israel’s Eisenkot plays down unity government option after meeting Netanyahu",
@@ -31,7 +31,7 @@
    },
    {
     "sourceCount": 4,
-    "score": 7.78,
+    "score": 7.7,
     "items": [
      {
       "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
@@ -58,34 +58,7 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.95,
-    "items": [
-     {
-      "title": "Spanien-Wahl im Liveticker: Sánchez gesteht Wahlniederlage ein – rechtes Lager triumphiert",
-      "url": "https://www.spiegel.de/ausland/spanien-wahl-im-liveticker-verliert-pedro-sanchez-sein-amt-a-0a7336c9-24b5-4ff5-9630-bfa34f995123#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-11-29T23:18+01:00",
-      "teaser": "In Spanien steht ein politischer Richtungswechsel bevor: Noch-Regierungschef Pedro Sánchez hat seinem Rivalen Feijóo zum Wahlsieg gratuliert – und spricht von einem »traurigen Tag für unser Land«. Die Entwicklungen in der Liveanalyse."
-     },
-     {
-      "title": "Spanien: Rechtes Lager liegt bei Parlamentswahl in Spanien vorn",
-      "url": "https://www.zeit.de/politik/ausland/2026-11/parlamentswahl-in-spanien-rechtsbuendnis-laut-prognosen-knapp-vorn",
-      "source": "Zeit",
-      "date": "2026-11-29T21:57+00:00",
-      "teaser": "Die bisherige Opposition kann laut Hochrechnungen mit einer Mehrheit in Spaniens Parlament rechnen. Den Sozialisten von Ministerpräsident Sánchez droht der Machtverlust."
-     },
-     {
-      "title": "Wahl in Spanien: Rechtes Lager aus PP und Vox siegt",
-      "url": "https://www.faz.net/aktuell/politik/ausland/wahl-in-spanien-rechtes-lager-aus-pp-und-vox-siegt-accg-201728153.html",
-      "source": "FAZ",
-      "date": "2026-11-29T22:08+00:00",
-      "teaser": "Bei der Parlamentswahl in Spanien geben historisch viele Menschen ihre Stimmen ab. Die Spanier stimmen für einen Regierungswechsel."
-     }
-    ]
-   },
-   {
-    "sourceCount": 3,
-    "score": 5.8,
+    "score": 5.72,
     "items": [
      {
       "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
@@ -112,7 +85,7 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.62,
+    "score": 5.54,
     "items": [
      {
       "title": "Schweizer stimmen für Lockerung der Waffenexporte",
@@ -139,7 +112,7 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.56,
+    "score": 5.48,
     "items": [
      {
       "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
@@ -169,6 +142,46 @@
     "score": 3.95,
     "items": [
      {
+      "title": "Spaniens Ministerpräsident Sánchez räumt Wahlniederlage ein",
+      "url": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html",
+      "source": "Tagesschau",
+      "date": "2026-11-30T00:21+01:00",
+      "teaser": "Spaniens Ministerpräsident Sánchez von der Sozialistischen Arbeiterpartei hat seine Niederlage bei der vorgezogenen Parlamentswahl eingeräumt. Obwohl noch nicht alle Stimmen ausgezählt sind, liegt die konservative Volkspartei klar vorne."
+     },
+     {
+      "title": "Spanien: Ministerpräsident Pedro Sánchez räumt Wahlniederlage ein",
+      "url": "https://www.zeit.de/politik/ausland/2026-11/parlamentswahl-in-spanien-rechtsbuendnis-laut-prognosen-knapp-vorn",
+      "source": "Zeit",
+      "date": "2026-11-29T23:01+00:00",
+      "teaser": "Die spanische Opposition kann laut Hochrechnungen mit einer Mehrheit im Parlament rechnen. Ministerpräsident Sánchez spricht von einer traurigen Nacht für das Land."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.87,
+    "items": [
+     {
+      "title": "Spanien-Wahl im Liveticker: Sánchez gesteht Wahlniederlage ein – rechtes Lager triumphiert",
+      "url": "https://www.spiegel.de/ausland/spanien-wahl-im-liveticker-verliert-pedro-sanchez-sein-amt-a-0a7336c9-24b5-4ff5-9630-bfa34f995123#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-11-29T23:18+01:00",
+      "teaser": "In Spanien steht ein politischer Richtungswechsel bevor: Noch-Regierungschef Pedro Sánchez hat seinem Rivalen Feijóo zum Wahlsieg gratuliert – und spricht von einem »traurigen Tag für unser Land«. Die Entwicklungen in der Liveanalyse."
+     },
+     {
+      "title": "Wahl in Spanien: Rechtes Lager aus PP und Vox siegt",
+      "url": "https://www.faz.net/aktuell/politik/ausland/wahl-in-spanien-rechtes-lager-aus-pp-und-vox-siegt-accg-201728153.html",
+      "source": "FAZ",
+      "date": "2026-11-29T22:08+00:00",
+      "teaser": "Bei der Parlamentswahl in Spanien geben historisch viele Menschen ihre Stimmen ab. Die Spanier stimmen für einen Regierungswechsel."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.87,
+    "items": [
+     {
       "title": "White House downplays security risk of Nvidia CEO Jensen Huang’s affair",
       "url": "https://www.scmp.com/news/world/united-states-canada/article/3376215/white-house-downplays-security-risk-nvidia-ceo-jensen-huangs-affair",
       "source": "South China Morning Post",
@@ -180,33 +193,13 @@
       "url": "https://www.pbs.org/newshour/politics/top-trump-economic-adviser-downplays-security-risk-of-huang-affair-as-nvidia-ceo-heads-to-d-c",
       "source": "PBS NewsHour",
       "date": "2026-11-29T16:40-05:00",
-      "teaser": "White House economic adviser Kevin Hassett defended the administration's actions on two television programs on Sunday, seeking to minimize the possible ramifications of Trump ally Jensen Huang being reinstated as Nvidia's CEO."
+      "teaser": "Kevin Hasset's remarks come as Jensen Huang is scheduled to appear for closed-door transcribed interviews with three House committees on Tuesday. On Thursday, he is scheduled to testify in a public hearing at the Senate Banking Committee."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.9,
-    "items": [
-     {
-      "title": "Myanmar military bombs wedding, kills displaced civilians, opposition says",
-      "url": "https://www.abc.net.au/news/2026-11-30/air-strikes-myanmar-kill-more-70-bombs-wedding/107441346",
-      "source": "ABC Australia",
-      "date": "2026-11-29T21:45+00:00",
-      "teaser": "Air strikes by Myanmar's military on two separate days kill more than 70 people, including children, and wound dozens."
-     },
-     {
-      "title": "Myanmar opposition groups report more than 70 killed in military airstrikes",
-      "url": "https://www.thehindu.com/news/international/myanmar-opposition-groups-report-more-than-70-killed-in-military-airstrikes/article71758312.ece",
-      "source": "The Hindu",
-      "date": "2026-11-29T21:50+05:30",
-      "teaser": "The airstrikes hit a wedding venue, schools and residential areas"
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.88,
+    "score": 3.79,
     "items": [
      {
       "title": "Houthis say they struck Jeddah port, Saudi gas and military targets",
@@ -226,7 +219,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.86,
+    "score": 3.78,
     "items": [
      {
       "title": "SpaceX rejects Washington Post report Iran used Elon Musk’s Starlink to attack US",
@@ -246,7 +239,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.86,
+    "score": 3.78,
     "items": [
      {
       "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
@@ -266,7 +259,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.68,
+    "score": 3.6,
     "items": [
      {
       "title": "Liveblog Nahost: Israel will erstmals Palästinenser zum Tode verurteilen lassen",
@@ -288,7 +281,7 @@
   "Deutschland": [
    {
     "sourceCount": 3,
-    "score": 5.54,
+    "score": 5.46,
     "items": [
      {
       "title": "Schuster bleibt Präsident des Zentralrats der Juden",
@@ -315,7 +308,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.96,
+    "score": 3.88,
     "items": [
      {
       "title": "Parlamentswahl in Spanien: Das sind die zentralen Fragen",
@@ -335,7 +328,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.86,
+    "score": 3.78,
     "items": [
      {
       "title": "Bundespolitik: FDP kippt Brandmauer bei Abstimmungen",
@@ -355,7 +348,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.81,
+    "score": 3.73,
     "items": [
      {
       "title": "Wahl in Sachsen-Anhalt: SPD, Linke und Grüne planen offenbar Protest gegen Siegmund-Wahl in Magdeburg",
@@ -375,7 +368,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.38,
+    "score": 3.3,
     "items": [
      {
       "title": "Bundeskongress der Jusos: Heil wirbt um Unterstützung",
@@ -395,7 +388,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.08,
+    "score": 2.99,
     "items": [
      {
       "title": "\"Kluger Kompromiss\": Klingbeil verteidigt Rentenkonzept gegen Kritik",
@@ -415,7 +408,33 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.98,
+    "score": 1.93,
+    "items": [
+     {
+      "title": "DFB-Frauen testen gegen Argentinien",
+      "url": "https://www.zdf.de/video/kurzfassungen/fussball-laenderspiele-frauen-live-livestream-highlights-100/frauenfussball-test-laenderspiel-argentinien-deutschland-30-november-2026-live-100",
+      "source": "ZDF",
+      "date": "2026-11-30T00:01+01:00",
+      "teaser": "Verfolgen Sie hier das Frauen-Länderspiel zwischen Argentinien und Deutschland in Buenos Aires!"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.93,
+    "items": [
+     {
+      "title": "Auto prallt gegen Haus und bleibt im Dach hängen",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/tuebingen/spaichingen-auto-prallt-gegen-haus-100.html",
+      "source": "SWR",
+      "date": "2026-11-30T00:01+01:00",
+      "teaser": "Ein Auto ist in Spaichingen von der Straße abgekommen. Schließlich blieb es in der Fassade und teilweise im Dach eines Hauses hängen."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.9,
     "items": [
      {
       "title": "Frontalzusammenstoß bei Schömberg: Eine Tote und drei Schwerstverletzte",
@@ -427,21 +446,8 @@
     ]
    },
    {
-    "sourceCount": 1,
-    "score": 1.96,
-    "items": [
-     {
-      "title": "Schlagzeilen",
-      "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
-      "source": "ZDF",
-      "date": "2026-11-29T23:30+01:00",
-      "teaser": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker"
-     }
-    ]
-   },
-   {
     "sourceCount": 2,
-    "score": 1.95,
+    "score": 1.87,
     "items": [
      {
       "title": "AfD und Grüne kritisieren BSW für Parteitagsbeschluss",
@@ -461,7 +467,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.94,
+    "score": 1.86,
     "items": [
      {
       "title": "Konstanz stimmt bei Bürgerentscheid gegen Fahrradparkhaus",
@@ -474,7 +480,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.72,
+    "score": 1.64,
     "items": [
      {
       "title": "Rentenreform: Frei kritisiert Verhalten von Schweitzer als »nicht in Ordnung«",
@@ -484,97 +490,142 @@
       "teaser": "Der Arbeitsminister sei mit einem Gesetzesentwurf zur Rente »vorgeprescht«, kritisiert Unionsfraktionschef Thorsten Frei. Alexander Schweitzer weist die Kritik zurück."
      }
     ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.71,
-    "items": [
-     {
-      "title": "14-Jähriger stirbt bei Badeunfall in Albstadt",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/tuebingen/14-jaehriger-stirbt-bei-badeunfall-in-albstadt-100.html",
-      "source": "SWR",
-      "date": "2026-11-29T20:25+01:00",
-      "teaser": "Ein Junge wurde leblos in einem Zwischenbecken einer Wasserrutsche eines Freizeitbads gefunden. Rettungskräfte konnten ihn nicht wiederbeleben."
-     }
-    ]
    }
   ],
   "Polen": [
    {
-    "sourceCount": 2,
-    "score": 3.7,
+    "sourceCount": 1,
+    "score": 1.95,
     "items": [
      {
-      "title": "Wstępne wyniki wyborów w Hiszpanii. Prawicowa opozycyjna Partia Ludowa i Vox z większością",
-      "url": "https://www.rp.pl/polityka/art45560601-wstepne-wyniki-wyborow-w-hiszpanii-prawicowa-opozycyjna-partia-ludowa-i-vox-z-wiekszoscia",
+      "title": "Utrzymujemy się w ekskluzywnym gronie „milionerów”",
+      "url": "https://www.rp.pl/gospodarka/art45560721-utrzymujemy-sie-w-ekskluzywnym-gronie-milionerow",
       "source": "Rzeczpospolita",
-      "date": "2026-11-29T20:20+01:00",
-      "teaser": "Partia Ludowa zdobyła 136 mandatów w wyborach parlamentarnych w Hiszpanii – wynika z danych po podliczeniu ponad 60 proc. głosów. Razem ze skrajnie prawicową Vox ma już 186 miejsc w Kongresie Deputowanych, o 10 więcej niż wynosi próg większości bezwzględnej."
-     },
-     {
-      "title": "Wyniki exit poll: prawicowa opozycyjna Partia Ludowa wygrała wybory w Hiszpanii",
-      "url": "https://wiadomosci.gazeta.pl/polityka/7,198013,33156135,wyniki-exit-poll-prawica-wygrywa-w-hiszpanii.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "source": "Gazeta Wyborcza",
-      "date": "2026-11-29T19:07+00:00",
-      "teaser": "Lokale wyborcze w Hiszpanii zamknęły się o godz. 20 czasu polskiego. Uprawnionych do głosowania w niedzielnych wyborach było ponad 38,6 mln obywateli. Znamy pierwsze wyniki sondażowe."
+      "date": "2026-11-30T00:15+01:00",
+      "teaser": "Popyt na loty na Podkarpaciu jest stabilny. W połowie października przyjęliśmy milionowego pasażera w bieżącym roku. Lotnisko nadal inwestuje z wyprzedzeniem – mówi Adam Hamryszczak, prezes Portu Lotniczego Rzeszów–Jasionka im. Rodziny Ulmów."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.99,
+    "score": 1.93,
     "items": [
      {
-      "title": "Wybory w Hiszpanii: Trump cieszy się z porażki Sancheza, Magyar i Orbán gratulują prawicy",
-      "url": "https://www.rp.pl/polityka/art45561201-wybory-w-hiszpanii-trump-cieszy-sie-z-porazki-sancheza-magyar-i-orban-gratuluja-prawicy",
+      "title": "Tygodniowy flesz - terminy, wskaźniki, stawki: 30 listopada – 6 grudnia 2026 r.",
+      "url": "https://pro.rp.pl/kalendarium/art45559261-tygodniowy-flesz-terminy-wskazniki-stawki-30-listopada-6-grudnia-2026-r",
       "source": "Rzeczpospolita",
-      "date": "2026-11-29T23:45+01:00",
-      "teaser": "Donald Trump z zadowoleniem przyjął wyborczą porażkę obozu Pedro Sáncheza w Hiszpanii, a Viktor Orbán pogratulował dobrego wyniku skrajnie prawicowej partii Vox. Zwycięstwo Partii Ludowej uczcił również premier Węgier Peter Magyar."
+      "date": "2026-11-30T00:07+01:00",
+      "teaser": "Najważniejsze terminy na ten tydzień. Aktualne wskaźniki i stawki - informacje przydatne dla księgowych, podatników i kadrowych. Jakie akty prawne wchodzą w życie."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.9,
+    "score": 1.93,
     "items": [
      {
-      "title": "Międzynarodowe siły wkroczą do Strefy Gazy. Izrael wyraził zgodę",
-      "url": "https://www.rp.pl/konflikty-zbrojne/art45561071-miedzynarodowe-sily-wkrocza-do-strefy-gazy-izrael-wyrazil-zgode",
+      "title": "Po imponującym skoku gospodarczym Polska potrzebuje drugiego – technologicznego",
+      "url": "https://cyfrowa.rp.pl/biznes-ludzie-startupy/art45560761-po-imponujacym-skoku-gospodarczym-polska-potrzebuje-drugiego-technologicznego",
       "source": "Rzeczpospolita",
-      "date": "2026-11-29T22:40+01:00",
-      "teaser": "Izraelski gabinet bezpieczeństwa zezwolił na pierwsze pilotażowe rozmieszczenie Międzynarodowych Sił Stabilizacyjnych (ISF) w Strefie Gazy. Ich zadaniem będzie nadzorowanie przestrzegania zawieszenia broni. Porozumienie przewiduje również rozbrojenie Hamasu."
+      "date": "2026-11-30T00:05+01:00",
+      "teaser": "Polska dokonała w ostatnich trzech dekadach imponującego skoku gospodarczego. Jednak model rozwoju, który pozwolił nam osiągnąć ten sukces, może nie wystarczyć by dołączyć do grona najbardziej innowacyjnych gospodarek świata. Potrzebujemy kolejnego skoku – tym razem technologicznego."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.86,
+    "score": 1.93,
     "items": [
      {
-      "title": "Nowa aplikacja mBanku. „Nie stawiamy AI na piedestale”",
-      "url": "https://www.rp.pl/banki/art45557301-nowa-aplikacja-mbanku-nie-stawiamy-ai-na-piedestale",
+      "title": "Rosną potrzeby seniorów, rośnie wsparcie Mazowsza",
+      "url": "https://regiony.rp.pl/z-regionow/art45560591-rosna-potrzeby-seniorow-rosnie-wsparcie-mazowsza",
       "source": "Rzeczpospolita",
-      "date": "2026-11-29T22:15+01:00",
-      "teaser": "Sztuczna inteligencja nie ma być efektownym gadżetem, lecz technologią, która dyskretnie ułatwia codzienne bankowanie. O tym, jak uprościć obsługę klientów, pomóc im w utrzymaniu zdrowia finansowego i wykorzystać potencjał AI w praktyce, opowiada Krzysztof Dąbrowski, wiceprezes mBanku ds. operacji i"
+      "date": "2026-11-30T00:04+01:00",
+      "teaser": "Aktywizacja, profilaktyka zdrowotna, usługi opiekuńcze i przeciwdziałanie samotności – samorząd województwa mazowieckiego rozwija kompleksowy system wsparcia osób starszych. Dzięki programowi „Mazowsze dla seniorów”, projektom finansowanym z budżetu regionu i funduszy unijnych oraz współpracy z orga"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.85,
+    "score": 1.93,
     "items": [
      {
-      "title": "Donald Trump rozmawiał z Karolem Nawrockim. Zapewnił, że Polska jest bezpieczna",
-      "url": "https://www.rp.pl/polityka/art45561041-donald-trump-rozmawial-z-karolem-nawrockim-zapewnil-ze-polska-jest-bezpieczna",
+      "title": "Podkarpacie wyznacza nowy kurs dla wschodniej granicy Unii Europejskiej",
+      "url": "https://regiony.rp.pl/z-regionow/art45560571-podkarpacie-wyznacza-nowy-kurs-dla-wschodniej-granicy-unii-europejskiej",
       "source": "Rzeczpospolita",
-      "date": "2026-11-29T22:09+01:00",
-      "teaser": "Prezydent Stanów Zjednoczonych Donald Trump potwierdził w niedzielnej rozmowie z prezydentem Karolem Nawrockim zobowiązania wynikające z art. 5 Traktatu Północnoatlantyckiego. Zapewnił, że Polska jest i będzie bezpieczna."
+      "date": "2026-11-30T00:02+01:00",
+      "teaser": "W cieniu wojny w Ukrainie to wschodnie regiony przygraniczne, w tym województwo podkarpackie, nadają impuls, który ma przeprojektować europejskie myślenie o bezpieczeństwie, spójności i inwestycjach. Podkarpackie udowadnia, że rola regionu przygranicznego nie musi oznaczać funkcji strefy buforowej, "
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.85,
+    "score": 1.93,
+    "items": [
+     {
+      "title": "Nie powinniśmy czekać, aż wszystko się ucukruje",
+      "url": "https://www.rp.pl/rok-andrzeja-wajdy/art45560421-nie-powinnismy-czekac-az-wszystko-sie-ucukruje",
+      "source": "Rzeczpospolita",
+      "date": "2026-11-30T00:01+01:00",
+      "teaser": "Wydarzenia pędzą w tak zawrotnym tempie, że jak będziemy czekać, nie nadążymy za nimi. Andrzej Wajda robił „Człowieka z żelaza” na bieżąco – mówi Agnieszka Holland, reżyserka i scenarzystka. Trwa Rok Andrzeja Wajdy."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.93,
+    "items": [
+     {
+      "title": "Tania produkcja żywności to już za mało. Polska musi przyspieszyć modernizację",
+      "url": "https://www.rp.pl/gospodarka/art45560671-tania-produkcja-zywnosci-to-juz-za-malo-polska-musi-przyspieszyc-modernizacje",
+      "source": "Rzeczpospolita",
+      "date": "2026-11-30T00:00+01:00",
+      "teaser": "Polski przemysł spożywczy ma bardzo dobre perspektywy eksportowe. Jednak aby utrzymać konkurencyjność, musi mocniej postawić na automatyzację, cyfryzację i modernizację zakładów – ocenia Alex Henriksen, dyrektor zarządzający w Tetra Pak na rynek Europy Wschodniej."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.93,
+    "items": [
+     {
+      "title": "„Eko-indeks Millennium 2026”: ekoinnowacje budują przewagę i odporność gospodarczą. Małopolska ponownie liderem",
+      "url": "https://www.rp.pl/gospodarka/art45560731-eko-indeks-millennium-2026-ekoinnowacje-buduja-przewage-i-odpornosc-gospodarcza-malopolska-ponownie-liderem",
+      "source": "Rzeczpospolita",
+      "date": "2026-11-30T00:00+01:00",
+      "teaser": "Rosnące zapotrzebowanie na energię, wodę i surowce zmienia warunki konkurowania gospodarek. Najnowszy raport „Eko-indeks Millennium” pokazuje, że ekoinnowacyjność jest jednym ze źródeł przewagi konkurencyjnej regionów. Choć Polska rozwija swój potencjał w tym obszarze, dystans do europejskich lideró"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.93,
+    "items": [
+     {
+      "title": "Nie każdy dobry pomysł zasługuje na inwestycję",
+      "url": "https://www.rp.pl/biznes/art45560701-nie-kazdy-dobry-pomysl-zasluguje-na-inwestycje",
+      "source": "Rzeczpospolita",
+      "date": "2026-11-30T00:00+01:00",
+      "teaser": "Innowacjami na dziś, jutro i pojutrze trzeba zarządzać inaczej. Przy rozwiązaniu gotowym do wdrożenia liczy się wynik biznesowy. Przy nowym pomyśle najpierw trzeba sprawdzić, czy warto w niego dalej inwestować – mówi Marcin Ratkiewicz, dyrektor Orange Innovation Poland."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.93,
+    "items": [
+     {
+      "title": "Polskiej nauce musi się opłacać współpraca z biznesem",
+      "url": "https://www.rp.pl/biznes/art45560631-polskiej-nauce-musi-sie-oplacac-wspolpraca-z-biznesem",
+      "source": "Rzeczpospolita",
+      "date": "2026-11-30T00:00+01:00",
+      "teaser": "Patent, który trafia na półkę, nie buduje przewagi konkurencyjnej gospodarki. Ale też nie każde badanie musi kończyć się wdrożeniem. Przedstawiciele uczelni, instytutów badawczych i resortu nauki wskazują, co trzeba zmienić w systemie finansowania i oceny pracy polskich naukowców."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.77,
     "items": [
      {
       "title": "Nawrocki rozmawiał z Donaldem Trumpem. \"Na agendzie amerykańska obecność wojskowa w Polsce\"",
@@ -587,79 +638,14 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.83,
+    "score": 1.6,
     "items": [
      {
-      "title": "Patrycja Mstowska: Wspólny rynek pracy wciąż pozostaje wyzwaniem",
-      "url": "https://www.rp.pl/rzecz-o-prawie/art45530161-patrycja-mstowska-wspolny-rynek-pracy-wciaz-pozostaje-wyzwaniem",
-      "source": "Rzeczpospolita",
-      "date": "2026-11-29T21:54+01:00",
-      "teaser": "Belgia próbuje przygotowywać przyszłych pracowników jeszcze przed ich przyjazdem z Maroka. Hiszpania organizuje rekrutację w państwach pochodzenia. W Polsce przedsiębiorca potrafi miesiącami czekać na możliwość zatrudnienia osoby, którą znalazł."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.81,
-    "items": [
-     {
-      "title": "Michał Bieniak: Takie sobie science fiction",
-      "url": "https://www.rp.pl/rzecz-o-prawie/art45530221-michal-bieniak-takie-sobie-science-fiction",
-      "source": "Rzeczpospolita",
-      "date": "2026-11-29T21:41+01:00",
-      "teaser": "Może to w końcu czas, aby wypracować rozwiązania, które faktycznie będą wymierzone w wyzwania współczesnego świata, a jednocześnie nie będą mogły zostać wykorzystane do narzucenia jednej narracji, niezależnie od tego, jaka by ona nie była."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.79,
-    "items": [
-     {
-      "title": "Wielkie firmy tracą wiarygodność. W Polsce ufa im znacznie mniej osób niż w innych krajach",
-      "url": "https://www.rp.pl/ekonomia/art45557571-wielkie-firmy-traca-wiarygodnosc-w-polsce-ufa-im-znacznie-mniej-osob-niz-w-innych-krajach",
-      "source": "Rzeczpospolita",
-      "date": "2026-11-29T21:25+01:00",
-      "teaser": "Tylko 42 proc. Polaków dobrze ocenia odpowiedzialność dużych firm, podczas gdy na świecie odsetek ten sięga 56 proc. – wynika z najnowszego badania SEC Newgate, które jako pierwsza opisuje „Rzeczpospolita”. Polacy coraz większą wagę przywiązują do lokalnych korzyści z działalności biznesu. Są nawet "
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.79,
-    "items": [
-     {
-      "title": "Jak na dobre wdrożyć local content? „Zadecyduje konsekwencja”",
-      "url": "https://www.rp.pl/local-content/art45556821-jak-na-dobre-wdrozyc-local-content-zadecyduje-konsekwencja",
-      "source": "Rzeczpospolita",
-      "date": "2026-11-29T21:23+01:00",
-      "teaser": "Czy local content wspiera polskie firmy? Pilotaż GUS ma przynieść pierwsze odpowiedzi. Przedsiębiorcy wskazują, na co należy zwrócić uwagę. – Zadecyduje konsekwencja we wdrażaniu dobrych praktyk – twierdzi prezes Pracodawców RP."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.63,
-    "items": [
-     {
-      "title": "Alert RCB na wschodzie Polski. \"Podniesiono gotowość systemu obrony powietrznej RP\"",
-      "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33156179,alert-rcb-na-wschodzie-polski-podniesiono-gotowosc-systemu.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "title": "Wyniki exit poll: prawicowa opozycyjna Partia Ludowa wygrała wybory w Hiszpanii",
+      "url": "https://wiadomosci.gazeta.pl/polityka/7,198013,33156135,wyniki-exit-poll-prawica-wygrywa-w-hiszpanii.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
       "source": "Gazeta Wyborcza",
-      "date": "2026-11-29T18:28+00:00",
-      "teaser": "Rządowe Centrum Bezpieczeństwa rozesłało alerty o rosyjskim ataku za wschodnią granicą Polski tuż przed godz. 19."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.54,
-    "items": [
-     {
-      "title": "Kaczyński przed TK zapowiada zmianę konstytucji. \"Za rok będzie zwycięstwo na miarę 1989\"",
-      "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33156013,kaczynski-przed-tk-zapowiada-zmiane-konstytucji-za-rok-bedzie.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "source": "Gazeta Wyborcza",
-      "date": "2026-11-29T17:23+00:00",
-      "teaser": "Trybunał, normalnie działając, powinien chronić państwo przed nadużyciami władzy. Trzeba będzie tę ochronę w nowej konstytucji albo w nowej jej interpretacji bardzo wzmocnić - zapowiedział Jarosław Kaczyński w trakcie protestu przed gmachem TK."
+      "date": "2026-11-29T19:07+00:00",
+      "teaser": "Lokale wyborcze w Hiszpanii zamknęły się o godz. 20 czasu polskiego. Uprawnionych do głosowania w niedzielnych wyborach było ponad 38,6 mln obywateli. Znamy pierwsze wyniki sondażowe."
      }
     ]
    }
@@ -667,7 +653,7 @@
   "Wirtschaft & Börse": [
    {
     "sourceCount": 2,
-    "score": 2.42,
+    "score": 2.34,
     "items": [
      {
       "title": "Business-Ticker: Lies attackiert Volkswagen im Tarifstreit",
@@ -687,20 +673,20 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.94,
+    "score": 1.96,
     "items": [
      {
-      "title": "Far right wins chance to join Spanish government as Sánchez concedes defeat",
+      "title": "Spain’s far right wins chance to join government as PM Sánchez defeated",
       "url": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
       "source": "Financial Times",
-      "date": "2026-11-29T22:14+00:00",
-      "teaser": "Conservative People’s Party and populist Vox on course to secure parliamentary majority in election that ends eight years of Socialist rule"
+      "date": "2026-11-29T23:21+00:00",
+      "teaser": "Conservative People’s Party and populist Vox secure parliamentary majority in election that ends eight years of Socialist rule"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.93,
+    "score": 1.84,
     "items": [
      {
       "title": "Parlamentswahlen: Rechtsruck in Spanien – Konservative und Vox vor Regierungsmehrheit",
@@ -713,7 +699,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.86,
+    "score": 1.78,
     "items": [
      {
       "title": "Umweltpolitik: Wege aus dem Klimatrotz",
@@ -726,20 +712,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.84,
-    "items": [
-     {
-      "title": "AfD: FDP kippt Brandmauer bei Abstimmungen",
-      "url": "https://www.handelsblatt.com/politik/deutschland/afd-fdp-kippt-brandmauer-bei-abstimmungen/100273575.html",
-      "source": "Handelsblatt",
-      "date": "2026-11-29T20:56+00:00",
-      "teaser": "Bisher durfte die FDP ihre Vorhaben nicht mit Stimmen der AfD durchsetzen. Nun hat der Parteivorstand den Abgrenzungsbeschluss geändert – wie weit reicht der neue Kurs?"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.84,
+    "score": 1.76,
     "items": [
      {
       "title": "British official’s consultancy worked with fake C4 supplier",
@@ -752,7 +725,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.84,
+    "score": 1.76,
     "items": [
      {
       "title": "Japanese companies hit by surge in cyber attacks",
@@ -765,7 +738,20 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.73,
+    "score": 1.75,
+    "items": [
+     {
+      "title": "AfD: FDP kippt Brandmauer bei Abstimmungen",
+      "url": "https://www.handelsblatt.com/politik/deutschland/afd-fdp-kippt-brandmauer-bei-abstimmungen/100273575.html",
+      "source": "Handelsblatt",
+      "date": "2026-11-29T20:56+00:00",
+      "teaser": "Bisher durfte die FDP ihre Vorhaben nicht mit Stimmen der AfD durchsetzen. Nun hat der Parteivorstand den Abgrenzungsbeschluss geändert – wie weit reicht der neue Kurs?"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.65,
     "items": [
      {
       "title": "Klimaschutz: Kommt jetzt die Renaissance von Öl und Gas?",
@@ -778,7 +764,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.61,
+    "score": 1.53,
     "items": [
      {
       "title": "Familienunternehmen: Fabian Veltins: „Das Internet hat das Feierabendbier verdrängt“",
@@ -791,7 +777,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.61,
+    "score": 1.53,
     "items": [
      {
       "title": "Nvidia’s governance back in spotlight as Huang heads to Washington",
@@ -804,7 +790,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.6,
+    "score": 1.51,
     "items": [
      {
       "title": "Streit um neues EEG: Versorgungssicherheit ist mit Biogas günstiger als mit Erdgas",
@@ -817,7 +803,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.59,
+    "score": 1.51,
     "items": [
      {
       "title": "Biostrom: Wieder einmal droht das Heizungsgesetz zu explodieren",
@@ -832,7 +818,21 @@
   "Sport": [
    {
     "sourceCount": 1,
-    "score": 7.72,
+    "score": 7.9399999999999995,
+    "favorite": true,
+    "items": [
+     {
+      "title": "European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
+      "url": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
+      "source": "The Guardian",
+      "date": "2026-11-29T23:09+00:00",
+      "teaser": "Deportivo 1-5 Barcelona, Dortmund 1-2 Leverkusen Como outclass Juventus, Napoli held at Sassuolo Raphinha hit a ⁠second-half hat-trick as Barcelona crushed ⁠ Deportivo A ⁠Coruña ​5-1 at Riazor on Sunday ⁠to move five points clear at ⁠the top of ​La Liga ‌before next ‌week’s showdown with ‌their near"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 7.64,
     "favorite": true,
     "items": [
      {
@@ -846,7 +846,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 7.62,
+    "score": 7.54,
     "favorite": true,
     "items": [
      {
@@ -859,22 +859,8 @@
     ]
    },
    {
-    "sourceCount": 1,
-    "score": 7.58,
-    "favorite": true,
-    "items": [
-     {
-      "title": "Lo del Barça es un espectáculo",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261129/1004257069/barca-espectaculo.html",
-      "source": "Mundo Deportivo (Barça)",
-      "date": "2026-11-29T18:56+01:00",
-      "teaser": "La victoria del Barça en A Coruña mete mucha presión en Madrid. Al Real, que está otra vez a seis puntos y al Atlético que debe visitar el Camp Nou este miércoles, a cinco. El equipo de Flick se encuentra en fase espectacular. Es el equipo máximo goleador, tiene al jugador que más goles ha marcado, "
-     }
-    ]
-   },
-   {
     "sourceCount": 3,
-    "score": 4.82,
+    "score": 4.74,
     "items": [
      {
       "title": "1. FC Union Berlin trennt sich von Trainer Mauro Lustrinelli",
@@ -901,7 +887,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.76,
+    "score": 3.68,
     "items": [
      {
       "title": "Iraola frustrated by Liverpool’s lack of ‘sharpness’ in derby draw with Everton",
@@ -921,7 +907,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 2.09,
+    "score": 2.01,
     "items": [
      {
       "title": "Watch: Match of the Day",
@@ -934,14 +920,14 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.98,
+    "score": 1.99,
     "items": [
      {
-      "title": "Kovac hadert: \"Entscheidender Punkt war das nicht gegebene Abseitstor\"",
-      "url": "https://www.kicker.de/kovac-hadert-entscheidender-punkt-war-das-nicht-gegebene-abseitstor-1276392/video#omrss",
+      "title": "\"Sicherung durchgebrannt\": Spallettis Klartext nach Kolo Muanis Faustschlag",
+      "url": "https://www.kicker.de/sicherung-durchgebrannt-spallettis-klartext-nach-kolo-muanis-faustschlag-1276405/artikel#omrss",
       "source": "kicker",
-      "date": "2026-11-29T22:42+00:00",
-      "teaser": "Nach der 1:2-Niederlage gegen Leverkusen hatte Niko Kovac vor allem Schiedsrichter Daniel Schlager im Fokus. Der BVB-Trainer war mit einigen Entscheidungen nicht zufrieden."
+      "date": "2026-11-29T23:45+00:00",
+      "teaser": "Juventus hat beim Gastspiel in Como nicht nur eine große Chance verpasst, sondern laut des angefressenen Trainers Luciano Spalletti auch Tage voller Arbeit in die Tonne verfrachtet. Mittendrin: Randal Kolo Muani und sein Bärendienst."
      }
     ]
    },
@@ -950,11 +936,11 @@
     "score": 1.96,
     "items": [
      {
-      "title": "Dortmunds deutliche Schiedsrichter-Kritik: \"Zwei Fehlentscheidungen Minimum\"",
-      "url": "https://www.kicker.de/dortmunds-deutliche-schiedsrichter-kritik-zwei-fehlentscheidungen-minimum-1276363/artikel#omrss",
+      "title": "Gruber und Amiri - der Durchbruch für zwei Mainzer Chefs?",
+      "url": "https://www.kicker.de/gruber-und-amiri-der-durchbruch-fuer-zwei-mainzer-chefs-1276087/artikel#omrss",
       "source": "kicker",
-      "date": "2026-11-29T22:24+00:00",
-      "teaser": "In einer zu passiven zweiten Hälfte hat Borussia Dortmund nach Führung gegen Bayer 04 Leverkusen noch verloren, wozu es aus Sicht der BVB-Verantwortlichen um Trainer Niko Kovac in erster Linie wegen Schiedsrichter Daniel Schlager kam."
+      "date": "2026-11-29T23:25+00:00",
+      "teaser": "Ein junger Abwehrstratege sowie ein spät aufblühender Routinier: Fabio Gruber und Nadiem Amiri stehen nach dem Mainzer Last-Minute-Sieg gegen Union Berlin als Gewinner im Fokus."
      }
     ]
    },
@@ -963,11 +949,24 @@
     "score": 1.95,
     "items": [
      {
-      "title": "Gründe der BVB-Niederlage: \"Fehlende Stimmung und merkwürdige Passivität\"",
-      "url": "https://www.kicker.de/gruende-der-bvb-niederlage-fehlende-stimmung-und-merkwuerdige-passivitaet-1276386/video#omrss",
-      "source": "kicker",
-      "date": "2026-11-29T22:19+00:00",
-      "teaser": "Borussia Dortmund verliert gegen Bayer Leverkusen mit 1:2 und kassiert die erste Saisonniederlage. kicker-Reporter Patrick Kleinmann erklärt die Gründe dafür."
+      "title": "Argentinien gegen Deutschland",
+      "url": "https://www.zdf.de/video/kurzfassungen/fussball-laenderspiele-frauen-live-livestream-highlights-100/frauenfussball-test-laenderspiel-argentinien-deutschland-30-november-2026-live-100",
+      "source": "Sportschau",
+      "date": "2026-11-30T00:15+01:00",
+      "teaser": "Auf der Südamerika-Reise trifft das Team von Bundestrainer Christian Wück in La Plata auf Argentinien. Das Spiel im Livestream des ZDF."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.95,
+    "items": [
+     {
+      "title": "Has Scotland got another three-team title race on its hands?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-11-29T23:16+00:00",
+      "teaser": "Heart of Midlothian's 3-1 win over reigning champions Celtic leaves Rangers top of the Scottish Premiership, so do we have a three-team title race for a second year running?"
      }
     ]
    },
@@ -976,11 +975,11 @@
     "score": 1.94,
     "items": [
      {
-      "title": "Wollitz: \"Wie viel Charakter haben wir?\"",
-      "url": "https://www.kicker.de/wollitz-wie-viel-charakter-haben-wir-1276356/artikel#omrss",
-      "source": "kicker",
-      "date": "2026-11-29T22:13+00:00",
-      "teaser": "Dass auf Aufsteiger auch schwere Phasen zukommen, liegt auf der Hand. Eine solche durchläuft Energie Cottbus nun schon seit längerer Zeit. In den vergangenen acht Spielen gab es keinen Sieg. Trainer Claus-Dieter Wollitz stellt deshalb auch die Frage nach der Stabilität seines Teams."
+      "title": "Jetzt live - DFB-Frauen in Argentinien zu Gast",
+      "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/fifa-freundschaft-frauen/ma12618224/argentinien_deutschland/liveticker",
+      "source": "Sportschau",
+      "date": "2026-11-30T00:10+01:00",
+      "teaser": "Die Mannschaft von Christian Wück ist in der Nacht im argentinischen La Plata gefordert. Die DFB-Frauen beginnen in Südamerika die Vorbereitung auf die WM in Brasilien."
      }
     ]
    },
@@ -989,24 +988,11 @@
     "score": 1.93,
     "items": [
      {
-      "title": "San Sebastian - FC Sevilla: Tor zum 2:4 durch Isaac in der 90.+6 Minute",
-      "url": "https://www.kicker.de/san-sebastian-fc-sevilla-tor-zum-2-4-durch-isaac-in-der-90-6-minute-1276381/video#omrss",
-      "source": "kicker",
-      "date": "2026-11-29T22:03+00:00",
-      "teaser": "Szene aus dem Spiel Real Sociedad San Sebastian - FC Sevilla (La Liga 2026/27, 14. Spieltag)."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.93,
-    "items": [
-     {
-      "title": "Anton Grammel rast erstmals aufs Podest",
-      "url": "https://www.sportschau.de/regional/br/br-riesenslalom-sensation-grammel-rast-erstmals-aufs-podest-102.html",
-      "source": "Sportschau (alle Sportarten)",
-      "date": "2026-11-29T23:05+01:00",
-      "teaser": "Anton Grammel sorgt beim Riesenslalom in Copper Mountain für eine Überraschung: Der 28-Jährige wird Dritter und feiert das beste Weltcup-Ergebnis seiner Karriere. Auch Alexander Schmid überzeugt."
+      "title": "Beherztes Leverkusen zieht dem BVB den Stecker",
+      "url": "https://www.sportschau.de/regional/wdr/wdr-beherztes-leverkusen-zieht-dem-bvb-den-stecker-100.html",
+      "source": "Sportschau",
+      "date": "2026-11-30T00:00+01:00",
+      "teaser": "Mit einem beherzten Auftritt hat Bayer Leverkusen nach frühem Rückstand Borussia Dortmund die erste Liga-Niederlage zugefügt und die Euphoriebremse für Dortmund getreten."
      }
     ]
    }
@@ -1014,7 +1000,7 @@
   "Tech & KI": [
    {
     "sourceCount": 2,
-    "score": 3.95,
+    "score": 3.87,
     "items": [
      {
       "title": "The best Cyber Monday deals you can already shop",
@@ -1034,7 +1020,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.9,
+    "score": 1.82,
     "items": [
      {
       "title": "Jensen Huang scheduled to testify before Congress this week",
@@ -1047,7 +1033,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.9,
+    "score": 1.82,
     "items": [
      {
       "title": "The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off",
@@ -1060,7 +1046,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.84,
+    "score": 1.76,
     "items": [
      {
       "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
@@ -1073,7 +1059,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.8,
+    "score": 1.72,
     "items": [
      {
       "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
@@ -1086,7 +1072,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.76,
+    "score": 1.68,
     "items": [
      {
       "title": "Sicherheitsvorfall bei OpenAI: Warum ein KI-Agent plötzlich Mails weiterleiten wollte",
@@ -1099,7 +1085,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.76,
+    "score": 1.68,
     "items": [
      {
       "title": "Jenseits von Chrome und Firefox: Was kann der neue Ladybird-Browser wirklich?",
@@ -1112,7 +1098,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.76,
+    "score": 1.68,
     "items": [
      {
       "title": "RuneScape breached, dev says change your password ASAP",
@@ -1125,7 +1111,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.76,
+    "score": 1.68,
     "items": [
      {
       "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
@@ -1138,7 +1124,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.74,
+    "score": 1.65,
     "items": [
      {
       "title": "Microsoft-Ausfall: Wie abhängig ist Deutschlands Verwaltung von US-Cloud-Giganten?",
@@ -1151,7 +1137,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.71,
+    "score": 1.63,
     "items": [
      {
       "title": "Sabotiert Claude bestimmte Projekte? Anthropic widerspricht, räumt aber Fehler ein",
@@ -1164,7 +1150,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.69,
+    "score": 1.61,
     "items": [
      {
       "title": "Retro-Feeling auf dem Mac: Diese App bringt den Aqua-Look zurück",
@@ -1242,7 +1228,7 @@
    "topic": "Welt & Politik",
    "source": "NPR",
    "ok": true,
-   "items": 9
+   "items": 8
   },
   {
    "topic": "Welt & Politik",
@@ -1524,7 +1510,7 @@
    "topic": "Tech & KI",
    "source": "BBC",
    "ok": true,
-   "items": 2
+   "items": 1
   },
   {
    "topic": "Tech & KI",
