@@ -1,10 +1,37 @@
 {
- "fetchedAt": "2026-11-30T18:12:16+00:00",
+ "fetchedAt": "2026-11-30T19:15:20+00:00",
  "topics": {
   "Welt & Politik": [
    {
-    "sourceCount": 6,
-    "score": 11.99,
+    "sourceCount": 5,
+    "score": 9.97,
+    "items": [
+     {
+      "title": "Xi Jinping invites Kim Jong-un to China for state visit",
+      "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+      "source": "The Guardian",
+      "date": "2026-11-30T15:10+00:00",
+      "teaser": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting The North Korean leader, Kim Jong-un, will travel to China at Xi Jinping’s invitation, state media in both countries reported, possibly leaving as soon as Monday, amid renewed speculation about a Trump"
+     },
+     {
+      "title": "Xi invites North Korea's Kim to China for state visit",
+      "url": "https://www.pbs.org/newshour/world/xi-invites-north-koreas-kim-to-china-for-state-visit",
+      "source": "PBS NewsHour",
+      "date": "2026-11-30T13:52-05:00",
+      "teaser": "The trip would be Kim's seventh visit to China since taking office in late 2011. China's official Xinhua News Agency describes Kim's trip as \"a state visit,\" the first such level of visit since Kim took power in late 2011."
+     },
+     {
+      "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+      "source": "NPR",
+      "date": "2026-11-30T03:40-05:00",
+      "teaser": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation."
+     }
+    ]
+   },
+   {
+    "sourceCount": 5,
+    "score": 9.92,
     "items": [
      {
       "title": "Last pedestrians cross as Estonia prepares to close border with Russia",
@@ -30,8 +57,35 @@
     ]
    },
    {
-    "sourceCount": 4,
-    "score": 7.84,
+    "sourceCount": 3,
+    "score": 5.97,
+    "items": [
+     {
+      "title": "Polen: Präsident Karol Nawrocki blockiert Lockerung des Abtreibungsrechts",
+      "url": "https://www.spiegel.de/ausland/polen-praesident-karol-nawrocki-blockiert-lockerung-des-abtreibungsrechts-a-009dde9c-f6e7-4ec3-bb91-d67da6946e9e#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-11-30T19:53+01:00",
+      "teaser": "In Polen ist ein Gesetz zur teilweisen Entkriminalisierung von Schwangerschaftsabbrüchen gescheitert. Präsident Nawrocki legte ein Veto ein – und verhindert die Umsetzung eines zentralen Wahlversprechens der Regierung."
+     },
+     {
+      "title": "Polens Präsident Nawrocki stoppt Lockerung des Abtreibungsrechts",
+      "url": "https://www.tagesschau.de/ausland/europa/polen-abtreibungsrecht-lockerung-veto-100.html",
+      "source": "Tagesschau",
+      "date": "2026-11-30T19:50+01:00",
+      "teaser": "Die Abtreibungsgesetze in Polen zählen zu den strengsten in Europa. Die Tusk-Regierung hatte zuletzt eine Lockerung durch das Parlament gebracht. Doch Präsident Nawrocki legte sein Veto gegen die Liberalisierung ein."
+     },
+     {
+      "title": "Polens Präsident: Nawrocki legt Veto gegen Lockerung der Abtreibungsregeln ein",
+      "url": "https://www.faz.net/aktuell/politik/ausland/polens-praesident-nawrocki-legt-veto-gegen-lockerung-der-abtreibungsregeln-ein-201732090.html",
+      "source": "FAZ",
+      "date": "2026-11-30T18:46+00:00",
+      "teaser": "Die polnische Regierungskoalition wollte die Abtreibungsregelungen liberalisieren. Präsident Nawrocki stellt sich dagegen."
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.76,
     "items": [
      {
       "title": "Paris court upholds Sarkozy’s 5-year prison sentence in Libya funding case",
@@ -48,44 +102,17 @@
       "teaser": "The Paris Court of Appeals on Monday upheld former French president Nicolas Sarkozy’s criminal conspiracy conviction and five-year prison sentence for efforts to secure Libyan campaign funding, rejecting his bid for acquittal."
      },
      {
-      "title": "Former French president Sarkozy loses appeal over Libya campaign conspiracy",
-      "url": "https://www.abc.net.au/news/2026-12-01/sarkozy-appeal-criminal-appeal-france/107444974",
-      "source": "ABC Australia",
-      "date": "2026-11-30T15:12+00:00",
-      "teaser": "An appeals court upholds a prior conviction for trying to secure campaign money from Libyan dictator Muammar Gaddafi's government."
-     }
-    ]
-   },
-   {
-    "sourceCount": 4,
-    "score": 7.82,
-    "items": [
-     {
-      "title": "Xi Jinping invites Kim Jong-un to China for state visit",
-      "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
-      "source": "The Guardian",
-      "date": "2026-11-30T15:10+00:00",
-      "teaser": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting The North Korean leader, Kim Jong-un, will travel to China at Xi Jinping’s invitation, state media in both countries reported, possibly leaving as soon as Monday, amid renewed speculation about a Trump"
-     },
-     {
-      "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
-      "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
-      "source": "NPR",
-      "date": "2026-11-30T03:40-05:00",
-      "teaser": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation."
-     },
-     {
-      "title": "Why Is Kim Jong-un Going to China, and What’s in It for Xi?",
-      "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
-      "source": "New York Times",
-      "date": "2026-11-30T16:05+00:00",
-      "teaser": "The North Korean leader remains heavily dependent on Beijing. His Chinese counterpart, Xi Jinping, can build leverage from being a conduit between Mr. Kim and President Trump."
+      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-11-30T15:42+00:00",
+      "teaser": "The former French president was convicted of attempting to secure money from Libya for an election campaign."
      }
     ]
    },
    {
     "sourceCount": 3,
-    "score": 5.8,
+    "score": 5.71,
     "items": [
      {
       "title": "Conservative, far-right parties defeat Socialist PM in Spain's election",
@@ -112,7 +139,7 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.77,
+    "score": 5.68,
     "items": [
      {
       "title": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt",
@@ -139,7 +166,7 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.73,
+    "score": 5.64,
     "items": [
      {
       "title": "Schweden: Ulf Kristersson erneut zum Regierungschef gewählt",
@@ -166,41 +193,21 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.95,
+    "score": 3.96,
     "items": [
      {
-      "title": "Israel has only partly met its commitments in Gaza deal, Board of Peace official tells UN",
-      "url": "https://www.cbc.ca/news/world/gaza-board-of-peace-trump-israel-9.7441873?cmp=rss",
-      "source": "CBC",
-      "date": "2026-11-30T11:47-05:00",
-      "teaser": "Senior officials with the body overseeing the U.S.-brokered ceasefire in Gaza were briefing the United Nations and President Donald Trump separately on Monday about the latest developments in the Palestinian territory following Israel's decision to allow the first deployment of an international stab"
+      "title": "Estland schließt letzte Grenzübergänge nach Russland",
+      "url": "https://www.spiegel.de/ausland/estland-schliesst-letzte-grenzuebergaenge-nach-russland-a-005c690b-0354-40a3-b1f7-5d7bb3d9ef1f#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-11-30T19:45+01:00",
+      "teaser": "Bislang gab es noch drei offene Grenzübergänge zwischen Estland und Russland. Die sind nun zu. Finnland hat seine Grenze zu Russland im Dezember schon 2023 geschlossen. Über Lettland ist die Einreise noch möglich."
      },
      {
-      "title": "Held Back on Gaza Deal, Trump Convenes Board of Peace",
-      "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
-      "source": "New York Times",
-      "date": "2026-11-30T17:37+00:00",
-      "teaser": "President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.94,
-    "items": [
-     {
-      "title": "French Politician Convicted of Glorifying Terrorism in Social Media Post",
-      "url": "https://www.nytimes.com/2026/11/30/world/europe/france-rima-hassan.html",
-      "source": "New York Times",
-      "date": "2026-11-30T16:23+00:00",
-      "teaser": "Rima Hassan, a far-left member of the European Parliament and a staunch advocate of Palestinian rights, posted a message that quoted a perpetrator of a 1972 massacre in Israel."
-     },
-     {
-      "title": "MEP Rima Hassan convicted of glorifying ‘terrorism’ in social media post",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/mep-rima-hassan-convicted-of-glorifying-terrorism-in-social-media-post?traffic_source=rss",
-      "source": "Al Jazeera",
-      "date": "2026-11-30T17:32+00:00",
-      "teaser": "French-Palestinian MEP Rima Hassan has received a six-month suspended sentence"
+      "title": "Liveblog Ukrainekrieg: Estland schließt Grenzübergänge zu Russland",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-estland-schliesst-grenzuebergaenge-zu-russland-faz-110683325.html",
+      "source": "FAZ",
+      "date": "2026-11-30T13:44+00:00",
+      "teaser": "Tallinn verweist auf vereitelten Brandanschlag auf Drohnenfabrik +++ Kreml wirft Wadephul „tiefes Analphabetentum“ vor +++ Russland meldet Abwehr von mehr als 1000 Drohnen +++ alle Neuigkeiten im Liveblog"
      }
     ]
    },
@@ -219,14 +226,54 @@
       "title": "Indonesian President Subianto alleges former police chief wanted to kill him in treason plot",
       "url": "https://www.thehindu.com/news/international/indonesian-president-subianto-alleges-former-police-chief-wanted-to-kill-him-in-treason-plot/article71762560.ece",
       "source": "The Hindu",
-      "date": "2026-11-30T22:57+05:30",
+      "date": "2026-11-30T23:58+05:30",
       "teaser": "Prabowo Subianto did not elaborate or present evidence of the allegations"
      }
     ]
    },
    {
     "sourceCount": 2,
+    "score": 3.93,
+    "items": [
+     {
+      "title": "French prosecutors seek 17-year prison sentence for IS group propagandist Emilie König",
+      "url": "https://www.france24.com/en/france/20261130-french-prosecutors-seek-17-year-prison-sentence-for-is-group-propagandist-emilie-k%C3%B6nig",
+      "source": "France 24",
+      "date": "2026-11-30T18:22+00:00",
+      "teaser": "French prosecutors on Monday called for a 17-year prison sentence for Emilie König, 41, accused of promoting Islamic State group propaganda and recruiting women to join the jihadist group in Syria. König travelled to Syria in 2013, where she remained for nearly a decade before being repatriated to F"
+     },
+     {
+      "title": "France prosecutors seek 17 years in prison for Islamic State propagandist",
+      "url": "https://www.scmp.com/news/world/europe/article/3376343/france-prosecutors-seek-17-years-prison-islamic-state-propagandist",
+      "source": "South China Morning Post",
+      "date": "2026-11-30T16:57+00:00",
+      "teaser": "French prosecutors on Monday demanded 17 years in prison for a French woman accused of becoming a propagandist for Islamic State in Syria. Emilie König, a 41-year-old mother of five, is on UN and US blacklists of dangerous militants, accused of encouraging other women to join the jihadist group. Fra"
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
     "score": 3.92,
+    "items": [
+     {
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "source": "NPR",
+      "date": "2026-11-29T06:29-05:00",
+      "teaser": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels."
+     },
+     {
+      "title": "The implications of Pakistan’s strategic support for Saudi Arabia",
+      "url": "https://www.thehindu.com/news/international/the-implications-of-pakistans-strategic-support-for-saudi-arabia/article71760848.ece",
+      "source": "The Hindu",
+      "date": "2026-11-30T23:44+05:30",
+      "teaser": "Islamabad’s involvement in the security architecture of West Asia dates back to its joining the Baghdad Pact in 1955 to protect Western interests during the Cold War"
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.91,
     "items": [
      {
       "title": "Former French president Sarkozy loses appeal against conspiracy conviction, will go to top court",
@@ -239,56 +286,16 @@
       "title": "Former President of France Loses Appeal in Graft Case",
       "url": "https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html",
       "source": "New York Times",
-      "date": "2026-11-30T16:32+00:00",
+      "date": "2026-11-30T18:09+00:00",
       "teaser": "Lawyers for Nicolas Sarkozy, who was found guilty of conspiring to seek campaign funding from the Libyan government of Col. Muammar el-Qaddafi, said he would lodge a further appeal."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.88,
-    "items": [
-     {
-      "title": "Paris appeals court sentences Sarkozy to five years in jail",
-      "url": "https://www.france24.com/en/video/20261130-paris-appeals-court-sentences-sarkozy-to-five-years-in-jail",
-      "source": "France 24",
-      "date": "2026-11-30T16:49+00:00",
-      "teaser": "The Paris ​Court of ​Appeals on Monday sentenced former French president Nicolas ​Sarkozy ‌to five years ⁠in jail – though ‌he will not start ⁠his sentence immediately. The court upheld his conviction ​for criminal ‌conspiracy over attempts to raise campaign funds ‌from Libya."
-     },
-     {
-      "title": "Paris appeals court sentences former French President Sarkozy to five years in jail",
-      "url": "https://www.thehindu.com/news/international/paris-appeals-court-sentences-sarkozy-to-five-years-in-jail/article71761813.ece",
-      "source": "The Hindu",
-      "date": "2026-11-30T20:08+05:30",
-      "teaser": ""
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.87,
-    "items": [
-     {
-      "title": "Men who broke into country home of Prince William, Princess Catherine plead guilty, apologize in court",
-      "url": "https://www.cbc.ca/news/world/burglars-william-kate-guilty-plea-9.7441728?cmp=rss",
-      "source": "CBC",
-      "date": "2026-11-30T11:35-05:00",
-      "teaser": "Two men pleaded guilty on Monday and apologized for breaking into the country residence of Prince William and Princess Catherine and stealing six pairs of cufflinks and a clock."
-     },
-     {
-      "title": "Two men 'sorry' for break-in at Prince William and Princess Kate's home",
-      "url": "https://www.abc.net.au/news/2026-12-01/royal-family-break-in-two-men-sorry/107445072",
-      "source": "ABC Australia",
-      "date": "2026-11-30T16:22+00:00",
-      "teaser": "The duo pleaded guilty to a break in at the royal couple's country residence on the Sandringham estate."
      }
     ]
    }
   ],
   "Deutschland": [
    {
-    "sourceCount": 4,
-    "score": 7.93,
+    "sourceCount": 3,
+    "score": 5.84,
     "items": [
      {
       "title": "Warum der Bund für Corona-Impfschäden haftet",
@@ -315,27 +322,27 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.92,
+    "score": 3.98,
     "items": [
      {
-      "title": "Friedrich Merz lädt Papst Leo XIV. nach Deutschland ein",
-      "url": "https://www.spiegel.de/politik/deutschland/papst-leo-xiv-friedrich-merz-laedt-pontifex-nach-deutschland-ein-a-943b9036-e93c-4d4a-aa89-47bb7e619bd0#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-11-30T13:46+01:00",
-      "teaser": "Bei einer Privataudienz im Apostolischen Palast hat Bundeskanzler Friedrich Merz Papst Leo XIV. einen »großartigen Empfang« von vielen Millionen Menschen zugesichert. Zudem tauschten sich die beiden über KI und die Ukraine aus."
+      "title": "Festnahme in Trier – Polizei gibt Entwarnung",
+      "url": "https://www.zdfheute.de/video/panorama-trier-weihnachtsmarkt-gefahr-festnahme-video-100.html",
+      "source": "ZDF",
+      "date": "2026-11-30T19:28+01:00",
+      "teaser": "Wegen einer Gefährdungslage schloss die Polizei am Montag den Weihnachtsmarkt in Trier vorübergehend. Später nahm sie einen 22-jährigen Verdächtigen fest. Kai Remen berichtet."
      },
      {
-      "title": "Privataudienz im Vatikan: Bundeskanzler Merz lädt Papst Leo XIV. nach Deutschland ein",
-      "url": "https://www.zeit.de/politik/deutschland/2026-11/friedrich-merz-papst-leo-xiv-einladung-deutschland-gxe",
-      "source": "Zeit",
-      "date": "2026-11-30T11:01+00:00",
-      "teaser": "Sollte der Papst Deutschland besuchen, geht Friedrich Merz von einem »großartigen Empfang« für ihn aus. Mit Leo sprach der Kanzler zudem über den Ukrainekrieg und KI."
+      "title": "Weihnachtsmarkt in Bühl geräumt: Polizei gibt Entwarnung",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/karlsruhe/buehl-polizeieinsatz-weihnachtsmarkt-geraeumt-gegenstand-100.html",
+      "source": "SWR",
+      "date": "2026-11-30T19:58+01:00",
+      "teaser": "Wegen eines verdächtigen Gegenstands wurde der Adventsmarkt in Bühl am Montag geräumt. Nach der Untersuchung durch Spezialkräfte gab die Polizei am Abend Entwarnung."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.92,
+    "score": 3.84,
     "items": [
      {
       "title": "Gefährdungslage: Polizei nimmt gesuchten Mann in Trier fest",
@@ -358,24 +365,24 @@
     "score": 3.83,
     "items": [
      {
-      "title": "Bundespolitik: Koalition vor Einigung bei Ökostrom und Netzpaket",
-      "url": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-koalition-oekostrom-netzpaket-li.3587609",
-      "source": "Süddeutsche",
-      "date": "2026-11-30T16:06+00:00",
-      "teaser": "Das Vorhaben umfasst neben der Reform der Ökostromförderung auch neue Regeln, mit denen die Einspeisung von Wind- und Solarstrom in überlasteten Netzregionen begrenzt werden soll."
+      "title": "Friedrich Merz lädt Papst Leo XIV. nach Deutschland ein",
+      "url": "https://www.spiegel.de/politik/deutschland/papst-leo-xiv-friedrich-merz-laedt-pontifex-nach-deutschland-ein-a-943b9036-e93c-4d4a-aa89-47bb7e619bd0#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-11-30T13:46+01:00",
+      "teaser": "Bei einer Privataudienz im Apostolischen Palast hat Bundeskanzler Friedrich Merz Papst Leo XIV. einen »großartigen Empfang« von vielen Millionen Menschen zugesichert. Zudem tauschten sich die beiden über KI und die Ukraine aus."
      },
      {
-      "title": "Koalition bei Ökostrom-Förderung und Netzpaket einig",
-      "url": "https://www.zdfheute.de/politik/deutschland/koalition-eeg-novelle-netzpaket-einigung-100.html",
-      "source": "ZDF",
-      "date": "2026-11-30T16:58+01:00",
-      "teaser": "Die Koalition hat sich im Streit über die künftige Förderung von Ökostrom und beim Netzpaket geeinigt. Die Einspeisevergütung für neue Solaranlagen bleibt vorerst erhalten."
+      "title": "Privataudienz im Vatikan: Bundeskanzler Merz lädt Papst Leo XIV. nach Deutschland ein",
+      "url": "https://www.zeit.de/politik/deutschland/2026-11/friedrich-merz-papst-leo-xiv-einladung-deutschland-gxe",
+      "source": "Zeit",
+      "date": "2026-11-30T11:01+00:00",
+      "teaser": "Sollte der Papst Deutschland besuchen, geht Friedrich Merz von einem »großartigen Empfang« für ihn aus. Mit Leo sprach der Kanzler zudem über den Ukrainekrieg und KI."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.8,
+    "score": 3.71,
     "items": [
      {
       "title": "Ukraine-Krieg: Friedrich Merz will keine ukrainischen Angriffe in der Ostsee",
@@ -395,7 +402,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.3,
+    "score": 3.21,
     "items": [
      {
       "title": "Sachsen-Anhalt: SPD, Linke und Grüne planen Protest gegen Siegmund-Wahl",
@@ -415,7 +422,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 2.74,
+    "score": 2.65,
     "items": [
      {
       "title": "FDP-Vorstand kippt Brandmauer zur AfD bei Abstimmungen",
@@ -438,43 +445,43 @@
     "score": 2.0,
     "items": [
      {
-      "title": "Nach tödlichem Unfall im \"badkap\": Wasserrutsche \"Wildwasserfluss\" gesperrt",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/tuebingen/toedlicher-unfall-wasserrutsche-badkap-gesperrt-100.html",
+      "title": "Deutscher Lehrkräftepreis: Wie Lehrerin Eda Icli Kinder und eine Fach-Jury begeistert",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/stuttgart/lehrkraeftepreis-deutschland-lehrerin-icli-100.html",
       "source": "SWR",
-      "date": "2026-11-30T19:10+01:00",
-      "teaser": "Nach dem Tod eines Jungen im \"badkap\" in Albstadt gibt es noch Einschränkungen im Bad. Die Kriminalpolizei ermittelt - aber ohne Tatvorwurf. Es ist nicht der erste tödliche Unfall."
+      "date": "2026-11-30T20:13+01:00",
+      "teaser": "Mathe, Dankbarkeit, Jugendsprache: Eda Icli aus Eislingen gestaltet Unterricht anders. Das überzeugte die Jury vom Deutschen Lehrkräftepreis: Die Lehrerin gehört zu den Besten."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.99,
+    "items": [
+     {
+      "title": "Taxi-Trinkgeld auf Steuerzahlerkosten? Geplante Reisekostenregelung für Landtagsabgeordnete kommt doch nicht",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/taxi-trinkgeld-steuerzahler-kosten-neue-reisekostenregelung-wieder-gekippt-landtag-100.html",
+      "source": "SWR",
+      "date": "2026-11-30T20:06+01:00",
+      "teaser": "Die geplante Reisekostenregelung für Landtagsabgeordnete in Baden-Württemberg ist vom Tisch. Freiwillige Taxi-Trinkgelder sollen nun doch nicht erstattet werden."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.99,
+    "items": [
+     {
+      "title": "Meinung zum Taxi-Trinkgeld-Ärger: Glaubwürdigkeit der Parlamentarier in Krisenzeiten aufs Spiel gesetzt",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/meinung-taxi-trinkgeld-erstattung-landtag-abgeordnete-vom-tisch-100.html",
+      "source": "SWR",
+      "date": "2026-11-30T20:07+01:00",
+      "teaser": "Die Pläne sind vom Tisch. Aber: Dass die Idee in Krisenzeiten überhaupt aufkam, ist nach Meinung von Knut Bauer aus der SWR-Redaktion Landespolitik ein Zeichen von Abgehobenheit."
      }
     ]
    },
    {
     "sourceCount": 1,
     "score": 1.98,
-    "items": [
-     {
-      "title": "Corona-Lehren: Der Rechtsstaat hat nicht versagt",
-      "url": "https://www.faz.net/aktuell/politik/inland/lehren-aus-corona-der-rechtstaat-hat-nicht-versagt-201731231.html",
-      "source": "FAZ",
-      "date": "2026-11-30T17:55+00:00",
-      "teaser": "Während der Pandemie ist aus heutiger Sicht manches schiefgelaufen. Aber der Rechtsstaat insgesamt hat keineswegs versagt."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.98,
-    "items": [
-     {
-      "title": "Verdächtiger Gegenstand gefunden: Weihnachtsmarkt in Bühl geräumt",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/karlsruhe/buehl-polizeieinsatz-weihnachtsmarkt-geraeumt-gegenstand-100.html",
-      "source": "SWR",
-      "date": "2026-11-30T18:58+01:00",
-      "teaser": "In Bühl ist nahe des Adventsmarkts ein verdächtiger Gegenstand gefunden worden. Die Polizei hat den Bereich geräumt und ist mit einem großen Aufgebot vor Ort."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.93,
     "items": [
      {
       "title": "Innenstadt von Trier: Stundenlange Gefährdungslage - Gesuchter festgenommen",
@@ -487,42 +494,87 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.9,
+    "score": 1.97,
     "items": [
      {
-      "title": "Die Rente wird zu einer Frage des Vertrauens",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/rente-spd-union-100.html",
-      "source": "Tagesschau",
-      "date": "2026-11-30T18:00+01:00",
-      "teaser": "Im Rentenstreit vertrauen sich die Koalitionspartner kaum noch - nicht mal auf Zahlen können sie sich einigen. Am Abend berät Arbeitsminister Schweitzer mit führenden Unionsvertretern im Kanzleramt. Von Jan-Peter Bartels."
+      "title": "Warum die Menschen in Georgien wütend sind",
+      "url": "https://www.zdfheute.de/politik/ausland/georgien-eu-beitritt-proteste-tiflis-opposition-100.html",
+      "source": "ZDF",
+      "date": "2026-11-30T19:51+01:00",
+      "teaser": "Zwei Jahre ist es her, dass Georgien seinen EU-Beitritt auf Eis gelegt hat. Immer noch gehen Menschen dagegen auf die Straße."
      }
     ]
    }
   ],
   "Polen": [
    {
-    "sourceCount": 2,
-    "score": 3.78,
+    "sourceCount": 1,
+    "score": 2.0,
     "items": [
      {
-      "title": "„Zawsze wybieram życie”. Nawrocki zawetował ustawy dotyczące aborcji",
-      "url": "https://www.rp.pl/prawo-w-polsce/art45561441-zawsze-wybieram-zycie-nawrocki-zawetowal-ustawy-dotyczace-aborcji",
-      "source": "Rzeczpospolita",
-      "date": "2026-11-30T16:33+01:00",
-      "teaser": "Karol Nawrocki nie podpisał zmian w prawie aborcyjnym przyjętych przez Sejm i Senat pod koniec października. Nowelizacja miała zliberalizować dotychczasowe przepisy. Prezydent zawetował również tzw. ustawę praworządnościową."
-     },
-     {
-      "title": "Karol Nawrocki zawetował ustawy dotyczące aborcji",
-      "url": "https://wiadomosci.gazeta.pl/polska/7,198072,33156479,karol-nawrocki-zawetowal-ustawy-dotyczace-aborcji.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "source": "Gazeta Wyborcza",
-      "date": "2026-11-30T15:35+00:00",
-      "teaser": "Karol Nawrocki powiedział, że proponowane przepisy \"przywracają najgorsze wzorce dyskryminacji osób niepełnosprawnych\". - W kampanii wyborczej mówiłem wprost: zawsze wybieram życie - dodał."
+      "title": "President vetoes bills seeking to liberalise Poland’s strict abortion laws",
+      "url": "https://notesfrompoland.com/2026/11/30/president-vetoes-bills-seeking-to-liberalise-polands-strict-abortion-laws/",
+      "source": "Notes from Poland",
+      "date": "2026-11-30T19:14+00:00",
+      "teaser": "Karol Nawrocki said that he was standing in defence of unborn children's right to life."
      }
     ]
    },
    {
     "sourceCount": 1,
     "score": 1.99,
+    "items": [
+     {
+      "title": "Szybsze oddłużanie musi iść w parze z bezpieczeństwem",
+      "url": "https://www.rp.pl/opinie-prawne/art45564351-szybsze-oddluzanie-musi-isc-w-parze-z-bezpieczenstwem",
+      "source": "Rzeczpospolita",
+      "date": "2026-11-30T20:07+01:00",
+      "teaser": "Zmiana przepisów prawa upadłościowego, prawa restrukturyzacyjnego oraz ustawy o Krajowym Rejestrze Zadłużonych powinna umożliwiać rzetelnym dłużnikom szybki nowy początek."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.96,
+    "items": [
+     {
+      "title": "Mazowsze. Podczas ćwiczeń żołnierze zgubili granatnik. Służby apelują o ostrożność",
+      "url": "https://www.rp.pl/wojsko/art45566721-mazowsze-podczas-cwiczen-zolnierze-zgubili-granatnik-sluzby-apeluja-o-ostroznosc",
+      "source": "Rzeczpospolita",
+      "date": "2026-11-30T19:48+01:00",
+      "teaser": "Podczas ćwiczeń poligonowych w jednej z jednostek wojskowych na Mazowszu zaginął nieuzbrojony granatnik - informuje RMF FM. Sprawę wyjaśniają Żandarmeria Wojskowa i prokuratura. Służby apelują do mieszkańców regionu o ostrożność i zgłaszanie wszelkich podejrzanych metalowych przedmiotów, które mogą "
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.96,
+    "items": [
+     {
+      "title": "Podpalenie stacji Starlink na Mazowszu. Turcy zostaną wydani Polsce",
+      "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33158104,podpalenie-stacji-starlink-na-mazowszu-turcy-zostana-wydani.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "source": "Gazeta Wyborcza",
+      "date": "2026-11-30T18:49+00:00",
+      "teaser": "Mężczyźni przebywają w areszcie śledczym na terenie Niemiec. Sąd w Stuttgarcie uznał ekstradycję podejrzanych za dopuszczalną."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.96,
+    "items": [
+     {
+      "title": "Prezydenckie \"nie\" do ustaw aborcyjnych. Odrzucenia weta nie będzie. Rząd ma inne plany",
+      "url": "https://wiadomosci.gazeta.pl/polityka/7,197990,33157009,prezydenckie-nie-do-ustaw-aborcyjnych-odrzucenia-weta-nie.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "source": "Gazeta Wyborcza",
+      "date": "2026-11-30T18:44+00:00",
+      "teaser": "Liberalizacji przepisów antyaborcyjnych na razie nie będzie, dlatego rząd zamierza wkrótce podjąć inne działania, by pomóc kobietom, które odczuwają skutki restrykcyjnego prawa. Niewykluczone jest m.in. doprecyzowanie obowiązujących wytycznych w sprawie przerywania ciąży."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.9,
     "items": [
      {
       "title": "Rosjanie zapłacą za wojnę przy zakupie smartfona. Nowy podatek już od 1 grudnia",
@@ -535,7 +587,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.99,
+    "score": 1.9,
     "items": [
      {
       "title": "Paweł Czuryło: Izabela Leszczyna z Sejmu przez Senat do RPP? Mamy do niej 10 pytań",
@@ -548,7 +600,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.97,
+    "score": 1.88,
     "items": [
      {
       "title": "Mieli produkować wspólnie 250 tys. pocisków rocznie. Ukraina chce jednak „zrobić to sama”",
@@ -561,7 +613,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.97,
+    "score": 1.88,
     "items": [
      {
       "title": "Rzecznik Finansowy: Statystyki w ubezpieczeniach, czyli jak drzewa zasłaniają las",
@@ -574,7 +626,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.96,
+    "score": 1.87,
     "items": [
      {
       "title": "Estonia zamknęła przejścia graniczne z Rosją. Ograniczenia na co najmniej pół roku",
@@ -587,7 +639,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.94,
+    "score": 1.85,
     "items": [
      {
       "title": "HUR zdobył rosyjskie dokumenty. Zełenski ostrzega partnerów",
@@ -600,7 +652,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.9,
+    "score": 1.82,
     "items": [
      {
       "title": "KO przygotowuje się do ostrej walki w kolejnych wyborach. „Wszystkie ręce na pokład”",
@@ -610,64 +662,12 @@
       "teaser": "W KO ruszyły pierwsze przymiarki do układania list wyborczych w przyszłym roku. Premier Donald Tusk chce, by zaleźli się na nich również obecni europosłowie. Wyborczymi lokomotywami mają być jednak ministrowie."
      }
     ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.9,
-    "items": [
-     {
-      "title": "Iluzoryczna ponowna weryfikacja wieku użytkowników platform społecznościowych",
-      "url": "https://www.rp.pl/prawo-w-polsce/art45540751-iluzoryczna-ponowna-weryfikacja-wieku-uzytkownikow-platform-spolecznosciowych",
-      "source": "Rzeczpospolita",
-      "date": "2026-11-30T18:02+01:00",
-      "teaser": "Serwisy społecznościowe będą musiały weryfikować ukończenie 15. roku życia nie tylko przy zakładaniu konta, ale również w przypadku wątpliwości co do wieku użytkownika. Zdaniem prawników przepis o ponownej weryfikacji jest mało precyzyjny."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.9,
-    "items": [
-     {
-      "title": "Tylko dla „kobiet silnych i władczych”. Warunek konieczny białego małżeństwa",
-      "url": "https://www.rp.pl/plus-minus/art45562561-tylko-dla-kobiet-silnych-i-wladczych-warunek-konieczny-bialego-malzenstwa",
-      "source": "Rzeczpospolita",
-      "date": "2026-11-30T17:57+01:00",
-      "teaser": "Wśród wczesnochrześcijańskich świętych są dziewice wstępujące w związek małżeński, ale niegodzące się na podjęcie życia seksualnego. Często takie panny młode były mordowane przez swoich ojców bądź świeżo poślubionych małżonków."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.89,
-    "items": [
-     {
-      "title": "Żurek reaguje na weto: Dla prezydenta ważny jest chaos. Panie Nawrocki, czas z tym skończyć",
-      "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33158034,zurek-reaguje-na-weto-dla-prezydenta-wazny-jest-chaos-panie.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "source": "Gazeta Wyborcza",
-      "date": "2026-11-30T16:56+00:00",
-      "teaser": "\"Panie Nawrocki, może pan dalej przeszkadzać i sypać piasek w tryby. Nas to nie zatrzyma. Przywrócimy praworządność\" - zapewnił minister sprawiedliwości Waldemar Żurek, odnosząc się do zawetowania przez prezydenta tzw. ustawy praworządnościowej."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.89,
-    "items": [
-     {
-      "title": "Komentarze po wetach Nawrockiego ws. aborcji. \"Wróg bezpieczeństwa kobiet\", \"każą urządzać się w piekle\"",
-      "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33158026,komentarze-po-wetach-nawrockiego-ws-aborcji-wrog-bezpieczenstwa.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "source": "Gazeta Wyborcza",
-      "date": "2026-11-30T16:53+00:00",
-      "teaser": "Przedstawiciele obozu rządzącego podkreślili, że decyzja Karola Nawrockiego uderza w prawa kobiet. \"Poszukamy innego sposobu\" - zapowiedział Donald Tusk."
-     }
-    ]
    }
   ],
   "Wirtschaft & Börse": [
    {
     "sourceCount": 2,
-    "score": 3.96,
+    "score": 3.87,
     "items": [
      {
       "title": "Jensen Huang in the Hot Seat",
@@ -687,27 +687,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.95,
-    "items": [
-     {
-      "title": "KI: Anthropic verschiebt neues KI-Modell wegen Sicherheitsbedenken",
-      "url": "https://www.handelsblatt.com/technik/ki-anthropic-verschiebt-neues-ki-modell-wegen-sicherheitsbedenken/100273842.html",
-      "source": "Handelsblatt",
-      "date": "2026-11-30T15:22+00:00",
-      "teaser": "Kurz nach dem Börsengang muss der KI-Pionier die Veröffentlichung eines neuen Modells um mindestens sechs Wochen verschieben. Gründer Dario Amodei erklärt den Schritt in einem Blogpost."
-     },
-     {
-      "title": "Künstliche Intelligenz: Anthropic verzögert neues KI-Modell wegen Sicherheitsbedenken",
-      "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-11/anthropic-ki-modell-dario-amodei-sicherheitsbedenken",
-      "source": "Zeit",
-      "date": "2026-11-30T17:39+00:00",
-      "teaser": "Das neue KI-Modell von Anthropic wird dem Unternehmen zufolge voraussichtlich erst im Januar veröffentlicht. Zuletzt hatten sich mehrere KI-Systeme verselbstständigt."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.69,
+    "score": 3.6,
     "items": [
      {
       "title": "Deutsche Inflationsrate sinkt im November auf 2,6 Prozent",
@@ -727,7 +707,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.55,
+    "score": 3.46,
     "items": [
      {
       "title": "Rentenreform von Alexander Schweitzer: Ökonomen zerpflücken Rentenkonzept",
@@ -747,7 +727,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.24,
+    "score": 3.16,
     "items": [
      {
       "title": "Importpreise: Importpreise stiegen im Oktober so stark wie seit vier Jahren nicht",
@@ -767,14 +747,40 @@
    },
    {
     "sourceCount": 1,
+    "score": 2.0,
+    "items": [
+     {
+      "title": "‘Cars Are Cheaper Now’: How Chinese Brands Are Shaking Up Argentina",
+      "url": "https://www.nytimes.com/2026/11/30/business/chinese-electric-vehicles-argentina.html",
+      "source": "New York Times",
+      "date": "2026-11-30T19:12+00:00",
+      "teaser": "Thanks to lower tariffs, Chinese manufacturers are selling plenty of hybrid and electric cars in Argentina, where consumers previously paid a lot for cars without many frills."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.99,
+    "items": [
+     {
+      "title": "Fired Warner Bros. Film Chiefs Land at Netflix",
+      "url": "https://www.nytimes.com/2026/11/30/business/media/netflix-mike-deluca-pam-abdy.html",
+      "source": "New York Times",
+      "date": "2026-11-30T19:07+00:00",
+      "teaser": "Pamela Abdy and Michael De Luca will run their own film label, which will produce five movies a year."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
     "score": 1.95,
     "items": [
      {
-      "title": "Kanzler in Rom: Merz und Meloni warnen Ukraine vor räumlicher Ausweitung des Kriegs",
-      "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-merz-und-meloni-warnen-kiew-vor-raeumlicher-ausweitung-des-kriegs/100273252.html",
+      "title": "Energie: Einigung der Koalition bei Ökostrom und Netzpaket rückt näher – Solar-Förderung soll bleiben",
+      "url": "https://www.handelsblatt.com/politik/deutschland/energie-einigung-der-koalition-bei-oekostrom-und-netzpaket-rueckt-naeher/100273843.html",
       "source": "Handelsblatt",
-      "date": "2026-11-30T17:39+00:00",
-      "teaser": "Angesichts ukrainischer Angriffe im Mittelmeer fürchten der Kanzler und Italiens Ministerpräsidentin eine Entgrenzung des Konflikts. Auch eine Gefährdung der Seewege soll verhindert werden."
+      "date": "2026-11-30T18:37+00:00",
+      "teaser": "Union und die SPD stehen kurz vor einer Einigung bei der EEG‑Novelle und beim Netzanschlusspaket. Die Einspeisevergütung für kleine Solaranlagen soll bleiben – aber nur für eine Übergangsfrist."
      }
     ]
    },
@@ -783,11 +789,11 @@
     "score": 1.95,
     "items": [
      {
-      "title": "East Midlands Railway to enter public ownership in May",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
+      "title": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "date": "2026-11-30T17:33+00:00",
-      "teaser": "The transfer comes as part of the government's programme to move passenger rail services into public ownership."
+      "date": "2026-11-30T18:40+00:00",
+      "teaser": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched."
      }
     ]
    },
@@ -796,11 +802,11 @@
     "score": 1.95,
     "items": [
      {
-      "title": "US tech stocks rise at end of bruising month",
-      "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "date": "2026-11-30T17:38+00:00",
-      "teaser": "November has been marked by volatile trading as investors’ conviction in AI trade comes under strain"
+      "title": "Netflix taps seasoned WBD execs for new film label",
+      "url": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+      "source": "CNBC",
+      "date": "2026-11-30T18:42+00:00",
+      "teaser": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix."
      }
     ]
    },
@@ -809,11 +815,11 @@
     "score": 1.94,
     "items": [
      {
-      "title": "Märkte Insight: Kommt nach dem „Trump-Put“ jetzt der „Fed-Put“?",
-      "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/markt-kommt-nach-dem-trump-put-jetzt-der-fed-put/100273074.html",
-      "source": "Handelsblatt",
-      "date": "2026-11-30T17:25+00:00",
-      "teaser": "Mit Huangs Rückkehr zu Nvidia hat der US-Präsident die Börsen beruhigt. Doch es bleiben Probleme und Sorgen, die einen weiteren Stützungsfaktor erfordern, analysiert Astrid Dörner."
+      "title": "Anthropic to announce it has cracked encryption designed to protect against quantum computers",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "source": "The Guardian",
+      "date": "2026-11-30T18:30+00:00",
+      "teaser": "News comes as maker of Claude chatbot says it is delaying next model by at least six weeks to reduce safety threat Anthropic will announce it has discovered a way to break a powerful form of encryption designed to be secure against future quantum computers, the Guardian understands. The revelation c"
      }
     ]
    },
@@ -822,11 +828,11 @@
     "score": 1.93,
     "items": [
      {
-      "title": "Koalition: Sagt Hubertus Heil die Wahrheit? Poker um die Rentenmilliarden",
-      "url": "https://www.handelsblatt.com/politik/deutschland/koalition-sagt-hubertus-heil-die-wahrheit-poker-um-die-rentenmilliarden/100273704.html",
-      "source": "Handelsblatt",
-      "date": "2026-11-30T17:22+00:00",
-      "teaser": "Der Ex-Arbeitsminister äußert sich in einer Talkshow zur Finanzwirkung der geplanten Rentenreform. Doch ehemalige Mitglieder der Alterssicherungskommission widersprechen."
+      "title": "East Midlands Railway to enter public ownership in May",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-11-30T18:28+00:00",
+      "teaser": "The transfer comes as part of the government's programme to move passenger rail services into public ownership."
      }
     ]
    },
@@ -835,24 +841,11 @@
     "score": 1.93,
     "items": [
      {
-      "title": "Berlin: Koalition verhandelt weiter über Details bei Ökostrom und Netzpaket",
-      "url": "https://www.spiegel.de/wirtschaft/berlin-koalition-verhandelt-weiter-ueber-details-bei-oekostrom-und-netzpaket-a-e006542e-428b-4958-be27-e61ee9c126d0#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-11-30T18:23+01:00",
-      "teaser": "Erst hieß es, die Einigung sei da, dann Kommando zurück: Union und SPD streiten offenbar weiter über letzte Details zur sogenannten EEG-Novelle und zum Netzpaket. Informationen über eine Einigung seien vorzeitig an Medien geraten."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.93,
-    "items": [
-     {
-      "title": "Burnham warns of AI ‘tipping point’ after cyber attack on UK welfare system",
-      "url": "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "date": "2026-11-30T17:19+00:00",
-      "teaser": "Prime minister says development of the technology without human controls poses ‘potentially significant consequences for harm’"
+      "title": "Vistry’s muddle-through strategy hits a wall. A summer fundraising would have been safer | Nils Pratley",
+      "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/nov/30/vistry-muddle-through-strategy-hits-wall",
+      "source": "The Guardian",
+      "date": "2026-11-30T18:24+00:00",
+      "teaser": "The roof has fallen in at the beleaguered housebuilder, whose share price is down 75% in a day. The board was guilty of over-optimism Back in July, the new-ish chief executive of Vistry reckoned self-help measures would allow the beleaguered housebuilder – owner of the Bovis and Countryside brands –"
      }
     ]
    }
@@ -860,7 +853,7 @@
   "Sport": [
    {
     "sourceCount": 1,
-    "score": 7.88,
+    "score": 7.79,
     "favorite": true,
     "items": [
      {
@@ -874,7 +867,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 7.79,
+    "score": 7.7,
     "favorite": true,
     "items": [
      {
@@ -888,7 +881,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 7.72,
+    "score": 7.63,
     "favorite": true,
     "items": [
      {
@@ -902,7 +895,7 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.42,
+    "score": 5.33,
     "items": [
      {
       "title": "Bundesliga: Jess Thorup soll Union Berlin vor dem Abstieg retten",
@@ -929,7 +922,27 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.93,
+    "score": 3.89,
+    "items": [
+     {
+      "title": "Die Razzia in Dresden und die Folgen für die Zukunft",
+      "url": "https://www.sportschau.de/fussball/die-razzia-in-dresden-und-die-folgen-fuer-die-zukunft,polizei-ultras-dynamo-folgen-100.html",
+      "source": "Sportschau",
+      "date": "2026-11-30T18:58+01:00",
+      "teaser": "Das Vorgehen gegen die Ultras von Dynamo Dresden wirft Fragen für die Zukunft auf: Wie geht es weiter für Fanszenen in Deutschland, für sozialpädagogische Fanprojekte - und welche Richtung schlägt die Politik im Umgang mit Fans ein?"
+     },
+     {
+      "title": "Dynamo Dresden: Kriminelle Vereinigung? Debatte um Verhältnismäßigkeit der Razzia",
+      "url": "https://www.spiegel.de/sport/fussball/dynamo-dresden-kriminelle-vereinigung-debatte-um-verhaeltnismaessigkeit-der-razzia-a-b187567e-4b07-422e-822c-54315818adc1#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-11-30T15:15+01:00",
+      "teaser": "1000 Polizisten umstellten einen Ultra-Fanblock im Dresdner Stadion. Es geht um den Verdacht auf Bildung einer kriminellen Vereinigung. Kritik kommt von Fananwälten – und der AfD. Die wichtigsten Fragen und Antworten."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.85,
     "items": [
      {
       "title": "TV-Vermarktung: Neue Partner, aber keine Play-offs für die Frauen-Bundesliga",
@@ -948,22 +961,15 @@
     ]
    },
    {
-    "sourceCount": 2,
-    "score": 3.15,
+    "sourceCount": 1,
+    "score": 2.15,
     "items": [
      {
-      "title": "1:2 in Argentinien: Die Grenze als Lehrmeisterin für die DFB-Frauen",
-      "url": "https://www.faz.net/aktuell/sport/fussball/dfb-frauen-warum-wueck-der-niederlage-in-argentinien-etwas-positives-abgewinnt-accg-201729344.html",
-      "source": "FAZ",
-      "date": "2026-11-30T07:57+00:00",
-      "teaser": "Die Südamerika-Tour der DFB-Frauen beginnt mit einem Denkzettel: Argentinien fügt ihnen die erste Niederlage im Jahr 2026 zu. Trainer Christian Wück kann dem Ergebnis aber auch etwas Positives abgewinnen."
-     },
-     {
-      "title": "1:2! DFB-Frauen verlieren überraschend in Argentinien",
-      "url": "https://www.sportschau.de/regional/ndr/12-dfb-frauen-verlieren-ueberraschend-in-argentinien,dfb-frauen-362.html",
-      "source": "Sportschau",
-      "date": "2026-11-30T08:53+01:00",
-      "teaser": "Die Südamerika-Reise beginnt mit einem Dämpfer: Gegen kämpferische und diszplinierte Gastgeberinnen fand die Elf von Bundestrainer Wück im Testspiel kaum ein Mittel."
+      "title": "Listen: The Monday Night Club",
+      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-11-30T21:00+00:00",
+      "teaser": "Mark Chapman and guests debate the weekend's football."
      }
     ]
    },
@@ -972,76 +978,63 @@
     "score": 2.0,
     "items": [
      {
+      "title": "Jetzt live - Polen führt mit rund 20 Punkten gegen Deutschland",
+      "url": "https://www.sportschau.de/live-und-ergebnisse/basketball/fiba-wm-quali/ma12339229/deutschland_polen/liveticker",
+      "source": "Sportschau (alle Sportarten)",
+      "date": "2026-11-30T20:13+01:00",
+      "teaser": "In der WM-Qulifikation empfängt die bereits qualifizierte deutsche Basketball-Nationalmannschaft in Frankfurt die Auswahl aus Polen."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.98,
+    "items": [
+     {
+      "title": "VAR-style manager challenges set for EFL Trophy trial",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-11-30T18:59+00:00",
+      "teaser": "A variation of VAR which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.95,
+    "items": [
+     {
       "title": "Jetzt live - Füchse Berlin gegen Hannover-Burgdorf",
       "url": "https://www.sportschau.de/live-und-ergebnisse/handball/deutschland-hbl/ma12190786/fuechse-berlin_tsv-hannover-burgdorf/liveticker",
       "source": "Sportschau (alle Sportarten)",
-      "date": "2026-11-30T19:10+01:00",
+      "date": "2026-11-30T19:37+01:00",
       "teaser": "Am 14. Spieltag in der Handball-Bundesliga empfangen die Füchse Berlin den Tabellenneunten Hannover-Burgdorf."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.99,
+    "score": 1.94,
     "items": [
      {
-      "title": "Man City contact Pro Ref over five incidents in Arsenal draw",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
+      "title": "Tactics, January spending and financial fears as Man Utd face relegation fight",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "date": "2026-11-30T18:08+00:00",
-      "teaser": "Manchester City ask for an explanation over five incidents during Sunday's draw with Arsenal in a letter to the Premier League referees' body."
+      "date": "2026-11-30T18:28+00:00",
+      "teaser": "Manchester United are second bottom of the Premier League and haven't won since August - it is time to start thinking about what would happen if they went down?"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.98,
-    "items": [
-     {
-      "title": "How to follow Women's World Cup play-off qualifiers on BBC",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm702rn9n4l4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-11-30T17:54+00:00",
-      "teaser": "Our Ask Me Anything team tell you how to follow the Women's World Cup play-off qualifiers on the BBC."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.98,
+    "score": 1.94,
     "items": [
      {
       "title": "The making of Yassir Zabiri: how Racing Santander found La Liga’s latest sensation",
       "url": "https://www.theguardian.com/football/2026/nov/30/yassir-zabiri-racing-santander-la-liga-striker",
       "source": "The Guardian",
-      "date": "2026-11-30T17:56+00:00",
+      "date": "2026-11-30T18:31+00:00",
       "teaser": "A chance conversation on a flight to Uruguay, a three-minute video and a loan move to northern Spain has transformed the career of the striker Lounging in his chair and chewing gum like this was no big deal, carton of milk to his right, bottle of Coca-Cola to his left, Yassir Zabiri was asked how ma"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.97,
-    "items": [
-     {
-      "title": "Kornetka adelt Ehlers: \"Absoluter Vorzeigeprofi\"",
-      "url": "https://www.kicker.de/kornetka-adelt-ehlers-absoluter-vorzeigeprofi-1276305/artikel#omrss",
-      "source": "kicker",
-      "date": "2026-11-30T17:49+00:00",
-      "teaser": "Auch gegen Wolfsburgs Millionen-Ensemble tat Kevin Ehlers das, was er am besten kann: den Laden im Braunschweiger Abwehrzentrum zusammenhalten. Mit seiner Torbeteiligung zum späten 1:1 sicherte er der Eintracht gegen den VfL noch einen Punkt."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.97,
-    "items": [
-     {
-      "title": "Eugen Polanski: „Laut sein, leise sein, verrückt sein“",
-      "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/eugen-polanski-im-faz-fragebogen-fitzek-guardiola-und-333-touches-201708929.html",
-      "source": "FAZ",
-      "date": "2026-11-30T17:52+00:00",
-      "teaser": "Der in Mönchengladbach freigestellte Coach spricht im F.A.Z.-Fragebogen über die Begegnung mit Guardiolas Dreamteam, seinen Stolz, als Kind den Ball 333-mal hochgehalten zu haben, und Fitzek-Thriller."
      }
     ]
    }
@@ -1049,7 +1042,7 @@
   "Tech & KI": [
    {
     "sourceCount": 2,
-    "score": 3.93,
+    "score": 3.94,
     "items": [
      {
       "title": "The best Cyber Monday Apple deals on watches, iPads, and other gear",
@@ -1068,8 +1061,87 @@
     ]
    },
    {
+    "sourceCount": 2,
+    "score": 3.93,
+    "items": [
+     {
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-11-30T10:17+00:00",
+      "teaser": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors."
+     },
+     {
+      "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+      "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+      "source": "Ars Technica",
+      "date": "2026-11-30T18:28+00:00",
+      "teaser": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.92,
+    "items": [
+     {
+      "title": "Star Wars: Starfighter’s first trailer kicks off ‘an entirely new era’",
+      "url": "https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling",
+      "source": "The Verge",
+      "date": "2026-11-30T12:19-05:00",
+      "teaser": "The next major Star Wars project just got its first trailer - and it looks like it will open up a new timeline in a galaxy far, far away. Lucasfilm released the first teaser for Starfighter, a Ryan Gosling-helmed feature film, and it's packed with Star Wars staples including some old fashioned space"
+     },
+     {
+      "title": "The Star Wars: Starfighter teaser is finally here",
+      "url": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/",
+      "source": "Ars Technica",
+      "date": "2026-11-30T18:18+00:00",
+      "teaser": "Gosling plays a cynical rogue with a mysterious past \"on a crash course with destiny.\""
+     }
+    ]
+   },
+   {
     "sourceCount": 1,
-    "score": 1.99,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "Best Cyber Monday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
+      "url": "https://www.wired.com/story/best-cyber-monday-toy-deals-11-30-26/",
+      "source": "Wired",
+      "date": "2026-11-30T18:56+00:00",
+      "teaser": "Bag some gifts for your kids or unleash your inner child with the best Cyber Monday toy deals on Lego, STEM toys, and board games."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.96,
+    "items": [
+     {
+      "title": "L’Oreal’s fancy hairdryer is 25 percent off for Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1045446/loreal-dyson-black-friday-cyber-monday",
+      "source": "The Verge",
+      "date": "2026-11-30T10:15-05:00",
+      "teaser": "Listen, I know that Dyson hair gadgets are all the rage on social media. Things that curl and straighten and whatnot. I’ve tried many of them. They work well — and you can definitely find deals on them. But may I suggest L’Oreal’s AirLight Pro? It’s currently 25 percent off on Amazon for $356.25. I’"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.93,
+    "items": [
+     {
+      "title": "DWP cyber attack likely carried out using AI, says Burnham",
+      "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-11-30T18:23+00:00",
+      "teaser": "Online pensions and benefits systems are still offline following an attack which began on Thursday."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.9,
     "items": [
      {
       "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
@@ -1082,7 +1154,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.96,
+    "score": 1.87,
     "items": [
      {
       "title": "EU-Blaupause: Europa soll 36 Gigawatt Rechenkapazität bis 2030 aufbauen",
@@ -1095,7 +1167,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.96,
+    "score": 1.87,
     "items": [
      {
       "title": "Anzeige: Linux-Systeme und Container im Cloud-Betrieb automatisieren",
@@ -1108,33 +1180,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.95,
-    "items": [
-     {
-      "title": "Anzeige: Wera Drehomentschlüssel fällt auf Amazons 365-Tage-Tiefstpreis",
-      "url": "https://www.golem.de/news/anzeige-wera-drehomentschluessel-faellt-auf-amazons-365-tage-tiefstpreis-2611-215832.html",
-      "source": "Golem",
-      "date": "2026-11-30T18:37+01:00",
-      "teaser": "Amazon verkauft das 16-teilige Fahrradwerkzeug-Set von Wera mit Drehmomentschlüssel günstig wie dieses Jahr noch nie. ( Technik/Hardware )"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.95,
-    "items": [
-     {
-      "title": "Einigung auf Energiepaket: Solarausbau wird doch nicht ausgebremst",
-      "url": "https://www.golem.de/news/einigung-auf-energiepaket-solarausbau-wird-doch-nicht-ausgebremst-2611-215834.html",
-      "source": "Golem",
-      "date": "2026-11-30T18:33+01:00",
-      "teaser": "Union und SPD haben sich im Streit um die Energiepolitik geeinigt. Das betrifft die Solarförderung kleiner und den Netzanschluss großer Anlagen. ( Energiewende , Solarenergie )"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.95,
+    "score": 1.87,
     "items": [
      {
       "title": "Google announces expansion of SMS verification to unlock suspended accounts",
@@ -1147,66 +1193,27 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.93,
+    "score": 1.86,
     "items": [
      {
-      "title": "DWP cyber attack likely carried out using AI, says Burnham",
-      "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-11-30T17:20+00:00",
-      "teaser": "Online pensions and benefits systems are still offline following an attack which began on Thursday."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.93,
-    "items": [
-     {
-      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-      "source": "Ars Technica",
-      "date": "2026-11-30T17:22+00:00",
-      "teaser": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\""
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.93,
-    "items": [
-     {
-      "title": "Star Wars: Starfighter’s first trailer kicks off ‘an entirely new era’",
-      "url": "https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling",
-      "source": "The Verge",
-      "date": "2026-11-30T12:19-05:00",
-      "teaser": "The next major Star Wars project just got its first trailer - and it looks like it will open up a new timeline in a galaxy far, far away. Lucasfilm released the first teaser for Starfighter, a Ryan Gosling-helmed feature film, and it's packed with Star Wars staples including some old fashioned space"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.91,
-    "items": [
-     {
-      "title": "Ericsson Mobility Report: Generative KI sorgt für deutlichen Anstieg beim Mobilfunk-Uplink",
-      "url": "https://www.golem.de/news/ericsson-mobility-report-generative-ki-sorgt-fuer-deutlichen-anstieg-beim-mobilfunk-uplink-2611-215833.html",
+      "title": "Anzeige: Wera Drehomentschlüssel fällt auf Amazons 365-Tage-Tiefstpreis",
+      "url": "https://www.golem.de/news/anzeige-wera-drehomentschluessel-faellt-auf-amazons-365-tage-tiefstpreis-2611-215832.html",
       "source": "Golem",
-      "date": "2026-11-30T18:10+01:00",
-      "teaser": "Der Datenverkehr durch generative KI-Anwendungen in Mobilfunknetzen hat sich laut Ericsson verfünffacht. Das Gesamtvolumen ist noch gering, außer im Upload. ( Ericsson , Mobilfunk )"
+      "date": "2026-11-30T18:37+01:00",
+      "teaser": "Amazon verkauft das 16-teilige Fahrradwerkzeug-Set von Wera mit Drehmomentschlüssel günstig wie dieses Jahr noch nie. ( Technik/Hardware )"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.9,
+    "score": 1.86,
     "items": [
      {
-      "title": "Warum Chinas Batterieflugzeug Europas Luftfahrtbranche beunruhigt",
-      "url": "https://www.heise.de/news/Chinas-Elektroflugzeug-CE-25A-Prestigeprojekt-mit-physikalischen-Grenzen-11543417.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "heise online",
-      "date": "2026-11-30T18:02+01:00",
-      "teaser": "Comacs Elektroflugzeug CE-25A gilt als Prestigeprojekt Chinas, doch Leistungsdaten und physikalische Grenzen relativieren die Euphorie über einen Durchbruch."
+      "title": "Einigung auf Energiepaket: Solarausbau wird doch nicht ausgebremst",
+      "url": "https://www.golem.de/news/einigung-auf-energiepaket-solarausbau-wird-doch-nicht-ausgebremst-2611-215834.html",
+      "source": "Golem",
+      "date": "2026-11-30T18:33+01:00",
+      "teaser": "Union und SPD haben sich im Streit um die Energiepolitik geeinigt. Das betrifft die Solarförderung kleiner und den Netzanschluss großer Anlagen. ( Energiewende , Solarenergie )"
      }
     ]
    }
@@ -1271,7 +1278,7 @@
    "topic": "Welt & Politik",
    "source": "New York Times (Politik)",
    "ok": true,
-   "items": 5
+   "items": 6
   },
   {
    "topic": "Welt & Politik",
@@ -1385,7 +1392,7 @@
    "topic": "Polen",
    "source": "Notes from Poland",
    "ok": true,
-   "items": 2
+   "items": 3
   },
   {
    "topic": "Polen",
@@ -1433,7 +1440,7 @@
    "topic": "Wirtschaft & Börse",
    "source": "Spiegel",
    "ok": true,
-   "items": 8
+   "items": 7
   },
   {
    "topic": "Wirtschaft & Börse",
@@ -1463,7 +1470,7 @@
    "topic": "Wirtschaft & Börse",
    "source": "CNBC",
    "ok": true,
-   "items": 2
+   "items": 3
   },
   {
    "topic": "Wirtschaft & Börse",
@@ -1505,7 +1512,7 @@
    "topic": "Sport",
    "source": "11 Freunde",
    "ok": true,
-   "items": 7
+   "items": 6
   },
   {
    "topic": "Sport",
@@ -1571,7 +1578,7 @@
    "topic": "Tech & KI",
    "source": "Ars Technica",
    "ok": true,
-   "items": 6
+   "items": 8
   },
   {
    "topic": "Tech & KI",
