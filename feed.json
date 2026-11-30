@@ -1,10 +1,10 @@
 {
- "fetchedAt": "2026-11-30T20:56:19+00:00",
+ "fetchedAt": "2026-11-30T22:06:16+00:00",
  "topics": {
   "Welt & Politik": [
    {
-    "sourceCount": 5,
-    "score": 9.83,
+    "sourceCount": 4,
+    "score": 7.5,
     "items": [
      {
       "title": "Xi Jinping invites Kim Jong-un to China for state visit",
@@ -14,24 +14,78 @@
       "teaser": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting The North Korean leader, Kim Jong-un, will travel to China at Xi Jinping’s invitation, state media in both countries reported, possibly leaving as soon as Monday, amid renewed speculation about a Trump"
      },
      {
-      "title": "Xi invites North Korea's Kim to China for state visit",
-      "url": "https://www.pbs.org/newshour/world/xi-invites-north-koreas-kim-to-china-for-state-visit",
-      "source": "PBS NewsHour",
-      "date": "2026-11-30T13:52-05:00",
-      "teaser": "The trip would be Kim's seventh visit to China since taking office in late 2011. China's official Xinhua News Agency describes Kim's trip as \"a state visit,\" the first such level of visit since Kim took power in late 2011."
-     },
-     {
       "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
       "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
       "source": "NPR",
       "date": "2026-11-30T03:40-05:00",
       "teaser": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation."
+     },
+     {
+      "title": "Why Is Kim Jong-un Going to China, and What’s in It for Xi?",
+      "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
+      "source": "New York Times",
+      "date": "2026-11-30T16:05+00:00",
+      "teaser": "The North Korean leader remains heavily dependent on Beijing. His Chinese counterpart, Xi Jinping, can build leverage from being a conduit between Mr. Kim and President Trump."
      }
     ]
    },
    {
     "sourceCount": 3,
-    "score": 5.99,
+    "score": 5.94,
+    "items": [
+     {
+      "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+      "source": "The Guardian",
+      "date": "2026-11-30T21:23+00:00",
+      "teaser": "Government warns of ‘elevated risks’ and says all companies doing business in China ‘should be concerned’ The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing have led to a deteriorating business environment that makes it"
+     },
+     {
+      "title": "Trump administration issues new warning to U.S. companies about risks in China",
+      "url": "https://www.thehindu.com/news/international/trump-administration-issues-new-warning-to-us-companies-about-risks-in-china/article71762744.ece",
+      "source": "The Hindu",
+      "date": "2026-12-01T02:49+05:30",
+      "teaser": "The notice comes as the outcry over chipmaker Nvidia and its CEO, Jensen Huang, has reached fever pitch in Washington but also just weeks after President Donald Trump visited China and boasted of his close ties with Chinese leader Xi Jinping"
+     },
+     {
+      "title": "Trump administration issues new warning to U.S. companies about risks in China",
+      "url": "https://www.pbs.org/newshour/politics/trump-administration-issues-new-warning-to-u-s-companies-about-risks-in-china",
+      "source": "PBS NewsHour",
+      "date": "2026-11-30T16:07-05:00",
+      "teaser": "The U.S. says recent moves by Beijing have led to a deteriorating business environment that makes it increasingly risky for companies to comply with American laws and may cause them to rethink their relationships there."
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.94,
+    "items": [
+     {
+      "title": "European far-right leaders cheer Spain's swing away from socialists",
+      "url": "https://www.france24.com/en/european-far-right-leaders-cheer-spain-s-swing-away-from-socialists",
+      "source": "France 24",
+      "date": "2026-11-30T20:35+00:00",
+      "teaser": "Italian Prime Minister Giorgia Meloni on Monday hailed the success of the right and far-right in Spain's election, saying it would strengthen ties with Italy. Meloni was one of several far-right leaders congratulating Popular Party leader Alberto Nunez Feijoo and Santiago Abascal, head of the far-ri"
+     },
+     {
+      "title": "Far-right leaders across Europe cheer results of Spain's election and look ahead to 2027 elections",
+      "url": "https://www.pbs.org/newshour/world/far-right-leaders-across-europe-cheer-results-of-spains-election-and-look-ahead-to-2027-elections",
+      "source": "PBS NewsHour",
+      "date": "2026-11-30T16:24-05:00",
+      "teaser": "The Vox party expanded its appeal from the fringe to the mainstream, and Spanish voters brought the far-right party to the brink of power, more than 50 years after the death of dictator Francisco Franco."
+     },
+     {
+      "title": "Rightward shift: on Spain’s election results",
+      "url": "https://www.thehindu.com/opinion/editorial/rightward-shift-on-spains-election-results/article71761694.ece",
+      "source": "The Hindu",
+      "date": "2026-12-01T00:46+05:30",
+      "teaser": "Spain has voted out a government that had great moral clarity"
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.91,
     "items": [
      {
       "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
@@ -44,7 +98,7 @@
       "title": "Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks",
       "url": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
       "source": "New York Times",
-      "date": "2026-11-30T19:28+00:00",
+      "date": "2026-11-30T21:00+00:00",
       "teaser": "The general, Bassam al-Hassan, fled Syria after the regime of Bashar al-Assad collapsed, and he has also been tied to the 2012 disappearance of an American journalist."
      },
      {
@@ -58,7 +112,7 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.94,
+    "score": 5.85,
     "items": [
      {
       "title": "Polen: Präsident Karol Nawrocki blockiert Lockerung des Abtreibungsrechts",
@@ -85,7 +139,7 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.78,
+    "score": 5.68,
     "items": [
      {
       "title": "Estonia closes Russia border over Ukraine war, alleged sabotage",
@@ -112,7 +166,7 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.54,
+    "score": 5.44,
     "items": [
      {
       "title": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt",
@@ -139,7 +193,87 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.99,
+    "score": 3.97,
+    "items": [
+     {
+      "title": "Quebec lawmakers can skip oath to King Charles for now, Canada court rules",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376350/quebec-lawmakers-can-skip-oath-king-charles-now-canada-court-rules",
+      "source": "South China Morning Post",
+      "date": "2026-11-30T20:04+00:00",
+      "teaser": "A Quebec court ruled on Monday that lawmakers can, for now, take their seats without swearing allegiance to King Charles, clearing the way for the provincial legislature to convene on Tuesday under a new separatist government. Charles is Canada’s head of state, although the country is independent an"
+     },
+     {
+      "title": "Quebec court ruling allows lawmakers to skip swearing allegiance to King Charles III",
+      "url": "https://www.pbs.org/newshour/world/quebec-court-ruling-allows-lawmakers-to-skip-swearing-allegiance-to-king-charles-iii",
+      "source": "PBS NewsHour",
+      "date": "2026-11-30T16:41-05:00",
+      "teaser": "King Charles III is Canada's head of state, although the country is independent and the monarch's role is largely ceremonial."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.95,
+    "items": [
+     {
+      "title": "Thomas Noguchi, Hollywood’s ‘Coroner to the Stars,’ Dies at 99",
+      "url": "https://www.nytimes.com/2026/11/30/us/thomas-noguchi-dead.html",
+      "source": "New York Times (USA)",
+      "date": "2026-11-30T21:24+00:00",
+      "teaser": "Before being forced out of office, he investigated — and spoke freely about — the deaths of stars like Marilyn Monroe and Sharon Tate."
+     },
+     {
+      "title": "Thomas Noguchi, coroner who probed deaths of Marilyn Monroe, RFK and other stars, dies at 99",
+      "url": "https://www.pbs.org/newshour/nation/thomas-noguchi-coroner-who-probed-deaths-of-marilyn-monroe-rfk-and-other-stars-dies-at-99",
+      "source": "PBS NewsHour",
+      "date": "2026-11-30T16:33-05:00",
+      "teaser": "Noguchi performed autopsies on celebrities like Natalie Wood and Robert F. Kennedy, often stirring public debate with his findings."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.94,
+    "items": [
+     {
+      "title": "Ebola deaths in DR Congo top 6,000",
+      "url": "https://www.france24.com/en/ebola-deaths-in-dr-congo-top-6-000",
+      "source": "France 24",
+      "date": "2026-11-30T21:25+00:00",
+      "teaser": "In tonight's edition, Ebola has killed more than 6,000 people in the DRC since the country's worst-ever outbreak was declared just over six months ago. Also, it’s been a deadly week for Niger’s military, with dozens of soldiers having been killed in extremist attacks across the country. And Gambians"
+     },
+     {
+      "title": "Ebola death toll in Congo exceeds 6,000 as attacks disrupt health response",
+      "url": "https://www.pbs.org/newshour/world/ebola-death-toll-in-congo-exceeds-6000-as-attacks-disrupt-health-response",
+      "source": "PBS NewsHour",
+      "date": "2026-11-30T15:47-05:00",
+      "teaser": "The latest toll comes as rebel violence and attacks on health teams disrupt the response in some areas."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.91,
+    "items": [
+     {
+      "title": "Board of Peace officials brief Trump as Israel approves deployment of foreign peacekeepers to Gaza",
+      "url": "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza",
+      "source": "France 24",
+      "date": "2026-11-30T20:59+00:00",
+      "teaser": "Senior officials from the Board of Peace briefed US President Donald Trump in Washington on Monday on the latest developments in Gaza, following Israel’s decision to allow the first deployment of an international stabilisation force in the Palestinian territory. The move marks a step forward in the "
+     },
+     {
+      "title": "Board of Peace officials are briefing Trump and UN on Gaza developments",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376349/board-peace-officials-are-briefing-trump-and-un-gaza-developments",
+      "source": "South China Morning Post",
+      "date": "2026-11-30T19:33+00:00",
+      "teaser": "Senior officials with the body overseeing the US-brokered ceasefire in Gaza were briefing the United Nations and US President Donald Trump separately on Monday about the latest developments in the Palestinian territory following Israel’s decision to allow the first deployment of an international sta"
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.89,
     "items": [
      {
       "title": "US judge again denies bail for Tate brothers fighting extradition on UK sex crime charges",
@@ -156,132 +290,12 @@
       "teaser": "Prosecutors have said the Tates might use their money and connections to flee if allowed out of jail before the extradition hearing and have tried to intimidate witnesses in their international criminal cases."
      }
     ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.97,
-    "items": [
-     {
-      "title": "Spain after Sanchez: How far will Europe swing to the right?",
-      "url": "https://www.france24.com/en/tv-shows/the-debate/20261130-spain-after-sanchez-how-far-will-europe-swing-to-the-right",
-      "source": "France 24",
-      "date": "2026-11-30T20:34+00:00",
-      "teaser": "Will the pendulum swing in Spain reverberate through the entire continent? Out with the Socialist-led coalition of Pedro Sanchez, in with the conservatives who are on board to form a government with the far-right, a first since the end of the Franco dictatorship a half-century ago."
-     },
-     {
-      "title": "What Spain's election means for Europe",
-      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-11-30T19:23+00:00",
-      "teaser": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.92,
-    "items": [
-     {
-      "title": "French mother of five gets 16 years for role as Islamic State propagandist",
-      "url": "https://www.france24.com/en/french-mother-of-five-gets-16-years-for-role-as-islamic-state-propagandist",
-      "source": "France 24",
-      "date": "2026-11-30T19:57+00:00",
-      "teaser": "A French mother of five who became a propagandist for the Islamic State group in Syria was on Monday sentenced by a Paris court to 16 years in prison. Emilie König, 41, is on the UN and US blacklists of dangerous militants, accused of encouraging other women to join the jihadist group. On Monday, th"
-     },
-     {
-      "title": "France prosecutors seek 17 years in prison for Islamic State propagandist",
-      "url": "https://www.scmp.com/news/world/europe/article/3376343/france-prosecutors-seek-17-years-prison-islamic-state-propagandist",
-      "source": "South China Morning Post",
-      "date": "2026-11-30T16:57+00:00",
-      "teaser": "French prosecutors on Monday demanded 17 years in prison for a French woman accused of becoming a propagandist for Islamic State in Syria. Emilie König, a 41-year-old mother of five, is on UN and US blacklists of dangerous militants, accused of encouraging other women to join the jihadist group. Fra"
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.91,
-    "items": [
-     {
-      "title": "Chile arrests 14 French athletes over geoglyph trespassing",
-      "url": "https://www.france24.com/en/chile-arrests-14-french-athletes-over-geoglyph-trespassing",
-      "source": "France 24",
-      "date": "2026-11-30T19:49+00:00",
-      "teaser": "Fourteen French long-distance runners have been arrested in Chile for allegedly trespassing at a protected archaeological site, local authorities said. The group, which took part in a race through Chile's Atacama Desert, was arrested Saturday evening after a video showed them atop a hill near the 60"
-     },
-     {
-      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
-      "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-11-30T06:29+00:00",
-      "teaser": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.89,
-    "items": [
-     {
-      "title": "Board of Peace officials are briefing Trump and UN on Gaza developments",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376349/board-peace-officials-are-briefing-trump-and-un-gaza-developments",
-      "source": "South China Morning Post",
-      "date": "2026-11-30T19:33+00:00",
-      "teaser": "Senior officials with the body overseeing the US-brokered ceasefire in Gaza were briefing the United Nations and US President Donald Trump separately on Monday about the latest developments in the Palestinian territory following Israel’s decision to allow the first deployment of an international sta"
-     },
-     {
-      "title": "Board of Peace officials due to brief Trump on Gaza stabilization force",
-      "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
-      "source": "Al Jazeera",
-      "date": "2026-11-30T18:13+00:00",
-      "teaser": "Board of Peace envoy Mladenov says Israel has approved an initial deployment of the International Stabilization Force."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.88,
-    "items": [
-     {
-      "title": "Paris court upholds former president Nicolas Sarkozy's 5-year sentence for criminal conspiracy",
-      "url": "https://www.cbc.ca/news/world/nicolas-sarkozy-jail-sentence-upheld-9.7441554?cmp=rss",
-      "source": "CBC",
-      "date": "2026-11-30T11:19-05:00",
-      "teaser": "The Paris Court of Appeals on Monday upheld former French president Nicolas Sarkozy’s criminal conspiracy conviction and five-year prison sentence for efforts to secure Libyan campaign funding, rejecting his bid for acquittal."
-     },
-     {
-      "title": "Nicolas Sarkozy: Ende einer Ära",
-      "url": "https://www.zeit.de/politik/ausland/2026-11/nicolas-sarkozy-gefaengnisstrafe-wahlrecht-frankreich",
-      "source": "Zeit",
-      "date": "2026-11-30T19:29+00:00",
-      "teaser": "Fünf Jahre Gefängnis: Ein Gericht bestätigt die Strafe für Frankreichs Ex-Präsident und entzieht ihm das Wahlrecht. Ein Symbol für den Verfall der konservativen Partei."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.79,
-    "items": [
-     {
-      "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
-      "url": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
-      "source": "NPR",
-      "date": "2026-11-30T10:52-05:00",
-      "teaser": "In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office."
-     },
-     {
-      "title": "Indonesian President Subianto alleges former police chief wanted to kill him in treason plot",
-      "url": "https://www.thehindu.com/news/international/indonesian-president-subianto-alleges-former-police-chief-wanted-to-kill-him-in-treason-plot/article71762560.ece",
-      "source": "The Hindu",
-      "date": "2026-11-30T23:58+05:30",
-      "teaser": "Prabowo Subianto did not elaborate or present evidence of the allegations"
-     }
-    ]
    }
   ],
   "Deutschland": [
    {
     "sourceCount": 3,
-    "score": 5.7,
+    "score": 5.61,
     "items": [
      {
       "title": "Warum der Bund für Corona-Impfschäden haftet",
@@ -308,7 +322,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.99,
+    "score": 3.89,
     "items": [
      {
       "title": "Festnahme in Trier – Polizei gibt Entwarnung",
@@ -328,27 +342,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.95,
-    "items": [
-     {
-      "title": "Gefährdungslage: Polizei nimmt gesuchten Mann in Trier fest",
-      "url": "https://www.faz.net/aktuell/politik/inland/polizei-nimmt-gesuchten-mann-in-trier-fest-accg-201730702.html",
-      "source": "FAZ",
-      "date": "2026-11-30T17:17+00:00",
-      "teaser": "Stundenlang war der Weihnachtsmarkt in Trier geschlossen. Dann wurde ein Mann festgenommen. Nach F.A.Z.-Informationen gehen die Behörden von einem religiösen Hintergrund aus."
-     },
-     {
-      "title": "\"Gefährdungslage\" in Trier: Polizei nimmt Mann fest",
-      "url": "https://www.zdfheute.de/panorama/weihnachtsmarkt-trier-gefaehrdungslage-100.html",
-      "source": "ZDF",
-      "date": "2026-11-30T21:20+01:00",
-      "teaser": "Wegen einer \"Gefährdungslage\" hatte die Polizei den Weihnachtsmarkt in Trier geschlossen. Ein 22-jähriger Mann wurde festgenommen. Die Ermittlungen dauern an."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.69,
+    "score": 3.6,
     "items": [
      {
       "title": "Friedrich Merz lädt Papst Leo XIV. nach Deutschland ein",
@@ -368,7 +362,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.57,
+    "score": 3.47,
     "items": [
      {
       "title": "Ukraine-Krieg: Friedrich Merz will keine ukrainischen Angriffe in der Ostsee",
@@ -388,27 +382,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.07,
-    "items": [
-     {
-      "title": "Sachsen-Anhalt: SPD, Linke und Grüne planen Protest gegen Siegmund-Wahl",
-      "url": "https://www.tagesschau.de/inland/protest-gegen-siegmund-wahl-in-sachsen-anhalt-100.html",
-      "source": "Tagesschau",
-      "date": "2026-11-30T10:45+01:00",
-      "teaser": "Am 8. Dezember könnte in Sachsen-Anhalt der erste AfD-Ministerpräsident gewählt werden. Die Bundestagsfraktionen von SPD, Linke und Grünen wollen vor Ort protestieren. Linke-Kandidatin von Angern hofft weiter auf eine überparteiliche Lösung."
-     },
-     {
-      "title": "Sachsen-Anhalt: SPD, Linke und Grüne planen offenbar Protest gegen Siegmund-Wahl in Magdeburg",
-      "url": "https://www.spiegel.de/politik/deutschland/wahl-in-sachsen-anhalt-spd-linke-und-gruene-planen-offenbar-protest-gegen-siegmund-wahl-in-magdeburg-a-ce292371-8e9e-440c-a98e-d882c78c0056#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-11-29T21:41+01:00",
-      "teaser": "Die mögliche Wahl eines AfD-Politikers zum Ministerpräsidenten wird wohl von Protesten mehrerer Bundestagsfraktionen begleitet. SPD, Grüne und Linke fahren einem Bericht zufolge am 8. Dezember nach Magdeburg."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 2.51,
+    "score": 2.42,
     "items": [
      {
       "title": "FDP-Vorstand kippt Brandmauer zur AfD bei Abstimmungen",
@@ -431,6 +405,58 @@
     "score": 1.99,
     "items": [
      {
+      "title": "veranstaltung in Heidelberg: „Du hast Blut an den Schuhen“",
+      "url": "https://www.faz.net/aktuell/politik/inland/palaestina-aktivisten-stoeren-auftritt-von-olaf-scholz-in-heidelberg-201732207.html",
+      "source": "FAZ",
+      "date": "2026-11-30T21:57+00:00",
+      "teaser": "Palästinensische Aktivisten stören einen Auftritt des früheren Bundeskanzlers Olaf Scholz in Heidelberg, der bleibt ruhig und erklärt, während er nieder gebrüllt wird, seine Israel-Politik."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.99,
+    "items": [
+     {
+      "title": "Schlagzeilen",
+      "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+      "source": "ZDF",
+      "date": "2026-11-30T23:01+01:00",
+      "teaser": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.93,
+    "items": [
+     {
+      "title": "Estlands Grenzschließung: Droht eine Eskalation mit Moskau?",
+      "url": "https://www.zdfheute.de/politik/ausland/estland-russland-grenze-schliessung-100.html",
+      "source": "ZDF",
+      "date": "2026-11-30T22:15+01:00",
+      "teaser": "Bedeutet Estlands Grenzschließung eine weitere Eskalation im Konflikt mit Russland? Sicherheitsexperte Hans-Jakob Schindler weist das zurück - und sieht darin ein starkes Signal."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.91,
+    "items": [
+     {
+      "title": "Meinung zum Taxi-Trinkgeld-Ärger: Glaubwürdigkeit der Parlamentarier in Krisenzeiten aufs Spiel gesetzt",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/meinung-taxi-trinkgeld-erstattung-landtag-abgeordnete-vom-tisch-100.html",
+      "source": "SWR",
+      "date": "2026-11-30T22:02+01:00",
+      "teaser": "Die Pläne sind vom Tisch. Aber: Dass die Idee in Krisenzeiten überhaupt aufkam, ist nach Meinung von Knut Bauer aus der SWR-Redaktion Landespolitik ein Zeichen von Abgehobenheit."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.89,
+    "items": [
+     {
       "title": "Kompromiss gefunden?: In der Brandmauer-Frage geht ein Riss durch die FDP",
       "url": "https://www.faz.net/aktuell/politik/inland/verhaeltnis-zur-afd-die-fdp-streitet-ueber-die-brandmauer-201729865.html",
       "source": "FAZ",
@@ -441,7 +467,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.99,
+    "score": 1.89,
     "items": [
      {
       "title": "Umgang mit der AfD: Der Eiertanz um die Brandmauer",
@@ -454,7 +480,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.99,
+    "score": 1.89,
     "items": [
      {
       "title": "Taxi-Trinkgeld auf Steuerzahlerkosten? Geplante Reisekostenregelung für Landtagsabgeordnete kommt doch nicht",
@@ -464,38 +490,64 @@
       "teaser": "Die geplante Reisekostenregelung für Landtagsabgeordnete in Baden-Württemberg ist vom Tisch. Freiwillige Taxi-Trinkgelder sollen nun doch nicht erstattet werden."
      }
     ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.92,
-    "items": [
-     {
-      "title": "Beweise nach Vergewaltigung sichern - Lisa erzählt, warum das wichtig ist",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/karlsruhe/vertrauliche-spurensicherung-vereinfacht-sicherung-von-beweisen-nach-vergewaltigung-100.html",
-      "source": "SWR",
-      "date": "2026-11-30T20:56+01:00",
-      "teaser": "Lisa wurde vor 20 Jahren vergewaltigt. Angezeigt hat sie den Täter nie. Ihr fehlten damals wichtige Anlaufstellen wie jetzt im Helios Klinikum Pforzheim."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.89,
-    "items": [
-     {
-      "title": "Militärlaster hängt an A6 auf Leitplanke: Weinsberger Kreuz bleibt in der Nacht nach Stuttgart gesperrt",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/heilbronn/a6-unfall-militaerfahrzeug-umgekippt-sperrung-100.html",
-      "source": "SWR",
-      "date": "2026-11-30T20:36+01:00",
-      "teaser": "Nach einem Unfall auf der A6 am Weinsberger Kreuz ist der Übergang zur A81 nach Stuttgart gesperrt. Ein Militärlaster hängt auf einer Betonschutzwand fest. Verletzt wurde niemand."
-     }
-    ]
    }
   ],
   "Polen": [
    {
     "sourceCount": 1,
-    "score": 1.95,
+    "score": 1.99,
+    "items": [
+     {
+      "title": "Estonia zamyka granicę z Rosją. Moskwa oskarżyła Tallinn o budowę \"nowej żelaznej kurtyny\"",
+      "url": "https://wiadomosci.gazeta.pl/polityka/7,198013,33158238,estonia-zamyka-granice-z-rosja-moskwa-oskarzyla-tallinn-o-budowe.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "source": "Gazeta Wyborcza",
+      "date": "2026-11-30T21:57+00:00",
+      "teaser": "\"Europa nie może pozostać otwarta na coraz bardziej wrogą Rosję\" - stwierdził szef estońskiego MSZ Margus Tsahkna. Decyzję władz w Tallinnie pochwalił też minister spraw zagranicznych Ukrainy."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.94,
+    "items": [
+     {
+      "title": "Kontrowersyjna decyzja Nvidii. Nowy dyrektor ds. zgodności będzie podlegać Huangowi",
+      "url": "https://cyfrowa.rp.pl/globalne-interesy/art45567011-kontrowersyjna-decyzja-nvidii-nowy-dyrektor-ds-zgodnosci-bedzie-podlegac-huangowi",
+      "source": "Rzeczpospolita",
+      "date": "2026-11-30T22:20+01:00",
+      "teaser": "Nvidia zaskoczyła, ogłaszając w poniedziałek, że nowy dyrektor ds. zgodności będzie podlegać prezesowi Jensenowi Huangowi zamiast komisji ds. ładu korporacyjnego. Decyzja ta wzbudziła obawy tuż przed zaplanowanymi na ten tydzień przesłuchaniami w Kongresie."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.93,
+    "items": [
+     {
+      "title": "Mistrzowie świata pokonani. Dobry znak przed mundialem",
+      "url": "https://sport.rp.pl/koszykowka/art45566931-mistrzowie-swiata-pokonani-dobry-znak-przed-mundialem",
+      "source": "Rzeczpospolita",
+      "date": "2026-11-30T22:18+01:00",
+      "teaser": "To nie był mecz dwóch drużyn, które chcą spokojnie dokończyć eliminacje, bo cel został wykonany. Spotkanie we Frankfurcie nad Menem było bardzo zacięte, a polscy koszykarze ostatecznie pokonali Niemców 94:92."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.91,
+    "items": [
+     {
+      "title": "Od górnika na Antarktydzie po \"Miłość w czasach AI\". Poznaliśmy laureatów Nagrody PAP im. Kapuścińskiego",
+      "url": "https://wiadomosci.gazeta.pl/polska/7,198072,33158210,od-gornika-na-antarktydzie-po-milosc-w-czasach-ai-poznalismy.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "source": "Gazeta Wyborcza",
+      "date": "2026-11-30T20:58+00:00",
+      "teaser": "Poznaliśmy laureatki i laureatów 8. Nagrody PAP im. Ryszarda Kapuścińskiego. Gala odbyła się w poniedziałek 30 listopada w Teatrze Polskim w Warszawie."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.85,
     "items": [
      {
       "title": "Rosyjski polityk uderza w Polskę. „Zatęsknili za kolejnym rozbiorem”",
@@ -508,7 +560,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.94,
+    "score": 1.84,
     "items": [
      {
       "title": "Prawniczka o wetach ws. aborcji: Argumenty prezydenta są bezzasadne",
@@ -521,7 +573,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.92,
+    "score": 1.83,
     "items": [
      {
       "title": "Bracia Tate wnioskują o zwolnienie z aresztu. Niebawem rozprawa ekstradycyjna",
@@ -534,7 +586,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.92,
+    "score": 1.83,
     "items": [
      {
       "title": "Ukryte źródła gazu w Unii. Pokazano mapę",
@@ -547,7 +599,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.92,
+    "score": 1.82,
     "items": [
      {
       "title": "Koryfeusze Muzyki Polskiej: muzyczne nagrody dla tych, którzy nie boją się swoich marzeń",
@@ -560,7 +612,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.9,
+    "score": 1.8,
     "items": [
      {
       "title": "Rząd ma plan, jak poradzić sobie z wetem Karola Nawrockiego ws. liberalizacji prawa aborcyjnego",
@@ -573,7 +625,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.88,
+    "score": 1.79,
     "items": [
      {
       "title": "Tylko 14 proc. pracowników wysoko ocenia swoje cyberkompetencje. Ponad połowa od lat bez szkoleń",
@@ -586,7 +638,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.88,
+    "score": 1.78,
     "items": [
      {
       "title": "Nowe informacje o potężnym cyberataku na brytyjski rząd. Hakerzy mogli użyć AI",
@@ -596,64 +648,12 @@
       "teaser": "Szybkość i charakter cyberataku na rządowe systemy sugerują wykorzystanie sztucznej inteligencji – ocenił premier Wielkiej Brytanii Andy Burnham. Część usług internetowych od piątku pozostaje niedostępna dla milionów Brytyjczyków, choć wypłaty świadczeń są realizowane bez zakłóceń."
      }
     ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.87,
-    "items": [
-     {
-      "title": "Zaczęło się od pieniędzy z nagrody Nobla. Poznaliśmy Społeczników Roku 2026",
-      "url": "https://wiadomosci.gazeta.pl/polska/7,198072,33158208,zaczelo-sie-od-pieniedzy-z-nagrody-nobla-poznalismy-spolecznikow.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "source": "Gazeta Wyborcza",
-      "date": "2026-11-30T19:25+00:00",
-      "teaser": "W 2026 roku konkurs na Społecznika Roku wrócił w nowej odsłonie. Kapituła oceniała 68 zgłoszeń w trzech kategoriach: Zaangażowanie Lokalne, Zaangażowanie Ogólnopolskie oraz Zaangażowanie na rzecz Budowania Odporności Społecznej. Konkurs został zorganizowany przez Akademię Rozwoju Filantropii, a part"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.86,
-    "items": [
-     {
-      "title": "President vetoes bills seeking to liberalise Poland’s strict abortion laws",
-      "url": "https://notesfrompoland.com/2026/11/30/president-vetoes-bills-seeking-to-liberalise-polands-strict-abortion-laws/",
-      "source": "Notes from Poland",
-      "date": "2026-11-30T19:14+00:00",
-      "teaser": "Karol Nawrocki said that he was standing in defence of unborn children's right to life."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.86,
-    "items": [
-     {
-      "title": "Ostatnie Abramsy już w Polsce, ale drony mogą zabrać im miejsce w niektórych kompaniach",
-      "url": "https://radar.rp.pl/modernizacja-sil-zbrojnych/art45566681-ostatnie-abramsy-juz-w-polsce-ale-drony-moga-zabrac-im-miejsce-w-niektorych-kompaniach",
-      "source": "Rzeczpospolita",
-      "date": "2026-11-30T20:15+01:00",
-      "teaser": "Do Polski dotarła ostatnia partia czołgów M1A2 SEPv3. Wojsko ma już wszystkie 366 zamówionych Abramsów, zaś Poznań dostał dziesięcioletni kontrakt na ich serwisowanie. Wszystkie Abramsy trafią do 18. Dywizji Zmechanizowanej. Ile batalionów z nich powstanie, zależy jednak od tego, czy wojsko postawi "
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.85,
-    "items": [
-     {
-      "title": "Szybsze oddłużanie musi iść w parze z bezpieczeństwem",
-      "url": "https://www.rp.pl/opinie-prawne/art45564351-szybsze-oddluzanie-musi-isc-w-parze-z-bezpieczenstwem",
-      "source": "Rzeczpospolita",
-      "date": "2026-11-30T20:07+01:00",
-      "teaser": "Zmiana przepisów prawa upadłościowego, prawa restrukturyzacyjnego oraz ustawy o Krajowym Rejestrze Zadłużonych powinna umożliwiać rzetelnym dłużnikom szybki nowy początek."
-     }
-    ]
    }
   ],
   "Wirtschaft & Börse": [
    {
     "sourceCount": 2,
-    "score": 3.88,
+    "score": 3.78,
     "items": [
      {
       "title": "Interview: China-Insider Desmond Shum: „Es könnte sein, dass nicht Jensen Huang das Opfer ist“",
@@ -673,7 +673,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.88,
+    "score": 3.78,
     "items": [
      {
       "title": "Netflix hires ex-Warner Bros executives to lead new film production unit",
@@ -693,7 +693,27 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.46,
+    "score": 3.71,
+    "items": [
+     {
+      "title": "CDU/CSU und SPD: Koalition verhandelt weiter über Details bei Ökostrom und Netzpaket",
+      "url": "https://www.spiegel.de/wirtschaft/berlin-koalition-verhandelt-weiter-ueber-details-bei-oekostrom-und-netzpaket-a-e006542e-428b-4958-be27-e61ee9c126d0#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-11-30T18:23+01:00",
+      "teaser": "Erst hieß es, die Einigung sei da, dann Kommando zurück: Union und SPD streiten offenbar weiter über letzte Details zur sogenannten EEG-Novelle und zum Netzpaket. Informationen über eine Einigung seien vorzeitig an Medien geraten."
+     },
+     {
+      "title": "Energie: Einigung der Koalition bei Ökostrom und Netzpaket rückt näher – Solar-Förderung soll bleiben",
+      "url": "https://www.handelsblatt.com/politik/deutschland/energie-einigung-der-koalition-bei-oekostrom-und-netzpaket-rueckt-naeher/100273843.html",
+      "source": "Handelsblatt",
+      "date": "2026-11-30T18:37+00:00",
+      "teaser": "Union und die SPD stehen kurz vor einer Einigung bei der EEG‑Novelle und beim Netzanschlusspaket. Die Einspeisevergütung für kleine Solaranlagen soll bleiben – aber nur für eine Übergangsfrist."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.36,
     "items": [
      {
       "title": "Deutsche Inflationsrate sinkt im November auf 2,6 Prozent",
@@ -713,7 +733,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.32,
+    "score": 3.23,
     "items": [
      {
       "title": "Rentenreform von Alexander Schweitzer: Ökonomen zerpflücken Rentenkonzept",
@@ -733,7 +753,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.02,
+    "score": 2.92,
     "items": [
      {
       "title": "Importpreise: Importpreise stiegen im Oktober so stark wie seit vier Jahren nicht",
@@ -753,92 +773,79 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.97,
+    "score": 1.98,
     "items": [
      {
-      "title": "Eni to build world’s largest floating LNG project in race to diversify supplies",
-      "url": "https://www.ft.com/content/637689ab-bce8-4f9f-ad26-bc004561f77a?syn-25a6b1a6=1",
+      "title": "US tech stocks rise at end of bruising month",
+      "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
       "source": "Financial Times",
-      "date": "2026-11-30T20:37+00:00",
-      "teaser": "Argentina LNG could generate about $10bn a year in export revenues over two decades"
+      "date": "2026-11-30T21:51+00:00",
+      "teaser": "November has been marked by volatile trading as investors’ conviction in AI trade comes under strain"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.95,
+    "score": 1.94,
     "items": [
      {
-      "title": "Wirtschaft vor acht vom 30.11.2026",
-      "url": "https://www.tagesschau.de/video/video-1692882.html",
-      "source": "Tagesschau",
-      "date": "2026-11-30T21:19+01:00",
-      "teaser": "Wirtschaft vor acht vom 30.11.2026"
+      "title": "Künstliche Intelligenz: Anthropic verzögert neues KI-Modell wegen Sicherheitsbedenken",
+      "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-11/anthropic-ki-modell-dario-amodei-sicherheitsbedenken",
+      "source": "Zeit",
+      "date": "2026-11-30T21:26+00:00",
+      "teaser": "Das neue KI-Modell von Anthropic wird dem Unternehmen zufolge voraussichtlich erst im Januar veröffentlicht. Zuletzt hatten sich mehrere KI-Systeme verselbstständigt."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.95,
+    "score": 1.94,
     "items": [
      {
-      "title": "Wall St. Faces Third Losing Month After A.I. Trade Unravels",
+      "title": "FirstFT: Tata board backs IPO plan for India’s largest conglomerate",
+      "url": "https://www.ft.com/content/6294f840-f46d-4653-9f9e-c549f841022d?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "date": "2026-11-30T21:21+00:00",
+      "teaser": "Also in today’s newsletter: Anthropic delays next model to improve safety and Spain set for tense coalition talks"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.92,
+    "items": [
+     {
+      "title": "Schwarz-Rot: XXL-Gesetzespaket - ein Energie-Durchbruch, chaotisch kommuniziert",
+      "url": "https://www.spiegel.de/wirtschaft/soziales/schwarz-rot-xxl-gesetzespaket-ein-energie-durchbruch-chaotisch-kommuniziert-a-3819963e-36bc-4ab4-9093-c99af470559d#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-11-30T22:11+01:00",
+      "teaser": "Die Koalition hat sich nach Monaten auf ein großes Energiepaket geeinigt. Wirtschaftsministerin Reiche muss einige Niederlagen hinnehmen. Der nächste Streit steht bereits bevor. Da geht es ums Tanken."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.92,
+    "items": [
+     {
+      "title": "Claiming to Be GTA VI’s Jason Duval, Man Is Accused in D.C. Crime Spree",
+      "url": "https://www.nytimes.com/2026/11/30/us/virginia-crime-spree-arrest-gta-6.html",
+      "source": "New York Times",
+      "date": "2026-11-30T21:09+00:00",
+      "teaser": "A 21-year-old from Virginia was arrested and faces charges including carjacking and burglary that authorities said occurred in Washington, D.C., on Thanksgiving morning."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.92,
+    "items": [
+     {
+      "title": "Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels",
       "url": "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
       "source": "New York Times",
-      "date": "2026-11-30T20:19+00:00",
-      "teaser": "The S&P 500 is on track for its worst monthly performance since March, despite a rally in the last week."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.93,
-    "items": [
-     {
-      "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
-      "url": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
-      "source": "New York Times",
-      "date": "2026-11-30T20:04+00:00",
-      "teaser": "The nonprofit that administers the SAT and Advanced Placement tests said the breach involved a system that students use to register for tests and seek financial aid."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.92,
-    "items": [
-     {
-      "title": "Erneuerbares-Energien-Gesetz: Friendly fire in der Energiepolitik",
-      "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/eeg-reform-friendly-fire-in-der-energiepolitik-201732141.html",
-      "source": "FAZ",
-      "date": "2026-11-30T19:58+00:00",
-      "teaser": "Abstimmung und Kommunikation in der Koalition sind desaströs. In der Solar- und Biogasförderung tanzen die Fraktionen der Regierung auf der Nase herum."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.92,
-    "items": [
-     {
-      "title": "Labour on collision course with unions as workers face real-terms pay cut next year",
-      "url": "https://www.theguardian.com/society/2026/nov/30/labour-unions-public-sector-pay-real-terms-cut",
-      "source": "The Guardian",
-      "date": "2026-11-30T19:55+00:00",
-      "teaser": "Treasury wants to limit public sector pay awards to 2.4% for 2027-28 and says bigger increase could mean cuts to services Labour is on a collision course with unions over public sector pay after it emerged that millions of workers face real-terms wage cuts next year, at a time when many are already "
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.91,
-    "items": [
-     {
-      "title": "Genossenschaftsbank: Finanzaufsicht tadelt Volksbank Kleverland",
-      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/genossenschaftsbank-finanzaufsicht-tadelt-volksbank-kleverland/100273698.html",
-      "source": "Handelsblatt (Finanzen)",
-      "date": "2026-11-30T19:53+00:00",
-      "teaser": "Die Bafin sieht nach einer Sonderprüfung Mängel bei der Volksbank, die bereits durch den Genossenschaftssektor gestützt wird. Das Geldhaus muss mehr Eigenmittel vorhalten."
+      "date": "2026-11-30T21:05+00:00",
+      "teaser": "The S&P 500 had its worst monthly performance since March, despite a rally in the last week."
      }
     ]
    }
@@ -846,7 +853,7 @@
   "Sport": [
    {
     "sourceCount": 1,
-    "score": 7.65,
+    "score": 7.55,
     "favorite": true,
     "items": [
      {
@@ -860,7 +867,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 7.5600000000000005,
+    "score": 7.46,
     "favorite": true,
     "items": [
      {
@@ -874,7 +881,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 7.49,
+    "score": 7.39,
     "favorite": true,
     "items": [
      {
@@ -888,7 +895,7 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.19,
+    "score": 5.09,
     "items": [
      {
       "title": "Bundesliga: Jess Thorup soll Union Berlin vor dem Abstieg retten",
@@ -915,7 +922,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.75,
+    "score": 3.66,
     "items": [
      {
       "title": "Die Razzia in Dresden und die Folgen für die Zukunft",
@@ -935,7 +942,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.71,
+    "score": 3.61,
     "items": [
      {
       "title": "TV-Vermarktung: Neue Partner, aber keine Play-offs für die Frauen-Bundesliga",
@@ -955,20 +962,46 @@
    },
    {
     "sourceCount": 1,
-    "score": 2.01,
+    "score": 1.91,
     "items": [
      {
-      "title": "Listen: The Monday Night Club",
-      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-11-30T21:00+00:00",
-      "teaser": "Mark Chapman and guests debate the weekend's football."
+      "title": "Thorups Warnung an die Spieler: \"Dann kriegst du Probleme\"",
+      "url": "https://www.kicker.de/thorups-warnung-an-die-spieler-dann-kriegst-du-probleme-1276681/video#omrss",
+      "source": "kicker",
+      "date": "2026-11-30T21:03+00:00",
+      "teaser": "Der Däne Jess Thorup ist neuer Trainer von Union Berlin. Bei seiner Vorstellung hat er ein klares Bild von sich als Coach gezeichnet und den Spielern klare Grenzen gesteckt."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.99,
+    "score": 1.91,
+    "items": [
+     {
+      "title": "VAR is not going to go away and it may have just done Manchester City a favour | Barney Ronay",
+      "url": "https://www.theguardian.com/football/2026/nov/30/var-is-not-going-to-go-away-and-it-may-have-just-done-manchester-city-a-favour",
+      "source": "The Guardian",
+      "date": "2026-11-30T21:00+00:00",
+      "teaser": "Rather than bemoan a system that broadcasters love in the age of endless content, City would be better off using rage over the Gyökeres event to fuel their season “The monkey’s out of the bottle, man.” “That’s not, like, even an expression.” “Pandora doesn’t go back in the box. He only comes out.” S"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.9,
+    "items": [
+     {
+      "title": "Galatasaray patzt im Derby - und spürt schon Trabzons Atem",
+      "url": "https://www.kicker.de/besiktas-gegen-galatasaray-2026-sueper-lig-5238255/spielbericht#omrss",
+      "source": "kicker",
+      "date": "2026-11-30T20:54+00:00",
+      "teaser": "Die Siegesserie von Galatasaray ist am Montagabend im Derby gegen Besiktas gerissen. Nun blickt die Mannschaft von Trainer Okan Buruk noch mehr in den Rückspiegel."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.89,
     "items": [
      {
       "title": "Deutschlands Aufholjagd kommt gegen Polen zu spät",
@@ -981,7 +1014,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.97,
+    "score": 1.87,
     "items": [
      {
       "title": "Pochettino: \"Situation wird wie eine Lawine immer größer\"",
@@ -994,7 +1027,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.93,
+    "score": 1.84,
     "items": [
      {
       "title": "Dank Conference League: Mainz 05 meldet Rekordumsatz",
@@ -1004,38 +1037,12 @@
       "teaser": "Auf der Mitgliederversammlung am Montagabend vermeldet Mainz 05 bei den Einnahmen eine Bestmarke. Der Gewinn 2025/26 bewegt sich knapp oberhalb der schwarzen Null."
      }
     ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.93,
-    "items": [
-     {
-      "title": "Endstand schon nach acht Minuten: Frühes Spektakel in Lecce",
-      "url": "https://www.kicker.de/endstand-schon-nach-acht-minuten-fruehes-spektakel-in-lecce-1276676/video#omrss",
-      "source": "kicker",
-      "date": "2026-11-30T20:07+00:00",
-      "teaser": "Schon nach acht Minuten sind in Lecce alle drei Tore gefallen: Das 1:2 zwischen Lecce und Bergamo hatte ein frühes Spektakel zu bieten, danach gab es noch einen verschossenen Elfmeter. Hier seht ihr die Highlights im Video."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.93,
-    "items": [
-     {
-      "title": "Nicholson denies Desmond has 'undue influence' at Celtic",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckjwj9zwd4d5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-11-30T20:06+00:00",
-      "teaser": "Celtic chief executive Michael Nicholson refutes claims that principal shareholder Dermot Desmond has \"undue influence\" on the day-to-day running of the club and claims comments by the principal shareholder's son at last year's annual general meeting were \"twisted\"."
-     }
-    ]
    }
   ],
   "Tech & KI": [
    {
     "sourceCount": 3,
-    "score": 5.96,
+    "score": 6.0,
     "items": [
      {
       "title": "Get into vinyl for less with these Cyber Monday deals",
@@ -1062,27 +1069,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.8,
-    "items": [
-     {
-      "title": "The best Cyber Monday Apple deals on watches, iPads, and other gear",
-      "url": "https://www.theverge.com/gadgets/1046473/apple-cyber-monday-deals-2026",
-      "source": "The Verge",
-      "date": "2026-11-30T12:21-05:00",
-      "teaser": "If you missed the slew of Apple deals available for Black Friday, Cyber Monday is giving you yet another chance to pick up the latest AirPods Max or upgrade your Apple Watch at a discount. Many of the deals can help offset some of the unfortunate price hikes from earlier this year and even extend […"
-     },
-     {
-      "title": "Best Cyber Monday AirPods Deals (2026): Up to $150 Off",
-      "url": "https://www.wired.com/story/best-cyber-monday-airpods-deals-11-30-2026/",
-      "source": "Wired",
-      "date": "2026-11-30T16:28+00:00",
-      "teaser": "Don’t wait any longer to save on AirPods. Shop these Cyber Monday AirPods deals for the flagship earbuds or AirPods Max 2."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.79,
+    "score": 3.7,
     "items": [
      {
       "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
@@ -1101,28 +1088,73 @@
     ]
    },
    {
-    "sourceCount": 2,
-    "score": 3.78,
+    "sourceCount": 1,
+    "score": 1.95,
     "items": [
      {
-      "title": "Star Wars: Starfighter’s first trailer kicks off ‘an entirely new era’",
-      "url": "https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling",
-      "source": "The Verge",
-      "date": "2026-11-30T12:19-05:00",
-      "teaser": "The next major Star Wars project just got its first trailer - and it looks like it will open up a new timeline in a galaxy far, far away. Lucasfilm released the first teaser for Starfighter, a Ryan Gosling-helmed feature film, and it's packed with Star Wars staples including some old fashioned space"
-     },
-     {
-      "title": "The Star Wars: Starfighter teaser is finally here",
-      "url": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/",
+      "title": "Apple launches its first (RED) products in three years",
+      "url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
       "source": "Ars Technica",
-      "date": "2026-11-30T18:18+00:00",
-      "teaser": "Gosling plays a cynical rogue with a mysterious past \"on a crash course with destiny.\""
+      "date": "2026-11-30T21:27+00:00",
+      "teaser": "(RED) Apple products return for World AIDS day."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.97,
+    "score": 1.95,
+    "items": [
+     {
+      "title": "Ugreen’s 240W USB-C cable with a built-in screen is a Cyber Monday bargain at $16",
+      "url": "https://www.theverge.com/gadgets/1046974/ugreen-usb-c-cable-with-screen-240w-cyber-monday-2026-deal-sale",
+      "source": "The Verge",
+      "date": "2026-11-30T16:30-05:00",
+      "teaser": "If you search for “USB-C cables with display” on Amazon, you’ll get countless results of varying quality. The thing is, these cables rule, and everyone should have at least one to make sure they’re getting the advertised charging speeds. So, if you’re shopping for one, I’ll make it easy: get Ugreen’"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.95,
+    "items": [
+     {
+      "title": "Up to 30% Off Alo Yoga—Shop Before the Cyber Monday Sale Ends (2026)",
+      "url": "https://www.wired.com/story/alo-yoga-cyber-monday-deals-11-30-2026/",
+      "source": "Wired",
+      "date": "2026-11-30T21:27+00:00",
+      "teaser": "I know you said you were done shopping, but hear me out."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.94,
+    "items": [
+     {
+      "title": "Hinweise auf Cyberattacke: Deutschlandticket-App und weitere noch offline",
+      "url": "https://www.heise.de/news/Hinweise-auf-Cyberattacke-Deutschlandticket-App-und-weitere-noch-offline-11543495.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "source": "heise online",
+      "date": "2026-11-30T22:24+01:00",
+      "teaser": "Seit Donnerstag zeigen viele Fahrkarten-Apps, auch für das Deutschlandticket, die Fahrkarten nicht richtig an. Grund dürfte eine Cyberattacke sein."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.93,
+    "items": [
+     {
+      "title": "11 Best Standing Desks: Our Picks After Testing 25+ Models",
+      "url": "https://www.wired.com/gallery/best-standing-desks/",
+      "source": "Wired",
+      "date": "2026-11-30T21:15+00:00",
+      "teaser": "WIRED reviewers have been working at these standing desks for years to find the best options for your home office."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.88,
     "items": [
      {
       "title": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
@@ -1135,7 +1167,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.97,
+    "score": 1.87,
     "items": [
      {
       "title": "The College Board says SAT test taker data was breached with help from AI",
@@ -1148,7 +1180,33 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.94,
+    "score": 1.87,
+    "items": [
+     {
+      "title": "The best Mac Mini deal during Cyber Monday isn’t on the M6 version",
+      "url": "https://www.theverge.com/gadgets/1046543/mac-mini-m4-pro-cyber-monday-deal-2026-sale",
+      "source": "The Verge",
+      "date": "2026-11-30T15:30-05:00",
+      "teaser": "In a surprise twist, Best Buy is currently offering a doorbuster deal for Apple’s last-gen Mac Mini with the M4 Pro processor, 24GB of memory, and 512GB of storage. Originally $1,599.99, it’s now on sale for $1,099.99 for the rest of Cyber Monday, beating other retailers — even Apple’s own refurbish"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.86,
+    "items": [
+     {
+      "title": "Rechnen mit Lichtwellen: Was der deutsche KI-Chip von Q.ant im Alltag leistet",
+      "url": "https://t3n.de/news/qant-lichtchip-ki-praxistest-ionos-1776123/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "source": "t3n",
+      "date": "2026-11-30T21:23+01:00",
+      "teaser": "Moderne KI-Anwendungen treiben den Stromverbrauch und die Kühlkosten in Rechenzentren immer weiter nach oben. Weil neue Kraftwerke und Stromleitungen fehlen, gerät nun der grundlegende Aufbau der eingesetzten Computerchips auf den Prüfstand. weiterlesen auf t3n.de"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.84,
     "items": [
      {
       "title": "Amazon takes another shot at productivity software, this time with AI agents",
@@ -1156,71 +1214,6 @@
       "source": "Ars Technica",
       "date": "2026-11-30T20:13+00:00",
       "teaser": "AI agents can make edits, leave comments on documents, spreadsheets, presentations."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.93,
-    "items": [
-     {
-      "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
-      "url": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
-      "source": "New York Times",
-      "date": "2026-11-30T20:04+00:00",
-      "teaser": "The nonprofit that administers the SAT and Advanced Placement tests said the breach involved a system that students use to register for tests and seek financial aid."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.89,
-    "items": [
-     {
-      "title": "Betrugsvorwürfe von Krypto-Milliardär Sun: WLFI-Token der Trump-Familie fällt auf Allzeittief",
-      "url": "https://t3n.de/news/betrugsvorwuerfe-wlfi-token-1776111/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "source": "t3n",
-      "date": "2026-11-30T20:37+01:00",
-      "teaser": "Der WLFI-Token des Trump-Projekts World Liberty Financial hat Ende November 2026 über 50 Prozent verloren und ein neues Allzeittief erreicht. Auslöser des Kursrutsches waren Betrugsvorwürfe des Krypto-Milliardärs Justin Sun. weiterlesen auf t3n.de"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.89,
-    "items": [
-     {
-      "title": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
-      "url": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
-      "source": "Ars Technica",
-      "date": "2026-11-30T19:38+00:00",
-      "teaser": "FCC targeting TV broadcasters \"on dozens of different fronts,\" Brendan Carr says."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.86,
-    "items": [
-     {
-      "title": "My favorite Govee lamps are more than 30 percent off today",
-      "url": "https://www.theverge.com/gadgets/1046688/govee-table-lamp-2-cyber-monday-2026-deal-sale",
-      "source": "The Verge",
-      "date": "2026-11-30T14:15-05:00",
-      "teaser": "If you’re looking for a holiday gift or discounted smart lighting, Govee’s Table Lamp 2 is one of my favorite options, having received it myself once as a gift. And right now, Amazon, Target, and Govee are all selling it for $53.99 ($26 off) for Cyber Monday, which matches its best price to date. Go"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.86,
-    "items": [
-     {
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "source": "The Verge",
-      "date": "2026-11-30T14:14-05:00",
-      "teaser": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition,"
      }
     ]
    }
@@ -1285,7 +1278,7 @@
    "topic": "Welt & Politik",
    "source": "New York Times (Politik)",
    "ok": true,
-   "items": 7
+   "items": 6
   },
   {
    "topic": "Welt & Politik",
@@ -1297,7 +1290,7 @@
    "topic": "Welt & Politik",
    "source": "NPR (Politik)",
    "ok": true,
-   "items": 10
+   "items": 9
   },
   {
    "topic": "Welt & Politik",
@@ -1447,7 +1440,7 @@
    "topic": "Wirtschaft & Börse",
    "source": "Spiegel",
    "ok": true,
-   "items": 7
+   "items": 8
   },
   {
    "topic": "Wirtschaft & Börse",
@@ -1507,7 +1500,7 @@
    "topic": "Sport",
    "source": "Zeit",
    "ok": true,
-   "items": 9
+   "items": 8
   },
   {
    "topic": "Sport",
@@ -1519,7 +1512,7 @@
    "topic": "Sport",
    "source": "11 Freunde",
    "ok": true,
-   "items": 6
+   "items": 5
   },
   {
    "topic": "Sport",
@@ -1555,7 +1548,7 @@
    "topic": "Tech & KI",
    "source": "heise online",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "topic": "Tech & KI",
