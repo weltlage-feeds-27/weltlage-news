@@ -1,18 +1,11 @@
 {
- "fetchedAt": "2026-12-02T21:13:13+00:00",
+ "fetchedAt": "2026-12-02T22:57:39+00:00",
  "topics": {
   "Welt & Politik": [
    {
-    "sourceCount": 8,
-    "score": 16.0,
+    "sourceCount": 6,
+    "score": 11.95,
     "items": [
-     {
-      "title": "Russian strikes on Ukraine leave 17 dead, with Germany embassy hit",
-      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376630/russian-strikes-ukraine-leave-17-dead-germany-embassy-hit",
-      "source": "South China Morning Post",
-      "date": "2026-12-02T17:51+00:00",
-      "teaser": "Russia launched drone and missile attacks on Ukraine on Wednesday that killed at least 17 people, including eight in the capital Kyiv and its suburbs, officials said. The capital’s historic centre and the German embassy were among the areas hit. Moscow has intensified its aerial bombardment of Ukrai"
-     },
      {
       "title": "Russian strikes kill at least two dozen across Ukraine, damage German embassy in Kyiv",
       "url": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv",
@@ -21,17 +14,24 @@
       "teaser": "At least 24 people were killed in Russian drone and missile attacks across Ukraine on Wednesday that started a fire near the Ukrainian capital's landmark opera house and damaged the German embassy."
      },
      {
-      "title": "Central Kyiv, Kharkiv bus station hit in Russian attacks that kill at least 17 across Ukraine",
-      "url": "https://www.cbc.ca/news/world/russia-attack-kharkiv-bus-station-9.7444459?cmp=rss",
-      "source": "CBC",
-      "date": "2026-12-02T06:57-05:00",
-      "teaser": "At least 17 people were killed across Ukraine on Wednesday, with Russia striking a bus station in Kharkiv, and cars and other structures set ablaze near a historic opera house in Kyiv."
+      "title": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say",
+      "url": "https://www.pbs.org/newshour/world/russian-attacks-in-the-cities-of-kyiv-and-kharkiv-kill-a-total-of-14-people-ukrainian-officials-say",
+      "source": "PBS NewsHour",
+      "date": "2026-12-02T12:56-05:00",
+      "teaser": "As another winter approaches, Russia has stepped up its attacks on population centers, energy facilities, ports and other transportation infrastructure."
+     },
+     {
+      "title": "Ukraine war latest: 10 killed in Kyiv as Russia launches 35 jet-powered drones in daytime attack",
+      "url": "https://kyivindependent.com/ukraine-war-latest-10-killed-in-kyiv-as-russia-launches-35-jet-powered-drones-in-daytime-attack/",
+      "source": "Kyiv Independent",
+      "date": "2026-12-02T19:06+00:00",
+      "teaser": "President Volodymyr Zelensky said the attacks on Kyiv killed eight people and damaged the German Embassy in an evening comment on the Russian strikes."
      }
     ]
    },
    {
-    "sourceCount": 7,
-    "score": 13.98,
+    "sourceCount": 6,
+    "score": 11.84,
     "items": [
      {
       "title": "Epstein bill heads to Trump’s desk after unanimous approval by US Senate",
@@ -58,7 +58,7 @@
    },
    {
     "sourceCount": 4,
-    "score": 7.87,
+    "score": 7.88,
     "items": [
      {
       "title": "Liveblog Ukrainekrieg: Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
@@ -71,7 +71,7 @@
       "title": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
       "source": "Tagesschau",
-      "date": "2026-12-02T20:39+01:00",
+      "date": "2026-12-02T22:28+01:00",
       "teaser": "Russland hat die Ukraine mit einer weiteren schweren Angriffswelle überzogen. In Kiew wurden mindestens acht Menschen getötet, eine Drohne schlug nahe der deutschen Botschaft ein. Auch in anderen Landesteilen kamen Menschen ums Leben."
      },
      {
@@ -85,7 +85,34 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.69,
+    "score": 5.95,
+    "items": [
+     {
+      "title": "US Supreme Court weighs state bans on assault-style rifles",
+      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-02T22:20+00:00",
+      "teaser": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional."
+     },
+     {
+      "title": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles",
+      "url": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html",
+      "source": "New York Times (USA)",
+      "date": "2026-12-02T21:52+00:00",
+      "teaser": "The justices struggled to find a suitable legal test for determining whether state and local bans of the weapons violate the Second Amendment."
+     },
+     {
+      "title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
+      "source": "NPR (Politik)",
+      "date": "2026-12-02T05:00-05:00",
+      "teaser": "The Supreme Court hears arguments Wednesday in a major gun case that also assesses states' rights."
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.55,
     "items": [
      {
       "title": "North Korea’s Kim stops in Tianjin on way home from China state visit",
@@ -111,35 +138,88 @@
     ]
    },
    {
-    "sourceCount": 3,
-    "score": 5.58,
+    "sourceCount": 2,
+    "score": 3.98,
     "items": [
      {
-      "title": "Warren Buffet:The billionaire investor has died at the age of 96",
-      "url": "https://www.france24.com/en/video/20261202-warren-buffet-the-billionaire-investor-has-died-at-the-age-of-96",
-      "source": "France 24",
-      "date": "2026-12-02T16:10+00:00",
-      "teaser": "Nicknamed the \"Oracle of Omaha,\" Buffett was one of the planet's richest people, worth more than $100bn when he retired earlier this year from his role as chairman of Berkshire Hathaway, according to the US magazine Forbes."
-     },
-     {
-      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-      "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-02T09:37+00:00",
-      "teaser": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away."
-     },
-     {
-      "title": "Legendary investor Warren Buffett dead at 96",
-      "url": "https://www.cbc.ca/news/world/warren-buffet-dead-9.7444093?cmp=rss",
+      "title": "U.S. Appeals Court says firing squad execution of Fort Hood shooter can go ahead",
+      "url": "https://www.cbc.ca/news/world/fort-hood-shooter-nidal-hasan-appeals-court-9.7445631?cmp=rss",
       "source": "CBC",
-      "date": "2026-12-01T18:19-05:00",
-      "teaser": "Berkshire Hathaway said on Tuesday that legendary ‌investor and former CEO Warren Buffett ​had died at the ​age of 96."
+      "date": "2026-12-02T17:43-05:00",
+      "teaser": "A U.S. federal appeals court on Wednesday allowed the U.S. military to move forward with plans to execute Nidal Hasan, the former U.S. army major convicted of killing 13 people in 2009 at ‌Fort Hood in Texas, a reversal of a lower court decision from earlier in the week."
+     },
+     {
+      "title": "Appeals court allows execution of Fort Hood shooter to proceed",
+      "url": "https://www.abc.net.au/news/2026-12-03/fort-hood-execution-nidal-hasan-us-appeals-court-approves/107455278",
+      "source": "ABC Australia",
+      "date": "2026-12-02T22:43+00:00",
+      "teaser": "A federal appeals court will allow the US military to execute Nidal Hasan, the former US Army major convicted of killing 13 people during a shooting at Fort Hood in Texas in 2009."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.99,
+    "score": 3.95,
+    "items": [
+     {
+      "title": "WATCH LIVE: Nvidia's Jensen Huang expected to testify in Senate hearing after alleged spy affair",
+      "url": "https://www.pbs.org/newshour/politics/watch-live-nvidias-jensen-huang-expected-to-testify-in-senate-hearing-after-alleged-spy-affair",
+      "source": "PBS NewsHour",
+      "date": "2026-12-02T15:43-05:00",
+      "teaser": "The world-renowned innovator, who abruptly resigned from Nvidia last month under scrutiny over his affair and the diversion of chips to China, only to be swiftly reinstated after an unusual push from President Donald Trump, faces deepening tumult ahead."
+     },
+     {
+      "title": "Sen. Elizabeth Warren speaks on Nvidia and Jensen Huang ahead of hearing",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6058318/sen-elizabeth-warren-speaks-on-nvidia-and-jensen-huang-ahead-of-hearing",
+      "source": "NPR (Politik)",
+      "date": "2026-12-02T17:19-05:00",
+      "teaser": "NPR's Sacha Pfeiffer talks with Sen. Elizabeth Warren, D-Mass., about the Senate Banking Committee's hearing with CEO Jensen Huang."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.88,
+    "items": [
+     {
+      "title": "Over 100 feared dead on migrant boat off Mauritania",
+      "url": "https://www.france24.com/en/over-100-feared-dead-on-migrant-boat-off-mauritania",
+      "source": "France 24",
+      "date": "2026-12-02T21:28+00:00",
+      "teaser": "In tonight's edition, more than 100 people are thought to have died in another migrant boat incident off the coast of Mauritania. Also, the latest finding of a report looking at governance says that although some aspects of the quality of life of countries on the continent are up, there have been sh"
+     },
+     {
+      "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
+      "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-02T20:42+00:00",
+      "teaser": "The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.85,
+    "items": [
+     {
+      "title": "'Center of Kyiv burning' as Russian drones kill 9, including 16-year-old, injure 59 others in daytime attack",
+      "url": "https://kyivindependent.com/fire-in-9-story-kyiv-residential-building-as-russian-daytime-attack-kills-1-injures-7/",
+      "source": "Kyiv Independent",
+      "date": "2026-12-02T12:44+00:00",
+      "teaser": "Those killed in Russia's attack on Kyiv include Oleksandr Melnyk, a long-time member of Ukraine's National Opera, a 16-year-old girl, and Iryna Vorobiova, an employee of Borys Hrinchenko Kyiv University."
+     },
+     {
+      "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+      "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+      "source": "New York Times",
+      "date": "2026-12-02T21:08+00:00",
+      "teaser": "Firefighters were almost done taming the flames at the drone-struck opera house when another building nearby was gutted. And still the day was not over."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.85,
     "items": [
      {
       "title": "'Last-ditch attempt'? Political tensions soar in Israel with Eisenkot poised to oust Netanyahu",
@@ -150,7 +230,7 @@
      },
      {
       "title": "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis",
-      "url": "https://www.nytimes.com/2026/12/02/world/middleeast/two-elderly-israeli-rabbis-may-decide-if-netanyahu-is-ousted.html",
+      "url": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
       "source": "New York Times",
       "date": "2026-12-02T21:06+00:00",
       "teaser": "Gadi Eiskenkot’s bid to unseat Benjamin Netanyahu as prime minister could depend on striking a deal with an ultra-Orthodox Jewish party."
@@ -159,67 +239,27 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.98,
+    "score": 3.58,
     "items": [
      {
-      "title": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles",
-      "url": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html",
-      "source": "New York Times (USA)",
-      "date": "2026-12-02T20:58+00:00",
-      "teaser": "The justices struggled to find a suitable legal test for determining whether state and local bans of the weapons violate the Second Amendment."
-     },
-     {
-      "title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans",
-      "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
-      "source": "NPR (Politik)",
-      "date": "2026-12-02T05:00-05:00",
-      "teaser": "The Supreme Court hears arguments Wednesday in a major gun case that also assesses states' rights."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.97,
-    "items": [
-     {
-      "title": "Heavy rain floods tents, hospitals in war-battered Gaza",
-      "url": "https://www.abc.net.au/news/2026-12-03/gaza-palestine-floods-displacement-camps-hospital-tents/107454798",
-      "source": "ABC Australia",
-      "date": "2026-12-02T20:54+00:00",
-      "teaser": "Heavy rain has flooded thousands of tents in displacement camps in Gaza, with Israel coming under pressure to allow in more shelters and winter supplies."
-     },
-     {
-      "title": "Heavy rain floods tents, hospitals in war-battered Gaza",
-      "url": "https://www.thehindu.com/news/international/heavy-rain-floods-tents-hospitals-in-war-battered-gaza/article71770524.ece",
-      "source": "The Hindu",
-      "date": "2026-12-02T22:52+05:30",
-      "teaser": "The Hamas-run Gaza government media office said more than 20,000 ‌tents had been flooded or damaged by the rain and strong winds"
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.92,
-    "items": [
-     {
-      "title": "Nvidia’s top lawyer questioned by US Congress as Jensen Huang returns to Capitol Hill",
-      "url": "https://www.scmp.com/news/us/diplomacy/article/3376631/nvidias-top-lawyer-questioned-us-congress-jensen-huang-returns-capitol-hill",
+      "title": "Russian strikes on Ukraine leave 17 dead, with Germany embassy hit",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376630/russian-strikes-ukraine-leave-17-dead-germany-embassy-hit",
       "source": "South China Morning Post",
-      "date": "2026-12-02T20:09+00:00",
-      "teaser": "Scrutiny of Jensen Huang and Nvidia continued for a second day on Wednesday, with the company’s general counsel facing US House lawmakers as Huang returned to Capitol Hill. A day after Huang’s marathon interview, Nvidia General Counsel Tim Teter sat for a similar closed-door, transcribed interview w"
+      "date": "2026-12-02T17:51+00:00",
+      "teaser": "Russia launched drone and missile attacks on Ukraine on Wednesday that killed at least 17 people, including eight in the capital Kyiv and its suburbs, officials said. The capital’s historic centre and the German embassy were among the areas hit. Moscow has intensified its aerial bombardment of Ukrai"
      },
      {
-      "title": "Nvidia CEO back on US Capitol Hill as company’s top lawyer is questioned",
-      "url": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned?traffic_source=rss",
-      "source": "Al Jazeera",
-      "date": "2026-12-02T20:15+00:00",
-      "teaser": "Nvidia's general counsel is being interviewed by US House committees overseeing foreign affairs and US-China issues."
+      "title": "Brazen daytime missile and drone strikes across Ukraine leave 19 dead, damage German Embassy and opera house",
+      "url": "https://www.cbc.ca/news/world/russia-attack-kharkiv-bus-station-9.7444459?cmp=rss",
+      "source": "CBC",
+      "date": "2026-12-02T06:57-05:00",
+      "teaser": "The German Embassy and Kyiv's historic national opera house were damaged in a wave of attacks in Ukraine on Wednesday that killed at least 19 people and that Ukrainian President Volodymyr Zelenskyy called a \"despicable act ‌of Russian terror.\""
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.72,
+    "score": 3.58,
     "items": [
      {
       "title": "Pope Leo condemns 'racist' Israeli settler attacks on churches in West Bank",
@@ -236,52 +276,12 @@
       "teaser": "Israel said it had dismantled six settler outposts in the West Bank, a day after the attacks on two churches and a monastery"
      }
     ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.71,
-    "items": [
-     {
-      "title": "Rubio warns Ukraine war risks spreading into other countries",
-      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-02T17:43+00:00",
-      "teaser": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory."
-     },
-     {
-      "title": "Rubio warns of growing threat of Ukraine war spilling over",
-      "url": "https://www.thehindu.com/news/international/rubio-warns-of-growing-threat-of-ukraine-war-spilling-over/article71768534.ece",
-      "source": "The Hindu",
-      "date": "2026-12-02T17:01+05:30",
-      "teaser": "The U.S. Secretary of State told NATO foreign ministers in Brussels that the risk of the conflict “metastasizing” has grown in recent weeks and months"
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.65,
-    "items": [
-     {
-      "title": "Russian strike kills six at Kharkiv bus station, Zelensky demands sanctions",
-      "url": "https://www.france24.com/en/video/20261202-russian-strike-kills-six-at-kharkiv-bus-station-zelensky-demands-sanctions",
-      "source": "France 24",
-      "date": "2026-12-02T17:04+00:00",
-      "teaser": "A Russian strike on a bus station in the Ukrainian city of Kharkiv killed six people and wounded at least 13 others on Wednesday, President Volodymyr Zelenskiy said, urging ​tougher sanctions ‌against Moscow. The strike on the busy station came in the morning, when many people ⁠were waiting for buse"
-     },
-     {
-      "title": "'Terror for the sake of terror' — Russian missile strike on Kharkiv bus station kills 6, injures 13",
-      "url": "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/",
-      "source": "Kyiv Independent",
-      "date": "2026-12-02T09:50+00:00",
-      "teaser": "Kharkiv Mayor Ihor Terekhov said that Russia struck the city's Osnovyanskyi District with a Banderol missile."
-     }
-    ]
    }
   ],
   "Deutschland": [
    {
     "sourceCount": 2,
-    "score": 3.85,
+    "score": 3.71,
     "items": [
      {
       "title": "CDU in Sachsen-Anhalt: Zukunft der CDU steht in Magdeburg auf dem Spiel",
@@ -301,7 +301,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.83,
+    "score": 3.69,
     "items": [
      {
       "title": "Russische Drohne stürzt nahe deutscher Botschaft in Kiew ab",
@@ -321,7 +321,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.31,
+    "score": 3.17,
     "items": [
      {
       "title": "Kabinett bringt verschärften Spritpreisdeckel auf den Weg",
@@ -341,7 +341,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.25,
+    "score": 3.1,
     "items": [
      {
       "title": "Innenminister wollen leichtere Abschiebung Obdachloser",
@@ -361,33 +361,33 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.98,
+    "score": 1.97,
     "items": [
      {
-      "title": "Wie die EU gegen KI-Nacktbilder vorgeht",
-      "url": "https://www.zdfheute.de/politik/nudifier-app-nacktbilder-eu-verbot-100.html",
-      "source": "ZDF",
-      "date": "2026-12-02T21:58+01:00",
-      "teaser": "Ein Klick und plötzlich wird aus dem normalen Foto ein Nacktbild - ohne Zustimmung der Betroffenen. Solche Anwendungen sind jetzt in der EU verboten."
+      "title": "\"Trümmerfeld\" auf der A81: Fahrspuren Richtung Stuttgart gesperrt",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/tuebingen/unfall-auf-der-a-81-spur-richtung-stuttgart-gesperrt-100.html",
+      "source": "SWR",
+      "date": "2026-12-02T23:37+01:00",
+      "teaser": "Nach einem Unfall auf der A81 kurz vor der Anschlussstelle Rottenburg war die Fahrbahn zeitweise komplett gesperrt. Inzwischen wird der Verkehr über die Standspur umgeleitet."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.98,
+    "score": 1.87,
     "items": [
      {
       "title": "Schlagzeilen",
       "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
       "source": "ZDF",
-      "date": "2026-12-02T22:01+01:00",
+      "date": "2026-12-02T22:26+01:00",
       "teaser": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.97,
+    "score": 1.83,
     "items": [
      {
       "title": "Ukraine: Wie sich die Hilfsbereitschaft der Deutschen ändert",
@@ -400,7 +400,20 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.92,
+    "score": 1.83,
+    "items": [
+     {
+      "title": "So geht die EU gegen KI-Nacktbilder vor",
+      "url": "https://www.zdfheute.de/politik/nudifier-app-nacktbilder-eu-verbot-100.html",
+      "source": "ZDF",
+      "date": "2026-12-02T21:58+01:00",
+      "teaser": "Ein Klick und plötzlich wird aus dem normalen Foto ein Nacktbild - ohne Zustimmung der Betroffenen. Solche Anwendungen sind jetzt in der EU verboten."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.78,
     "items": [
      {
       "title": "USA: Kongress treibt Epstein-Aufarbeitung mit neuem Gesetz voran",
@@ -413,7 +426,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.91,
+    "score": 1.77,
     "items": [
      {
       "title": "Fußgängerin findet Frauenleiche an Bachufer",
@@ -426,7 +439,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.88,
+    "score": 1.74,
     "items": [
      {
       "title": "Klingbeil stößt Debatte an: Deutschlands Weg zurück an die Weltspitze",
@@ -439,7 +452,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.87,
+    "score": 1.73,
     "items": [
      {
       "title": "Nato-Außenministertreffen: Allianz ringt um Antwort auf Russlands Provokationen",
@@ -449,25 +462,64 @@
       "teaser": "Russland fordert die Nato mit immer neuen Provokationen heraus. Die Allianz versucht, eine Eskalation zu vermeiden. Drastische Warnungen von US-Außenminister Rubio zeigen, wie ernst die Lage ist."
      }
     ]
+   }
+  ],
+  "Polen": [
+   {
+    "sourceCount": 1,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "Puchar Polski. Ekstraklasa nadal w odwrocie. PZPN zepsuł święto w Świdniku",
+      "url": "https://sport.rp.pl/pilka-nozna/art45580371-puchar-polski-ekstraklasa-nadal-w-odwrocie-pzpn-zepsul-swieto-w-swidniku",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-02T23:34+01:00",
+      "teaser": "W grze o Puchar Polski zostały już tylko trzy drużyny z Ekstraklasy. Polonia Warszawa wyeliminowała Raków Częstochowa, pokonując finalistę z zeszłego sezonu 3:2. W Świdniku oburzenie decyzją PZPN."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.9,
+    "items": [
+     {
+      "title": "Niespodziewane spotkanie władz PSL i Nowej Nadziei. Mentzen: „Panowie, policzmy głosy”",
+      "url": "https://www.rp.pl/polityka/art45580291-niespodziewane-spotkanie-wladz-psl-i-nowej-nadziei-mentzen-panowie-policzmy-glosy",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-02T22:47+01:00",
+      "teaser": "Władysław Kosiniak-Kamysz i Sławomir Mentzen spotkali się w warszawskiej siedzibie ludowców. W rozmowach uczestniczyli również inni przedstawiciele kierownictwa obu ugrupowań. Politycy nie ujawnili szczegółów spotkania, ale opublikowali zdjęcie opatrzone wymownymi komentarzami."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.9,
+    "items": [
+     {
+      "title": "Rosyjskie miasto jak z koszmaru. Czarny śnieg, toksyczny smog i temperatury do -53 st. C",
+      "url": "https://turystyka.rp.pl/zanim-wyjedziesz/art45563871-rosyjskie-miasto-jak-z-koszmaru-czarny-snieg-toksyczny-smog-i-temperatury-do-53-st-c",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-02T22:46+01:00",
+      "teaser": "Półtora miesiąca nocy polarnej, ekstremalne mrozy, obfite opady śniegu i wyjątkowo zanieczyszczone powietrze to tylko część niedogodności, z jakimi muszą mierzyć się mieszkańcy rosyjskiego Norylska. W zamkniętym mieście położonym za kołem podbiegunowym mieści się największy na świecie zakład wytopu "
+     }
+    ]
    },
    {
     "sourceCount": 1,
     "score": 1.86,
     "items": [
      {
-      "title": "Das waren die verrücktesten Baggerwetten",
-      "url": "https://www.zdfheute.de/video/baggerwetten-bei-wetten-dass-100.html",
-      "source": "ZDF",
-      "date": "2026-12-02T20:35+01:00",
-      "teaser": "Seit 1983 sind sie Bestandteil von \"Wetten, dass..?\" im ZDF: spektakuläre Baggerwetten. Welche der Wetten im Video sind Ihnen in Erinnerung geblieben?"
+      "title": "„Slopaganda” słowem roku 2026. Jego popularność wzrosła o 1300 proc.",
+      "url": "https://www.rp.pl/spoleczenstwo/art45580241-slopaganda-slowem-roku-2026-jego-popularnosc-wzrosla-o-1300-proc",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-02T22:16+01:00",
+      "teaser": "„Slopaganda” opisuje zjawisko masowego wykorzystywania sztucznej inteligencji do tworzenia materiałów propagandowych i manipulowania emocjami internautów. Popularność tego określenia wzrosła w ciągu ostatnich 12 miesięcy o 1300 proc."
      }
     ]
-   }
-  ],
-  "Polen": [
+   },
    {
     "sourceCount": 1,
-    "score": 2.0,
+    "score": 1.85,
     "items": [
      {
       "title": "Więcej z gospodarki na naukę",
@@ -480,7 +532,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.99,
+    "score": 1.85,
     "items": [
      {
       "title": "Tragiczny wypadek na drodze wojewódzkiej 252. W zderzeniu trzech aut zginęły trzy osoby",
@@ -493,7 +545,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.98,
+    "score": 1.84,
     "items": [
      {
       "title": "Polska się starzeje. Nasze decyzje finansowe nie nadążają za zmianą",
@@ -506,7 +558,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.98,
+    "score": 1.84,
     "items": [
      {
       "title": "Rosjanie zniszczyli w Kijowie oddział KredoBanku. To spółka z grupy PKO BP",
@@ -519,7 +571,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.98,
+    "score": 1.83,
     "items": [
      {
       "title": "Pół miliona złotych od ERGO Hestii na innowacje zwiększające bezpieczeństwo firm",
@@ -532,20 +584,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.98,
-    "items": [
-     {
-      "title": "Nie żyje były poseł PiS Jacek Kurzępa. \"Wierzył, że uda mu się przetrwać\"",
-      "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33162049,nie-zyje-byly-posel-pis-jacek-kurzepa-wierzyl-ze-uda-mu-sie.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "source": "Gazeta Wyborcza",
-      "date": "2026-12-02T20:58+00:00",
-      "teaser": "Jacek Kurzępa był doktorem habilitowanym nauk humanistycznych w dziedzinie socjologii, wieloletnim politykiem PiS i radnym Sejmiku Województwa Lubuskiego. Miał 65 lat."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.97,
+    "score": 1.83,
     "items": [
      {
       "title": "Coraz więcej ryzyk na rynku consumer finance",
@@ -558,7 +597,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.97,
+    "score": 1.83,
     "items": [
      {
       "title": "Czy odnowiony Trybunał uzdrowi sądy? KRS rozważa wnioski w sprawie neosędziów",
@@ -571,53 +610,14 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.97,
+    "score": 1.83,
     "items": [
      {
-      "title": "Tutaj produkujemy na cały świat",
-      "url": "https://www.rp.pl/biznes/art45580121-tutaj-produkujemy-na-caly-swiat",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-02T21:51+01:00",
-      "teaser": "Polska jest jednym z nielicznych krajów, w których ten łańcuch wartości tworzonej przez IKEA jest kompletny: od produkcji, przez logistykę, aż po sprzedaż – mówią Małgorzata Dobies-Turulska i Paweł Bechciński."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.96,
-    "items": [
-     {
-      "title": "AI zmienia reguły konkurencji w bankowości",
-      "url": "https://www.rp.pl/banki/art45580111-ai-zmienia-reguly-konkurencji-w-bankowosci",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-02T21:46+01:00",
-      "teaser": "Sztuczna inteligencja staje się nowym pośrednikiem między bankiem a klientem, wpływa na wybór produktów i zwiększa presję konkurencyjną na rynku finansowym. Siła marki czy rozbudowana sieć placówek – jak to będzie wyglądać w dobie AI? Dziś w modelach AI najsilniejszą pozycję ma mBank."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.94,
-    "items": [
-     {
-      "title": "Historyczny dzień dla Kenii. Ropa z ubogiej północy popłynie na eksport",
-      "url": "https://energia.rp.pl/ropa/art45580001-historyczny-dzien-dla-kenii-ropa-z-ubogiej-polnocy-poplynie-na-eksport",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-02T21:29+01:00",
-      "teaser": "Kenia rozpoczęła w środę pierwsze w historii komercyjne wydobycie ropy naftowej. Władze w Nairobi liczą, że surowiec wygeneruje nawet 2,85 mld dolarów w ciągu 25 lat."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.94,
-    "items": [
-     {
-      "title": "Lewica chce obciąć budżet Nawrockiego o 100 mln zł. \"Niech mu Kaczyński czy Braun płacą\"",
-      "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33161986,lewica-chce-obciac-budzet-nawrockiego-o-100-mln-zl-niech-mu.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "title": "Nie żyje były poseł PiS Jacek Kurzępa. \"Wierzył, że uda mu się przetrwać\"",
+      "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33162049,nie-zyje-byly-posel-pis-jacek-kurzepa-wierzyl-ze-uda-mu-sie.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
       "source": "Gazeta Wyborcza",
-      "date": "2026-12-02T20:28+00:00",
-      "teaser": "Podczas debaty w Sejmie kluby PiS i Konfederacji złożyły wnioski o odrzucenie projektu budżetu na 2027 rok. Posłowie zgłosili też szereg poprawek. Jedna z nich zakłada obcięcie budżetu Kancelarii Prezydenta RP o 100 mln zł."
+      "date": "2026-12-02T20:58+00:00",
+      "teaser": "Jacek Kurzępa był doktorem habilitowanym nauk humanistycznych w dziedzinie socjologii, wieloletnim politykiem PiS i radnym Sejmiku Województwa Lubuskiego. Miał 65 lat."
      }
     ]
    }
@@ -625,7 +625,7 @@
   "Wirtschaft & Börse": [
    {
     "sourceCount": 3,
-    "score": 5.74,
+    "score": 5.6,
     "items": [
      {
       "title": "Was Anleger von Warren Buffett lernen können",
@@ -652,7 +652,27 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.69,
+    "score": 3.89,
+    "items": [
+     {
+      "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+      "url": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-02T21:35+00:00",
+      "teaser": "Ford said owners \"can continue to drive their vehicles\" however urged people to stay alert for issues including the smell of exhaust fumes."
+     },
+     {
+      "title": "Ford Recalls 700,000 Vehicles Over Carbon Monoxide Safety Defect",
+      "url": "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html",
+      "source": "New York Times",
+      "date": "2026-12-02T19:14+00:00",
+      "teaser": "A problem with some Escape and Bronco Sport vehicles can allow toxic exhaust fumes into cars and may be linked to two deaths."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.55,
     "items": [
      {
       "title": "Marktbericht: DAX schließt erneut im Plus",
@@ -672,7 +692,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.56,
+    "score": 3.42,
     "items": [
      {
       "title": "Spritpreisdeckel: Nachschärfung bringt Autofahrern 10 bis 15 Euro im Jahr",
@@ -692,7 +712,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.52,
+    "score": 3.38,
     "items": [
      {
       "title": "Britons should open two bank accounts in case of AI cyber-attacks, says minister",
@@ -712,7 +732,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.46,
+    "score": 3.31,
     "items": [
      {
       "title": "Paket-Boom: DHL sortiert so viele Pakete am Tag wie noch nie",
@@ -732,14 +752,14 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.03,
+    "score": 2.89,
     "items": [
      {
       "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
       "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
       "source": "The Guardian",
       "date": "2026-12-02T00:06+00:00",
-      "teaser": "‘Oracle of Omaha’ led Berkshire Hathaway for more than 60 years and made investing in firms accessible Paying cash and ‘swimming naked’: Warren Buffett’s words of wisdom Go long and don’t bet your house: Warren Buffett’s best investment tips Business live – latest updates Warren Buffett, the famed b"
+      "teaser": "‘Oracle of Omaha’ led Berkshire Hathaway for more than 60 years and made investing in firms accessible Paying cash and ‘swimming naked’: Warren Buffett’s words of wisdom Go long and don’t bet your house: Warren Buffett’s best investment tips Warren Buffett, the famed billionaire investor and philant"
      },
      {
       "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
@@ -752,27 +772,27 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.98,
+    "score": 1.97,
     "items": [
      {
-      "title": "Huang vows to ‘keep national security in mind’ after Washington grilling",
-      "url": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "date": "2026-12-02T21:01+00:00",
-      "teaser": "Top Republican says Nvidia boss was ‘very naive’ about China espionage as Congress demands details of affair with alleged spy"
+      "title": "Decision on Rosebank oil field likely to be pushed into next year",
+      "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-02T22:37+00:00",
+      "teaser": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.98,
+    "score": 1.95,
     "items": [
      {
-      "title": "Burnham plans 150 cost-of-living ‘micro policies’",
-      "url": "https://www.ft.com/content/b43107fb-ab55-4509-a2fb-89080f0c1bc6?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "date": "2026-12-02T21:00+00:00",
-      "teaser": "UK prime minister has stressed his commitment to ‘everyday fixes’ that alleviate household economic pressures"
+      "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+      "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+      "source": "CNBC",
+      "date": "2026-12-02T22:18+00:00",
+      "teaser": "HHS and USDA proposed the first uniform federal research definition for ultraprocessed food."
      }
     ]
    },
@@ -781,50 +801,37 @@
     "score": 1.92,
     "items": [
      {
-      "title": "Richard Weize Has Died. He Made Music History, One Boxed Set at a Time.",
-      "url": "https://www.nytimes.com/2026/12/02/arts/music/richard-weize-dead.html",
+      "title": "Government confirm 'historic' £1.7bn rail fleet deal",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-02T22:00+00:00",
+      "teaser": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.92,
+    "items": [
+     {
+      "title": "Trump’s diesel deal with Putin ‘dead in the water’ as last tanker changes course",
+      "url": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "date": "2026-12-02T22:02+00:00",
+      "teaser": "US president’s plan for Russian imports to ameliorate surge in inflation falls flat"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.9,
+    "items": [
+     {
+      "title": "Warren Buffett Didn’t Need His Name on a Building",
+      "url": "https://www.nytimes.com/2026/12/02/business/warren-buffett-philanthropy.html",
       "source": "New York Times",
-      "date": "2026-12-02T20:17+00:00",
-      "teaser": "A burly German in overalls, he issued collections of rare recordings by artists like Johnny Cash and Dolly Parton."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.92,
-    "items": [
-     {
-      "title": "US Supreme Court appears split on striking down assault weapon bans",
-      "url": "https://www.ft.com/content/565bbcd8-f967-4e5e-a88b-826665fd1a65?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "date": "2026-12-02T20:12+00:00",
-      "teaser": "Justices hear challenges to laws in Connecticut and the Chicago area that ban semi-automatic rifles, including the AR-15"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.9,
-    "items": [
-     {
-      "title": "Ukraine: Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
-      "url": "https://www.handelsblatt.com/politik/international/ukraine-russische-drohne-schlaegt-vor-deutscher-botschaft-in-kiew-ein/100274543.html",
-      "source": "Handelsblatt",
-      "date": "2026-12-02T19:59+00:00",
-      "teaser": "Bei massiven Angriffen mitten im historischen Zentrum wurden mehrere Menschen getötet. Sie erinnern daran, dass Russland bei der Bombardierung der ukrainischen Städte keine Grenzen mehr kennt."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.9,
-    "items": [
-     {
-      "title": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
-      "url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
-      "source": "The Guardian",
-      "date": "2026-12-02T20:01+00:00",
-      "teaser": "Marking its third round of job cuts this year, an internal memo sent to staff said the company is ‘making significant changes’ Business Insider has announced plans to cut approximately 25% of its workforce, marking its third round of job cuts this year amid decreased site traffic and the rise of AI."
+      "date": "2026-12-02T21:43+00:00",
+      "teaser": "He was one of the most munificent donors, but believed that you could give away your money without having to build a monument to yourself."
      }
     ]
    }
@@ -836,45 +843,72 @@
     "favorite": true,
     "items": [
      {
-      "title": "San Sebastian - Real Madrid: Tor zum 0:4 durch Vinicius Junior in der 77. Minute",
-      "url": "https://www.kicker.de/san-sebastian-real-madrid-tor-zum-0-4-durch-vinicius-junior-in-der-77-minute-1277298/video#omrss",
-      "source": "kicker",
-      "date": "2026-12-02T19:39+00:00",
-      "teaser": "Szene aus dem Spiel Real Sociedad San Sebastian - Real Madrid (La Liga 2026/27, 23. Spieltag)."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 7.98,
-    "favorite": true,
-    "items": [
-     {
-      "title": "LIVE! Spitzenspiel im Camp Nou: Raphinha trifft vom Punkt",
+      "title": "Raphinha und Lamine Yamal bringen Barcelona gegen Atletico auf Kurs",
       "url": "https://www.kicker.de/barcelona-gegen-atl-madrid-2026-la-liga-5224019/spielbericht#omrss",
       "source": "kicker",
-      "date": "2026-12-02T21:02+00:00",
-      "teaser": "In der vorverlegten Partie des 23. Spieltags trifft der Spitzenreiter aus Barcelona auf den Tabellenzweiten Atletico Madrid. Kann Barca sich weiter absetzen oder gelingt den Rojiblancos der Coup im Camp Nou?"
+      "date": "2026-12-02T22:49+00:00",
+      "teaser": "In der vorverlegten Partie des 23. Spieltags gewann der FC Barcelona gegen Atletico Madrid und baute seinen Vorsprung auf die Rojiblancos damit aus. Erst gegen Ende machte es das bis dahin unterlegene Atletico noch einmal spannend."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 7.95,
+    "score": 7.99,
     "favorite": true,
     "items": [
      {
-      "title": "Koundé cumple 200 partidos con el Barça",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258460/kounde-cumple-200-partidos-barca.html",
+      "title": "La Liga: FC Barcelona schlägt Atletico Madrid im Topspiel",
+      "url": "https://www.sportschau.de/fussball/la-liga-primera-division/barcelona-schlaegt-atletico-im-spitzenspiel,spielbericht-barcelona-atletico-104.html",
+      "source": "Sportschau",
+      "date": "2026-12-02T23:47+01:00",
+      "teaser": "Der FC Barcelona hat das La-Liga-Topspiel gegen Atletico Madrid gewonnen und bleibt damit souverän an der Tabellenspitze. Erst gegen Ende der Partie mussten die Katalanen wirklich zittern."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 7.96,
+    "favorite": true,
+    "items": [
+     {
+      "title": "Así queda la clasificación de tras la victoria de un Barça mucho más líder",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258535/asi-queda-clasificacion-laliga-victoria-barca-lider.html",
       "source": "Mundo Deportivo (Barça)",
-      "date": "2026-12-02T21:33+01:00",
-      "teaser": "Jules Koundé alcanzó una cifra redonda con el FC Barcelona en el duelo de este miércoles ante el Atlético de Madrid en el Spotify Camp Nou . El defensa francés entró en la segunda mitad y disputó su encuentro número 200 con la camiseta azulgrana, un registro que confirma su importancia en el proyect"
+      "date": "2026-12-02T23:27+01:00",
+      "teaser": "Caviar puro en el Spotify Camp Nou con otra victoria (2-1) de gran nivel del Barça de Hansi Flick ante el Atlético de Madrid . El vigente campeón suma y sigue con 42 puntos posibles de 45 camino de su tercer título consecutivo y se afianza en lo más alto de la clasificación del Campeonato de Liga."
      }
     ]
    },
    {
     "sourceCount": 3,
-    "score": 5.89,
+    "score": 5.93,
+    "items": [
+     {
+      "title": "DFB-Pokal: Borussia Dortmund kegelt sich gegen Frankfurt selbst raus",
+      "url": "https://www.sportschau.de/fussball/dfbpokal/dortmund-kegelt-sich-gegen-frankfurt-selbst-raus,spielbericht-dfb-pokal-frankfurt-dortmund-100.html",
+      "source": "Sportschau",
+      "date": "2026-12-02T22:59+01:00",
+      "teaser": "Borussia Dortmund war im DFB-Pokal-Achtelfinale gegen Eintracht Frankfurt eigentlich lange die bessere Mannschaft, brachte sich durch teils haarsträubende Fehler aber um das Weiterkommen und kassierte sogar eine echte Klatsche."
+     },
+     {
+      "title": "5:2 gegen Dortmund: Eintracht Frankfurt nach spektakulärem Sieg im Pokal-Viertelfinale",
+      "url": "https://www.faz.net/aktuell/sport/fussball/dfb-pokal-eintracht-frankfurt-schlaegt-borussia-dortmund-mit-5-2-201712059.html",
+      "source": "FAZ",
+      "date": "2026-12-02T21:48+00:00",
+      "teaser": "Nach einer torreichen zweiten Halbzeit schlägt Frankfurt einen stark aufspielenden BVB. Die Gäste machen sich dabei selbst das Leben schwer und fallen in den Schlussminuten auseinander."
+     },
+     {
+      "title": "DFB-Pokal: Jetzt live: Eintracht Frankfurt gegen Borussia Dortmund",
+      "url": "https://www.zeit.de/sport/dfb-pokal-liveticker",
+      "source": "Zeit",
+      "date": "2026-12-02T16:55+00:00",
+      "teaser": "Die Eintracht empfängt den BVB im DFB-Pokal-Achtelfinale. Und Augsburg spielt beim VfL Bochum. Alle Pokalspiele in unserem Liveticker"
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.74,
     "items": [
      {
       "title": "DFB-Pokal: RB Leipzig besiegt Bayer Leverkusen bei Neun-Tore-Spektakel",
@@ -884,11 +918,11 @@
       "teaser": "Ständig wechselnde Führungen, neun Tore, zwei Platzverweise: Die Achtelfinalpartie zwischen Leverkusen und Leipzig war ein 120-minütiger Aufreger. Der SC Freiburg setzt sich knapp beim 1. FC Kaiserslautern durch."
      },
      {
-      "title": "Spektakuläres 4:5: Leipzig gewinnt Pokalkrimi gegen Leverkusen nach der Verlängerung",
+      "title": "DFB-Pokal: Leipzig gewinnt Pokalkrimi gegen Leverkusen mit 5:4",
       "url": "https://www.faz.net/aktuell/sport/fussball/dfb-pokal-rb-leipzig-gewinnt-spektakulaeres-spiel-bei-bayer-leverkusen-201712067.html",
       "source": "FAZ",
       "date": "2026-12-02T19:45+00:00",
-      "teaser": "In einem unterhaltsamen Spiel mit wechselnden Führungen behält RB am Ende die Oberhand. In der Verlängerung fallen dabei drei weitere Treffer. Freiburg gewinnt zuvor knapp auf dem Betzenberg."
+      "teaser": "In einem unterhaltsamen Spiel mit wechselnden Führungen behält RB am Ende die Oberhand. In der Verlängerung fallen dabei drei weitere Treffer. Freiburg und Augsburg gewinnen knapp gegen Zweitligaklubs."
      },
      {
       "title": "DFB-Pokal: Nkunku entscheidet Spektakel zwischen Leipzig und Leverkusen",
@@ -901,7 +935,7 @@
    },
    {
     "sourceCount": 3,
-    "score": 4.12,
+    "score": 3.98,
     "items": [
      {
       "title": "DFB-Pokal im Liveticker: FC Bayern München gegen Hertha BSC",
@@ -928,87 +962,27 @@
    },
    {
     "sourceCount": 2,
-    "score": 4.0,
+    "score": 3.96,
     "items": [
      {
-      "title": "LIVE! Fabio Silva verpasst Doppelpack - Gregoritsch gleicht für Augsburg aus",
-      "url": "https://www.kicker.de/live-fabio-silva-verpasst-doppelpack-gregoritsch-gleicht-fuer-augsburg-aus-1276472/artikel#omrss",
-      "source": "kicker",
-      "date": "2026-12-02T21:10+00:00",
-      "teaser": "Im Achtelfinale des DFB-Pokals gastiert der BVB bei der Frankfurter Eintracht. Wie reagiert die Borussia auf ihre erste Liga-Niederlage gegen Leverkusen? Der FCA reist nach dem 4:0-Erfolg in Hoffenheim derweil mit Selbstvertrauen ins Ruhrgebiet zum VfL Bochum, der sich in einer guten Verfassung befi"
-     },
-     {
-      "title": "Fabio Silva gleicht für den BVB aus",
-      "url": "https://www.sportschau.de/fussball/dfbpokal/jonathan-burkardt-bringt-frankfurt-in-fuehrung,video-dfb-pokal-frankufrt-dortmund-die-tore-100.html",
-      "source": "Sportschau",
-      "date": "2026-12-02T21:10+01:00",
-      "teaser": "Im DFB-Pokal trifft Eintracht Frankfurt auf Borussia Dortmund. Sehen Sie die Tore auf die Video."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.98,
-    "items": [
-     {
-      "title": "DFB-Pokal: SC Freiburg kämpft sich gegen Kaiserslautern ins Viertelfinale",
-      "url": "https://www.sportschau.de/regional/swr/swr-freiburg-joker-matanovic-beendet-lauterns-pokaltraeume-100.html",
-      "source": "Sportschau",
-      "date": "2026-12-02T21:56+01:00",
-      "teaser": "Im Pokalduell mit Bundesligist Freiburg hat der FCK vor stimmungsvoller Kulisse auf dem Betzenberg dominante Phasen gezeigt. Doch die formstarken Breisgauer wurden ihrer Favoritenrolle gerecht."
-     },
-     {
-      "title": "DFB-Pokal: Leipzig erkämpft Sieg in Leverkusen, Freiburg besiegt Kaiserslautern",
-      "url": "https://www.zeit.de/sport/2026-12/dfb-pokal-achtelfinale-rb-leipzig-bayer-04-leverkusen-sc-freiburg-kaiserslautern",
-      "source": "Zeit",
-      "date": "2026-12-02T20:29+00:00",
-      "teaser": "Leverkusen verliert im torreichen Achtelfinale gegen Leipzig. Der SC Freiburg gewinnt auf dem Betzenberg gegen den 1. FC Kaiserslautern. Die Spielberichte"
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.86,
-    "items": [
-     {
-      "title": "DFB-Pokal: Jetzt live: Eintracht Frankfurt gegen Borussia Dortmund",
-      "url": "https://www.zeit.de/sport/dfb-pokal-liveticker",
-      "source": "Zeit",
-      "date": "2026-12-02T16:55+00:00",
-      "teaser": "Die Eintracht empfängt den BVB im DFB-Pokal-Achtelfinale. Und Augsburg spielt beim VfL Bochum. Alle Pokalspiele in unserem Liveticker"
-     },
-     {
-      "title": "Live hören: Eintracht Frankfurt gegen Borussia Dortmund - DFB-Pokal",
-      "url": "https://www.sportschau.de/fussball/dfbpokal/eintracht-frankfurt-gegen-borussia-dortmund,audiostream-eintracht-frankfurt-gegen-borussia-dortmund-110.html",
-      "source": "Sportschau",
-      "date": "2026-12-02T20:30+01:00",
-      "teaser": "Achtelfinale: Anpfiff des Spiels ist am 02.12.2026 um 20:45 Uhr. Borussia Dortmund spielt in Frankfurt am Main."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.81,
-    "items": [
-     {
-      "title": "Grimsby ban 10-year-old boy ejected from stadium after report of racial abuse",
-      "url": "https://www.theguardian.com/football/2026/dec/02/colchester-grimsby-two-players-cut-smashed-glass-one-racially-abused",
+      "title": "Fernández and Haaland see off Leeds as Manchester City end winless streak",
+      "url": "https://www.theguardian.com/football/2026/dec/02/manchester-city-leeds-premier-league-match-report",
       "source": "The Guardian",
-      "date": "2026-12-02T17:18+00:00",
-      "teaser": "Colchester’s Moses Sesay reported abuse in first half Visiting club say two players cut when window smashed A 10-year-old boy was removed from Grimsby’s game at home to Colchester, with an appropriate adult, after a report of racial abuse towards a visiting player. Colchester’s manager, Danny Cowley"
+      "date": "2026-12-02T21:50+00:00",
+      "teaser": "Erling Haaland’s 178th goal for Manchester City crowned a first Premier League victory in six weeks for Enzo Maresca’s men. The winless run began after Ipswich were downed 3-2 at home on 17 October, a product of City’s shaky defending and inability to control the ball and opponents. But not here as "
      },
      {
-      "title": "Boy, 10, removed from stadium over alleged racial abuse",
-      "url": "https://www.bbc.co.uk/news/articles/cm1dvzz7pxw6o?at_medium=RSS&at_campaign=rss",
+      "title": "Man City end winless run with victory over Leeds",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmkg59zr303xo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "date": "2026-12-02T18:53+00:00",
-      "teaser": "Police are investigating the allegation during Grimsby Town's match against Colchester United."
+      "date": "2026-12-02T22:31+00:00",
+      "teaser": "Erling Haaland moves up to second on Manchester City's all-time goalscoring list after helping his side return to winning ways with victory over Leeds United."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.74,
+    "score": 3.6,
     "items": [
      {
       "title": "Deutsche Trainer: Wie Hürzeler, Rose und Co. die englische Konkurrenz überflügeln",
@@ -1027,35 +1001,54 @@
     ]
    },
    {
-    "sourceCount": 2,
-    "score": 3.45,
+    "sourceCount": 1,
+    "score": 1.99,
     "items": [
      {
-      "title": "Did Man City make a mistake in selling Trafford to Leeds?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vgnznd6zqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-02T06:10+00:00",
-      "teaser": "James Trafford will renew a goalkeeping rivalry with Gianluigi Donnarumma on Wednesday when in-form Leeds United travel to Manchester City in the Premier League."
-     },
-     {
-      "title": "Jetzt live - Man City unter Druck gegen Leeds",
-      "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153529/manchester-city_leeds-united/liveticker",
-      "source": "Sportschau (alle Sportarten)",
-      "date": "2026-12-02T15:37+01:00",
-      "teaser": "Manchester City will den Anschluss im Titelrennen der Premier League nicht verlieren und braucht dafür gegen gegen Leeds United einen Sieg."
+      "title": "Atubolu: \"Da habe ich Gänsehaut bekommen am ganzen Körper\"",
+      "url": "https://www.kicker.de/atubolu-da-habe-ich-gaensehaut-bekommen-am-ganzen-koerper-1277346/video#omrss",
+      "source": "kicker",
+      "date": "2026-12-02T22:49+00:00",
+      "teaser": "Noah Atubolu schwärmte nach dem 5:2 gegen den BVB über die Leistung der Frankfurter und die Stimmung im Stadion."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 2.0,
+    "score": 1.98,
     "items": [
      {
-      "title": "\"Das war geil anzuschauen\": Reitz und Henrichs staunen nach 5:4-Torfestival",
-      "url": "https://www.kicker.de/das-war-geil-anzuschauen-reitz-und-henrichs-staunen-nach-5-4-torfestival-1277304/artikel#omrss",
+      "title": "Man Utd woes continue with defeat at Newcastle",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ckn801y02leyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-02T22:43+00:00",
+      "teaser": "Manchester United's dreadful start to the season continues as they lose at Newcastle to leave new boss Mauricio Pochettino winless and his side three points adrift of a position of safety."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "Pokalfight auf dem Betze: \"Wohl dem, der Matanovic einwechseln kann\"",
+      "url": "https://www.kicker.de/pokalfight-auf-dem-betze-wohl-dem-der-matanovic-einwechseln-kann-1277343/video#omrss",
       "source": "kicker",
-      "date": "2026-12-02T21:10+00:00",
-      "teaser": "RB Leipzig überwindet die Hürde Leverkusen auf spektakuläre Weise, schüttelt somit einen (Topspielgegner-)Klotz am Bein ab und überbietet sich mit euphorisierten Aussagen nach dem 5:4-Fußballfest im DFB-Pokal."
+      "date": "2026-12-02T22:36+00:00",
+      "teaser": "Der SC Freiburg setzt sich im DFB-Pokal gegen äußerst tapfere Lauterer durch und steht im Viertelfinale. kicker-Reporter Carsten Schröter-Lorenz berichtet aus Kaiserslautern."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "Arsenal drop points at Brentford after late Ouattara strike",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwzd9g4017n7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-02T22:38+00:00",
+      "teaser": "Arsenal dropped points for the third Premier League match in a row as Dango Ouattara struck an 88th-minute equaliser to rescue a late point for Brentford."
      }
     ]
    }
@@ -1063,7 +1056,27 @@
   "Tech & KI": [
    {
     "sourceCount": 2,
-    "score": 3.64,
+    "score": 3.81,
+    "items": [
+     {
+      "title": "Proaktive und persönliche KI-Agenten: OpenAI bringt Dots nach Deutschland",
+      "url": "https://t3n.de/news/ki-agenten-openai-dots-deutschland-1776630/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "source": "t3n",
+      "date": "2026-12-02T21:38+01:00",
+      "teaser": "Nach dem Start in den USA bringt OpenAI seine Dots genannten KI-Agenten auch nach Deutschland. Zunächst ist ihr Einsatz auf Nutzer:innen ab 18 Jahren beschränkt, die über ein ChatGPT-Plus- oder -Pro-Abo verfügen. weiterlesen auf t3n.de"
+     },
+     {
+      "title": "ChatGPT Dots: OpenAI weitet proaktive KI-Agenten auf Europa aus",
+      "url": "https://www.golem.de/news/chatgpt-dots-openai-weitet-proaktive-ki-agenten-auf-europa-aus-2612-215937.html",
+      "source": "Golem",
+      "date": "2026-12-02T18:18+01:00",
+      "teaser": "OpenAI macht seine dauerhaft aktiven KI-Agenten Dots auch für Nutzer in Deutschland verfügbar. ( KI , Software )"
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.49,
     "items": [
      {
       "title": "Cloud: Ionos bestätigt Cyberangriff auf eigene Public Cloud",
@@ -1083,7 +1096,85 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.95,
+    "score": 1.92,
+    "items": [
+     {
+      "title": "Our 24 favorite Michael Caine performances",
+      "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
+      "source": "Ars Technica",
+      "date": "2026-12-02T21:59+00:00",
+      "teaser": "The beloved actor and two-time Oscar winner died at the age of 93."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.92,
+    "items": [
+     {
+      "title": "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
+      "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+      "source": "The Verge",
+      "date": "2026-12-02T17:02-05:00",
+      "teaser": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corn"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.92,
+    "items": [
+     {
+      "title": "Congress Isn’t Going to Be Done With Jensen Huang and Nvidia Anytime Soon",
+      "url": "https://www.wired.com/story/congress-isnt-going-to-be-done-with-jensen-huang-and-nvidia-anytime-soon/",
+      "source": "Wired",
+      "date": "2026-12-02T22:00+00:00",
+      "teaser": "The scrutiny on Jensen Huang is only set to increase next year when Democrats return as the majority. One focus will be whether he misled lawmakers in a closed-door deposition this week."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.9,
+    "items": [
+     {
+      "title": "The US Government Waged a ‘Campaign of Terror’ in Minnesota",
+      "url": "https://www.wired.com/story/the-us-government-waged-a-campaign-of-terror-in-minnesota/",
+      "source": "Wired",
+      "date": "2026-12-02T21:48+00:00",
+      "teaser": "Federal agents targeted residents by race, tear-gassed children, built face-recognition dossiers on protesters, and violated nearly 100 court orders in a month, Minnesota’s Truth Council found."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.89,
+    "items": [
+     {
+      "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
+      "url": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
+      "source": "Ars Technica",
+      "date": "2026-12-02T21:41+00:00",
+      "teaser": "The EPA said all of its data also shows no evidence of lead deposition."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.84,
+    "items": [
+     {
+      "title": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
+      "url": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale",
+      "source": "The Verge",
+      "date": "2026-12-02T16:00-05:00",
+      "teaser": "Some of the most thoughtful holiday gifts are the ones that let you make stuff yourself. The Cricut Joy 2 is a small cutting machine that makes it easy to create personalized tote bags, stickers, water bottles, bookmarks, cards, and other presents, even if you don’t consider yourself particularly cr"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.8,
     "items": [
      {
       "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
@@ -1096,7 +1187,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.87,
+    "score": 1.72,
     "items": [
      {
       "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
@@ -1109,7 +1200,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.86,
+    "score": 1.72,
     "items": [
      {
       "title": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
@@ -1122,20 +1213,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.84,
-    "items": [
-     {
-      "title": "Ford Recalls 700,000 Vehicles Over Carbon Monoxide Safety Defect",
-      "url": "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html",
-      "source": "New York Times",
-      "date": "2026-12-02T19:14+00:00",
-      "teaser": "A problem with some Escape and Bronco Sport vehicles can allow toxic exhaust fumes into cars and may be linked to two deaths."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.84,
+    "score": 1.7,
     "items": [
      {
       "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
@@ -1143,84 +1221,6 @@
       "source": "Ars Technica",
       "date": "2026-12-02T19:21+00:00",
       "teaser": "Google's voice models are finally getting the Gemini 4 treatment."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.82,
-    "items": [
-     {
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "source": "The Verge",
-      "date": "2026-12-02T14:01-05:00",
-      "teaser": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera "
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.81,
-    "items": [
-     {
-      "title": "Jensen Huang Surprises Audience With Appearance at Nvidia’s GTC Conference",
-      "url": "https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html",
-      "source": "New York Times",
-      "date": "2026-12-02T18:55+00:00",
-      "teaser": "In an interlude between meetings and testimony on Capitol Hill, Mr. Huang spoke about his company’s products, just like old times."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.81,
-    "items": [
-     {
-      "title": "Xbox is cracking down on achievement stacking",
-      "url": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
-      "source": "The Verge",
-      "date": "2026-12-02T14:00-05:00",
-      "teaser": "Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same game. \"Achievements are a record of what players have accomplished, and that record shou"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.8,
-    "items": [
-     {
-      "title": "This big and bold Bose Bluetooth speaker is $120 off right now",
-      "url": "https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale",
-      "source": "The Verge",
-      "date": "2026-12-02T13:52-05:00",
-      "teaser": "The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale for $279 at various retailers, including Amazon, Best Buy, and directly from Bose. That’s over $100 cheaper than the retail price of $399.99, and matches the speaker’s lowest price. With 20 hours of battery life and a IP67"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.76,
-    "items": [
-     {
-      "title": "Rolle rückwärts: Miles ersetzt in Hamburg E-Autos durch Verbrenner",
-      "url": "https://www.golem.de/news/rolle-rueckwaerts-miles-ersetzt-in-hamburg-e-autos-durch-verbrenner-2612-215941.html",
-      "source": "Golem",
-      "date": "2026-12-02T19:18+01:00",
-      "teaser": "Kaum Nachfrage und Unsicherheit beim Laden: Miles will seine letzten rund 100 Elektroautos in Hamburg vorerst durch Benziner und Diesel ersetzen. ( Mobilität , Auto )"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.76,
-    "items": [
-     {
-      "title": "California Judge Likely to Rule Against Tesla in Racism Case",
-      "url": "https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html",
-      "source": "New York Times",
-      "date": "2026-12-02T18:17+00:00",
-      "teaser": "A judge indicated he was likely to find that the company tolerated abusive behavior and discrimination at its factory in the San Francisco Bay Area."
      }
     ]
    }
@@ -1291,7 +1291,7 @@
    "topic": "Welt & Politik",
    "source": "NPR",
    "ok": true,
-   "items": 8
+   "items": 5
   },
   {
    "topic": "Welt & Politik",
@@ -1309,7 +1309,7 @@
    "topic": "Welt & Politik",
    "source": "Politico",
    "ok": true,
-   "items": 7
+   "items": 6
   },
   {
    "topic": "Welt & Politik",
@@ -1369,7 +1369,7 @@
    "topic": "Deutschland",
    "source": "Zeit",
    "ok": true,
-   "items": 9
+   "items": 8
   },
   {
    "topic": "Deutschland",
@@ -1399,7 +1399,7 @@
    "topic": "Polen",
    "source": "Notes from Poland",
    "ok": true,
-   "items": 6
+   "items": 5
   },
   {
    "topic": "Polen",
@@ -1477,7 +1477,7 @@
    "topic": "Wirtschaft & Börse",
    "source": "CNBC",
    "ok": true,
-   "items": 4
+   "items": 6
   },
   {
    "topic": "Wirtschaft & Börse",
@@ -1501,7 +1501,7 @@
    "topic": "Sport",
    "source": "Spiegel",
    "ok": true,
-   "items": 9
+   "items": 8
   },
   {
    "topic": "Sport",
@@ -1519,7 +1519,7 @@
    "topic": "Sport",
    "source": "11 Freunde",
    "ok": true,
-   "items": 10
+   "items": 9
   },
   {
    "topic": "Sport",
@@ -1573,7 +1573,7 @@
    "topic": "Tech & KI",
    "source": "BBC",
    "ok": true,
-   "items": 8
+   "items": 7
   },
   {
    "topic": "Tech & KI",
