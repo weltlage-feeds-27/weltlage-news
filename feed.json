@@ -1,78 +1,171 @@
 {
- "fetchedAt": "2026-12-03T09:51:01+00:00",
+ "fetchedAt": "2026-12-03T12:27:39+00:00",
  "topics": {
   "Welt & Politik": [
    {
     "sourceCount": 4,
-    "score": 7.99,
+    "score": 7.83,
     "items": [
      {
-      "title": "Nach Angriff in Kiew: Bundesregierung bestellt russischen Botschafter ein",
-      "url": "https://www.tagesschau.de/ausland/europa/angriff-deutsche-botschaft-kiew-100.html",
+      "title": "Nepal declares nearly 4,000 missing in August floods dead, clearing way for death certificates",
+      "url": "https://www.cbc.ca/news/world/nepal-death-certificates-9.7446057?cmp=rss",
+      "source": "CBC",
+      "date": "2026-12-03T05:27-05:00",
+      "teaser": "Nepal's government has officially declared dead thousands of people missing from devastating floods that struck the country last August, allowing families to seek compensation and death benefits, as well as closure."
+     },
+     {
+      "title": "Nepal declares dead 'thousands' missing since August floods",
+      "url": "https://www.abc.net.au/news/2026-12-03/nepal-declares-dead-thousands-missing-since-august-floods/107459216",
+      "source": "ABC Australia",
+      "date": "2026-12-03T08:19+00:00",
+      "teaser": "The National Disaster Risk Reduction and Management Authority says 3,915 of the missing, including 623 foreigners from 19 countries, have now been declared dead after completing due legal processes."
+     },
+     {
+      "title": "Nepal declares dead thousands of people missing after August floods",
+      "url": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-03T10:20+00:00",
+      "teaser": "Nepal had previously listed over 5,500 missing, but the exact number after Thursday's announcement was still unclear."
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.93,
+    "items": [
+     {
+      "title": "Nepal erklärt tausende Vermisste nach Flutkatastrophe im August für tot",
+      "url": "https://www.tagesschau.de/ausland/asien/nepal-sturzflut-vermisste-fuer-tot-erklaert-100.html",
       "source": "Tagesschau",
-      "date": "2026-12-03T10:41+01:00",
-      "teaser": "Bei landesweiten russischen Angriffen auf die Ukraine wurde gestern auch die deutsche Botschaft in Kiew beschädigt. Nun reagiert das Auswärtige Amt und hat Russlands Botschafter einbestellt. Kiew meldet auch heute russischen Beschuss."
+      "date": "2026-12-03T12:35+01:00",
+      "teaser": "Monatelang wurde nach der verheerenden Sturzflut in Nepal nach Vermissten gesucht. Nun hat die Regierung Gesetze geändert, um Tausende von ihnen offiziell für tot erklären zu können. Hinterbliebene hatten diesen Schritt gefordert."
      },
      {
-      "title": "Liveblog Ukrainekrieg: Bundesregierung bestellt russischen Botschafter ein",
-      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-bundesregierung-bestellt-russischen-botschafter-ein-faz-110683325.html",
-      "source": "FAZ",
-      "date": "2026-12-03T08:55+00:00",
-      "teaser": "Reaktion auf Drohneneinschlag vor deutscher Botschaft in Kiew ++++ Selenskyj bittet nach Angriffen um mehr Flugabwehrsysteme +++ Wadephul: „Wir lassen uns nicht einschüchtern“ +++ alle Neuigkeiten im Liveblog"
+      "title": "Himalaja-Sturzflut: Nepal erklärt drei Monate nach Katastrophe fast 4000 Vermisste für tot",
+      "url": "https://www.spiegel.de/ausland/himalaja-sturzflut-nepal-erklaert-drei-monate-nach-katastrophe-fast-4000-vermisste-fuer-tot-a-b36ca9a9-ba13-4183-b208-1d2c7dee35fc#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-12-03T10:50+01:00",
+      "teaser": "Ein bürokratischer Akt der verlorenen Hoffnung: Der nepalesische Katastrophenschutz hat die Vermissten der Sturzflut im August für tot erklärt. Kaum mehr als hundert Leichen konnten identifiziert werden."
      },
      {
-      "title": "Deutsche Botschaft in Kyjiw beschädigt – Auswärtiges Amt bestellt russischen Botschafter ein",
+      "title": "Nach Sturzflut: Nepal erklärt Tausende Vermisste für tot",
+      "url": "https://www.dw.com/de/nach-sturzflut-nepal-erklärt-tausende-vermisste-für-tot/a-80127554?maca=de-rss-de-all-1119-xml-mrss",
+      "source": "Deutsche Welle",
+      "date": "2026-12-03T11:26+00:00",
+      "teaser": "100 Tage nach der verheerenden Sturzflut im Himalaya zieht Nepal eine erschütternde Bilanz. Die offizielle Zahl der Todesopfer steigt dadurch beträchtlich."
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.85,
+    "items": [
+     {
+      "title": "Drohnenangriff auf Kyjiw: Berlin bestellt Botschafter ein",
+      "url": "https://www.dw.com/de/drohnenangriff-auf-kyjiw-berlin-bestellt-botschafter-ein/a-80126535?maca=de-rss-de-all-1119-xml-mrss",
+      "source": "Deutsche Welle",
+      "date": "2026-12-03T10:37+00:00",
+      "teaser": "Bei einem russischen Luftangriff auf Kyjiw ist die deutsche Botschaft beschädigt worden. Berlin reagiert mit einem diplomatischen Protest. Unterdessen fordern neue Angriffe auf die ukrainische Hauptstadt weitere Tote."
+     },
+     {
+      "title": "Ukraine: Deutsche Botschaft in Kyjiw beschädigt – Auswärtiges Amt bestellt Botschafter Russlands ein",
       "url": "https://www.spiegel.de/ausland/deutsche-botschaft-in-kyjiw-beschaedigt-aussenministerium-bestellt-russischen-botschafter-ein-a-84e4b732-8cfe-4c80-bc9d-9cd3933189b4#ref=rss",
       "source": "Spiegel",
       "date": "2026-12-03T08:46+01:00",
       "teaser": "Eine russische Drohne ist in Kyjiw in unmittelbarer Nähe der deutschen Botschaft explodiert. Außenminister Wadephul hat nun den russischen Botschafter in Berlin einbestellen lassen."
+     },
+     {
+      "title": "Drohneneinschlag in Kyjiw: Auswärtiges Amt bestellt russischen Botschafter ein",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/auswaertiges-amt-bestellt-russischen-botschafter-ein",
+      "source": "Zeit",
+      "date": "2026-12-03T07:55+00:00",
+      "teaser": "Nach einem Drohnenangriff nahe der deutschen Botschaft in Kyjiw lässt Johann Wadephul den russischen Botschafter einbestellen. Die Botschaft bleibt in Betrieb."
      }
     ]
    },
    {
-    "sourceCount": 1,
-    "score": 7.86,
-    "favorite": true,
+    "sourceCount": 2,
+    "score": 4.0,
     "items": [
      {
-      "title": "Lamine Yamal shines in Barcelona’s 2-1 win over Atletico Madrid",
-      "url": "https://www.aljazeera.com/sports/2026/12/3/lamine-yamal-shines-in-barcelonas-2-1-win-over-atletico-madrid?traffic_source=rss",
-      "source": "Al Jazeera",
-      "date": "2026-12-03T08:06+00:00",
-      "teaser": "Barcelona are six points clear at the top of La Liga table, with Real Madrid second after their 4-0 win over Sociedad."
+      "title": "Fresh Russian strikes kill 4 in Kyiv shopping centre",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376744/fresh-russian-strikes-kill-4-kyiv-shopping-centre",
+      "source": "South China Morning Post",
+      "date": "2026-12-03T10:45+00:00",
+      "teaser": "Russia launched another day of deadly strikes on Kyiv on Thursday, killing four people in a shopping centre, authorities said, a day after attacks took the lives of at least a dozen people across the war-torn country. Ukraine also fired hundreds of drones at Russia, strikes it insists are retaliatio"
+     },
+     {
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-03T12:24+00:00",
+      "teaser": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv."
      }
     ]
    },
    {
-    "sourceCount": 3,
-    "score": 5.91,
+    "sourceCount": 2,
+    "score": 3.94,
     "items": [
      {
-      "title": "Israeli MPs enter talks with Eisenkot after Naftali Bennett tried to veto coalition",
-      "url": "https://www.thehindu.com/news/international/israeli-mps-enter-talks-with-eisenkot-after-their-leader-tried-to-veto-coalition/article71772378.ece",
-      "source": "The Hindu",
-      "date": "2026-12-03T14:14+05:30",
-      "teaser": "Gadi Eisenkot has promised to present a new government before a December 6, 2026 deadline, with caretaker Prime Minister Benjamin Netanyahu looking for opportunities to stay in power"
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-02T23:41+00:00",
+      "teaser": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory."
      },
      {
-      "title": "Six Israeli MPs defect from Bennett’s party, enter talks with Eisenkot",
-      "url": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot?traffic_source=rss",
-      "source": "Al Jazeera",
-      "date": "2026-12-03T08:23+00:00",
-      "teaser": "MPs will continue talks with Gadi Eisenkot independently after Bennett threatened to veto a new minority government."
-     },
+      "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
+      "source": "NPR",
+      "date": "2026-12-03T06:44-05:00",
+      "teaser": "Secretary of State Marco Rubio warns Russia's war on Ukraine could spill beyond its borders as escalating drone attacks raise fears of a wider NATO conflict."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.94,
+    "items": [
      {
-      "title": "🔴 Israeli MPs break from leader Naftali Bennett to enter coalition talks with Eisenkot",
-      "url": "https://www.france24.com/en/middle-east/20261203-israeli-mps-break-from-leader-naftali-bennett-to-enter-coalition-talks-with-eisenkot",
+      "title": "Eisenkot's path to ousting Netanyahu narrows as coalition ally sets new demand",
+      "url": "https://www.france24.com/en/video/20261203-eisenkot-s-path-to-ousting-netanyahu-narrows-as-coalition-ally-sets-new-demand",
       "source": "France 24",
-      "date": "2026-12-03T08:03+00:00",
-      "teaser": ""
+      "date": "2026-12-03T11:44+00:00",
+      "teaser": "Israeli ex-military chief Gadi Eisenkot's path to power grew more difficult on Wednesday after a coalition partner ruled out a minority government backed by Israel's main Arab factions, complicating his attempt to oust Prime Minister Benjamin Netanyahu. Eisenkot was close to forming a government fol"
+     },
+     {
+      "title": "Eisenkot's path to ousting Netanyahu narrows as coalition ally sets new demand",
+      "url": "https://www.thehindu.com/news/international/eisenkots-path-to-ousting-netanyahu-narrows-as-coalition-ally-sets-new-demand/article71771698.ece",
+      "source": "The Hindu",
+      "date": "2026-12-03T06:07+05:30",
+      "teaser": "A day after striking a coalition deal, Naftali Bennett, a right-wing ‌ex-prime minister, announced he would not agree to be part of a minority government that relies ‌on ⁠the Joint List to take and keep power; the Together party has 12 seats, representing one-quarter of Gadi Eisenkot’s coalition"
      }
     ]
    },
    {
-    "sourceCount": 3,
-    "score": 5.72,
+    "sourceCount": 2,
+    "score": 3.91,
+    "items": [
+     {
+      "title": "Russian strikes leave 24 dead across Ukraine, Opera and German embassy hit",
+      "url": "https://www.france24.com/en/video/20261203-russian-strikes-leave-24-dead-across-ukraine-opera-and-german-embassy-hit",
+      "source": "France 24",
+      "date": "2026-12-03T11:20+00:00",
+      "teaser": "Russia launched drone and missile attacks on Wednesday that killed at least 24 people across Ukraine while the German embassy became the latest diplomatic building hit in the capital. Ten people were killed in Russian attacks in the Kyiv region, according to authorities, and six in a strike on a bus"
+     },
+     {
+      "title": "Brazen daytime missile and drone strikes across Ukraine leave 21 dead, damage German Embassy and opera house",
+      "url": "https://www.cbc.ca/news/world/russia-attack-kharkiv-bus-station-9.7444459?cmp=rss",
+      "source": "CBC",
+      "date": "2026-12-02T06:57-05:00",
+      "teaser": "The German Embassy and Kyiv's historic national opera house were damaged in a wave of attacks in Ukraine on Wednesday that killed at least 21 people and that Ukrainian President Volodymyr Zelenskyy called a \"despicable act ‌of Russian terror.\""
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.85,
     "items": [
      {
       "title": "Norway ruling party to axe Nobel Peace Prize committee chief",
@@ -85,25 +178,18 @@
       "title": "Norway ousts Nobel Peace Prize chair in rare move",
       "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "date": "2026-12-03T04:17+00:00",
+      "date": "2026-12-03T10:37+00:00",
       "teaser": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence."
-     },
-     {
-      "title": "Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee",
-      "url": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
-      "source": "New York Times",
-      "date": "2026-12-02T19:12+00:00",
-      "teaser": "The rare upheaval threatens to embroil the normally staid committee in politics and tarnish its reputation."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.97,
+    "score": 3.75,
     "items": [
      {
-      "title": "Pedro Sánchez: Polizei in Spanien fordert Ermittlungen gegen abgewählten Regierungschef Sánchez",
-      "url": "https://www.spiegel.de/ausland/pedro-sanchez-polizei-in-spanien-fordert-ermittlungen-gegen-abgewaehlten-regierungschef-sanchez-a-a6fdc6fd-2645-4e03-8d5d-8a7348d16050#ref=rss",
+      "title": "Pedro Sánchez: Polizei in Spanien fordert Ermittlungen gegen abgewählten Regierungschef",
+      "url": "https://www.spiegel.de/ausland/pedro-sanchez-polizei-in-spanien-fordert-ermittlungen-gegen-abgewaehlten-regierungschef-a-a6fdc6fd-2645-4e03-8d5d-8a7348d16050#ref=rss",
       "source": "Spiegel",
       "date": "2026-12-03T09:40+01:00",
       "teaser": "Ermittler haben Spaniens scheidenden Ministerpräsidenten Pedro Sánchez im Visier. Sie werfen ihm vor, Verbindungen zu einer »kriminellen Organisation« in seiner eigenen Partei zu pflegen."
@@ -119,127 +205,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.97,
-    "items": [
-     {
-      "title": "Nepal declares dead 'thousands' missing since August floods",
-      "url": "https://www.abc.net.au/news/2026-12-03/nepal-declares-dead-thousands-missing-since-august-floods/107459216",
-      "source": "ABC Australia",
-      "date": "2026-12-03T08:19+00:00",
-      "teaser": "The National Disaster Risk Reduction and Management Authority says 3,915 of the missing, including 623 foreigners from 19 countries, have now been declared dead after completing due legal processes."
-     },
-     {
-      "title": "Nepal confirms thousands more deaths from August floods",
-      "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-03T09:28+00:00",
-      "teaser": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.95,
-    "items": [
-     {
-      "title": "Fall Jeffrey Epstein: US-Kongress beschließt neues Gesetz zur Aktenfreigabe",
-      "url": "https://www.spiegel.de/ausland/fall-jeffrey-epstein-us-kongress-beschliesst-neues-gesetz-zur-aktenfreigabe-a-8aa34204-d5ba-460c-b968-31f5ca107e80#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-03T03:36+01:00",
-      "teaser": "Millionen Daten im Fall Jeffrey Epstein sind noch unter Verschluss – das will der US-Kongress ändern. Im Eilverfahren beschloss er eine Initiative für die Herausgabe von Infos. Nun hängt es an Präsident Donald Trump."
-     },
-     {
-      "title": "US-Kongress treibt Epstein-Aufarbeitung mit Gesetz voran",
-      "url": "https://www.tagesschau.de/ausland/amerika/epstein-akten-gesetz-100.html",
-      "source": "Tagesschau",
-      "date": "2026-12-03T10:11+01:00",
-      "teaser": "Ein neues Gesetz soll die Aufarbeitung der Epstein-Akten beschleunigen. Nachdem nun auch der Kongress zugestimmt hat, fehlt nur noch die Unterschrift von US-Präsident Trump. Doch ob er unterzeichnet, bleibt unklar."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.93,
-    "items": [
-     {
-      "title": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles",
-      "url": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html",
-      "source": "New York Times (USA)",
-      "date": "2026-12-03T09:00+00:00",
-      "teaser": "The justices struggled to find a suitable legal test for determining whether state and local bans of the weapons violate the Second Amendment."
-     },
-     {
-      "title": "In Supreme Court gun case arguments, no slam dunk for either side",
-      "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
-      "source": "NPR (Politik)",
-      "date": "2026-12-02T18:53-05:00",
-      "teaser": "The Supreme Court heard arguments Tuesday in a case about whether states can ban AR-15-style weapons."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.92,
-    "items": [
-     {
-      "title": "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake",
-      "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss",
-      "source": "Al Jazeera",
-      "date": "2026-12-03T08:49+00:00",
-      "teaser": "Jensen Huang faces Senate questioning over China chip sales, US national security and the AI race."
-     },
-     {
-      "title": "Nvidia CEO Jensen Huang faces public grilling at U.S. Senate",
-      "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-faces-public-grilling-at-us-senate/article71772059.ece",
-      "source": "The Hindu",
-      "date": "2026-12-03T11:43+05:30",
-      "teaser": "The Senate Banking Committee is due to open its hearing at 10:00 a.m. (1500 GMT)"
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.9,
-    "items": [
-     {
-      "title": "Russia strikes shopping center in Kyiv, killing at least 4, injuring 26",
-      "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/",
-      "source": "Kyiv Independent",
-      "date": "2026-12-03T08:39+00:00",
-      "teaser": "Kyiv Independent reporters in the district said the shopping mall hit is located directly above the Heroiv Dnipra metro station. The Kyiv City Military Administration closed the metro station after the strike."
-     },
-     {
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-03T08:42+00:00",
-      "teaser": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.89,
-    "items": [
-     {
-      "title": "Hasina says will not return to Bangladesh on December 16, but later in month",
-      "url": "https://www.thehindu.com/news/international/hasina-delays-december-return-to-bangladesh-amid-unrest/article71771864.ece",
-      "source": "The Hindu",
-      "date": "2026-12-03T10:25+05:30",
-      "teaser": "Rashed Khan, a senior aide to Prime Minister Tarique Rahman, said on Wednesday, December 2, that Hasina will be arrested if she returns to Bangladesh, regardless of how she enters the country"
-     },
-     {
-      "title": "Sheikh Hasina says return to Bangladesh could be delayed",
-      "url": "https://www.aljazeera.com/news/2026/12/3/sheikh-hasina-says-return-to-bangladesh-could-be-delayed?traffic_source=rss",
-      "source": "Al Jazeera",
-      "date": "2026-12-03T08:31+00:00",
-      "teaser": "Aide says Hasina's return is inevitable and she may travel on any day between December 16 and 31, or even earlier."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.87,
+    "score": 3.65,
     "items": [
      {
       "title": "'Center of Kyiv burning' as Russian drones kill 10, including 16-year-old, injure 59 others in daytime attack",
@@ -256,12 +222,79 @@
       "teaser": "Firefighters were almost done taming the flames at the drone-struck opera house when another building nearby was gutted. And still the day was not over."
      }
     ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.48,
+    "items": [
+     {
+      "title": "Fort Hood shooter asks U.S. Supreme Court to halt execution",
+      "url": "https://www.cbc.ca/news/world/fort-hood-shooter-nidal-hasan-appeals-court-9.7445631?cmp=rss",
+      "source": "CBC",
+      "date": "2026-12-02T17:43-05:00",
+      "teaser": "Nidal Hasan, the former U.S. Army major convicted of killing 13 people in 2009 at Fort Hood in Texas, asked the U.S. Supreme Court on Wednesday to temporarily halt his execution by firing squad while he mounts a legal challenge to his sentence."
+     },
+     {
+      "title": "Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter",
+      "url": "https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html",
+      "source": "New York Times (Politik)",
+      "date": "2026-12-03T06:11+00:00",
+      "teaser": "An appeals court overturned a lower court’s ruling to delay the execution of former Maj. Nidal Malik Hasan. His lawyers appealed the latest decision to the Supreme Court."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.28,
+    "items": [
+     {
+      "title": "Southern California assesses damage from powerful storm and floods",
+      "url": "https://www.pbs.org/newshour/show/southern-california-assess-damage-from-powerful-storm-and-floods",
+      "source": "PBS NewsHour",
+      "date": "2026-12-02T18:50-05:00",
+      "teaser": "Authorities in Southern California are assessing the damage from a powerful storm that left widespread destruction in its wake. Heavy rains triggered dangerous flooding and mudslides, prompting dramatic rescues. At least 200 people have been rescued, and crews are still searching for a missing man i"
+     },
+     {
+      "title": "Southern California Digs Out From Record-Breaking Storm and Heavy Floods",
+      "url": "https://www.nytimes.com/2026/12/02/us/la-floods-california-storm-rain.html",
+      "source": "New York Times (USA)",
+      "date": "2026-12-03T03:51+00:00",
+      "teaser": "“I didn’t expect to wake up to beachfront property,” said one homeowner in Ventura County, which took the brunt of this week’s storm."
+     }
+    ]
    }
   ],
   "Deutschland": [
    {
-    "sourceCount": 4,
-    "score": 7.87,
+    "sourceCount": 3,
+    "score": 5.94,
+    "items": [
+     {
+      "title": "Regierung plant \"Sieben-Tage-Garantie\" für Facharzttermine",
+      "url": "https://www.tagesschau.de/inland/gesundheitsministerium-facharzt-termin-garantie-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-03T12:47+01:00",
+      "teaser": "Gesetzlich Versicherte sollen künftig schneller dringende Facharzttermine bekommen. Eine geplante \"Sieben-Tage-Garantie\" des Gesundheitsministeriums soll das ermöglichen. Bis die bundesweit gilt, dürfte es jedoch dauern."
+     },
+     {
+      "title": "Bundesgesundheitsminister: Carsten Linnemann plant Sieben-Tage-Garantie für Facharzttermine",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/facharzttermine-7-tage-garantie-carsten-linnemann-cdu-gxe",
+      "source": "Zeit",
+      "date": "2026-12-03T09:45+00:00",
+      "teaser": "Für dringende Fälle will Bundesgesundheitsminister Carsten Linnemann einen Facharzttermin in sieben Werktagen garantieren. Ein Modellversuch soll nächstes Jahr starten."
+     },
+     {
+      "title": "Gesundheitsminister Linnemann: „Sieben-Tage-Garantie“ für Facharzttermine geplant",
+      "url": "https://www.sueddeutsche.de/politik/gesundheitsminister-linnemann-sieben-tage-garantie-fuer-facharzttermine-geplant-li.3590295",
+      "source": "Süddeutsche",
+      "date": "2026-12-03T10:27+00:00",
+      "teaser": ""
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.65,
     "items": [
      {
       "title": "Merkel warnt vor Wahl von AfD-Politiker Siegmund",
@@ -288,120 +321,74 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.89,
+    "score": 3.95,
     "items": [
      {
-      "title": "Bundesregierung bestellt russischen Botschafter ein",
-      "url": "https://www.zdfheute.de/politik/ausland/botschafter-einbestellung-ukraine-krieg-russland-100.html",
+      "title": "Ukraine-Russland-Krieg: Boris Pistorius sieht in Drohnenvorfall in Kyjiw »Potenzial für Eskalation«",
+      "url": "https://www.spiegel.de/politik/deutschland/ukraine-russland-krieg-boris-pistorius-sieht-in-drohnenvorfall-in-kyjiw-potenzial-fuer-eskalation-a-1e8fd55f-3c59-4a6e-b80d-a4e14d3cfd29#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-12-03T12:45+01:00",
+      "teaser": "Verteidigungsminister Pistorius richtet nach der Explosion einer Drohne nahe der deutschen Botschaft in Kyjiw deutliche Worte an Kremlchef Putin. Und Außenminister Wadephul bestellt Moskaus Botschafter ein."
+     },
+     {
+      "title": "Krieg in der Ukraine: Drohneneinschlag vor deutscher Botschaft: Pistorius befürchtet „Potenzial für Eskalation“",
+      "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-drohnen-botschaft-botschafter-russland-li.3585810",
+      "source": "Süddeutsche",
+      "date": "2026-12-03T11:51+00:00",
+      "teaser": "Die Bundesregierung bestellt den russischen Botschafter ein, nachdem eine russische Drohne die deutsche Botschaft in Kiew beschädigt hat."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.9,
+    "items": [
+     {
+      "title": "Bundeswehr: Bundesregierung plant laut Bericht Milliardenpaket für Weltraumwaffen",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/weltraumwaffen-bundeswehr-bnd-russland-gxe",
+      "source": "Zeit",
+      "date": "2026-12-03T07:49+00:00",
+      "teaser": "Noch im Dezember soll der Bundestag offenbar den Einkauf von Weltraumwaffen im Milliardenwert beschließen. Das geht laut Recherchen aus vertraulichen Unterlagen hervor."
+     },
+     {
+      "title": "Berlin plant offenbar Milliardenpaket für Weltraumwaffen",
+      "url": "https://www.zdfheute.de/politik/ausland/deutschland-china-russland-weltall-ruesten-atom-waffen-100.html",
       "source": "ZDF",
-      "date": "2026-12-03T09:31+01:00",
-      "teaser": "Das Auswärtige Amt hat nach dem Absturz einer russischen Drohne nahe der deutschen Botschaft in Kiew Russlands Botschafter einbestellt. Das teilte Außenminister Wadephul mit."
-     },
-     {
-      "title": "Ukraine-Krieg: Russische Drohne stürzt nahe deutscher Botschaft in Kiew ab",
-      "url": "https://www.sueddeutsche.de/politik/kiew-deutsche-botschaft-einschlag-drohne-li.3589933",
-      "source": "Süddeutsche",
-      "date": "2026-12-02T17:25+00:00",
-      "teaser": "Durch die Wucht der Explosion gingen nach Augenzeugenberichten Fensterscheiben der Botschaft zu Bruch. Im Botschaftsgebäude selbst kam jedoch niemand zu Schaden."
+      "date": "2026-12-03T12:15+01:00",
+      "teaser": "Moskau und China tun es schon und Berlin ist wohl auch kurz davor: Es geht um die Aufrüstung im Weltraum. Schwarz-Rot will angeblich 6,7 Miliarden investieren."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.71,
+    "score": 3.88,
     "items": [
      {
-      "title": "Bundespolitik: Dobrindt: Staatliche Akteure hinter Angriffen auf Supermärkte möglich",
-      "url": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-innenminister-dobrindt-angriffe-supermaerkte-li.3587609",
-      "source": "Süddeutsche",
-      "date": "2026-12-03T06:22+00:00",
-      "teaser": "Die Angriffe auf Kühlanlagen trafen Supermärkte in mehreren europäischen Ländern. Der Bundesinnenminister ordnet sie in eine breitere Bedrohungslage ein – und warnt vor einer neuen Dimension."
-     },
-     {
-      "title": "Deutschland Liveblog: Dobrindt: Staatliche Akteure hinter Angriffen auf Supermärkte möglich",
-      "url": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-dobrindt-staatliche-akteure-hinter-angriffen-auf-supermaerkte-moeglich-faz-110093143.html",
+      "title": "Baden-Württemberg: Auf dem Land gehen die Lehrer aus",
+      "url": "https://www.faz.net/aktuell/politik/inland/in-baden-wuerttemberg-fehlen-auf-dem-land-die-lehrer-accg-201728793.html",
       "source": "FAZ",
-      "date": "2026-12-03T01:15+00:00",
-      "teaser": "Bundesinnenminister sieht die Attacken als Teil einer insgesamt hohen Bedrohungslage +++ Banaszak: Schließe Koalition mit der Linken nicht aus +++ alle Entwicklungen im Liveblog"
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 2.26,
-    "items": [
-     {
-      "title": "Kabinett bringt verschärften Spritpreisdeckel auf den Weg",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/beschluss-spritpreisdeckel-100.html",
-      "source": "Tagesschau",
-      "date": "2026-12-02T12:42+01:00",
-      "teaser": "Wenn der \"Tankrabatt\" zum Jahreswechsel geht, soll der Spritpreisdeckel kommen. Das Kabinett hat nach zähem Ringen eine nachgeschärfte Version auf den Weg gebracht. Einbezogen werden sollen nun auch Autobahntankstellen."
+      "date": "2026-12-03T09:34+00:00",
+      "teaser": "In Baden-Württemberg werden nach einer Prognose der Pädagogischen Hochschulen in den kommenden Jahren viele Lehrer für Real- und Hauptschulen fehlen. Die Gründe dafür sind vielfältig."
      },
      {
-      "title": "Benzinkrise: Bundeskabinett beschließt verschärften Spritpreisdeckel ab Januar",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/spritpreisdeckel-bundesregierung-autobahntankstellen-margen-bundesrat",
-      "source": "Zeit",
-      "date": "2026-12-02T12:59+00:00",
-      "teaser": "Im neuen Jahr sollen die Preise für Benzin und Diesel erneut gedeckelt werden. Der Beschluss der Regierung betrifft auch Autobahntankstellen."
+      "title": "Standort Baden-Württemberg: Platz für Neues",
+      "url": "https://www.sueddeutsche.de/politik/baden-wuerttemberg-cem-oezdemir-standort-wirtschaftskrise-autoindustrie-li.3588395",
+      "source": "Süddeutsche",
+      "date": "2026-12-03T11:04+00:00",
+      "teaser": "Das Sofortprogramm der Regierung Özdemir für die baden-württembergische Wirtschaft soll nichts kosten, aber viel bewirken. Kann das funktionieren?"
      }
     ]
    },
    {
-    "sourceCount": 2,
-    "score": 2.2,
+    "sourceCount": 1,
+    "score": 1.99,
     "items": [
      {
-      "title": "Innenminister wollen leichtere Abschiebung Obdachloser",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/innenministerkonferenz-abschiebung-auslaendischer-obdachloser-100.html",
+      "title": "Blinde Eltern: Die Welt mit den Augen ihrer Kinder sehen",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/blinde-eltern-100.html",
       "source": "Tagesschau",
-      "date": "2026-12-02T13:12+01:00",
-      "teaser": "Seit Jahren kämen Obdachlose aus Osteuropa: Die Innenminister der Länder wollen schärfere Abschieberegeln für EU-Bürger ohne festen Wohnsitz in Deutschland. Sozialverbände warnen vor Benachteiligung Betroffener."
-     },
-     {
-      "title": "Innenministerkonferenz: Innenminister wollen Abschiebung obdachloser EU-Bürger erleichtern",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/abschiebung-obdachlose-eu-buerger-innenministerkonferenz-hamburg-gxe",
-      "source": "Zeit",
-      "date": "2026-12-02T10:49+00:00",
-      "teaser": "Auf Initiative Hamburgs will die Innenministerkonferenz über Abschiebungen obdachloser EU-Bürger beraten. Ihnen soll einfacher die Freizügigkeit entzogen werden können."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.99,
-    "items": [
-     {
-      "title": "Grüne: Grünenchefs verteidigen gescheiterte Satzungsänderung",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/landgericht-berlin-gruene-satzung-einstweilige-verfuegung-felix-banaszak-gxe",
-      "source": "Zeit",
-      "date": "2026-12-03T09:47+00:00",
-      "teaser": "Vor dem anstehenden Grünenparteitag haben sich die Parteivorsitzenden hinter die Änderung ihrer Satzung gestellt. Ein Gericht hatte diese für ungültig erklärt."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.99,
-    "items": [
-     {
-      "title": "Bundesgesundheitsminister: Carsten Linnemann plant 7-Tage-Garantie für Facharzttermine",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/facharzttermine-7-tage-garantie-carsten-linnemann-cdu-gxe",
-      "source": "Zeit",
-      "date": "2026-12-03T09:45+00:00",
-      "teaser": "Für dringende Fälle will Bundesgesundheitsminister Carsten Linnemann einen Facharzttermin in sieben Werktagen garantieren. Ein Modellversuch soll nächstes Jahr starten."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.99,
-    "items": [
-     {
-      "title": "Unfall auf A81: Lkw von Brücke gestürzt",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/stuttgart/lkw-auf-a81-von-bruecke-gestuerzt-100.html",
-      "source": "SWR",
-      "date": "2026-12-03T10:40+01:00",
-      "teaser": "Auf der A81 am Engelbergtunnel ist ein Lkw von der Fahrbahn abgekommen und von einer Brücke gestürzt. Der Fahrer kam mit Verletzungen ins Krankenhaus."
+      "date": "2026-12-03T13:19+01:00",
+      "teaser": "Saiman Mehra und Arya Raoufi-Mehra aus Gelsenkirchen sind blind. Ihr Sohn kann sehen, ebenso wie ihre neugeborene Tochter. Ihre Geschichte zeigt, wie ein selbstbestimmtes Familienleben mit Unterstützung gelingen kann. Von M. und J. Eberl."
      }
     ]
    },
@@ -410,11 +397,11 @@
     "score": 1.98,
     "items": [
      {
-      "title": "Verbessert oder verschlechtert sich die Situation für Beschäftigte mit Behinderung?",
-      "url": "https://www.swr.de/swraktuell/rekord-arbeitslosigkeit-und-anstieg-beschaeftigung-menschen-mit-behinderung-was-stimmt-100.html",
-      "source": "SWR",
-      "date": "2026-12-03T10:39+01:00",
-      "teaser": "Mehr angestellte Menschen mit Schwerbehinderung – das verzeichnet die Arbeitsagentur. Aber Aktion Mensch prangert eine Rekordarbeitslosigkeit an. Was stimmt denn nun?"
+      "title": "Streit bei Grünen wegen neuer Satzung vor Parteitag am Wochenende",
+      "url": "https://www.tagesschau.de/inland/gruene-satzung-gerichtsurteil-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-03T13:14+01:00",
+      "teaser": "In einer Urabstimmung hatten die Grünen ihre Satzung geändert - und die neuen Regeln direkt angewendet. Mehrere Parteimitglieder klagten dagegen und bekamen Recht. Die Parteichefs reagieren kurz vor dem Parteitag gelassen."
      }
     ]
    },
@@ -423,37 +410,63 @@
     "score": 1.97,
     "items": [
      {
-      "title": "Fluten verwüsten Zeltlager in Gaza",
-      "url": "https://www.zdfheute.de/video/gaza-ueberschwemmungen-regen-zeltlager-100.html",
-      "source": "ZDF",
-      "date": "2026-12-03T10:31+01:00",
-      "teaser": "Fehlende wetterfeste Unterkünfte und mangelnde Hilfsgüter verschärfen die Not im Gazastreifen: Für tausende mehrfach vertriebene Familien könnte ein harter Winter bevorstehen."
+      "title": "Mit Behinderung im Job: Widersprüchliche Angaben von Arbeitsagentur und Aktion Mensch geben Rätsel auf",
+      "url": "https://www.swr.de/swraktuell/rekord-arbeitslosigkeit-und-anstieg-beschaeftigung-menschen-mit-behinderung-was-stimmt-102.html",
+      "source": "SWR",
+      "date": "2026-12-03T13:05+01:00",
+      "teaser": "Mehr angestellte Menschen mit Schwerbehinderung - das verzeichnet die Arbeitsagentur. Aber Aktion Mensch prangert eine Rekordarbeitslosigkeit an. Was stimmt denn nun?"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.97,
+    "score": 1.95,
     "items": [
      {
-      "title": "Eigene Drohnen-Technik aus BW ist das Ziel: Wissenschaftler und Polizei überwachen Weihnachtsmarkt",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/drohnenabwehr-tests-ueber-weihnachtsmarkt-polizei-dlr-100.html",
+      "title": "Verendete Graugans in Öpfingen: Vogelgrippe im Alb-Donau-Kreis",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/ulm/vogelgrippe-alb-donau-kreis-graugans-oepfingen-verendet-100.html",
       "source": "SWR",
-      "date": "2026-12-03T10:29+01:00",
-      "teaser": "Forschungsfahrzeuge mit Radar, Kameras und Lasern sichern den Luftraum über dem Stuttgarter Weihnachtsmarkt. Polizei und DLR wollen die Technik für Großveranstaltungen verbessern."
+      "date": "2026-12-03T12:50+01:00",
+      "teaser": "In Baden-Württemberg ist im Alb-Donau-Kreis ein erster Fall von Geflügelgrippe auftaucht. Das Virus wurde bei einer verendeten Wildgans festgestellt. Warum die Behörden dennoch gelassen sind."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.97,
+    "score": 1.94,
     "items": [
      {
-      "title": "Schulbus und Auto kollidieren im Kreis Ravensburg",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/friedrichshafen/schulbus-und-auto-kollidieren-im-kreis-ravensburg-100.html",
+      "title": "Tödliche Spritpanne auf der A6: Geldstrafe und Fahrverbot wegen fahrlässiger Tötung",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/heilbronn/toedlicher-unfall-nach-spritpanne-auf-a6-wohnmobilfahrer-fahrlaessige-toetung-100.html",
       "source": "SWR",
-      "date": "2026-12-03T10:32+01:00",
-      "teaser": "Zwischen Fleischwangen und Fronreute ist ein Schulbus mit einem Pkw zusammengestoßen. Mehrere Menschen wurden verletzt, die Straße ist gesperrt."
+      "date": "2026-12-03T12:43+01:00",
+      "teaser": "Nach einem tödlichen Unfall auf der A6 hat das Amtsgericht Öhringen den Fahrer eines Wohnmobils jetzt wegen fahrlässiger Tötung unter anderem zu einer Geldstrafe verurteilt."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.92,
+    "items": [
+     {
+      "title": "Vier Festnahmen nach Schuss auf fahrendes Auto in Eningen",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/tuebingen/schuss-auto-eningen-verdaechtige-festgenommen-verbindung-tuerkische-mafia-100.html",
+      "source": "SWR",
+      "date": "2026-12-03T12:32+01:00",
+      "teaser": "Nach einem Schuss auf ein Auto im August in Eningen sitzen nun vier Männer in Untersuchungshaft. Dabei wurde ein Mann verletzt. Ermittler sehen mögliche Verbindungen zu türkischer Mafia."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.91,
+    "items": [
+     {
+      "title": "Sachsen-Anhalt: Grüne in Sachsen-Anhalt rufen vor Ministerpräsidentenwahl Gericht an",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenwahl-sachsen-anhalt-wahlverfahren-gruene-klage-landesverfassungsgericht-gxe",
+      "source": "Zeit",
+      "date": "2026-12-03T11:19+00:00",
+      "teaser": "Auf dem Stimmzettel zur Ministerpräsidentenwahl in Sachsen-Anhalt soll es keine Neinstimme geben. Das wollen die Grünen vom Landesverfassungsgericht überprüfen lassen."
      }
     ]
    }
@@ -464,11 +477,11 @@
     "score": 1.99,
     "items": [
      {
-      "title": "Odmowa aborcji. Były zapowiedzi kontroli i kar, dziś NFZ już ich nie prowadzi",
-      "url": "https://www.rp.pl/ochrona-zdrowia/art45581991-odmowa-aborcji-byly-zapowiedzi-kontroli-i-kar-dzis-nfz-juz-ich-nie-prowadzi",
+      "title": "Barbórka i redyk na liście niematerialnego dziedzictwa ludzkości UNESCO",
+      "url": "https://turystyka.rp.pl/nowe-trendy/art45582991-barborka-i-redyk-na-liscie-niematerialnego-dziedzictwa-ludzkosci-unesco",
       "source": "Rzeczpospolita",
-      "date": "2026-12-03T10:44+01:00",
-      "teaser": "Od 2024 r. Narodowy Fundusz Zdrowia przeprowadził 10 działań kontrolnych dotyczących odmów wykonania aborcji. Osiem szpitali zostało ukaranych, a łączna wysokość nałożonych sankcji przekroczyła 1,4 mln zł. Obecnie Fundusz nie prowadzi już kontroli w tej sprawie – informuje Rynek Zdrowia."
+      "date": "2026-12-03T13:21+01:00",
+      "teaser": "Polskie tradycje górnicze, w tym obchody Barbórki, a także zwyczaj organizowania redyków zostały objęte ochroną UNESCO. Decyzje o wpisach na listę niematerialnego dziedzictwa ludzkości zapadły podczas 21. sesji Międzyrządowego Komitetu ds. Ochrony Niematerialnego Dziedzictwa Kulturowego, która odbyw"
      }
     ]
    },
@@ -477,11 +490,11 @@
     "score": 1.99,
     "items": [
      {
-      "title": "Niemcy wzywają rosyjskiego ambasadora. Powodem uszkodzenie placówki dyplomatycznej w Kijowie",
-      "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33162432,niemcy-wzywaja-rosyjskiego-ambasadora-powodem-uszkodzenie-placowki.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "source": "Gazeta Wyborcza",
-      "date": "2026-12-03T09:47+00:00",
-      "teaser": "Niemiecki minister spraw zagranicznych, Johann Wadephul, polecił w czwartek wezwać ambasadora Rosji do siedziby MSZ w Berlinie. Powodem jest incydent, do którego doszło podczas ataku na Kijów."
+      "title": "Sondaż: Przemysław Czarnek wygrywa wśród wyborców PiS jako kandydat na premiera",
+      "url": "https://www.rp.pl/polityka/art45583051-sondaz-przemyslaw-czarnek-wygrywa-wsrod-wyborcow-pis-jako-kandydat-na-premiera",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-03T13:18+01:00",
+      "teaser": "Wyborcy PiS najczęściej wskazują Przemysława Czarnka, jako preferowanego przez nich kandydata partii na premiera - wynika z sondażu Instytutu Badań Pollster dla „Super Expressu”."
      }
     ]
    },
@@ -490,11 +503,11 @@
     "score": 1.99,
     "items": [
      {
-      "title": "Tusk: Oczekuję przestrzegania zobowiązań od sojuszników NATO",
-      "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33162531,tusk-oczekuje-przestrzegania-zobowiazan-od-sojusznikow-nato.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "title": "Polska zabiega o ograniczenie wiz dla Rosjan. Wiceminister: Ta lawina już ruszyła",
+      "url": "https://wiadomosci.gazeta.pl/polityka/7,198013,33162731,polska-zabiega-o-ograniczenie-wiz-dla-rosjan-wiceminister.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
       "source": "Gazeta Wyborcza",
-      "date": "2026-12-03T09:41+00:00",
-      "teaser": "Donald Tusk we wpisie na platformie X zadeklarował, że Polska będzie zawsze przestrzegać zobowiązań wynikających z członkostwa w Sojuszu Północnoatlantyckim."
+      "date": "2026-12-03T12:20+00:00",
+      "teaser": "Polska zabiega o ograniczenie liczby wiz turystycznych wydawanych obywatelom Rosji - powiedział w czwartek w Brukseli wiceminister spraw wewnętrznych i administracji Maciej Duszczyk. Przyznał, że także państwa UE, które dotychczas wydawały najwięcej takich wiz, chcą wprowadzić ograniczenia."
      }
     ]
    },
@@ -503,11 +516,11 @@
     "score": 1.98,
     "items": [
      {
-      "title": "Czy srebrne tsunami porwie inwestorów",
-      "url": "https://www.rp.pl/nieruchomosci/art45577161-czy-srebrne-tsunami-porwie-inwestorow",
+      "title": "Bezprecedensowa decyzja w Norwegii. Partia Pracy odsuwa szefa Komitetu Noblowskiego",
+      "url": "https://www.rp.pl/polityka/art45582921-bezprecedensowa-decyzja-w-norwegii-partia-pracy-odsuwa-szefa-komitetu-noblowskiego",
       "source": "Rzeczpospolita",
-      "date": "2026-12-03T10:36+01:00",
-      "teaser": "Popyt na mieszkania i domy dla starszych, z różnymi udogodnieniami, ale także z wyspecjalizowaną, długoterminową opieką, jest nieograniczony. Rośnie i będzie rósł także w Polsce."
+      "date": "2026-12-03T13:16+01:00",
+      "teaser": "Rządząca w Norwegii Partia Pracy nie zgłosi obecnego przewodniczącego Komitetu Noblowskiego Jørgena Watne Frydnesa na kolejną kadencję. To pierwszy taki przypadek w 125-letniej historii Pokojowej Nagrody Nobla."
      }
     ]
    },
@@ -516,37 +529,11 @@
     "score": 1.98,
     "items": [
      {
-      "title": "Walczyli o właściciela TVN. W tym czasie rozmawiali z najemnikiem mieszkającym w Rosji",
-      "url": "https://www.rp.pl/media/art45581851-walczyli-o-wlasciciela-tvn-w-tym-czasie-rozmawiali-z-najemnikiem-mieszkajacym-w-rosji",
+      "title": "Konkurs na prezesa AOTMiT. Ministerstwo podało, ilu jest kandydatów",
+      "url": "https://www.rp.pl/kraj/art45582691-konkurs-na-prezesa-aotmit-ministerstwo-podalo-ilu-jest-kandydatow",
       "source": "Rzeczpospolita",
-      "date": "2026-12-03T10:36+01:00",
-      "teaser": "Przedstawiciele kierownictwa Skydance rozmawiali o możliwej współpracy biznesowej z Abrahamem Golanem, najemnikiem mieszkającym w Rosji i związanym z objętym sankcjami koncernem zbrojeniowym Rostec – ustalił brytyjski dziennik „The Guardian”."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.98,
-    "items": [
-     {
-      "title": "\"Lodowisko\" na drogach i chodnikach. IMGW wydało ostrzeżenia",
-      "url": "https://wiadomosci.gazeta.pl/pogoda-i-klimat/7,198071,33162362,lodowisko-na-drogach-i-chodnikach-imgw-wydalo-ostrzezenia.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "source": "Gazeta Wyborcza",
-      "date": "2026-12-03T09:39+00:00",
-      "teaser": "Instytut Meteorologii i Gospodarki Wodnej wydał ostrzeżenia dla 14 województw przed marznącymi opadami deszczu powodującymi miejscami gołoledź. W Warszawie piesi ślizgają się po chodnikach, w Łodzi rośnie liczba kolizji drogowych, a w Bydgoszczy występują poważne utrudnienia w komunikacji miejskiej."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.98,
-    "items": [
-     {
-      "title": "Kto powinien być kandydatem PiS na premiera? Wyborcy partii są podzieleni",
-      "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33162415,kto-powinien-byc-kandydatem-pis-na-premiera-wyborcy-partii.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "source": "Gazeta Wyborcza",
-      "date": "2026-12-03T09:37+00:00",
-      "teaser": "29 proc. wyborców PiS uważa, że obecny kandydat na premiera z tej partii, jest najlepszym wyborem - wynika z sondażu pracowni Pollster dla \"Super Expressu\"."
+      "date": "2026-12-03T13:13+01:00",
+      "teaser": "W odpowiedzi na ogłoszony przez Ministerstwo Zdrowia konkurs na nowego prezesa Agencji Oceny Technologii Medycznych i Taryfikacji (AOTMiT) wpłynęły cztery oferty – dowiedział się w resorcie Rynek Zdrowia."
      }
     ]
    },
@@ -555,11 +542,24 @@
     "score": 1.97,
     "items": [
      {
-      "title": "Gdy jedna specjalizacja już nie wystarcza. Studia podyplomowe i kompetencje, które zmieniają kariery",
-      "url": "https://edukacja.rp.pl/uczelnie-wyzsze/art45569091-gdy-jedna-specjalizacja-juz-nie-wystarcza-studia-podyplomowe-i-kompetencje-ktore-zmieniaja-kariery",
+      "title": "„Mierzymy się z najtrudniejszym kryzysem w historii”. Szef JSW o przyszłości spółki",
+      "url": "https://www.rp.pl/biznes/art45582681-mierzymy-sie-z-najtrudniejszym-kryzysem-w-historii-szef-jsw-o-przyszlosci-spolki",
       "source": "Rzeczpospolita",
-      "date": "2026-12-03T10:27+01:00",
-      "teaser": "Co łączy prezesa sądu, menedżera odpowiedzialnego za strategię przedsiębiorstwa i specjalistę ds. bezpieczeństwa? Każdy z nich może znaleźć się w sytuacji, w której wiedza zdobyta podczas studiów i lata doświadczenia zawodowego przestają wystarczać. Niekoniecznie dlatego, że zmienia zawód. Częściej "
+      "date": "2026-12-03T13:04+01:00",
+      "teaser": "Jastrzębska Spółka Węglowa wciąż przynosi straty, choć ostatnie wyniki wskazują na poprawę. W rozmowie z portalem WNP Tomasz Gawlik, pełniący obowiązki prezesa JSW, wyjaśnił, na czym polega obecny kryzys i co może pomóc spółce odzyskać rentowność."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "Bogusław Chrabota: Władysław Kosiniak-Kamysz i Sławomir Mentzen bliżej niż się wydaje",
+      "url": "https://www.rp.pl/opinie-polityczno-spoleczne/art45582411-boguslaw-chrabota-wladyslaw-kosiniak-kamysz-i-slawomir-mentzen-blizej-niz-sie-wydaje",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-03T13:03+01:00",
+      "teaser": "Ludziom PiS się wydaje, że rozdają karty na prawicy. Ale po spotkaniu Władysława Kosiniaka-Kamysza ze Sławomirem Mentzenem mam przekonanie, że właśnie uciera się nowy układ, który zastąpi dotychczasową polaryzację. I co ciekawe, większość Polaków, zwłaszcza z młodego pokolenia, tego oczekuje."
      }
     ]
    },
@@ -568,11 +568,37 @@
     "score": 1.96,
     "items": [
      {
-      "title": "Troski do niszczarki. Na lotnisku w Helsinkach powstał punkt odprawy bagażu emocjonalnego",
-      "url": "https://turystyka.rp.pl/nowe-trendy/art45581351-troski-do-niszczarki-na-lotnisku-w-helsinkach-powstal-punkt-odprawy-bagazu-emocjonalnego",
+      "title": "„Zimowa ścieżka rowerowa” nad Bałtykiem. Powstaje tylko o tej porze roku",
+      "url": "https://sukces.rp.pl/w-podrozy/art45581621-kilkaset-kilometrow-sciezki-rowerowej-nad-baltykiem-powstaje-tylko-o-tej-porze-roku",
       "source": "Rzeczpospolita",
-      "date": "2026-12-03T10:21+01:00",
-      "teaser": "Lotnisko w Helsinkach uruchomiło „punkt zrzutu bagażu emocjonalnego” („Emotional Baggage Drop”), w którym podróżni mogą symbolicznie zostawić swoje zmartwienia przed rozpoczęciem pobytu w Finlandii. To pierwsza taka akcja na świecie – podkreślają jej organizatorzy."
+      "date": "2026-12-03T13:00+01:00",
+      "teaser": "Zima nie jest ulubioną porą roku rowerzystów, ale są też zalety tej pory roku. Gdy ściśnie mróz, nad Bałtykiem powstaje samoistnie nowa ścieżka rowerowa, która wiedzie wzdłuż wybrzeża."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.95,
+    "items": [
+     {
+      "title": "Więcej niż SUV. Porsche Cayenne Black Edition – sportowe emocje w wyjątkowej ofercie",
+      "url": "https://sukces.rp.pl/samochody/art45526621-wiecej-niz-suv-porsche-cayenne-black-edition-sportowe-emocje-w-wyjatkowej-ofercie",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-03T12:52+01:00",
+      "teaser": "Ponad dwie dekady temu Porsche Cayenne wywołało niemałe zamieszanie. Dziś trudno wyobrazić sobie gamę niemieckiej marki bez tego modelu, który łączy osiągi samochodu sportowego z przestrzenią i komfortem luksusowego SUV-a. W wersji Black Edition ma bogate wyposażenie, charakterystyczne czarne detale"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.95,
+    "items": [
+     {
+      "title": "Już nie Mercedes, ale Stellantis pokieruje lobby europejskich producentów aut",
+      "url": "https://moto.rp.pl/tu-i-teraz/art45582971-juz-nie-mercedes-ale-stellantis-pokieruje-lobby-europejskich-producentow-aut",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-03T12:51+01:00",
+      "teaser": "Od 1 stycznia 2027 r. na czele Europejskiego Stowarzyszenia Producentów Samochodów (ACEA) stanie Antonio Filosa, dyrektor generalny koncernu Stellantis. Zastąpi Olę Källeniusa, szefa Mercedes-Benz Group, który kierował organizacją przez ostatnie dwa lata. Zmiana warty przypada na moment, w którym br"
      }
     ]
    },
@@ -581,37 +607,24 @@
     "score": 1.94,
     "items": [
      {
-      "title": "Georgette Mosbacher doradza Orlenowi. Chodzi o kontrakty na amerykański gaz",
-      "url": "https://energia.rp.pl/gaz/art45581591-georgette-mosbacher-doradza-orlenowi-chodzi-o-kontrakty-na-amerykanski-gaz",
+      "title": "Ceny paliw znów w górę. Kierowcy odczują podwyżki",
+      "url": "https://energia.rp.pl/paliwa/art45582361-ceny-paliw-znow-w-gore-kierowcy-odczuja-podwyzki",
       "source": "Rzeczpospolita",
-      "date": "2026-12-03T10:10+01:00",
-      "teaser": "Georgette Mosbacher, była ambasador USA w Polsce, doradza Orlenowi m.in. w sprawie zakupów amerykańskiego gazu LNG – ujawnił portal Business Insider. Była dyplomatka od lat zna osobiście Donalda Trumpa i ma rozległe kontakty w amerykańskim biznesie oraz w kierownictwie Partii Republikańskiej."
+      "date": "2026-12-03T12:46+01:00",
+      "teaser": "Kurs ropy naftowej ponownie rośnie, a wraz z nim drożeją produkty rafineryjne. Kierowcy już w najbliższych dniach mogą zapłacić więcej za benzynę i olej napędowy. Tymczasem w połowie grudnia ma zapaść decyzja dotycząca przyszłości programu CPN."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.93,
+    "score": 1.94,
     "items": [
      {
-      "title": "Zakup ciężarówki jako inwestycja firmowa – jak ocenić opłacalność rozwoju floty na 2027 rok?",
-      "url": "https://www.rp.pl/transport/art45581641-zakup-ciezarowki-jako-inwestycja-firmowa-jak-ocenic-oplacalnosc-rozwoju-floty-na-2027-rok",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-03T10:00+01:00",
-      "teaser": "Jesień 2026 roku to dobry moment, by podsumować dotychczasową eksploatację floty i zaplanować zakupy na kolejny rok. Wybierając ciężarówkę, warto spojrzeć nie tylko na cenę i przewidywane koszty utrzymania, lecz także na wymagania obsługiwanych tras, specyfikę kontraktów i warunki pracy kierowcy. Od"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.93,
-    "items": [
-     {
-      "title": "\"Washington Post\": \"Trump szuka nowego szefa Pentagonu\". Biały Dom: Kompletna bzdura",
-      "url": "https://wiadomosci.gazeta.pl/polityka/7,198013,33162261,washington-post-trump-szuka-nowego-szefa-pentagonu-bialy.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "source": "Gazeta Wyborcza",
-      "date": "2026-12-03T09:01+00:00",
-      "teaser": "Amerykański prezydent pytał swoich doradców, kto mógłby zastąpić Pete'a Hegsetha na stanowisku szefa Pentagonu - ustalił nieoficjalnie \"Washington Post\". Ewentualnych planów odwołania polityka nie potwierdza jednak Biały Dom."
+      "title": "Sikorski ostrzega przed Rosją i krytykuje Weidel: „rosyjskie kłamstwa”",
+      "url": "https://www.dw.com/pl/sikorski-ostrzega-przed-rosją-i-krytykuje-weidel-rosyjskie-kłamstwa/a-80128840?maca=pol-rss-pol-all-1492-xml-mrss",
+      "source": "Deutsche Welle (Polen)",
+      "date": "2026-12-03T11:41+00:00",
+      "teaser": "Szef polskiej dyplomacji Radosław Sikorski ostrzegł przed eskalacją działań Kremla i uderzył w liderkę AfD za powielanie „rosyjskich kłamstw”."
      }
     ]
    }
@@ -619,7 +632,7 @@
   "Wirtschaft & Börse": [
    {
     "sourceCount": 4,
-    "score": 7.99,
+    "score": 7.78,
     "items": [
      {
       "title": "Nvidia-Chefjurist bringt Konzernchef Huang unter Druck",
@@ -646,27 +659,67 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.97,
+    "score": 3.98,
     "items": [
      {
       "title": "UK minister says ‘nobody is underestimating’ cyber threat after US tech giants urge switch to advanced encryption – business live",
       "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
       "source": "The Guardian",
-      "date": "2026-12-03T09:30+00:00",
-      "teaser": "Coalition of companies including Anthropic, Microsoft and OpenAI call on organisations to implement advanced encryption across their systems ‘as soon as possible’ However, Tory leader Kemi Badenoch accused the government of being slow to wake up to threats to Britain’s cyber security, while Reform U"
+      "date": "2026-12-03T12:14+00:00",
+      "teaser": "Coalition of companies including Anthropic, Microsoft and OpenAI call on organisations to implement advanced encryption across their systems ‘as soon as possible’ This week, the National Security Agency told operators of national security systems to accelerate their move to post-quantum cryptography"
      },
      {
-      "title": "Tech firms and US warn of urgent encryption threat",
-      "url": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
+      "title": "FirstFT: Tech firms and US warn of urgent encryption threat",
+      "url": "https://www.ft.com/content/ce38c7d0-13b6-4dbf-a939-93d15781d07b?syn-25a6b1a6=1",
       "source": "Financial Times",
-      "date": "2026-12-03T07:08+00:00",
-      "teaser": "National Security Agency says discoveries by AI companies show ‘significant’ risk to cryptographic systems"
+      "date": "2026-12-03T10:53+00:00",
+      "teaser": "Also in today’s newsletter: Supreme Court justices split over assault rifle ban and Warren Buffett’s five lessons on investing"
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.78,
+    "score": 3.97,
+    "items": [
+     {
+      "title": "Business-Ticker: Urteil im Wirecard-Prozess soll im Januar 2027 gefällt werden",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-wirecard-urteil-gegen-braun-und-andere-soll-im-januar-2027-gefaellt-werden-faz-200452404.html",
+      "source": "FAZ",
+      "date": "2026-12-03T10:40+00:00",
+      "teaser": "Freisprüche im größten deutschen Betrugsfall kaum zu erwarten +++ US-Konzerne wollen neue Digitalverschlüsselung +++ Nvidia-Chefjurist bringt Huang unter Druck +++ alle Neuigkeiten im Unternehmen-Liveblog"
+     },
+     {
+      "title": "Wirecard: Urteil im Wirecard-Prozess für Mitte Januar angekündigt",
+      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/wirecard-urteil-im-wirecard-prozess-fuer-mitte-januar-angekuendigt/100274748.html",
+      "source": "Handelsblatt (Finanzen)",
+      "date": "2026-12-03T12:06+00:00",
+      "teaser": "Der Prozess hat sich mehrmals verzögert. Nach vier Jahren steht aber das Ende des Strafprozesses bevor. Das Gericht stellte nun den Fahrplan für die Endphase des Verfahrens vor."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.94,
+    "items": [
+     {
+      "title": "Milliardäre: Zahl steigt auf Rekordhoch – Deutschland Spitzenreiter in Europa",
+      "url": "https://www.spiegel.de/wirtschaft/milliardaere-zahl-steigt-auf-rekordhoch-deutschland-spitzenreiter-in-europa-a-ed0970ff-3fea-4406-b93b-fab2041bce5a#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-12-03T12:42+01:00",
+      "teaser": "Berechnungen der Schweizer Großbank UBS zufolge steigen immer mehr Menschen zu Milliardären auf, auch in Deutschland. Ein Großteil des Milliardärsvermögens liegt in den USA."
+     },
+     {
+      "title": "Strompreis steigt auf Rekordhoch",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/strompreis-sportmarkt-deutschland-rekord-2026-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-03T12:05+01:00",
+      "teaser": "Die Strompreise an der Börse erreichen heute einen Rekordwert für das laufende Jahr. Gerade Verbraucher mit dynamischen Tarifen sollten deshalb auf ihren Verbrauch achten."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.56,
     "items": [
      {
       "title": "UK petrol prices fall by record 16p a litre in November",
@@ -686,27 +739,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.7,
-    "items": [
-     {
-      "title": "Nvidia-Affäre: Jensen Huang ist wieder da – und kämpft mit den Folgen seiner Affären",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-affaere-jensen-huang-ist-wieder-da-und-kaempft-mit-den-folgen-seiner-affaeren-a-08e560f9-58a2-48fb-b8d9-41d7461b7ce0#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-02T14:35+01:00",
-      "teaser": "Die Nvidia-Entwicklermesse GTC ist bekannt für ihre Rockkonzert-Atmosphäre, vor allem wegen Jensen Huang. Nun musste ein anderer auf die Bühne. Der Firmenchef hatte einen Termin, den er sich gern erspart hätte."
-     },
-     {
-      "title": "Nvidia-Affäre: Die Sicherheit verhökert",
-      "url": "https://www.faz.net/aktuell/wirtschaft/nvidia-chips-in-china-wie-washington-die-westliche-sicherheit-verspielte-201736280.html",
-      "source": "FAZ",
-      "date": "2026-12-03T06:14+00:00",
-      "teaser": "Nvidias Spitzenchips entscheiden die Zukunft der Welt. Trotzdem sind sie massenhaft nach China gelangt – weil Washington lange zugesehen hat."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 2.69,
+    "score": 2.47,
     "items": [
      {
       "title": "Was Anleger von Warren Buffett lernen können",
@@ -726,47 +759,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 2.51,
-    "items": [
-     {
-      "title": "Spritpreisdeckel: Nachschärfung bringt Autofahrern 10 bis 15 Euro im Jahr",
-      "url": "https://www.spiegel.de/wirtschaft/spritpreisdeckel-nachschaerfung-bringt-autofahrern-laut-modellrechnung-10-bis-15-euro-im-jahr-a-9dff5dd6-e1be-4c86-a767-d011d13f035d#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-02T16:59+01:00",
-      "teaser": "Die Bundesregierung hat ihre Pläne für eine Obergrenze beim Kraftstoff nachgeschärft. Die rechnerische Entlastung fällt für Autofahrer laut Ökonomen rund dreimal so hoch aus wie nach dem ursprünglichen Entwurf."
-     },
-     {
-      "title": "Spritpreisdeckel: Spritpreisdeckel spart Autofahrern bis zu 15 Euro im Jahr",
-      "url": "https://www.zeit.de/mobilitaet/2026-12/spritpreisdeckel-benzin-diesel-autofahrer-bundesregierung-rwi",
-      "source": "Zeit",
-      "date": "2026-12-02T14:28+00:00",
-      "teaser": "Nach dem Beschluss zum Spritdeckel sparen Haushalte laut Wirtschaftsforschern jährlich dreimal so viel wie ursprünglich geplant. Der Deckel entlaste dennoch kaum."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 2.47,
-    "items": [
-     {
-      "title": "Britons should open two bank accounts in case of AI cyber-attacks, says minister",
-      "url": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks",
-      "source": "The Guardian",
-      "date": "2026-12-02T15:27+00:00",
-      "teaser": "Kanishka Narayan urges public to protect themselves financially, after government warnings to stock up on food and water Britons should consider having two bank accounts to protect themselves against the risk of cyber-attacks and AI-related disruption, a minister has said. Hard on the heels of gover"
-     },
-     {
-      "title": "Open second bank account in case of cyber shutdown, Britons told",
-      "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-02T14:48+00:00",
-      "teaser": "The AI minister tells the BBC people should consider having two bank accounts as a precaution."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 2.41,
+    "score": 2.19,
     "items": [
      {
       "title": "Paket-Boom: DHL sortiert so viele Pakete am Tag wie noch nie",
@@ -786,53 +779,66 @@
    },
    {
     "sourceCount": 1,
-    "score": 2.0,
+    "score": 1.99,
     "items": [
      {
-      "title": "Marktbericht: US-Geldpolitik steht im Fokus der Anleger",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-178.html",
-      "source": "Tagesschau",
-      "date": "2026-12-03T10:48+01:00",
-      "teaser": "Der DAX rückt weiter vor - trotz schwacher US-Technologietitel. Vor dem US-Arbeitsmarktbericht am Freitag könnten die Anleger aber eher zurückhaltend bleiben."
+      "title": "Dax aktuell: Dax notiert unverändert – Jenoptik-Aktie gewinnt",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-notiert-unveraendert-jenoptik-aktie-gewinnt/100274656.html",
+      "source": "Handelsblatt",
+      "date": "2026-12-03T12:18+00:00",
+      "teaser": "Der Dax kann an die Gewinne von Mittwoch kaum anschließen und setzt seine Erholungsphase aus. Im Fokus stehen die Entwicklungen beim KI-Chipriesen Nvidia und neue Wirtschaftsdaten."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 2.0,
+    "score": 1.99,
     "items": [
      {
-      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-03T09:48+00:00",
-      "teaser": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing."
+      "title": "Vinted could double its valuation to €16bn in new fundraising talks",
+      "url": "https://www.theguardian.com/business/2026/dec/03/vinted-app-valuation-fundraising-ebay-facebook-marketplace",
+      "source": "The Guardian",
+      "date": "2026-12-03T12:24+00:00",
+      "teaser": "App capitalises on popularity of secondhand clothes shopping, as it takes on eBay and Facebook Marketplace ‘Give every item a long life’: Vinted boss on how the site is moving beyond fashion Business live – latest updates Vinted, the secondhand sales app beloved by bargain hunters, is reportedly see"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 2.0,
+    "score": 1.99,
     "items": [
      {
-      "title": "'Christmas arrives' for Alstom with £1.7bn rail deal",
-      "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-03T09:50+00:00",
-      "teaser": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby."
+      "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+      "url": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
+      "source": "New York Times",
+      "date": "2026-12-03T12:23+00:00",
+      "teaser": "Leading A.I. companies echoed government warnings about encryption systems. The price of Bitcoin plunged on fears about vulnerabilities in the security underpinning cryptocurrencies."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 2.0,
+    "score": 1.98,
     "items": [
      {
-      "title": "Submit your questions: Will Britain’s economic recovery last?",
-      "url": "https://www.ft.com/content/2108c8f9-ebcb-479c-93ca-b11fdad37872?syn-25a6b1a6=1",
+      "title": "Russia hits Kyiv shopping centre",
+      "url": "https://www.ft.com/content/61b954f1-fa46-4799-b941-664284e127de",
       "source": "Financial Times",
-      "date": "2026-12-03T09:49+00:00",
-      "teaser": "Take part in a live Ask an Expert Q&A with the FT’s economics editors today, Thursday, December 3, at 1pm GMT"
+      "date": "2026-12-03T12:13+00:00",
+      "teaser": "Daytime strikes increasingly target once-shielded areas of Ukrainian capital"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "Digitale Dokumente: EU erlaubt Fahrzeugschein auf dem Handy",
+      "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/eu-erlaubt-fahrzeugschein-auf-dem-handy-accg-201741242.html",
+      "source": "FAZ",
+      "date": "2026-12-03T12:05+00:00",
+      "teaser": "Für manche deutsche Autofahrer ist der Fahrzeugschein im Handschuhfach oder Geldbeutel schon jetzt Geschichte. Künftig reicht der digitale Nachweis auch im Ausland."
      }
     ]
    }
@@ -840,7 +846,7 @@
   "Sport": [
    {
     "sourceCount": 2,
-    "score": 9.51,
+    "score": 9.29,
     "favorite": true,
     "items": [
      {
@@ -861,63 +867,43 @@
    },
    {
     "sourceCount": 1,
-    "score": 7.89,
+    "score": 7.95,
     "favorite": true,
     "items": [
      {
-      "title": "El infalible Raphinha, de récord en el Pichichi y en los penaltis",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261203/1004258620/raphinha.html",
+      "title": "Pedri es un genio hasta recuperando: 10 ante el Atleti",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261203/1004258720/pedri-genio-recuperando-10-atleti.html",
       "source": "Mundo Deportivo (Barça)",
-      "date": "2026-12-03T09:30+01:00",
-      "teaser": "Raphinha no para. Ante el Atlético, el reconvertido delantero centro del Barça sumó de penalti su 19 tanto en LaLiga , el 23 en lo que llevamos de temporada, que son cinco más que los que lleva Mbappé. Un Pichichi que va rompiendo registros cuando aún falta todo el mes de diciembre."
+      "date": "2026-12-03T12:48+01:00",
+      "teaser": "Pedri es una pieza indispensable para el Barça , no solo por lo que genera, hace jugar y dar sentido a cada posesión, sino también por su enorme trabajo sin balón. Más allá de los pases y asistencias, el centrocampista canario recuperó hasta 10 balones contra el Atlético, la misma cantidad que dos p"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 7.8100000000000005,
+    "score": 7.87,
     "favorite": true,
     "items": [
      {
-      "title": "7 fijos en el once para los partidos de gran exigencia",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261203/1004258609/once-gala-flick-7-jugadores-fijos.html",
+      "title": "El impacto Lamine no tiene límite: 15 goles y 15 asistencias",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261203/1004258702/impacto-lamine-no-limite-15-goles-15-asistencias.html",
       "source": "Mundo Deportivo (Barça)",
-      "date": "2026-12-03T08:36+01:00",
-      "teaser": "En los 20 partidos que llevamos de temporada, 15 de LaLiga y 5 de la Champions League , el Barça ha tenido cuatro partidos de una máxima exigencia competitiva ante rivales que le disputan todo, el último de ellos ante el Atlético , que terminó con victoria azulgrana por 2-1. Estos cuatro encuentros,"
+      "date": "2026-12-03T11:52+01:00",
+      "teaser": "Con 15 goles y 15 asistencias, el impacto de Lamine Yamal en este Barça se multiplica a cada partido. Y eso que sólo se llevan jugados 20 partidos oficiales de la temporada. Sus 30 contribuciones de gol de los 76 que lleva el Barça, un 39,47% del total, son mucho más que una cifra: son 30 pinceladas"
      }
     ]
    },
    {
-    "sourceCount": 4,
-    "score": 7.18,
+    "sourceCount": 3,
+    "score": 4.62,
     "items": [
      {
-      "title": "DFB-Pokal: Eintracht Frankfurt nach Sieg über Borussia Dortmund im Viertelfinale",
-      "url": "https://www.spiegel.de/sport/fussball/dfb-pokal-eintracht-frankfurt-nach-sieg-ueber-borussia-dortmund-im-viertelfinale-a-97660572-fdf3-4b08-8656-4502230fc41f#ref=rss",
+      "title": "DFB-Pokal: RB Leipzig besiegt Bayer Leverkusen bei Neun-Tore-Spektakel",
+      "url": "https://www.spiegel.de/sport/fussball/dfb-pokal-rb-leipzig-besiegt-bayer-leverkusen-bei-neun-tore-spektakel-a-27f38fc7-0f1f-490c-b800-01bde8b2d5f1#ref=rss",
       "source": "Spiegel",
-      "date": "2026-12-03T00:07+01:00",
-      "teaser": "Tabellenführer Dortmund ist raus aus dem Pokal. Frankfurt feiert seine zwei Nationalstürmer, besonders Younes Ebnoutalib ist kaum zu halten. Entschieden wurde das Spiel aber von einem Ex-BVB-Talent – per Rempler."
+      "date": "2026-12-02T20:54+01:00",
+      "teaser": "Ständig wechselnde Führungen, neun Tore, zwei Platzverweise: Die Achtelfinalpartie zwischen Leverkusen und Leipzig war ein 120-minütiger Aufreger. Der SC Freiburg setzt sich knapp beim 1. FC Kaiserslautern durch."
      },
-     {
-      "title": "5:2 gegen Dortmund: Eintracht Frankfurt spektakulär im Pokal-Viertelfinale",
-      "url": "https://www.faz.net/aktuell/sport/fussball/dfb-pokal-eintracht-frankfurt-schlaegt-borussia-dortmund-mit-5-2-201712059.html",
-      "source": "FAZ",
-      "date": "2026-12-02T21:48+00:00",
-      "teaser": "Nach einer torreichen zweiten Halbzeit schlägt Frankfurt einen stark aufspielenden BVB. Die Gäste machen sich dabei selbst das Leben schwer und fallen in den Schlussminuten auseinander."
-     },
-     {
-      "title": "DFB-Pokal: Dortmund kegelt sich gegen Frankfurt selbst raus",
-      "url": "https://www.sportschau.de/fussball/dfbpokal/dortmund-kegelt-sich-gegen-frankfurt-selbst-raus,spielbericht-dfb-pokal-frankfurt-dortmund-100.html",
-      "source": "Sportschau",
-      "date": "2026-12-02T22:59+01:00",
-      "teaser": "Der BVB war im DFB-Pokalspiel bei Eintracht Frankfurt eigentlich lange die bessere Mannschaft, kassierte am Ende aber eine echte Klatsche."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 2.83,
-    "items": [
      {
       "title": "DFB-Pokal: Leipzig gewinnt Pokalkrimi gegen Leverkusen mit 5:4",
       "url": "https://www.faz.net/aktuell/sport/fussball/dfb-pokal-rb-leipzig-gewinnt-spektakulaeres-spiel-bei-bayer-leverkusen-201712067.html",
@@ -936,7 +922,27 @@
    },
    {
     "sourceCount": 2,
-    "score": 2.69,
+    "score": 3.81,
+    "items": [
+     {
+      "title": "DFB-Pokal: Eintracht Frankfurt nach Sieg über Borussia Dortmund im Viertelfinale",
+      "url": "https://www.spiegel.de/sport/fussball/dfb-pokal-eintracht-frankfurt-nach-sieg-ueber-borussia-dortmund-im-viertelfinale-a-97660572-fdf3-4b08-8656-4502230fc41f#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-12-03T00:07+01:00",
+      "teaser": "Tabellenführer Dortmund ist raus aus dem Pokal. Frankfurt feiert seine zwei Nationalstürmer, besonders Younes Ebnoutalib ist kaum zu halten. Entschieden wurde das Spiel aber von einem Ex-BVB-Talent – per Rempler."
+     },
+     {
+      "title": "DFB-Pokal: Dortmund kegelt sich gegen Frankfurt selbst raus",
+      "url": "https://www.sportschau.de/fussball/dfbpokal/dortmund-kegelt-sich-gegen-frankfurt-selbst-raus,spielbericht-dfb-pokal-frankfurt-dortmund-100.html",
+      "source": "Sportschau",
+      "date": "2026-12-02T22:59+01:00",
+      "teaser": "Der BVB war im DFB-Pokalspiel bei Eintracht Frankfurt eigentlich lange die bessere Mannschaft, kassierte am Ende aber eine echte Klatsche."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 2.47,
     "items": [
      {
       "title": "Deutsche Trainer: Wie Hürzeler, Rose und Co. die englische Konkurrenz überflügeln",
@@ -956,133 +962,14 @@
    },
    {
     "sourceCount": 1,
-    "score": 2.0,
-    "items": [
-     {
-      "title": "Pro Ref admits VAR error over Gyokeres handball",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-03T09:48+00:00",
-      "teaser": "Pro Ref writes to Manchester City acknowledging there should have been a VAR penalty review for handball by Arsenal's Viktor Gyokeres."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.99,
-    "items": [
-     {
-      "title": "Kompanys Optionen für den Schlussspurt - und die Punkte bei Paderborn",
-      "url": "https://www.kicker.de/kompanys-optionen-fuer-den-schlussspurt-und-die-punkte-bei-paderborn-1277281/artikel#omrss",
-      "source": "kicker",
-      "date": "2026-12-03T09:40+00:00",
-      "teaser": "Nach dem 6:1 gegen Hertha BSC geht es für den FC Bayern am Freitagabend weiter gegen den SC Paderborn. Einem jungen Stürmer winkt die nächste Chance."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
     "score": 1.98,
     "items": [
      {
-      "title": "Geschäftsführer Berge verlässt Energie Cottbus",
-      "url": "https://www.kicker.de/geschaeftsfuehrer-berge-verlaesst-energie-cottbus-1277417/artikel#omrss",
+      "title": "Michel: \"Ich kann vielen Mannschaften helfen\"",
+      "url": "https://www.kicker.de/michel-ich-kann-vielen-mannschaften-helfen-1277117/artikel#omrss",
       "source": "kicker",
-      "date": "2026-12-03T09:33+00:00",
-      "teaser": "Mit sofortiger Wirkung beendet Sebastian Berge seine Tätigkeit als Geschäftsführer bei Energie Cottbus aus persönlichen Gründen."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.98,
-    "items": [
-     {
-      "title": "Neue St.-Pauli-Hymne: Es klingt nach Abstieg pur",
-      "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/neue-stadion-hymne-vom-fc-st-pauli-das-klingt-nach-abstieg-pur-201724669.html",
-      "source": "FAZ",
-      "date": "2026-12-03T09:39+00:00",
-      "teaser": "Der Text des neuen Stadion-Songs des FC St. Pauli preist das ewige Unentschieden: Denn „wo niemand siegt“, gewinnt nicht mal der Hausherr. Und was will ein Hafen ohne Welt?"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.95,
-    "items": [
-     {
-      "title": "Urbig fällt gegen Paderborn aus - Einsatz von Upamecano wackelt",
-      "url": "https://www.kicker.de/urbig-faellt-gegen-paderborn-aus-einsatz-von-upamecano-wackelt-1277150/artikel#omrss",
-      "source": "kicker",
-      "date": "2026-12-03T09:12+00:00",
-      "teaser": "Nicht nur Jonas Urbig, sondern auch Dayot Upamecano hat den 6:1-Kantersieg im Pokal-Achtelfinale gegen Hertha BSC nicht unbeschadet überstanden. Nun steht fest, dass zumindest Urbig definitiv nicht spielen kann."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.93,
-    "items": [
-     {
-      "title": "Weiter ungeschlagen: Kleine Bayern drehen frühen Rückstand gegen Vilzing",
-      "url": "https://www.kicker.de/weiter-ungeschlagen-kleine-bayern-drehen-fruehen-rueckstand-gegen-vilzing-1277411/artikel#omrss",
-      "source": "kicker",
-      "date": "2026-12-03T08:59+00:00",
-      "teaser": "Seit elf Spielen ist die U 23 des FC Bayern nun in der Regionalliga ungeschlagen. Am Mittwoch gelang ein 2:1-Erfolg über die DJK Vilzing."
-     }
-    ]
-   }
-  ],
-  "Tech & KI": [
-   {
-    "sourceCount": 1,
-    "score": 2.0,
-    "items": [
-     {
-      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-03T09:48+00:00",
-      "teaser": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.99,
-    "items": [
-     {
-      "title": "Fortnite spielbar: Epic Games bringt Easy Anti Cheat auf Linux zum Laufen",
-      "url": "https://www.golem.de/news/fortnite-spielbar-epic-games-bringt-easy-anti-cheat-auf-linux-zum-laufen-2612-215957.html",
-      "source": "Golem",
-      "date": "2026-12-03T10:45+01:00",
-      "teaser": "Eine spezielle Linux-Variante des Tools läuft zusammen mit Fortnite und ohne direkten Kernel-Level-Treiber. ( Steam , Betriebssysteme )"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.98,
-    "items": [
-     {
-      "title": "Windows: Probleme nach Update, alte USB- und FireWire-Treiber fliegen raus",
-      "url": "https://www.heise.de/news/Windows-Probleme-nach-Update-alte-USB-und-FireWire-Treiber-fliegen-raus-11547304.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "heise online",
-      "date": "2026-12-03T10:39+01:00",
-      "teaser": "Nach Windows-Updates starten manche Rechner mit einem bestimmten Treiber nicht mehr. Zudem friert Microsoft FireWire- und USB-Treiber ein."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.98,
-    "items": [
-     {
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-03T09:38+00:00",
-      "teaser": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards."
+      "date": "2026-12-03T12:16+00:00",
+      "teaser": "Mit 36 Jahren wirkt Sven Michel in der jungen Mannschaft des SC Paderborn fast wie ein Anachronismus. Doch helfen kann der Stürmer seiner Mannschaft erwiesenermaßen nach wie vor. Wie lange noch?"
      }
     ]
    },
@@ -1091,63 +978,24 @@
     "score": 1.97,
     "items": [
      {
-      "title": "Falls Terafab nicht fertig wird: Tesla spricht mit Intel über Chipfertigung",
-      "url": "https://www.golem.de/news/falls-terafab-nicht-fertig-wird-tesla-spricht-mit-intel-ueber-chipfertigung-2612-215955.html",
-      "source": "Golem",
-      "date": "2026-12-03T10:26+01:00",
-      "teaser": "In Teslas Terafab soll Intels 14A-Fertigung eingesetzt werden, die bislang noch nicht ausgereift ist. ( Tesla , Intel )"
+      "title": "Kuriose Szene: Wo ist Tapsobas Trikot hin?",
+      "url": "https://www.kicker.de/kuriose-szene-wo-ist-tapsobas-trikot-hin-1277495/video#omrss",
+      "source": "kicker",
+      "date": "2026-12-03T12:08+00:00",
+      "teaser": "Beim Spiel zwischen Bayer Leverkusen und RB Leipzig kam es zu einer kuriosen Situation rund um Edmond Tapsoba. Hier gibt es die Szene im Video."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.97,
+    "score": 1.94,
     "items": [
      {
-      "title": "Sicherheitsanalyse: KI findet 5.000 potenzielle Lücken in der Fritzbox",
-      "url": "https://t3n.de/news/ki-luecken-fritzbox-1776660/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "source": "t3n",
-      "date": "2026-12-03T10:30+01:00",
-      "teaser": "Eine KI hat die Firmware der beliebten Fritzbox-Router unter die Lupe genommen und dabei 5.000 potenzielle Lücken entdeckt. Ein Teil soll mit dem jüngsten Update behoben worden sein. Das Stopfen der restlichen Lücken könnte Monate dauern. weiterlesen auf t3n.de"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.96,
-    "items": [
-     {
-      "title": "NSA warnt vor KI-Entdeckungen: Militär soll sofort auf Post-Quanten umsteigen",
-      "url": "https://www.heise.de/news/NSA-warnt-vor-KI-Entdeckungen-Militaer-soll-sofort-auf-Post-Quanten-umsteigen-11547147.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "heise online",
-      "date": "2026-12-03T10:25+01:00",
-      "teaser": "Eine Warnung der NSA löst erneute Befürchtungen um wichtige kryptografische Verfahren aus. Mangels Details sind konkrete Risiken allerdings unklar."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.95,
-    "items": [
-     {
-      "title": "Anhörung: Nvidia-Chefjustiziar lässt Jensen Huang auflaufen",
-      "url": "https://www.golem.de/news/anhoerung-nvidia-hatte-offenbar-keinen-klaren-verantwortlichen-fuer-exportkontrollen-2612-215956.html",
-      "source": "Golem",
-      "date": "2026-12-03T10:18+01:00",
-      "teaser": "Jensen Huang verweist auf den Chefjustiziar als Exportverantwortlichen, der streitet das ab - und Alice Huang soll um einen Job gebeten haben. ( Nvidia , KI )"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.93,
-    "items": [
-     {
-      "title": "Whatsapp warnt iPhone-Nutzer: Warum du dein Betriebssystem jetzt aktualisieren solltest",
-      "url": "https://t3n.de/news/whatsapp-ios-update-warnung-iphone-nutzer-1776655/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "source": "t3n",
-      "date": "2026-12-03T10:00+01:00",
-      "teaser": "Über eine Sicherheitsmeldung warnt Whatsapp derzeit Nutzer älterer iOS-Versionen, das iPhone-Betriebssystem dringend zu aktualisieren. Wer nicht handelt, kann den Messenger bald nicht mehr nutzen. weiterlesen auf t3n.de"
+      "title": "Fußballer proben Aufstand gegen Infantino",
+      "url": "https://www.sportschau.de/fussball/fussballer-proben-aufstand-gegen-infantino,fifa-spieler-einfluss-100.html",
+      "source": "Sportschau (alle Sportarten)",
+      "date": "2026-12-03T12:45+01:00",
+      "teaser": "Mitten in den Wirren des Machtkampfs beim Fußball-Weltverband FIFA ist eine weitere prominente Partei auf den Plan getreten. Zahlreiche aktuelle sowie ehemalige Profis stellen Forderungen."
      }
     ]
    },
@@ -1156,24 +1004,11 @@
     "score": 1.92,
     "items": [
      {
-      "title": "Sprach-KI: Gemini reagiert jetzt dreimal so schnell",
-      "url": "https://www.golem.de/news/sprach-ki-gemini-reagiert-jetzt-dreimal-so-schnell-2612-215954.html",
-      "source": "Golem",
-      "date": "2026-12-03T09:53+01:00",
-      "teaser": "Gemini 4 Live antwortet nach 0,39 Sekunden. Übersetzungen starten früher, verzögern sich später aber stärker. ( KI , Google )"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.92,
-    "items": [
-     {
-      "title": "Mikrofon auf dem Rücken: Seevögel verraten Schiffe, die sich verstecken",
-      "url": "https://t3n.de/news/mikrofon-seevoegel-schiffe-verraten-1775590/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "source": "t3n",
-      "date": "2026-12-03T09:55+01:00",
-      "teaser": "Mit Mikrofonen ausgestattete Seevögel identifizieren Schiffe, die ihre Ortungstechnologie abgeschaltet haben, um möglicherweise illegale Fischerei zu verschleiern. weiterlesen auf t3n.de"
+      "title": "IK Sirius: Schwedens nächster Sensationsmeister – Der hellste Stern am Firmament",
+      "url": "https://www.11freunde.de/international/ik-sirius-schwedens-naechster-sensationsmeister-der-hellste-stern-am-firmament-a-2f7c5109-8942-4f54-800f-8186ef08612b#ref=rss",
+      "source": "11 Freunde",
+      "date": "2026-12-03T12:32+01:00",
+      "teaser": "Nur ein Jahr nach Dorfklub Mjällby hat Schweden mit IK Sirius den nächsten Sensationsmeister hervorgebracht. Dabei ist die Geschichte des Klubs aus Uppsala sogar für skandinavische Verhältnisse mehr als verrückt."
      }
     ]
    },
@@ -1182,11 +1017,196 @@
     "score": 1.89,
     "items": [
      {
-      "title": "Custom Instructions: So bringst du ChatGPT und Claude bei, wie du arbeitest",
-      "url": "https://t3n.de/news/custom-instructions-chatgpt-claude-gemini-beibringen-wie-du-arbeitest-1776457/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "title": "\"Jedes Spiel auf Messers Schneide\": Rhynern und der allwöchentliche Kampf",
+      "url": "https://www.kicker.de/jedes-spiel-auf-messers-schneide-rhynern-und-der-allwoechentliche-kampf-1277431/artikel#omrss",
+      "source": "kicker",
+      "date": "2026-12-03T11:05+00:00",
+      "teaser": "Westfalia Rhynern hat sich als Aufsteiger in der Regionalliga West eine gute Ausgangslage erarbeitet. Zuletzt stimmten zwar die Leistungen, die Punkteausbeute blieb jedoch hinter den eigenen Ansprüchen zurück. Im Mitaufsteigerduell gegen die SG Wattenscheid 09 wollte die Mannschaft von Trainer Marco"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.89,
+    "items": [
+     {
+      "title": "Pro Ref admits VAR error over Gyokeres handball",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-03T11:08+00:00",
+      "teaser": "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Viktor Gyokeres on Sunday."
+     }
+    ]
+   }
+  ],
+  "Tech & KI": [
+   {
+    "sourceCount": 2,
+    "score": 3.84,
+    "items": [
+     {
+      "title": "Post-Quanten-Kryptografie: Warum NSA und Tech-Branche jetzt auf einen schnellen Umstieg drängen",
+      "url": "https://t3n.de/news/post-quanten-kryptografie-nsa-1776679/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
       "source": "t3n",
-      "date": "2026-12-03T09:30+01:00",
-      "teaser": "Mit Custom Instructions legst du einmal fest, wie die KI mit dir arbeiten soll. Im Podcast t3n MeisterPrompter erfährst du, wie du sie einrichtest und wo ihre Grenzen liegen. weiterlesen auf t3n.de"
+      "date": "2026-12-03T11:30+01:00",
+      "teaser": "Die NSA hat gemeinsam mit weiteren US-Behörden und großen Tech-Konzernen einen schnellen Umstieg auf die Post-Quanten-Kryptografie gefordert. Grund sind Befürchtungen, dass KI-Modelle aktuelle kryptografische Verfahren aushebeln könnten. weiterlesen auf t3n.de"
+     },
+     {
+      "title": "Post-Quanten-Kryptografie: NSA und BSI drängen zum Umstieg",
+      "url": "https://www.heise.de/news/NSA-warnt-vor-KI-Entdeckungen-Militaer-soll-sofort-auf-Post-Quanten-umsteigen-11547147.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "source": "heise online",
+      "date": "2026-12-03T10:25+01:00",
+      "teaser": "Eine Warnung der NSA löst erneute Befürchtungen um wichtige kryptografische Verfahren aus. Mangels Details sind konkrete Risiken allerdings unklar."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.79,
+    "items": [
+     {
+      "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+      "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+      "source": "The Verge",
+      "date": "2026-12-02T21:27-05:00",
+      "teaser": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security - including about Huang'"
+     },
+     {
+      "title": "The Jensen Huang Scandal Has Only Gotten Worse",
+      "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+      "source": "Wired",
+      "date": "2026-12-03T10:00+00:00",
+      "teaser": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.99,
+    "items": [
+     {
+      "title": "KI-Angriffskampagne: Hacker stehlen Zugangsdaten von über 400 Organisationen",
+      "url": "https://www.golem.de/news/ki-angriffskampagne-hacker-stehlen-zugangsdaten-von-ueber-400-organisationen-2612-215970.html",
+      "source": "Golem",
+      "date": "2026-12-03T13:18+01:00",
+      "teaser": "Angreifer sind über eine bekannte Sicherheitslücke in React an zahlreiche Anmeldedaten gelangt. Viele Betroffene gibt es unter anderem in Deutschland. ( Cybercrime , KI )"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.99,
+    "items": [
+     {
+      "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+      "url": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
+      "source": "New York Times",
+      "date": "2026-12-03T12:23+00:00",
+      "teaser": "Leading A.I. companies echoed government warnings about encryption systems. The price of Bitcoin plunged on fears about vulnerabilities in the security underpinning cryptocurrencies."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.98,
+    "items": [
+     {
+      "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+      "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
+      "source": "Ars Technica",
+      "date": "2026-12-03T12:15+00:00",
+      "teaser": "New chip models match old variants, with 100 MHz trimmed off the clock speed."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.96,
+    "items": [
+     {
+      "title": "Warum wir im Alter träger werden: Schottische Forscher finden die Bremse im Gehirn",
+      "url": "https://t3n.de/news/warum-wir-im-alter-traeger-werden-schottische-forscher-finden-die-bremse-im-gehirn-1776707/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "source": "t3n",
+      "date": "2026-12-03T13:00+01:00",
+      "teaser": "Warum lässt mit dem Alter der Bewegungsdrang nach? Schottische Forschende haben eine tröstliche Antwort gefunden. weiterlesen auf t3n.de"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.96,
+    "items": [
+     {
+      "title": "2026 showed that Windows cannot be Xbox",
+      "url": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally",
+      "source": "The Verge",
+      "date": "2026-12-03T07:00-05:00",
+      "teaser": "One year ago, Microsoft said it would make Windows \"the best place to play.\" The company had just recently released its first \"Xbox\" handhelds, marketing the new Ally portables as the way to \"#playALLYourgames.\" While the handhelds technically were Windows PCs, the company kept dropping hints that t"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.96,
+    "items": [
+     {
+      "title": "Peloton Tread+ Vision Review: Is It Worth It?",
+      "url": "https://www.wired.com/review/review-peloton-tread-plus-vision/",
+      "source": "Wired",
+      "date": "2026-12-03T12:02+00:00",
+      "teaser": "After more than 30 years of running, I thought I knew my pace. Three weeks on Peloton’s highest-tier treadmill made me rethink everything."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.96,
+    "items": [
+     {
+      "title": "Asus ROG Xbox Ally X20 Anniversary Bundle Review: Gaming Handheld Luxury",
+      "url": "https://www.wired.com/review/asus-rog-xbox-ally-x20-anniversary-bundle/",
+      "source": "Wired",
+      "date": "2026-12-03T12:00+00:00",
+      "teaser": "Asus celebrates ROG’s 20th anniversary by improving on its Xbox gaming handheld collab—for a steep price."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.96,
+    "items": [
+     {
+      "title": "Big Tech Says the Internet’s Encryption Upgrade Can't Wait",
+      "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+      "source": "Wired",
+      "date": "2026-12-03T12:00+00:00",
+      "teaser": "Amid fresh AI security jitters, Anthropic, OpenAI and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.95,
+    "items": [
+     {
+      "title": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
+      "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+      "source": "New York Times",
+      "date": "2026-12-03T11:51+00:00",
+      "teaser": "Mr. Huang, the company’s chief executive, and Tim Teter, its general counsel, were grilled by two House committees for hours this week."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.95,
+    "items": [
+     {
+      "title": "Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
+      "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
+      "source": "New York Times",
+      "date": "2026-12-03T11:51+00:00",
+      "teaser": "European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used “for financial scams.”"
      }
     ]
    }
@@ -1257,7 +1277,7 @@
    "topic": "Welt & Politik",
    "source": "NPR",
    "ok": true,
-   "items": 7
+   "items": 6
   },
   {
    "topic": "Welt & Politik",
@@ -1275,7 +1295,7 @@
    "topic": "Welt & Politik",
    "source": "Politico",
    "ok": true,
-   "items": 5
+   "items": 6
   },
   {
    "topic": "Welt & Politik",
@@ -1323,7 +1343,7 @@
    "topic": "Deutschland",
    "source": "Tagesschau",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "topic": "Deutschland",
@@ -1467,7 +1487,7 @@
    "topic": "Sport",
    "source": "Spiegel",
    "ok": true,
-   "items": 7
+   "items": 6
   },
   {
    "topic": "Sport",
@@ -1485,7 +1505,7 @@
    "topic": "Sport",
    "source": "11 Freunde",
    "ok": true,
-   "items": 9
+   "items": 8
   },
   {
    "topic": "Sport",
@@ -1521,7 +1541,7 @@
    "topic": "Tech & KI",
    "source": "heise online",
    "ok": true,
-   "items": 7
+   "items": 8
   },
   {
    "topic": "Tech & KI",
@@ -1545,7 +1565,7 @@
    "topic": "Tech & KI",
    "source": "New York Times",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "topic": "Tech & KI",
