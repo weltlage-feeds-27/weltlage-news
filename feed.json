@@ -1,11 +1,18 @@
 {
- "fetchedAt": "2026-12-03T01:05:25+00:00",
+ "fetchedAt": "2026-12-03T03:42:55+00:00",
  "topics": {
   "Welt & Politik": [
    {
     "sourceCount": 6,
-    "score": 11.98,
+    "score": 11.88,
     "items": [
+     {
+      "title": "Appeals court clears way for Fort Hood shooter’s execution by firing squad",
+      "url": "https://www.france24.com/en/americas/20261203-appeals-court-clears-way-for-fort-hood-shooter-execution-by-firing-squad",
+      "source": "France 24",
+      "date": "2026-12-03T02:15+00:00",
+      "teaser": "A US appeals court on Wednesday overturned a judge’s order blocking the scheduled execution of former Army major Nidal Hasan, convicted of killing 13 people at Fort Hood in 2009. Hasan’s lawyers said they would appeal to the Supreme Court, leaving uncertainty over whether the execution could proceed"
+     },
      {
       "title": "Fort Hood gunman Nidal Hasan’s execution can proceed, US appeal court rules",
       "url": "https://www.scmp.com/news/world/united-states-canada/article/3376636/fort-hood-gunman-nidal-hasans-execution-can-proceed-us-appeal-court-rules",
@@ -19,27 +26,67 @@
       "source": "CBC",
       "date": "2026-12-02T17:43-05:00",
       "teaser": "A U.S. federal appeals court on Wednesday allowed the U.S. military to move forward with plans to execute Nidal Hasan, the former U.S. army major convicted of killing 13 people in a 2009 shooting at ‌Fort Hood in Texas, a reversal of a lower court decision from earlier in the week."
+     }
+    ]
+   },
+   {
+    "sourceCount": 4,
+    "score": 7.88,
+    "items": [
+     {
+      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-02T23:01+00:00",
+      "teaser": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional."
      },
+     {
+      "title": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles",
+      "url": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html",
+      "source": "New York Times (USA)",
+      "date": "2026-12-02T21:52+00:00",
+      "teaser": "The justices struggled to find a suitable legal test for determining whether state and local bans of the weapons violate the Second Amendment."
+     },
+     {
+      "title": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
+      "url": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-03T02:18+00:00",
+      "teaser": "A major Second Amendment case could determine how far states can go in banning the firearms owned by millions."
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.83,
+    "items": [
      {
       "title": "Fort Hood: Gericht erlaubt Hinrichtung von Attentäter Nidal Hasan",
       "url": "https://www.spiegel.de/ausland/fort-hood-gericht-erlaubt-hinrichtung-von-attentaeter-nidal-hasan-a-c45a0445-ea7c-4232-b92c-3d6aae849b47#ref=rss",
       "source": "Spiegel",
       "date": "2026-12-03T01:33+01:00",
       "teaser": "Das Drama um Nidal Hasan nimmt eine neue Wendung: Gerade erst war die Erschießung des Angreifers von Fort Hood ausgesetzt worden. Nun folgt die gegensätzliche Anordnung. Im Weißen Haus dürfte das gut ankommen."
+     },
+     {
+      "title": "Nidal Hasan: Gericht erlaubt Militärhinrichtung in Texas wieder",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/nidal-hasan-hinrichtung-fort-hood-massaker-usa",
+      "source": "Zeit",
+      "date": "2026-12-03T01:20+00:00",
+      "teaser": "Die erste Militärhinrichtung in den USA seit 1961 darf nun doch stattfinden. Ein Gericht hob die gegenteilige Entscheidung einer unteren Instanz auf."
+     },
+     {
+      "title": "USA unter Trump: Fort-Hood-Angreifer: Gericht erlaubt Militärhinrichtung in Texas wieder",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-fort-hood-angreifer-gericht-erlaubt-militaerhinrichtung-in-texas-wieder-faz-19444916.html",
+      "source": "FAZ",
+      "date": "2026-12-03T01:43+00:00",
+      "teaser": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ"
      }
     ]
    },
    {
-    "sourceCount": 4,
-    "score": 7.96,
+    "sourceCount": 3,
+    "score": 5.74,
     "items": [
-     {
-      "title": "Paraguay charges ex-first lady with laundering US$350,000 used to furnish summer home",
-      "url": "https://www.scmp.com/news/world/americas/article/3376632/paraguay-charges-ex-first-lady-laundering-us350000-used-furnish-summer-home",
-      "source": "South China Morning Post",
-      "date": "2026-12-02T20:47+00:00",
-      "teaser": "Paraguayan prosecutors charged former first lady Leticia Ocampos with money laundering and complicity in illicit enrichment Wednesday, accusing her of funnelling about US$350,000 in envelopes stuffed with cash to furnish the summer home she shared with former president Santiago Pena, who was ousted "
-     },
      {
       "title": "Paraguay charges former first lady with laundering $350,000 in cash used to furnish summer home",
       "url": "https://www.thehindu.com/news/international/paraguay-charges-former-first-lady-with-laundering-350000-in-cash-used-to-furnish-summer-home/article71770979.ece",
@@ -53,39 +100,19 @@
       "source": "BBC",
       "date": "2026-12-02T17:17+00:00",
       "teaser": "Leticia Ocampos, wife of jailed former President Santiago Peña, denies being a co-perpetrator in the collapse which triggered a financial crisis."
-     }
-    ]
-   },
-   {
-    "sourceCount": 4,
-    "score": 7.7,
-    "items": [
-     {
-      "title": "Liveblog Ukrainekrieg: Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
-      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russische-drohne-stuerzt-vor-deutscher-botschaft-in-kiew-ab-faz-110683325.html",
-      "source": "FAZ",
-      "date": "2026-12-02T15:00+00:00",
-      "teaser": "Wucht der Explosion zerstört Fensterscheiben der Botschaft; keine Verletzten +++ Wadephul: „Wir lassen uns nicht einschüchtern“ +++ US-Außenminister Rubio warnt vor wachsender Gefahr einer Ausweitung des Ukrainekriegs +++ alle Neuigkeiten im Liveblog"
      },
      {
-      "title": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
-      "source": "Tagesschau",
-      "date": "2026-12-02T22:28+01:00",
-      "teaser": "Russland hat die Ukraine mit einer weiteren schweren Angriffswelle überzogen. In Kiew wurden mindestens acht Menschen getötet, eine Drohne schlug nahe der deutschen Botschaft ein. Auch in anderen Landesteilen kamen Menschen ums Leben."
-     },
-     {
-      "title": "Krieg gegen die Ukraine: Russische Drohne vor deutscher Botschaft in Kyjiw eingeschlagen",
-      "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-      "source": "Zeit",
-      "date": "2026-12-02T16:04+00:00",
-      "teaser": "Beim Einschlag einer russischen Drohne in Kyjiw wurde die deutsche Botschaft beschädigt. Russland bezeichnet Luftabwehrpläne für Litauen als Provokation. Das Liveblog"
+      "title": "Paraguay’s former first lady charged with money laundering",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/paraguays-former-first-lady-charged-with-money-laundering?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-03T00:36+00:00",
+      "teaser": "Paraguay’s former first lady faces money laundering charges over alleged cash payments to furnish her summer home."
      }
     ]
    },
    {
     "sourceCount": 3,
-    "score": 5.94,
+    "score": 5.72,
     "items": [
      {
       "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
@@ -112,34 +139,34 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.83,
+    "score": 5.48,
     "items": [
      {
-      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-02T23:01+00:00",
-      "teaser": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional."
+      "title": "Liveblog Ukrainekrieg: Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russische-drohne-stuerzt-vor-deutscher-botschaft-in-kiew-ab-faz-110683325.html",
+      "source": "FAZ",
+      "date": "2026-12-02T15:00+00:00",
+      "teaser": "Wucht der Explosion zerstört Fensterscheiben der Botschaft; keine Verletzten +++ Wadephul: „Wir lassen uns nicht einschüchtern“ +++ US-Außenminister Rubio warnt vor wachsender Gefahr einer Ausweitung des Ukrainekriegs +++ alle Neuigkeiten im Liveblog"
      },
      {
-      "title": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles",
-      "url": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html",
-      "source": "New York Times (USA)",
-      "date": "2026-12-02T21:52+00:00",
-      "teaser": "The justices struggled to find a suitable legal test for determining whether state and local bans of the weapons violate the Second Amendment."
+      "title": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
+      "source": "Tagesschau",
+      "date": "2026-12-02T22:28+01:00",
+      "teaser": "Russland hat die Ukraine mit einer weiteren schweren Angriffswelle überzogen. In Kiew wurden mindestens acht Menschen getötet, eine Drohne schlug nahe der deutschen Botschaft ein. Auch in anderen Landesteilen kamen Menschen ums Leben."
      },
      {
-      "title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans",
-      "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
-      "source": "NPR (Politik)",
-      "date": "2026-12-02T05:00-05:00",
-      "teaser": "The Supreme Court hears arguments Wednesday in a major gun case that also assesses states' rights."
+      "title": "Drohnenangriffe auf Kyjiw: Russische Drohne beschädigt deutsche Botschaft in Kyjiw",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/kyjiw-russische-drohne-deutsche-botschaft",
+      "source": "Zeit",
+      "date": "2026-12-02T18:03+00:00",
+      "teaser": "Eine russische Drohne ist in Kyjiw nahe der deutschen Botschaft abgestürzt. Der Angriff zeige die Ruchlosigkeit, mit der Putin vorgehe, sagte Außenminister Wadephul."
      }
     ]
    },
    {
     "sourceCount": 3,
-    "score": 5.37,
+    "score": 5.15,
     "items": [
      {
       "title": "Russian strike kills six at Kharkiv bus station, Zelensky demands sanctions",
@@ -169,7 +196,7 @@
     "score": 3.99,
     "items": [
      {
-      "title": "Southern California assess damage from powerful storm and floods",
+      "title": "Southern California assesses damage from powerful storm and floods",
       "url": "https://www.pbs.org/newshour/show/southern-california-assess-damage-from-powerful-storm-and-floods",
       "source": "PBS NewsHour",
       "date": "2026-12-02T18:50-05:00",
@@ -179,74 +206,54 @@
       "title": "Southern California Digs Out From Record-Breaking Storm and Heavy Floods",
       "url": "https://www.nytimes.com/2026/12/02/us/la-floods-california-storm-rain.html",
       "source": "New York Times (USA)",
-      "date": "2026-12-03T01:01+00:00",
+      "date": "2026-12-03T03:35+00:00",
       "teaser": "“I didn’t expect to wake up to beachfront property,” said one homeowner in Ventura County, which took the brunt of this week’s storm."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.98,
-    "items": [
-     {
-      "title": "Victorian upper house MP touted as potential Labor leader sends missive to supporters on party’s ‘darkest hour’",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/03/ryan-batchelor-email-to-supporters-victorian-labor-election-defeat",
-      "source": "The Guardian",
-      "date": "2026-12-03T00:52+00:00",
-      "teaser": "Ryan Batchelor blames ‘policy mistakes, delivery failures’ for Labor’s crushing defeat in email Get our daily political email , free app or daily news podcast Ryan Batchelor, a Victorian Labor upper house MP touted as a potential party leader in a major break with tradition, has blamed policy mistak"
-     },
-     {
-      "title": "House Democrat #260 has a warning for his party",
-      "url": "https://www.politico.com/news/2026/12/02/house-democrat-260-has-a-warning-for-his-party-01187948",
-      "source": "Politico",
-      "date": "2026-12-02T05:00-05:00",
-      "teaser": "Minnesota’s Jake Johnson, awaiting a recount that is expected to confirm him as the 260th Democrat in the House, is already worried about 2028."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
     "score": 3.96,
     "items": [
      {
-      "title": "David Hore awarded Victoria Cross for entering ‘intense enemy fire’ in Afghanistan to reach wounded soldier",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/03/david-hore-awarded-victoria-cross-afghanistan-soldier",
-      "source": "The Guardian",
-      "date": "2026-12-03T00:36+00:00",
-      "teaser": "Just six people have received the Victoria Cross for Australia since the award was created in 1991 Get our breaking news email , free app or daily news podcast David Hore has been named the latest recipient of the Victoria Cross, Australia’s highest military honour, for “the most conspicuous acts of"
+      "title": "Israelischer Historiker Moshe Zimmermann ist tot",
+      "url": "https://www.tagesschau.de/ausland/asien/moshe-zimmermann-tot-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-03T04:13+01:00",
+      "teaser": "Der von deutschen Juden abstammende Zimmermann forschte zu Lebzeiten an deutscher Geschichte. In der Gegenwart setzte er sich kritisch mit dem Kurs der israelischen Regierung auseinander. Er wurde 82 Jahre alt."
      },
      {
-      "title": "Afghanistan veteran David Hore awarded Victoria Cross",
-      "url": "https://www.abc.net.au/news/2026-12-03/david-anthony-hore-awarded-victoria-cross/107455124",
-      "source": "ABC Australia",
-      "date": "2026-12-02T22:48+00:00",
-      "teaser": "Former sergeant David Anthony Hore has been awarded the Victoria Cross for conspicuous acts of gallantry in action in Afghanistan, where he saved the life of a fellow soldier under heavy fire."
+      "title": "Moshe Zimmermann: Historiker und Antisemitismusforscher mit 82 Jahren gestorben",
+      "url": "https://www.spiegel.de/ausland/moshe-zimmermann-historiker-und-antisemitismusforscher-mit-82-gestorben-a-130dd317-faea-4d97-b156-e474a4da99b7#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-12-02T21:14+01:00",
+      "teaser": "Er galt als einer der angesehensten Historiker Israels und als scharfer Kritiker der Regierung Netanyahu. Nun ist der Antisemitismusforscher Moshe Zimmermann im Alter von 82 gestorben."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.96,
+    "score": 3.77,
     "items": [
      {
-      "title": "Eisenkot’s path to ousting Israel PM Netanyahu narrows after key ally’s new demand",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3376635/eisenkots-path-ousting-israel-pm-netanyahu-narrows-after-key-allys-new-demand",
-      "source": "South China Morning Post",
-      "date": "2026-12-02T22:13+00:00",
-      "teaser": "Israeli ex-military chief Gadi Eisenkot’s path to power grew more difficult on Wednesday after a coalition partner ruled out a minority government backed by Israel’s main Arab factions, complicating his attempt to oust Prime Minister Benjamin Netanyahu. Eisenkot was close to forming a government fol"
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-02T23:41+00:00",
+      "teaser": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory."
      },
      {
-      "title": "Eisenkot's path to ousting Netanyahu narrows as coalition ally sets new demand",
-      "url": "https://www.thehindu.com/news/international/eisenkots-path-to-ousting-netanyahu-narrows-as-coalition-ally-sets-new-demand/article71771698.ece",
-      "source": "The Hindu",
-      "date": "2026-12-03T06:07+05:30",
-      "teaser": "A day after striking a coalition deal, Naftali Bennett, a right-wing ‌ex-prime minister, announced he would not agree to be part of a minority government that relies ‌on ⁠the Joint List to take and keep power; the Together party has 12 seats, representing one-quarter of Gadi Eisenkot’s coalition"
+      "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+      "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-03T00:55+00:00",
+      "teaser": "Poland urges missile interceptions over Ukraine, as Italy warns against escalation beyond NATO's southern flank."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.84,
+    "score": 3.62,
     "items": [
      {
       "title": "Eisenkot ally threatens bid to oust Netanyahu over Arab party support",
@@ -266,7 +273,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.7,
+    "score": 3.48,
     "items": [
      {
       "title": "Over 100 feared dead on migrant boat off Mauritania",
@@ -287,8 +294,8 @@
   ],
   "Deutschland": [
    {
-    "sourceCount": 2,
-    "score": 3.95,
+    "sourceCount": 3,
+    "score": 5.94,
     "items": [
      {
       "title": "Sachsen-Anhalt: Angela Merkel warnt vor Wahl von AfD-Politiker Ulrich Siegmund",
@@ -303,12 +310,19 @@
       "source": "Zeit",
       "date": "2026-12-02T23:45+00:00",
       "teaser": "In Sachsen-Anhalt könnte die AfD mit Ulrich Siegmund erstmals einen Ministerpräsidenten stellen. Für die frühere Kanzlerin Angela Merkel wäre dies ein »Einschnitt«."
+     },
+     {
+      "title": "Newsblog zu den Landtagswahlen: Merkel warnt vor Wahl Siegmunds zum Ministerpräsidenten",
+      "url": "https://www.sueddeutsche.de/politik/landtagswahlen-deutschland-sachsen-anhalt-bsw-afd-wagenknecht-chrupalla-merkel-li.3590083",
+      "source": "Süddeutsche",
+      "date": "2026-12-03T02:58+00:00",
+      "teaser": "Die ehemalige Bundeskanzlerin möchte nicht, dass jemand bei der Wahl des AfD-Politikers zum Handlager wird – schon gar nicht aus ihrer Partei, der CDU."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.51,
+    "score": 3.29,
     "items": [
      {
       "title": "Russische Drohne stürzt nahe deutscher Botschaft in Kiew ab",
@@ -328,7 +342,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 2.99,
+    "score": 2.77,
     "items": [
      {
       "title": "Kabinett bringt verschärften Spritpreisdeckel auf den Weg",
@@ -348,7 +362,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 2.93,
+    "score": 2.71,
     "items": [
      {
       "title": "Innenminister wollen leichtere Abschiebung Obdachloser",
@@ -368,7 +382,46 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.97,
+    "score": 1.87,
+    "items": [
+     {
+      "title": "Linke: Würden CDU-Kandidaten in Sachsen-Anhalt unterstützen",
+      "url": "https://www.zdfheute.de/politik/deutschland/lanz-von-angern-throm-betschka-bsw-afd-siegmund-sachsen-anhalt-100.html",
+      "source": "ZDF",
+      "date": "2026-12-03T03:07+01:00",
+      "teaser": "Linken-Politikerin von Angern würde auf die Kandidatur als Ministerpräsidentin verzichten, gäbe es eine Alternative. CDU-Politiker Throm schließt Stimmen der CDU für die AfD aus."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.79,
+    "items": [
+     {
+      "title": "Deutschland Liveblog: Dobrindt: Staatliche Akteure hinter Angriffen auf Supermärkte möglich",
+      "url": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-dobrindt-staatliche-akteure-hinter-angriffen-auf-supermaerkte-moeglich-faz-110093143.html",
+      "source": "FAZ",
+      "date": "2026-12-03T01:15+00:00",
+      "teaser": "Er sieht die Attacken als Teil einer insgesamt hohen Bedrohungslage +++ Banaszak: Schließe Koalition mit der Linken nicht aus +++ alle Entwicklungen im Liveblog"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.78,
+    "items": [
+     {
+      "title": "US-Gericht erlaubt Hinrichtung von Fort-Hood-Attentäter",
+      "url": "https://www.zdfheute.de/politik/ausland/militaerhinrichtung-texas-gericht-erlaubnis-100.html",
+      "source": "ZDF",
+      "date": "2026-12-03T02:05+01:00",
+      "teaser": "Der verurteilte Attentäter von Fort Hood darf in Texas nun doch hingerichtet werden. Ein Berufungsgericht hob die Aussetzung einer unteren Instanz wegen rechtlicher Fehler auf."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.75,
     "items": [
      {
       "title": "USA: Militärhinrichtung in Texas kann nun doch vollzogen werden",
@@ -381,7 +434,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.86,
+    "score": 1.64,
     "items": [
      {
       "title": "\"Trümmerfeld\" nach schwerem Unfall auf der A81: Verkehr in Richtung Stuttgart über Standspur",
@@ -394,7 +447,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.82,
+    "score": 1.6,
     "items": [
      {
       "title": "Darum hat Benjamin Henrichs nicht gejubelt",
@@ -407,20 +460,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.66,
-    "items": [
-     {
-      "title": "So geht die EU gegen KI-Nacktbilder vor",
-      "url": "https://www.zdfheute.de/politik/nudifier-app-nacktbilder-eu-verbot-100.html",
-      "source": "ZDF",
-      "date": "2026-12-02T21:58+01:00",
-      "teaser": "Ein Klick und plötzlich wird aus dem normalen Foto ein Nacktbild - ohne Zustimmung der Betroffenen. Solche Anwendungen sind jetzt in der EU verboten."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.65,
+    "score": 1.43,
     "items": [
      {
       "title": "Ukraine: Wie sich die Hilfsbereitschaft der Deutschen ändert",
@@ -433,7 +473,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.59,
+    "score": 1.37,
     "items": [
      {
       "title": "Fußgängerin findet Frauenleiche an Bachufer",
@@ -443,38 +483,129 @@
       "teaser": "Eine Fußgängerin hat in Balingen (Zollernalbkreis) eine tote Frau in einem Bach entdeckt. Die Kriminalpolizei ermittelt."
      }
     ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.56,
-    "items": [
-     {
-      "title": "Klingbeil stößt Debatte an: Deutschlands Weg zurück an die Weltspitze",
-      "url": "https://www.sueddeutsche.de/politik/lars-klingbeil-deutschland-2035-rueckkehr-in-die-weltspitze-li.3589728",
-      "source": "Süddeutsche",
-      "date": "2026-12-02T19:49+00:00",
-      "teaser": "Große Zukunftsfragen statt Zuckersteuergezänk: Vizekanzler Lars Klingbeil spricht mit Fachleuten darüber, wie das Land wettbewerbsfähiger werden könnte – und zugleich gerechter."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.55,
-    "items": [
-     {
-      "title": "Nato-Außenministertreffen: Allianz ringt um Antwort auf Russlands Provokationen",
-      "url": "https://www.spiegel.de/politik/deutschland/nato-aussenministertreffen-allianz-ringt-um-antwort-auf-russlands-provokationen-a-efa176c8-a4dd-453a-a0b3-733bfc47d72d#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-02T20:41+01:00",
-      "teaser": "Russland fordert die Nato mit immer neuen Provokationen heraus. Die Allianz versucht, eine Eskalation zu vermeiden. Drastische Warnungen von US-Außenminister Rubio zeigen, wie ernst die Lage ist."
-     }
-    ]
    }
   ],
   "Polen": [
    {
     "sourceCount": 1,
-    "score": 1.87,
+    "score": 2.0,
+    "items": [
+     {
+      "title": "Rosji zostały tylko 24 aktywne Tu-95MS. Prawie wszystkie stoją na jednym lotnisku",
+      "url": "https://radar.rp.pl/przemysl-zbrojeniowy/art45574941-rosji-zostaly-tylko-24-aktywne-tu-95ms-prawie-wszystkie-stoja-na-jednym-lotnisku",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-03T04:42+01:00",
+      "teaser": "Z 55 bombowców Tu-95MS, które Rosja miała przed napaścią na Ukrainę, aktywne są już tylko 24. Aż 22 z nich stacjonuje w bazie Ukrainka na Dalekim Wschodzie. To główny nosiciel pocisków Ch-101, którymi Rosja ostrzeliwuje ukraińskie miasta, a zarazem samolot, którego nie potrafi już budować."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 2.0,
+    "items": [
+     {
+      "title": "Nowy sondaż „Rzeczpospolitej”. Polacy wskazali, kto blokuje zakończenie wojny w Ukrainie",
+      "url": "https://www.rp.pl/konflikty-zbrojne/art45574281-nowy-sondaz-rzeczpospolitej-polacy-wskazali-kto-blokuje-zakonczenie-wojny-w-ukrainie",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-03T04:41+01:00",
+      "teaser": "Większość Polaków winą za wydłużający się konflikt obarcza Władimira Putina – wynika z najnowszego sondażu IBRiS. Nie brakuje jednak zwolenników opinii, że zakończenie wojny opóźnia przywódca Ukrainy. Jeden element opinii Polaków wyjątkowo zaskakuje."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.99,
+    "items": [
+     {
+      "title": "Na liście 35 organizacji terrorystycznych jest jedna z Polski. Nasze służby już się jej przyglądają",
+      "url": "https://www.rp.pl/spoleczenstwo/art45570811-na-liscie-35-organizacji-terrorystycznych-jest-jedna-z-polski-nasze-sluzby-juz-sie-jej-przygladaja",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-03T04:35+01:00",
+      "teaser": "Trzy tygodnie temu działająca w Polsce Liga Muzułmańska trafiła w Egipcie na listę europejskich organizacji terrorystycznych. „ABW zajmuje się sprawą” – dowiedziała się „Rzeczpospolita”."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.98,
+    "items": [
+     {
+      "title": "1,8 tys. spraw rocznie. A Polska ma w Hadze tylko czterech prokuratorów",
+      "url": "https://www.rp.pl/zawody-prawnicze/art45574311-1-8-tys-spraw-rocznie-a-polska-ma-w-hadze-tylko-czterech-prokuratorow",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-03T04:31+01:00",
+      "teaser": "Eurojust obsługuje już ok. 14 tys. spraw rocznie. Coraz więcej z nich dotyczy oszustw internetowych, prania pieniędzy, handlu narkotykami i zagrożeń hybrydowych. Przybywa także spraw z udziałem Polski, a nasze biuro w Hadze liczy zaledwie czterech prokuratorów."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.98,
+    "items": [
+     {
+      "title": "Sławomir Wikariak: Tajne łamane przez poufne",
+      "url": "https://www.rp.pl/komentarze/art45575621-slawomir-wikariak-tajne-lamane-przez-poufne",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-03T04:31+01:00",
+      "teaser": "Wywodzące się prawdopodobnie z wojskowego żargonu określenie „tajne przez poufne” okazuje się dobrze znane również w SN. A za chwilę będzie popularne we wszystkich urzędach."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.98,
+    "items": [
+     {
+      "title": "Midera i Stolarczyk, PKO BP: Idziemy za granicę również po to, żeby rosnąć w Polsce",
+      "url": "https://www.rp.pl/banki/art45574071-midera-i-stolarczyk-pko-bp-idziemy-za-granice-rowniez-po-to-zeby-rosnac-w-polsce",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-03T04:26+01:00",
+      "teaser": "Do końca 2027 r. PKO BP chce mieć 12 oddziałów i przedstawicielstw w UE. Zamierza zwielokrotnić zagraniczne aktywa i nie wyklucza przejęć. O europejskich ambicjach banku mówią prezes Szymon Midera i Piotr Stolarczyk, wiceprezes ds. bankowości międzynarodowej."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.98,
+    "items": [
+     {
+      "title": "Prof. Andrzej Chwalba: Niemcy przyjęli, że przegrali wojnę, ale wygrają pamięć",
+      "url": "https://www.rp.pl/spoleczenstwo/art45574691-prof-andrzej-chwalba-niemcy-przyjeli-ze-przegrali-wojne-ale-wygraja-pamiec",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-03T04:26+01:00",
+      "teaser": "Pojęcie „polskie obozy śmierci” nie narodziło się wraz z internetem, bo ma kilkadziesiąt lat – to był pomysł byłych oficerów Abwehry – mówi prof. Andrzej Chwalba."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.98,
+    "items": [
+     {
+      "title": "UniCredit - od dawnej potęgi przez czyściec do nowej ekspansji",
+      "url": "https://www.rp.pl/banki/art45570151-unicredit-od-dawnej-potegi-przez-czysciec-do-nowej-ekspansji",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-03T04:26+01:00",
+      "teaser": "Bank UniCredit wraca na szerszą skalę na rynek polski poprzez przejęcie Commerzbanku, właściciela mBanku. Już wcześniej był u nas silnie obecny. Przez 20 lat stracił na znaczeniu, ale pod rządami prezesa Orcela wznowił ekspansję w Europie."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.96,
+    "items": [
+     {
+      "title": "SN ukrywa niewygodne statystyki. Odmawia ujawnienia danych o zaległościach",
+      "url": "https://www.rp.pl/sady-i-trybunaly/art45570601-sn-ukrywa-niewygodne-statystyki-odmawia-ujawnienia-danych-o-zaleglosciach",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-03T04:14+01:00",
+      "teaser": "Kierownictwo Sądu Najwyższego odmówiło „Rzeczpospolitej” ujawnienia danych o sprawności pracy sędziów. Ustaliliśmy jednak, że zaległości niektórych sędziów są ogromne, a rekordzista spóźnia się z uzasadnieniem wyroku 500 dni."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.65,
     "items": [
      {
       "title": "Jak przedsiębiorcy oceniają pomysł narodowej platformy turystycznej? ESPT zbiera opinie",
@@ -487,85 +618,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.79,
-    "items": [
-     {
-      "title": "Polska 2050 ma nowego przewodniczącego. Paweł Śliz: Zaczynamy",
-      "url": "https://www.rp.pl/polityka/art45580451-polska-2050-ma-nowego-przewodniczacego-pawel-sliz-zaczynamy",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-02T23:35+01:00",
-      "teaser": "Paweł Śliz został nowym przewodniczącym Polski 2050. Był jedynym kandydatem na to stanowisko. W obszernym wpisie podziękował członkom ugrupowania za poparcie i zapowiedział, że nie zamierza się poddawać mimo trudnej sytuacji partii. „Nie obiecuję, że będzie łatwo. Obiecuję, że nie odpuszczę” – napis"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.79,
-    "items": [
-     {
-      "title": "Puchar Polski. Ekstraklasa nadal w odwrocie. PZPN zepsuł święto w Świdniku",
-      "url": "https://sport.rp.pl/pilka-nozna/art45580371-puchar-polski-ekstraklasa-nadal-w-odwrocie-pzpn-zepsul-swieto-w-swidniku",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-02T23:34+01:00",
-      "teaser": "W grze o Puchar Polski zostały już tylko trzy drużyny z Ekstraklasy. Polonia Warszawa wyeliminowała Raków Częstochowa, pokonując finalistę z zeszłego sezonu 3:2. W Świdniku oburzenie decyzją PZPN."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.73,
-    "items": [
-     {
-      "title": "Niespodziewane spotkanie władz PSL i Nowej Nadziei. Mentzen: „Panowie, policzmy głosy”",
-      "url": "https://www.rp.pl/polityka/art45580291-niespodziewane-spotkanie-wladz-psl-i-nowej-nadziei-mentzen-panowie-policzmy-glosy",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-02T22:47+01:00",
-      "teaser": "Władysław Kosiniak-Kamysz i Sławomir Mentzen spotkali się w warszawskiej siedzibie ludowców. W rozmowach uczestniczyli również inni przedstawiciele kierownictwa obu ugrupowań. Politycy nie ujawnili szczegółów spotkania, ale opublikowali zdjęcie opatrzone wymownymi komentarzami."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.72,
-    "items": [
-     {
-      "title": "Rosyjskie miasto jak z koszmaru. Czarny śnieg, toksyczny smog i temperatury do -53 st. C",
-      "url": "https://turystyka.rp.pl/zanim-wyjedziesz/art45563871-rosyjskie-miasto-jak-z-koszmaru-czarny-snieg-toksyczny-smog-i-temperatury-do-53-st-c",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-02T22:46+01:00",
-      "teaser": "Półtora miesiąca nocy polarnej, ekstremalne mrozy, obfite opady śniegu i wyjątkowo zanieczyszczone powietrze to tylko część niedogodności, z jakimi muszą mierzyć się mieszkańcy rosyjskiego Norylska. W zamkniętym mieście położonym za kołem podbiegunowym mieści się największy na świecie zakład wytopu "
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.68,
-    "items": [
-     {
-      "title": "„Slopaganda” słowem roku 2026. Jego popularność wzrosła o 1300 proc.",
-      "url": "https://www.rp.pl/spoleczenstwo/art45580241-slopaganda-slowem-roku-2026-jego-popularnosc-wzrosla-o-1300-proc",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-02T22:16+01:00",
-      "teaser": "„Slopaganda” opisuje zjawisko masowego wykorzystywania sztucznej inteligencji do tworzenia materiałów propagandowych i manipulowania emocjami internautów. Popularność tego określenia wzrosła w ciągu ostatnich 12 miesięcy o 1300 proc."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.67,
-    "items": [
-     {
-      "title": "Więcej z gospodarki na naukę",
-      "url": "https://edukacja.rp.pl/nauka-rozwoj-biznes/art45580251-wiecej-z-gospodarki-na-nauke",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-02T22:10+01:00",
-      "teaser": "Gdyby udział środków prywatnych był porównywalny z finansowaniem publicznym, osiągnęlibyśmy poziom nakładów na naukę zbliżony do średniej europejskiej. Musimy więc uruchomić te pokłady – mówi Marcin Kulasek, minister nauki i szkolnictwa wyższego."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.67,
+    "score": 1.45,
     "items": [
      {
       "title": "Tragiczny wypadek na drodze wojewódzkiej 252. W zderzeniu trzech aut zginęły trzy osoby",
@@ -578,33 +631,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.66,
-    "items": [
-     {
-      "title": "Polska się starzeje. Nasze decyzje finansowe nie nadążają za zmianą",
-      "url": "https://www.rp.pl/demografia/art45580191-polska-sie-starzeje-nasze-decyzje-finansowe-nie-nadazaja-za-zmiana",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-02T22:02+01:00",
-      "teaser": "Co czwarty Polak ma już co najmniej 60 lat. Seniorzy stają się coraz ważniejszą grupą konsumentów. W myśleniu o finansach wciąż jednak dominują stereotypy, a decyzje o zabezpieczeniu przyszłości odkładamy."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.66,
-    "items": [
-     {
-      "title": "Rosjanie zniszczyli w Kijowie oddział KredoBanku. To spółka z grupy PKO BP",
-      "url": "https://www.rp.pl/banki/art45580131-rosjanie-zniszczyli-w-kijowie-oddzial-kredobanku-to-spolka-z-grupy-pko-bp",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-02T22:02+01:00",
-      "teaser": "Fala uderzeniowa po środowym ostrzale stolicy Ukrainy zdemolowała kijowską placówkę KredoBanku, należącego do PKO Banku Polskiego. W zmasowanym ataku Rosji na Kijów zginęło 10 osób."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.66,
+    "score": 1.44,
     "items": [
      {
       "title": "Nie żyje były poseł PiS Jacek Kurzępa. \"Wierzył, że uda mu się przetrwać\"",
@@ -614,25 +641,39 @@
       "teaser": "Jacek Kurzępa był doktorem habilitowanym nauk humanistycznych w dziedzinie socjologii, wieloletnim politykiem PiS i radnym Sejmiku Województwa Lubuskiego. Miał 65 lat."
      }
     ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.65,
-    "items": [
-     {
-      "title": "Pół miliona złotych od ERGO Hestii na innowacje zwiększające bezpieczeństwo firm",
-      "url": "https://www.rp.pl/biznes/art45580171-pol-miliona-zlotych-od-ergo-hestii-na-innowacje-zwiekszajace-bezpieczenstwo-firm",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-02T21:57+01:00",
-      "teaser": "Wcześniejsze wykrywanie zagrożeń, zapobieganie szkodom i szybsze przywracanie działalności po awarii. Takie rozwiązania wesprze ERGO Hestia w programie „Innowacje dla odporności – pomysły, które wyprzedzają ryzyko”."
-     }
-    ]
    }
   ],
   "Wirtschaft & Börse": [
    {
     "sourceCount": 3,
-    "score": 5.42,
+    "score": 5.86,
+    "items": [
+     {
+      "title": "Business-Ticker: Nvidia-Chefjurist bringt Huang im Kongress unter Druck",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-nvidia-chefjurist-bringt-huang-im-kongress-unter-druck-faz-200452404.html",
+      "source": "FAZ",
+      "date": "2026-12-03T01:27+00:00",
+      "teaser": "Auslieferungsziel von Airbus für 2026 wackelt +++ Südzucker prüft Maßnahmen zur Unterstützung der Zuckerrübenbauern +++ Älteste Bank der Welt darf gekauft werden +++ alle Neuigkeiten im Unternehmen-Liveblog"
+     },
+     {
+      "title": "Jensen Huang erscheint überraschend bei Nvidia-Messe",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-jensen-huang-ueberrascht-mit-auftritt-auf-gtc-messe-a-97a38903-bf7b-484d-98b0-fc01fb654de6#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-12-02T18:40+01:00",
+      "teaser": "Wie die vergangenen Wochen zeigten, ist Jensen Huang immer für eine Überraschung zu haben. So nun auch bei der Nvidia-Entwicklermesse, wo der Chef unerwartet auftauchte – allerdings ohne Lederjacke."
+     },
+     {
+      "title": "Affäre Jensen Huang: Nvidia-Chefjurist bringt Huang im Kongress unter Druck",
+      "url": "https://www.handelsblatt.com/technik/it-internet/affaere-jensen-huang-nvidia-chefjurist-bringt-huang-im-kongress-unter-druck/100274607.html",
+      "source": "Handelsblatt",
+      "date": "2026-12-03T02:02+00:00",
+      "teaser": "Nvidia-Chef Jensen Huang verweist bei einer Befragung durch US-Abgeordnete auf viele Gedächtnislücken. Sein Chefjurist hingegen ist „überaus direkt“."
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.2,
     "items": [
      {
       "title": "Was Anleger von Warren Buffett lernen können",
@@ -659,7 +700,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.84,
+    "score": 3.62,
     "items": [
      {
       "title": "What Are Warren Buffett’s Berkshire Hathaway Brands? Heinz, Duracell and More",
@@ -679,7 +720,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.71,
+    "score": 3.49,
     "items": [
      {
       "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
@@ -699,7 +740,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.37,
+    "score": 3.15,
     "items": [
      {
       "title": "Marktbericht: DAX schließt erneut im Plus",
@@ -719,7 +760,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.24,
+    "score": 3.02,
     "items": [
      {
       "title": "Spritpreisdeckel: Nachschärfung bringt Autofahrern 10 bis 15 Euro im Jahr",
@@ -739,7 +780,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.2,
+    "score": 2.98,
     "items": [
      {
       "title": "Britons should open two bank accounts in case of AI cyber-attacks, says minister",
@@ -759,7 +800,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.14,
+    "score": 2.92,
     "items": [
      {
       "title": "Paket-Boom: DHL sortiert so viele Pakete am Tag wie noch nie",
@@ -779,7 +820,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 2.71,
+    "score": 2.49,
     "items": [
      {
       "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
@@ -802,50 +843,37 @@
     "score": 1.96,
     "items": [
      {
-      "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
-      "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
-      "source": "CNBC",
-      "date": "2026-12-03T00:39+00:00",
-      "teaser": "HHS and USDA proposed the first uniform federal research definition for ultraprocessed food."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.95,
-    "items": [
-     {
       "title": "To Pay Off Debt, Trump Media Turns to Staunch Ally: Crypto Companies",
       "url": "https://www.nytimes.com/2026/12/02/business/trump-media-loans-coinbaise-blockchain.html",
       "source": "New York Times",
-      "date": "2026-12-03T00:32+00:00",
+      "date": "2026-12-03T03:11+00:00",
       "teaser": "Truth Social’s parent company said it had taken out $450 million in loans from Coinbase and Blockchain.com"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.92,
+    "score": 1.94,
     "items": [
      {
-      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-03T00:10+00:00",
-      "teaser": "The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday."
+      "title": "Ukraine-Krieg: Berlin bremst beim Kampf gegen Putins Schattenflotte: Warum zwei Minister sich blockieren",
+      "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-berlin-bremst-beim-kampf-gegen-putins-schattenflotte/100263462.html",
+      "source": "Handelsblatt",
+      "date": "2026-12-03T03:00+00:00",
+      "teaser": "Frankreich und Großbritannien wollen härter gegen russische Tanker vorgehen. Doch Handelsblatt-Recherchen zeigen: Deutschland lähmt ein Streit zwischen Innen- und Verteidigungsministerium."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.92,
+    "score": 1.85,
     "items": [
      {
-      "title": "'It used to be against my morals': The young defence entrepreneurs",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-03T00:08+00:00",
-      "teaser": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups."
+      "title": "Huang vows to ‘keep national security in mind’ after Washington grilling",
+      "url": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "date": "2026-12-03T01:57+00:00",
+      "teaser": "Top Republican says Nvidia boss was ‘very naive’ about China espionage as Congress demands details of affair with alleged spy"
      }
     ]
    }
@@ -853,7 +881,7 @@
   "Sport": [
    {
     "sourceCount": 4,
-    "score": 7.91,
+    "score": 7.69,
     "items": [
      {
       "title": "DFB-Pokal: Borussia Dortmund kegelt sich gegen Frankfurt selbst raus",
@@ -880,7 +908,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 7.9,
+    "score": 7.6899999999999995,
     "favorite": true,
     "items": [
      {
@@ -894,7 +922,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 7.88,
+    "score": 7.67,
     "favorite": true,
     "items": [
      {
@@ -908,7 +936,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 7.88,
+    "score": 7.66,
     "favorite": true,
     "items": [
      {
@@ -922,7 +950,7 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.57,
+    "score": 5.35,
     "items": [
      {
       "title": "DFB-Pokal: RB Leipzig besiegt Bayer Leverkusen bei Neun-Tore-Spektakel",
@@ -949,7 +977,7 @@
    },
    {
     "sourceCount": 3,
-    "score": 3.8,
+    "score": 3.58,
     "items": [
      {
       "title": "DFB-Pokal im Liveticker: FC Bayern München gegen Hertha BSC",
@@ -976,7 +1004,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.8,
+    "score": 3.58,
     "items": [
      {
       "title": "Dango Ouattara’s late Brentford leveller stuns Arsenal and angers Mikel Arteta",
@@ -996,7 +1024,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.42,
+    "score": 3.2,
     "items": [
      {
       "title": "Deutsche Trainer: Wie Hürzeler, Rose und Co. die englische Konkurrenz überflügeln",
@@ -1019,6 +1047,19 @@
     "score": 1.96,
     "items": [
      {
+      "title": "Wonder strikes from Carles Gil and Jack Harrison help Revs end Union’s season: MLS roundup",
+      "url": "https://www.theguardian.com/football/2026/dec/02/mls-playoffs-roundup-revolution-philadelphia-union-lafc-st-louis-earthquakes-dynamo",
+      "source": "The Guardian",
+      "date": "2026-12-03T03:14+00:00",
+      "teaser": "New England advance to face Columbus Crew Danley Jean-Jacques scores for Philadelphia Union Carles Gil drove in a brilliant 89th-minute free-kick to send the New England Revolution advanced to the Eastern Conference semifinals with ⁠a 2-1 victory over the Philadelphia Union on Wednesday night in Fox"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.74,
+    "items": [
+     {
       "title": "Change of striker but same story as lack of killer instinct hurts Arsenal",
       "url": "https://www.bbc.co.uk/sport/football/articles/ck24e60gdq1zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
@@ -1029,7 +1070,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.96,
+    "score": 1.74,
     "items": [
      {
       "title": "Five days, 12 games, 48 goals - what can we learn from Premiership chaos?",
@@ -1042,7 +1083,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.93,
+    "score": 1.71,
     "items": [
      {
       "title": "Ärger bei Bochum: \"Über diese Szene wird viel zu reden sein\"",
@@ -1052,25 +1093,12 @@
       "teaser": "Der VfL Bochum erzielte in der Nachspielzeit das vermeintliche 2:2 gegen den FC Augsburg, doch Schiedsrichter Sven Jablonski pfiff den Treffer nach einem VAR-Einsatz wieder zurück. Aus Bochum berichtet kicker-Reporter Dennis Zaremba."
      }
     ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.93,
-    "items": [
-     {
-      "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-03T00:16+00:00",
-      "teaser": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next."
-     }
-    ]
    }
   ],
   "Tech & KI": [
    {
     "sourceCount": 2,
-    "score": 3.63,
+    "score": 3.41,
     "items": [
      {
       "title": "Proaktive und persönliche KI-Agenten: OpenAI bringt Dots nach Deutschland",
@@ -1090,7 +1118,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.32,
+    "score": 3.1,
     "items": [
      {
       "title": "Cloud: Ionos bestätigt Cyberangriff auf eigene Public Cloud",
@@ -1110,7 +1138,59 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.98,
+    "score": 1.91,
+    "items": [
+     {
+      "title": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
+      "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+      "source": "New York Times",
+      "date": "2026-12-03T02:36+00:00",
+      "teaser": "Mr. Huang, the company’s chief executive, and Tim Teter, its general counsel, were grilled by two House committees for hours this week."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.9,
+    "items": [
+     {
+      "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+      "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+      "source": "The Verge",
+      "date": "2026-12-02T21:27-05:00",
+      "teaser": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security - including about Huang'"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.83,
+    "items": [
+     {
+      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-03T01:39+00:00",
+      "teaser": "The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.77,
+    "items": [
+     {
+      "title": "Here's what we know about China's recent test of a space weapon",
+      "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+      "source": "Ars Technica",
+      "date": "2026-12-03T00:54+00:00",
+      "teaser": "The test unfolded several hundred miles above Earth in late October."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.76,
     "items": [
      {
       "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
@@ -1123,33 +1203,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.98,
-    "items": [
-     {
-      "title": "Pentagon official confirms report of Chinese space weapon demo",
-      "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
-      "source": "Ars Technica",
-      "date": "2026-12-03T00:54+00:00",
-      "teaser": "The test unfolded several hundred miles above Earth in late October."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.97,
-    "items": [
-     {
-      "title": "Tim Teter, Nvidia’s Top Lawyer, Testifies to Congress Behind Closed Doors",
-      "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
-      "source": "New York Times",
-      "date": "2026-12-03T00:44+00:00",
-      "teaser": "Tim Teter, Nvidia’s general counsel for almost a decade, is at the center of a growing cloud of scrutiny around the company."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.95,
+    "score": 1.73,
     "items": [
      {
       "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
@@ -1162,20 +1216,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.92,
-    "items": [
-     {
-      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-03T00:10+00:00",
-      "teaser": "The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.92,
+    "score": 1.7,
     "items": [
      {
       "title": "'It used to be against my morals': The young defence entrepreneurs",
@@ -1188,7 +1229,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.91,
+    "score": 1.69,
     "items": [
      {
       "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
@@ -1201,7 +1242,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.86,
+    "score": 1.65,
     "items": [
      {
       "title": "GameStop is auctioning off the ‘Game Informer Vault’",
@@ -1214,7 +1255,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.83,
+    "score": 1.61,
     "items": [
      {
       "title": "The iPhone Duo might have more hinge issues",
@@ -1222,19 +1263,6 @@
       "source": "The Verge",
       "date": "2026-12-02T18:04-05:00",
       "teaser": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 and up foldable phone. But users have run "
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.75,
-    "items": [
-     {
-      "title": "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
-      "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
-      "source": "The Verge",
-      "date": "2026-12-02T17:02-05:00",
-      "teaser": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corn"
      }
     ]
    }
@@ -1383,7 +1411,7 @@
    "topic": "Deutschland",
    "source": "Zeit",
    "ok": true,
-   "items": 9
+   "items": 8
   },
   {
    "topic": "Deutschland",
@@ -1413,7 +1441,7 @@
    "topic": "Polen",
    "source": "Notes from Poland",
    "ok": true,
-   "items": 5
+   "items": 4
   },
   {
    "topic": "Polen",
@@ -1491,7 +1519,7 @@
    "topic": "Wirtschaft & Börse",
    "source": "CNBC",
    "ok": true,
-   "items": 6
+   "items": 5
   },
   {
    "topic": "Wirtschaft & Börse",
@@ -1515,13 +1543,13 @@
    "topic": "Sport",
    "source": "Spiegel",
    "ok": true,
-   "items": 9
+   "items": 8
   },
   {
    "topic": "Sport",
    "source": "Zeit",
    "ok": true,
-   "items": 9
+   "items": 8
   },
   {
    "topic": "Sport",
@@ -1533,7 +1561,7 @@
    "topic": "Sport",
    "source": "11 Freunde",
    "ok": true,
-   "items": 8
+   "items": 7
   },
   {
    "topic": "Sport",
@@ -1569,7 +1597,7 @@
    "topic": "Tech & KI",
    "source": "heise online",
    "ok": true,
-   "items": 7
+   "items": 5
   },
   {
    "topic": "Tech & KI",
