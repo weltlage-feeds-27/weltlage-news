@@ -1,10 +1,10 @@
 {
- "fetchedAt": "2026-12-04T13:30:27+00:00",
+ "fetchedAt": "2026-12-04T15:17:47+00:00",
  "topics": {
   "Welt & Politik": [
    {
-    "sourceCount": 6,
-    "score": 11.93,
+    "sourceCount": 4,
+    "score": 7.7,
     "items": [
      {
       "title": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony",
@@ -31,7 +31,7 @@
    },
    {
     "sourceCount": 4,
-    "score": 7.79,
+    "score": 7.64,
     "items": [
      {
       "title": "Emergency at Russia's main nuclear research centre leaves 5 dead",
@@ -58,7 +58,7 @@
    },
    {
     "sourceCount": 4,
-    "score": 7.78,
+    "score": 7.63,
     "items": [
      {
       "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
@@ -85,13 +85,40 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.93,
+    "score": 5.95,
+    "items": [
+     {
+      "title": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
+      "url": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-04T15:25+01:00",
+      "teaser": "Russland macht mit maroden Tankern unter fremder Flagge Milliarden - und finanziert so den Ukraine-Krieg. Die EU und Großbritannien wollen nun mit neuen Sanktionen das \"Ökosystem der Schattenflotte\" treffen - darunter auch die Kapitäne."
+     },
+     {
+      "title": "Ukrainekrieg: EU will Sanktionen gegen russische Schattenflotte ausweiten",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/russische-schattenflotte-eu-sanktionen-russland-schiffe-gxe",
+      "source": "Zeit",
+      "date": "2026-12-04T14:45+00:00",
+      "teaser": "Das neue EU-Sanktionspaket gegen Russland soll das »ganze Ökosystem der Schattenflotte« treffen. Künftig sollen sich die Strafmaßnahmen auch gegen die Kapitäne richten."
+     },
+     {
+      "title": "Liveblog Ukrainekrieg: Westen will Sanktionen gegen russische Schattenflotte ausweiten",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-westen-will-sanktionen-gegen-russische-schattenflotte-ausweiten-faz-110683325.html",
+      "source": "FAZ",
+      "date": "2026-12-04T14:11+00:00",
+      "teaser": "Konferenz in Paris einigt sich auf Maßnahmen gegen Kapitäne +++ Estlands Außenminister: Machen bei Angriff „die Ostsee dicht +++ alle Neuigkeiten im Liveblog"
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.91,
     "items": [
      {
       "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
       "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
       "source": "The Guardian",
-      "date": "2026-12-04T12:43+00:00",
+      "date": "2026-12-04T14:14+00:00",
       "teaser": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South American country after more than two year"
      },
      {
@@ -112,7 +139,7 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.53,
+    "score": 5.38,
     "items": [
      {
       "title": "Nach zwei Jahren Exil: Oppositionspolitiker González in Venezuela",
@@ -139,14 +166,54 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.86,
+    "score": 4.0,
     "items": [
      {
-      "title": "Riots linked to Papua independence movement kill at least 62 in Indonesia",
+      "title": "Kremlin says Europe's participation in Ukraine talks now ‘problematic’",
+      "url": "https://www.thehindu.com/news/international/russia-summons-envoys-over-macron-burnham-fake-transcript/article71776502.ece",
+      "source": "The Hindu",
+      "date": "2026-12-04T16:43+05:30",
+      "teaser": "Russian Foreign Minister Sergei Lavrov said in a statement that he had \"all grounds to believe the transcript is authentic\", without providing evidence"
+     },
+     {
+      "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
+      "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+      "source": "New York Times",
+      "date": "2026-12-04T15:14+00:00",
+      "teaser": "A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.99,
+    "items": [
+     {
+      "title": "Nvidia: US-Senat befragt Jensen Huang nach Rücktritt und Rückkehr",
+      "url": "https://www.spiegel.de/ausland/nvidia-us-senat-befragt-jensen-huang-nach-ruecktritt-und-rueckkehr-a-4dd322ac-4172-4dfa-a6b8-0c76feca65f2#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-12-04T14:40+01:00",
+      "teaser": "Mal lächelt er verkniffen, mal braucht er ein paar Augenblicke, bis er antwortet: Nvidia-Chef Jensen Huang hat wegen der Chinaaffäre im US-Senat ausgesagt. Die besten Szenen im Video."
+     },
+     {
+      "title": "The Public Interrogation of Jensen Huang",
+      "url": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+      "source": "New York Times (Politik)",
+      "date": "2026-12-04T15:08+00:00",
+      "teaser": "Huang, the reinstated chief executive of Nvidia, faced about three hours of fierce questioning. Here’s what happened."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.96,
+    "items": [
+     {
+      "title": "Riots linked to Papua independence movement kill at least 64 in Indonesia",
       "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
       "source": "The Guardian",
-      "date": "2026-12-04T07:38+00:00",
-      "teaser": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Clashes linked to the independence ambitions of Indonesia’s easternmost Papua island killed at least 62 people over two days this week, national police have said. “A total of 62 people die"
+      "date": "2026-12-04T14:46+00:00",
+      "teaser": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Two days of riots linked to the independence ambitions of Indonesia’s easternmost Papua island killed 64 people and displaced thousands across multiple cities, police have said. Violence e"
      },
      {
       "title": "Indonesian riots linked to Papua independence kill 64, displace thousands",
@@ -159,27 +226,47 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.79,
+    "score": 3.93,
     "items": [
      {
-      "title": "Fort Hood shooter appeals to Supreme Court ahead of planned firing squad execution",
-      "url": "https://www.france24.com/en/video/20261204-fort-hood-shooter-appeals-to-supreme-court-ahead-of-planned-firing-squad-execution",
-      "source": "France 24",
-      "date": "2026-12-04T11:01+00:00",
-      "teaser": "The former US Army officer scheduled to be executed by firing squad on Saturday for a mass shooting at a military base has filed a last-minute appeal against his death sentence to the Supreme Court. Nidal Hasan, 56, a former psychiatrist, was sentenced to death by a military jury for the 2009 attack"
+      "title": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
+      "url": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-04T15:27+01:00",
+      "teaser": "Nvidia-Chef Huang hat in einer stundenlangen Anhörung des US-Senats erstmals eingeräumt, dass Nvidia-Chips nach China gelangt sind. Die Senatoren schonten ihn nicht mit ihren Fragen - und nun geht auch US-Präsident Trump auf Distanz."
      },
      {
-      "title": "News Wrap: Execution of Fort Hood shooter rescheduled to Saturday",
-      "url": "https://www.pbs.org/newshour/show/news-wrap-execution-of-fort-hood-shooter-rescheduled-to-saturday",
-      "source": "PBS NewsHour",
-      "date": "2026-12-03T18:45-05:00",
-      "teaser": "In our news wrap Thursday, the Army said the execution of Fort Hood shooter Nidal Hasan has been rescheduled to Saturday after a federal appeals court allowed it to proceed, President Trump signed 63 pardons and commutations, including for people convicted on drug charges and Clean Air Act violation"
+      "title": "Trump rückt in Spionage-Affäre von Nvidia-Chef Huang ab",
+      "url": "https://www.dw.com/de/trump-rückt-in-spionage-affäre-von-nvidia-chef-huang-ab/a-80138043?maca=de-rss-de-all-1119-xml-mrss",
+      "source": "Deutsche Welle",
+      "date": "2026-12-04T08:52+00:00",
+      "teaser": "Nach einer turbulenten Anhörung im US-Senat gerät der Chef des Chipkonzerns Nvidia unter Druck. Republikaner und Demokraten zweifeln an seinen Aussagen zu einer mutmaßlichen Spionin und zu Chip-Lieferungen nach China."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.75,
+    "score": 3.86,
+    "items": [
+     {
+      "title": "Paranoia? Why Russia is angry over a 'fake call' between Britain and France",
+      "url": "https://www.france24.com/en/tv-shows/press-review/20261204-paranoia-why-russia-is-angry-over-a-fake-call-between-britain-and-france",
+      "source": "France 24",
+      "date": "2026-12-04T12:43+00:00",
+      "teaser": "PRESS REVIEW – Friday, December 4: Russian media accuse French and British leaders Emmanuel Macron and Andy Burnham of plotting against Moscow in a phone conversation that Britain and France say is fake. But first: a national homage for the victims of an racist attack in France turns political. Plus"
+     },
+     {
+      "title": "UK, France ambassadors summoned by Russia after ‘fake’ call",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-04T13:40+00:00",
+      "teaser": "Russia summons UK and French ambassadors over an alleged plot to seize Russian territory that both countries call fake."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.6,
     "items": [
      {
       "title": "Mindestens 62 Tote bei Ausschreitungen in indonesischer Provinz Papua",
@@ -196,99 +283,19 @@
       "teaser": "Der Westen der Insel Neuguinea wird von blutigen Unruhen heimgesucht. Die Gewalt richtet sich unter anderem gegen Siedler aus anderen indonesischen Regionen."
      }
     ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.61,
-    "items": [
-     {
-      "title": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
-      "url": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html",
-      "source": "Tagesschau",
-      "date": "2026-12-04T08:01+01:00",
-      "teaser": "Nvidia-Chef Huang hat in einer stundenlangen Anhörung des US-Senats erstmals eingeräumt, dass Nvidia-Chips nach China gelangt sind. Die Senatoren schonten ihn nicht mit ihren Fragen - und nun geht auch US-Präsident Trump auf Distanz."
-     },
-     {
-      "title": "Trump rückt in Spionage-Affäre von Nvidia-Chef Huang ab",
-      "url": "https://www.dw.com/de/trump-rückt-in-spionage-affäre-von-nvidia-chef-huang-ab/a-80138043?maca=de-rss-de-all-1119-xml-mrss",
-      "source": "Deutsche Welle",
-      "date": "2026-12-04T08:52+00:00",
-      "teaser": "Nach einer turbulenten Anhörung im US-Senat gerät der Chef des Chipkonzerns Nvidia unter Druck. Republikaner und Demokraten zweifeln an seinen Aussagen zu einer mutmaßlichen Spionin und zu Chip-Lieferungen nach China."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.33,
-    "items": [
-     {
-      "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
-      "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
-      "source": "The Guardian",
-      "date": "2026-12-04T05:24+00:00",
-      "teaser": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations Mark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure and incentives ahea"
-     },
-     {
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-04T01:41+00:00",
-      "teaser": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.29,
-    "items": [
-     {
-      "title": "Minnesota’s Jake Johnson becomes the 260th House Democrat after recount confirms his victory",
-      "url": "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813",
-      "source": "Politico",
-      "date": "2026-12-03T20:06-05:00",
-      "teaser": "Johnson ousts GOP Rep. Brad Finstad after a recount in Minnesota’s 1st District, the final race in Democrats’ historic Nov. 3 route."
-     },
-     {
-      "title": "Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount",
-      "url": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html",
-      "source": "New York Times (USA)",
-      "date": "2026-12-04T05:02+00:00",
-      "teaser": "Adding to the Democrats’ midterm wave, a former high school math teacher unseated a Republican incumbent in southern Minnesota."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.27,
-    "items": [
-     {
-      "title": "Estland: Außenminister droht Russland mit Abriegelung der Ostsee",
-      "url": "https://www.spiegel.de/ausland/estland-will-ostsee-bei-russischem-angriff-abriegeln-a-f18205c3-4f19-4db0-a3c8-bceec0c3d648#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-04T03:48+01:00",
-      "teaser": "Will Moskau den Konflikt mit den Ukraineunterstützern eskalieren? Der estnische Außenminister droht Russland mit empfindlichen Konsequenzen, sollte es seinen Angriffskrieg ausweiten. Zugleich kritisierte er das Vorgehen der Ukraine."
-     },
-     {
-      "title": "Krieg gegen die Ukraine: Estlands Außenminister droht Russland mit Schließung der Ostsee",
-      "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-      "source": "Zeit",
-      "date": "2026-12-04T01:31+00:00",
-      "teaser": "Sollte Russland die EU oder Nato angreifen, will Estland den Finnischen Meerbusen sperren. Der Rückhalt für Ukraine-Unterstützung nimmt in Deutschland ab. Das Liveblog"
-     }
-    ]
    }
   ],
   "Deutschland": [
    {
-    "sourceCount": 5,
-    "score": 9.96,
+    "sourceCount": 4,
+    "score": 7.89,
     "items": [
      {
-      "title": "Sachsen-Anhalt: SPD und Grüne wollen Grimm-Benne als Ministerpräsidentin",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html",
+      "title": "Grimm-Benne in Sachsen-Anhalt: \"AfD-Ministerpräsident ist verhinderbar\"",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-grimm-benne-100.html",
       "source": "Tagesschau",
-      "date": "2026-12-04T11:44+01:00",
-      "teaser": "Kommende Woche entscheidet sich, wer Sachsen-Anhalt künftig regiert. Laut ARD-Hauptstadtstudio wollen SPD und Grüne Sozialministerin Grimm-Benne als Ministerpräsidentin. Beim BSW und Teilen der CDU stößt der Vorschlag auf Ablehnung."
+      "date": "2026-12-04T14:55+01:00",
+      "teaser": "Ihr Ziel: eine AfD-Regierung stoppen. Petra Grimm-Benne will Ministerpräsidentin in Sachsen-Anhalt werden. Die gemeinsame Kandidatin von SPD und Grünen wirbt eindringlich um die demokratische Mitte - doch BSW und Teile der CDU bleiben skeptisch."
      },
      {
       "title": "Sachsen-Anhalt: SPD und Grüne schicken Arbeitsministerin Grimm-Benne ins Rennen",
@@ -298,17 +305,64 @@
       "teaser": "AfD-Politiker Ulrich Siegmund bekommt bei der Ministerpräsidentenwahl in Sachsen-Anhalt weitere Konkurrenz. SPD und Grüne haben sich nach SPIEGEL-Informationen auf einen gemeinsamen Vorschlag verständigt."
      },
      {
-      "title": "Gegenkandidatin: Wer ist Petra Grimm-Benne?",
-      "url": "https://www.faz.net/aktuell/politik/inland/gegen-ulrich-siegmund-wer-ist-petra-grimm-benne-201743962.html",
+      "title": "Sachsen-Anhalt: Das ist nicht der weiße Ritter",
+      "url": "https://www.faz.net/aktuell/politik/inland/ministerpraesidentenwahl-in-sachsen-anhalt-warum-findet-sich-kein-ueberparteilicher-kandidat-201744596.html",
       "source": "FAZ",
-      "date": "2026-12-04T12:53+00:00",
-      "teaser": "SPD und Grüne in Sachsen-Anhalt setzen für die Ministerpräsidentenwahl auf die umstrittene Sozialministerin. Das führt in den anderen Fraktionen zu Verstörung. Oder Erheiterung."
+      "date": "2026-12-04T12:52+00:00",
+      "teaser": "Die SPD-Sozialministerin Grimm-Benne ist nicht die überparteiliche Kandidatin, nach der angeblich so dringend gesucht wurde. Warum ist es so schwierig, jemanden zu finden?"
      }
     ]
    },
    {
     "sourceCount": 3,
-    "score": 5.95,
+    "score": 5.8,
+    "items": [
+     {
+      "title": "Gegenkandidatin: Wer ist Petra Grimm-Benne?",
+      "url": "https://www.faz.net/aktuell/politik/inland/gegen-ulrich-siegmund-wer-ist-petra-grimm-benne-201743962.html",
+      "source": "FAZ",
+      "date": "2026-12-04T12:53+00:00",
+      "teaser": "SPD und Grüne in Sachsen-Anhalt setzen für die Ministerpräsidentenwahl auf die umstrittene Sozialministerin. Das führt in den anderen Fraktionen zu Verstörung. Oder Erheiterung."
+     },
+     {
+      "title": "AfD-Gegenkandidatin Grimm-Benne \"nicht wählbar\"",
+      "url": "https://www.zdfheute.de/politik/deutschland/cdu-sachsen-anhalt-grimm-benne-afd-gegenkandidatin-100.html",
+      "source": "ZDF",
+      "date": "2026-12-04T12:35+01:00",
+      "teaser": "Mehrere CDU-Abgeordnete in Sachsen-Anhalt lehnen die SPD-Politikerin Grimm-Benne als mögliche Gegenkandidatin zu AfD-Wahlsieger Siegmund ab. Sie sei \"nicht wählbar\"."
+     },
+     {
+      "title": "Ministerpräsidentenwahl in Sachsen-Anhalt: Felix Banaszak hält Petra Grimm-Benne für CDU-Abgeordnete für wählbar",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenwahl-sachsen-anhalt-petra-grimm-benne-felix-banaszak-cdu-bsw-gxe",
+      "source": "Zeit",
+      "date": "2026-12-04T11:06+00:00",
+      "teaser": "Der Grünen-Co-Chef kritisiert, dass Mitglieder der CDU gegen die Wahl von Petra Grimm-Benne zur Ministerpräsidentin stimmen wollen. Auch das BSW lehnt sie ab."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.88,
+    "items": [
+     {
+      "title": "Deutschland Liveblog: Grimm-Benne: Fühle mich verpflichtet, einen AfD-Ministerpräsidenten zu verhindern",
+      "url": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-grimm-benne-fuehle-mich-verpflichtet-einen-afd-ministerpraesidenten-zu-verhindern-faz-110093143.html",
+      "source": "FAZ",
+      "date": "2026-12-04T12:14+00:00",
+      "teaser": "SPD-Politikerin kündigt Kandidatur gegen Siegmund in Sachsen-Anhalt an +++ Grünen-Fraktion signalisiert Unterstützung +++ CDU-Abgeordnete lehnen Grimm-Benne als Ministerpräsidentin ab +++ alle Entwicklungen im Liveblog"
+     },
+     {
+      "title": "Grimm-Benne: \"Fühle mich da ganz persönlich verpflichtet\"",
+      "url": "https://www.zdfheute.de/video/zdfheute-live/sachsen-anhalt-gegenkandidatin-ministerpraesidentenwahl-pk-video-100.html",
+      "source": "ZDF",
+      "date": "2026-12-04T14:53+01:00",
+      "teaser": "Sie wolle alles ihr Mögliche getan haben, um einen rechtsextremen Ministerpräsidenten in Sachsen-Anhalt zu verhindern, begründet Grimm-Benne (SPD) ihre Kandidatur. Die ganze PK sehen Sie hier."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.8,
     "items": [
      {
       "title": "Koalition einigt sich auf Änderungen an Pflegereform",
@@ -316,13 +370,6 @@
       "source": "Tagesschau",
       "date": "2026-12-04T13:45+01:00",
       "teaser": "Die Pflegeversicherung ist in der Krise - und die Regierung sucht nach Lösungen. Nach Protesten gegen erste Sparpläne haben die Fraktionen nachgebessert: Die Verhinderungspflege bleibt, wird aber begrenzt. Für den Pflegegrad 1 gibt es Aufschub."
-     },
-     {
-      "title": "Bundespolitik: Koalition einigt sich auf Änderungen an der Pflegereform",
-      "url": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-pflegereform-union-spd-2027-li.3587609",
-      "source": "Süddeutsche",
-      "date": "2026-12-04T12:34+00:00",
-      "teaser": "Ein Spargesetz soll die Pflegeversicherung 2027 finanziell absichern. Die Regierungsfraktionen nehmen jetzt Korrekturen vor, damit Betroffene nicht akut in Schwierigkeiten kommen."
      },
      {
       "title": "Pflegeversicherung: Koalition verständigt sich auf Änderungen an Pflegereform",
@@ -334,8 +381,8 @@
     ]
    },
    {
-    "sourceCount": 3,
-    "score": 5.95,
+    "sourceCount": 2,
+    "score": 3.08,
     "items": [
      {
       "title": "Sachsen-Anhalt: AfD übernimmt Vorsitz im Verfassungsschutz-Kontrollgremium",
@@ -350,159 +397,6 @@
       "source": "Spiegel",
       "date": "2026-12-03T17:19+01:00",
       "teaser": "Kommt die rechtsextreme und russlandnahe AfD in Sachsen-Anhalt an die Macht, dürfte sie Zugriff auf den Verfassungsschutz bekommen. Für den deutschen Sicherheitsapparat gilt das als »Worst Case«."
-     },
-     {
-      "title": "Sachsen-Anhalt: Das ist nicht der weiße Ritter",
-      "url": "https://www.faz.net/aktuell/politik/inland/ministerpraesidentenwahl-in-sachsen-anhalt-warum-findet-sich-kein-ueberparteilicher-kandidat-201744596.html",
-      "source": "FAZ",
-      "date": "2026-12-04T12:52+00:00",
-      "teaser": "Die SPD-Sozialministerin Grimm-Benne ist nicht die überparteiliche Kandidatin, nach der angeblich so dringend gesucht wurde. Warum ist es so schwierig, jemanden zu finden?"
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.78,
-    "items": [
-     {
-      "title": "Facharzttermin in sieben Tagen - was ist geplant?",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/facharzttermine-garantie-plaene-linnemann-100.html",
-      "source": "Tagesschau",
-      "date": "2026-12-04T11:53+01:00",
-      "teaser": "Gesundheitsminister Linnemann plant eine gesetzliche Garantie für einen dringenden Facharzttermin binnen sieben Tagen. Wie soll das Ganze funktionieren, welche Rolle käme den Hausärzten zu - und ab wann könnte die Regelung greifen? Ein Überblick."
-     },
-     {
-      "title": "Gesundheitsreform: In sieben Tagen ein Termin beim Facharzt?",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/facharzttermine-7-tage-garantie-linnemann-gesundheitsversorgung-faq",
-      "source": "Zeit",
-      "date": "2026-12-03T17:51+00:00",
-      "teaser": "Gesundheitsminister Carsten Linnemann will mit einem Reformvorschlag die Wartezeiten auf Facharzttermine verkürzen. Was sein Plan nützt – und welche Risiken er birgt."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.54,
-    "items": [
-     {
-      "title": "Streit bei Grünen wegen neuer Satzung vor Parteitag am Wochenende",
-      "url": "https://www.tagesschau.de/inland/gruene-satzung-gerichtsurteil-100.html",
-      "source": "Tagesschau",
-      "date": "2026-12-03T13:14+01:00",
-      "teaser": "In einer Urabstimmung hatten die Grünen ihre Satzung geändert - und die neuen Regeln direkt angewendet. Mehrere Parteimitglieder klagten dagegen und bekamen Recht. Die Parteichefs reagieren kurz vor dem Parteitag gelassen."
-     },
-     {
-      "title": "Grünen-Parteitag: Auf dem Parteitag der Grünen droht Chaos",
-      "url": "https://www.faz.net/aktuell/politik/inland/dem-parteitag-der-gruenen-droht-chaos-accg-201741165.html",
-      "source": "FAZ",
-      "date": "2026-12-04T08:02+00:00",
-      "teaser": "Auf ihrem Parteitag wollen die Grünen über Demokratie und Wirtschaft diskutieren. Doch nach der erfolgreichen Klage einiger Altlinker gegen die neue Satzung geraten die Pläne ins Wanken."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.98,
-    "items": [
-     {
-      "title": "Internationaler Strafgerichtshof: So läuft der Prozess gegen Rodrigo Duterte",
-      "url": "https://www.sueddeutsche.de/politik/rodrigo-duterte-prozess-verbrechen-gegen-die-menschlichkeit-internationaler-strafgerichtshof-li.3589700",
-      "source": "Süddeutsche",
-      "date": "2026-12-04T13:18+00:00",
-      "teaser": "Dem Ex-Präsidenten wird systematischer Massenmord auf den Philippinen vorgeworfen. Die SZ ordnet die wichtigsten Entwicklungen der ersten Verhandlungswoche ein."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.98,
-    "items": [
-     {
-      "title": "Nukleareinrichtung: Schwerer Zwischenfall in russischem Atomforschungszentrum: Was wir wissen und was nicht",
-      "url": "https://www.sueddeutsche.de/politik/russland-atomforschungszentrum-sarow-zwischenfall-nischni-nowgorod-tote-li.3590780",
-      "source": "Süddeutsche",
-      "date": "2026-12-04T13:17+00:00",
-      "teaser": "Der tödliche Unfall ist nach russischen Angaben durch Sprengstoff bei der Produktion konventioneller Geschosse ausgelöst worden. Was bislang über den Zwischenfall bekannt ist und welche Fragen noch offen sind."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.97,
-    "items": [
-     {
-      "title": "Regierungsbildung in Israel: Eisenkot will es doch mit den Ultraorthodoxen versuchen",
-      "url": "https://www.sueddeutsche.de/politik/israel-gadi-eisenkot-benjamin-netanjahu-regierungsbildung-naftali-bennett-li.3590748",
-      "source": "Süddeutsche",
-      "date": "2026-12-04T13:10+00:00",
-      "teaser": "Hinter dem Chef der Jaschar-Partei liegt eine dramatische Verhandlungswoche. Womöglich schafft er es noch, eine neue Regierung für Israel zu bilden – wenn er ein wichtiges Wahlversprechen aufweicht."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.94,
-    "items": [
-     {
-      "title": "Vorfall in Atomzentrum: Was wir wissen und was nicht",
-      "url": "https://www.zdfheute.de/politik/ausland/russland-atomzentrum-nischni-nowgorod-zwischenfall-100.html",
-      "source": "ZDF",
-      "date": "2026-12-04T13:47+01:00",
-      "teaser": "Bei einem Unfall im russischen Atomforschungszentrum Sarow sind laut Behörden fünf Menschen ums Leben gekommen. Was ist außerdem bekannt? Und was bleibt vorerst unklar?"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.94,
-    "items": [
-     {
-      "title": "Chefin des Hausärzteverbands zur Gesundheitsreform: \"Ein Terminengpass ist eigentlich ein Steuerungsproblem\"",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/interview-hausarztverband-gesundheitsreform-100.html",
-      "source": "SWR",
-      "date": "2026-12-04T13:45+01:00",
-      "teaser": "Müssen Kassenpatienten bald länger auf einen Arzttermin warten? Susanne Bublitz vom Hausärzteverband BW spricht im Interview über die Terminvergabe in Arztpraxen und verrät, was nach ihrer Einschätzung das eigentliche Problem ist."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.94,
-    "items": [
-     {
-      "title": "Riesige Leitung soll Strom von NRW nach BW bringen: Das bedeutet es für die Region um Philippsburg",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/karlsruhe/ultranet-bringt-strom-von-nrw-nach-philippsburg-nutzen-fuer-verbraucher-100.html",
-      "source": "SWR",
-      "date": "2026-12-04T13:48+01:00",
-      "teaser": "Die 340 Kilometer lange Ultranet-Leitung soll Strom von NRW nach Philippsburg bringen. Ein wichtiger Schritt für die Versorgung der regionalen Wirtschaft und der Menschen vor Ort."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.93,
-    "items": [
-     {
-      "title": "Gerichtsurteil: Grün-Schwarz muss beim Klimaschutz nachjustieren",
-      "url": "https://www.faz.net/aktuell/politik/inland/urteil-zu-klimaschutz-gruen-schwarz-in-baden-wuerttemberg-muss-nachbessern-201743983.html",
-      "source": "FAZ",
-      "date": "2026-12-04T12:41+00:00",
-      "teaser": "Der baden-württembergische Verwaltungsgerichtshof hat das Land zu mehr Klimaschutz verurteilt. Damit könnte ein alter Streit zwischen den Koalitionspartnern wieder aufflammen."
-     }
-    ]
-   }
-  ],
-  "Polen": [
-   {
-    "sourceCount": 1,
-    "score": 2.0,
-    "items": [
-     {
-      "title": "„Jak z podręcznika rosyjskiej propagandy”. KE o rzekomej rozmowie Macrona z Burnhamem",
-      "url": "https://www.rp.pl/polityka/art45589791-jak-z-podrecznika-rosyjskiej-propagandy-ke-o-rzekomej-rozmowie-macrona-z-burnhamem",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-04T14:27+01:00",
-      "teaser": "Komisja Europejska oskarża Rosję o wykorzystywanie fałszywej transkrypcji rozmowy Emmanuela Macrona z Andym Burnhamem do celów propagandowych. Bruksela ostrzega, że działania Moskwy mogą mieć związek z próbami odsunięcia Europejczyków od negocjacji pokojowych w sprawie Ukrainy."
      }
     ]
    },
@@ -511,11 +405,11 @@
     "score": 1.99,
     "items": [
      {
-      "title": "Naukowcy odtworzyli wilka strasznego „z epoki lodowcowej”. Na świat przyszły szczenięta",
-      "url": "https://www.rp.pl/nauka/art45588941-naukowcy-odtworzyli-wilka-strasznego-z-epoki-lodowcowej-na-swiat-przyszly-szczenieta",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-04T14:25+01:00",
-      "teaser": "Amerykańska firma biotechnologiczna inżynierii genetycznej Colossal Biosciences poinformowała o narodzinach dwóch samców wilka strasznego. W odtworzeniu wymarłego gatunku pomogło zachowane DNA ze szczątków wilka z epoki lodowcowej."
+      "title": "Videopodcast „Alles Politik“: Europas Rechte auf dem Vormarsch",
+      "url": "https://www.sueddeutsche.de/politik/podcast-rechtspopulismus-europa-spanien-italien-frankreich-li.3582580",
+      "source": "Süddeutsche",
+      "date": "2026-12-04T15:07+00:00",
+      "teaser": "Italien, Spanien, Frankreich: In immer mehr europäischen Ländern gewinnen Rechtspopulisten an Zustimmung. Gerät Europas Fundament ins Wanken?"
      }
     ]
    },
@@ -524,11 +418,11 @@
     "score": 1.98,
     "items": [
      {
-      "title": "Wojewoda reaguje na ustalenia „Rz”. Odwołano konsultantkę ds. ginekologii w gdańskim UCK",
-      "url": "https://www.rp.pl/ochrona-zdrowia/art45590021-wojewoda-reaguje-na-ustalenia-rz-odwolano-konsultantke-ds-ginekologii-w-gdanskim-uck",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-04T14:18+01:00",
-      "teaser": "Wojewoda Pomorska odwołała dr hab. Magdalenę Grzybowską z funkcji konsultanta wojewódzkiego w dziedzinie położnictwa i ginekologii. Decyzja ma związek z nieprawidłowościami w rozliczaniu 607 świadczeń w gdańskim UCK, o których informowała „Rzeczpospolita”."
+      "title": "Grünenparteitag in Berlin: Grüne beginnen Bundesparteitag nach Rechtsstreit über Parteisatzung",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/gruene-parteitag-berlin-demokratie-satzung-franziska-brantner-felix-banaszak-gxe",
+      "source": "Zeit",
+      "date": "2026-12-04T15:03+00:00",
+      "teaser": "In Berlin treffen sich die Grünen zu ihrem Bundesparteitag. Auf der Tagesordnung steht unter anderem die Wiederwahl von Franziska Brantner und Felix Banaszak."
      }
     ]
    },
@@ -537,37 +431,11 @@
     "score": 1.98,
     "items": [
      {
-      "title": "Co trzeci badany Polak rozważa pomoc AI w wyborze prezentów, ale nie wszyscy powiedzieliby o tym bliskim",
-      "url": "https://cyfrowa.rp.pl/ai/art45575711-co-trzeci-badany-polak-rozwaza-pomoc-ai-w-wyborze-prezentow-ale-nie-wszyscy-powiedzieliby-o-tym-bliskim",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-04T14:15+01:00",
-      "teaser": "Co kupić bliskim na święta? W poszukiwaniu pomysłów część Polaków jest gotowa sięgnąć po sztuczną inteligencję. Jak wynika z badania „Visa Spending Shift 2026”, 35%[1] respondentów deklaruje, że prawdopodobnie wykorzysta AI do generowania pomysłów na prezenty . Jednocześnie 36% badanych nie powiedzi"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.98,
-    "items": [
-     {
-      "title": "Posłowie PSL chcą wykastrować reformę Państwowej Inspekcji Pracy",
-      "url": "https://www.rp.pl/praca-emerytury-i-renty/art45589931-poslowie-psl-chca-wykastrowac-reforme-panstwowej-inspekcji-pracy",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-04T14:13+01:00",
-      "teaser": "Inspektorzy pracy nie będą mogli już wydawać decyzji administracyjnych stwierdzających istnienie stosunku pracy - zakłada projekt nowelizacji ustawy o PIP. Ludowcy chcą w ten sposób wycofać najważniejszy instrument reformy inspekcji."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.98,
-    "items": [
-     {
-      "title": "Nowa uchwała TK. Składy sędziów będą przydzielane do spraw alfabetycznie",
-      "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33164795,nowa-uchwala-tk-sklady-sedziow-beda-przydzielane-do-spraw-alfabetycznie.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "source": "Gazeta Wyborcza",
-      "date": "2026-12-04T13:16+00:00",
-      "teaser": "Zgromadzenie Ogólne sędziów TK przegłosowało w piątek uchwałę dotyczącą alfabetycznego przydzielania składów sędziowskich sprawom oczekującym na rozpoznanie."
+      "title": "Mögliche künftige Bundespräsidentin Ilse Aigner startet in BW Vorstellungstour durch Länder",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/ilse-aigner-startet-in-bw-vorstellungstour-durch-laender-afd-muss-draussen-bleiben-100.html",
+      "source": "SWR",
+      "date": "2026-12-04T16:03+01:00",
+      "teaser": "Bei der Wahl der Nachfolgerin von Bundespräsident Steinmeier läuft es wohl auf CSU-Frau Ilse Aigner zu. Am Dienstag stellt sie sich im Stuttgarter Landtag vor - aber nicht allen."
      }
     ]
    },
@@ -576,11 +444,11 @@
     "score": 1.97,
     "items": [
      {
-      "title": "Fałszywka Rosjan o „aneksji” Królewca uruchomiła machinę propagandową Kremla. Celów jest kilka",
-      "url": "https://www.rp.pl/polityka/art45589061-falszywka-rosjan-o-aneksji-krolewca-uruchomila-machine-propagandowa-kremla-celow-jest-kilka",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-04T14:09+01:00",
-      "teaser": "– Rosjanie chcą poróżnić Francję i Wielką Brytanię z Niemcami i odstraszyć od wzmacniania wschodniej flanki NATO – uważa Witold Rodkiewicz z Ośrodka Studiów Wschodnich."
+      "title": "Gegenkandidat für Sachsen-Anhalt: Operation aussichtslos",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/gegenkandidat-sachsen-anhalt-ministerpraesident-ulrich-siegmund-afd",
+      "source": "Zeit",
+      "date": "2026-12-04T14:59+00:00",
+      "teaser": "Auf den letzten Metern vor der Wahl des Regierungschefs in Sachsen-Anhalt stellen die AfD-Gegner plötzlich eigene Kandidaten auf. Von Gemeinsamkeit ist dort keine Spur."
      }
     ]
    },
@@ -589,11 +457,11 @@
     "score": 1.97,
     "items": [
      {
-      "title": "Były minister zdrowia po publikacji „Rz”: To nie „system” źle rozliczył porody, tylko konkretni ludzie",
-      "url": "https://www.rp.pl/ochrona-zdrowia/art45589801-byly-minister-zdrowia-po-publikacji-rz-to-nie-system-zle-rozliczyl-porody-tylko-konkretni-ludzie",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-04T14:06+01:00",
-      "teaser": "Uniwersyteckie Centrum Kliniczne w Gdańsku rozliczyło 607 przypadków skrajnie rzadkiej patologii ciąży, za co otrzymało nienależne 7 mln zł. – Ministerstwo Zdrowia powinno podjąć zdecydowane działania. Przede wszystkim wysłać do szpitala kontrolę, rozliczyć także konsultantów wojewódzkich i krajowyc"
+      "title": "US-Präsident: Trump erwartet Putin nicht zu G-20-Gipfel in Miami",
+      "url": "https://www.sueddeutsche.de/politik/us-praesident-trump-erwartet-putin-nicht-zu-g-20-gipfel-in-miami-li.3591072",
+      "source": "Süddeutsche",
+      "date": "2026-12-04T14:54+00:00",
+      "teaser": ""
      }
     ]
    },
@@ -602,24 +470,11 @@
     "score": 1.96,
     "items": [
      {
-      "title": "Niektóre kraje Europy skupują rosyjski gaz, póki można. Novatek się tym chwali",
-      "url": "https://energia.rp.pl/gaz/art45588821-niektore-kraje-europy-skupuja-rosyjski-gaz-poki-mozna-novatek-sie-tym-chwali",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-04T14:01+01:00",
-      "teaser": "Kilka unijnych krajów spieszy się, by zgromadzić jak najwięcej rosyjskiego LNG, zanim rynek Wspólnoty zamknie się na to paliwo w 2027 r. Bez zahamowań skupują rosyjski gaz głównie Francja, Belgia, Hiszpania i Holandia. Rosjanie nie kryją zadowolenia."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.96,
-    "items": [
-     {
-      "title": "W Rosji pamięć o ZSRR to nostalgia za imperium. To ona napędza Putina",
-      "url": "https://www.rp.pl/plus-minus/art45589241-w-rosji-pamiec-o-zsrr-to-nostalgia-za-imperium-to-ona-napedza-putina",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-04T14:00+01:00",
-      "teaser": "O ciemnych kartach ZSRR nie warto mówić. Najistotniejsza dla współczesnej Rosji Władimira Putina staje się niesprawiedliwa utrata wyjątkowej pozycji imperium."
+      "title": "Österreich: Bei Kürzungen im Kulturbereich muss man genau hinschauen",
+      "url": "https://www.sueddeutsche.de/politik/oesterreich-kultur-kuerzung-wien-theater-kommentar-li.3589304",
+      "source": "Süddeutsche",
+      "date": "2026-12-04T14:51+00:00",
+      "teaser": "Österreich muss sparen. Allein die Stadt Wien kürzt 31 Millionen Euro für Theater, Festivals und freie Projekte. Was bedeutet das für die Kulturnation?"
      }
     ]
    },
@@ -628,32 +483,177 @@
     "score": 1.95,
     "items": [
      {
-      "title": "Ekonomista Lewiatana: Polskę czeka nowy skok inflacji i hamowanie gospodarki",
-      "url": "https://pro.rp.pl/raporty-ekonomiczne/art45547811-ekonomista-lewiatana-polske-czeka-nowy-skok-inflacji-i-hamowanie-gospodarki",
+      "title": "Innenminister fassen Beschlüsse zu Drohnenabwehr und Schutzräumen",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/beschluesse-innenministerkonferenz-hamburg-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-04T15:41+01:00",
+      "teaser": "Bund und Länder sollen künftig bei der Drohnenabwehr zusammenarbeiten. Das beschlossen die Innenminister auf ihrer Herbsttagung. Uneinig blieben sie hingegen beim Thema Böllerverbot."
+     }
+    ]
+   }
+  ],
+  "Polen": [
+   {
+    "sourceCount": 1,
+    "score": 1.99,
+    "items": [
+     {
+      "title": "Andrzej Andrysiak: Koalicja dała obywatelom w gębę. Wybrała interes korporacji",
+      "url": "https://www.rp.pl/komentarze/art45588761-andrzej-andrysiak-koalicja-dala-obywatelom-w-gebe-wybrala-interes-korporacji",
       "source": "Rzeczpospolita",
-      "date": "2026-12-04T13:54+01:00",
-      "teaser": "Polska może być jednym z nielicznych krajów UE, w których inflacja w 2027 r. przyspieszy. Wielu Polaków obleje zimny pot na myśl o powtórce z 2023 r. – mówi Mariusz Zielonka, główny ekonomista Lewiatana."
+      "date": "2026-12-04T16:13+01:00",
+      "teaser": "Może czas już wymazać „ludowość” i „obywatelskość” z nazw Polskiego Stronnictwa Ludowego i Koalicji Obywatelskiej? W końcu po głosowaniu nad zniesieniem dwukadencyjności w samorządach wprowadzają w błąd."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.9,
+    "score": 1.99,
     "items": [
      {
-      "title": "Policjanci ranni w zamachu w Krakowie rozpoczęli rehabilitację. Chcą wrócić do służby",
-      "url": "https://wiadomosci.gazeta.pl/polska/7,198073,33164716,policjanci-ranni-w-zamachu-w-krakowie-rozpoczeli-rehabilitacje.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "title": "W USA wybrali najlepsze filmy roku. Na zwycięzcę Maciej Musiał „wydał wszystko, co miał”",
+      "url": "https://www.rp.pl/kultura/art45590711-w-usa-wybrali-najlepsze-filmy-roku-na-zwyciezce-maciej-musial-wydal-wszystko-co-mial",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-04T16:12+01:00",
+      "teaser": "Magazyn „Rolling Stone” opublikował zestawienie 20 najlepszych filmów 2026 roku. Na liście znalazł się polski kandydat do Oscara, a na pierwszym miejscu produkcja, która nie powstałaby bez Macieja Musiała."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.98,
+    "items": [
+     {
+      "title": "Kierownictwo Pentagonu się chwieje, a cena i czas nie pomagają. W sprawie bazy USA kluczowy będzie Trump",
+      "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33165104,kierownictwo-pentagonu-sie-chwieje-a-cena-i-czas-nie-pomagaja.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
       "source": "Gazeta Wyborcza",
-      "date": "2026-12-04T12:21+00:00",
-      "teaser": "Policjanci ranni w zamachu na Rynku w Krakowie przeszli zasadnicze leczenie szpitalne i obecnie są na etapie rehabilitacji. - Jesteśmy bardzo dobrej myśli i mamy nadzieję, że powrót do zdrowia i do sprawności bardzo szybko nastąpi - przekazał dyrektor 5. Wojskowego Szpitala Klinicznego z Polikliniką"
+      "date": "2026-12-04T15:03+00:00",
+      "teaser": "Polskie władze regularnie twierdzą, że w kwestii budowy stałej bazy wojsk USA w Polsce decyzja jest tuż-tuż. Sygnały z USA wskazują jednak, że kierownictwo Pentagonu stąpa po kruchym lodzie. - To może zaszkodzić, ale kluczowy pozostaje Biały Dom - mówi nam analityk Marcin Andrzej Piotrowski z Polski"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.96,
+    "items": [
+     {
+      "title": "OECD ostrzega: polski wzrost gospodarczy osłabnie, a dług publiczny będzie szybko rósł",
+      "url": "https://www.rp.pl/gospodarka/art45590531-oecd-ostrzega-polski-wzrost-gospodarczy-oslabnie-a-dlug-publiczny-bedzie-szybko-rosl",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-04T15:49+01:00",
+      "teaser": "Według najnowszych prognoz OECD, polska gospodarka będzie rosła wyraźnie wolniej. Jednocześnie dług publiczny zbliży się do 70 proc. PKB, a inflacja i rosnące wydatki państwa pozostaną poważnymi wyzwaniami."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.96,
+    "items": [
+     {
+      "title": "Klucze do mieszkania od ręki. W których dzielnicach jest najwięcej gotowych lokali",
+      "url": "https://www.rp.pl/nieruchomosci/art45589531-klucze-do-mieszkania-od-reki-w-ktorych-dzielnicach-jest-najwiecej-gotowych-lokali",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-04T15:46+01:00",
+      "teaser": "Wybudowane, ale niesprzedane mieszkania generują koszty, dlatego deweloperzy chcą się ich szybko pozbyć. To szansa na tańszy zakup."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.94,
+    "items": [
+     {
+      "title": "Sikorski komentuje rzekomą rozmowę Macrona i Burnhama. „Groteska”",
+      "url": "https://www.rp.pl/dyplomacja/art45590511-sikorski-komentuje-rzekoma-rozmowe-macrona-i-burnhama-groteska",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-04T15:37+01:00",
+      "teaser": "Rosyjska propaganda rozpowszechniała fałszywy zapis rozmowy Emmanuela Macrona z Andym Burnhamem. Radosław Sikorski uznał tę historię za niewiarygodną i zwrócił uwagę na niebezpieczny poziom oderwania rosyjskich władz od rzeczywistości."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.94,
+    "items": [
+     {
+      "title": "Rosja rozbudowuje bazy oraz poligony przy granicach z Finlandią i Norwegią",
+      "url": "https://www.rp.pl/konflikty-zbrojne/art45590541-rosja-rozbudowuje-bazy-oraz-poligony-przy-granicach-z-finlandia-i-norwegia",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-04T15:33+01:00",
+      "teaser": "Rosja rozbudowuje swoją infrastrukturę wojskową wzdłuż północno-wschodniej flanki NATO, w pobliżu granic z Finlandią i Norwegią – podaje agencja Reutera."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.93,
+    "items": [
+     {
+      "title": "Gen. Stanisław Koziej: Trwa druga zimna wojna, list gen. Kukuły do NATO może być jej częścią",
+      "url": "https://www.rp.pl/konflikty-zbrojne/art45588081-gen-stanislaw-koziej-trwa-druga-zimna-wojna-list-gen-kukuly-do-nato-moze-byc-jej-czescia",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-04T15:24+01:00",
+      "teaser": "Gen. Wiesław Kukuła napisał do sojuszników z NATO, że Sojusz nie dysponuje wystarczającą liczbą systemów obrony powietrznej. W rozmowie z „Rzeczpospolitą” gen. Stanisław Koziej stwierdził, że ujawnienie listu mogło być celowe i wpisuje się w sposób prowadzenia wojny informacyjnej."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.93,
+    "items": [
+     {
+      "title": "Jachira odchodzi od Tuska i idzie do Centrum. \"Zimowanie to było w KO\"",
+      "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33164523,jachira-odchodzi-od-tuska-i-idzie-do-centrum-zimowanie-to.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "source": "Gazeta Wyborcza",
+      "date": "2026-12-04T14:26+00:00",
+      "teaser": "Kto do kogo zadzwonił, gdy Komarewicz zdezerterował? - Klaudia chciała nam pomóc, to zrodziło się naturalnie, oddolnie - twierdzi Hennig-Kloska. Jachira z kolei podaje, że \"wyszło to z inicjatywy osób z Centrum\"."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.93,
+    "items": [
+     {
+      "title": "Lewica i KO nie odpuszczą. Chcą obciąć budżet Nawrockiemu w Senacie. \"Będziemy konsekwentni\"",
+      "url": "https://wiadomosci.gazeta.pl/polityka/7,197990,33165008,lewica-i-ko-nie-odpuszcza-chca-obciac-budzet-nawrockiemu-w.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "source": "Gazeta Wyborcza",
+      "date": "2026-12-04T14:26+00:00",
+      "teaser": "Lewica i KO zgłoszą propozycje dotyczące zmniejszenia budżetu Kancelarii Prezydenta. O ile w Sejmie poprawka Lewicy w tej sprawie przepadła, w Senacie może być inaczej, bo tam rozkład mandatów jest inny."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.91,
+    "items": [
+     {
+      "title": "Kolejny poseł od Morawieckiego może stracić immunitet. W tle afera z elektrownią Ostrołęka C",
+      "url": "https://www.rp.pl/przestepczosc/art45590271-kolejny-posel-od-morawieckiego-moze-stracic-immunitet-w-tle-afera-z-elektrownia-ostroleka-c",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-04T15:15+01:00",
+      "teaser": "Prokurator generalny przekazał marszałkowi Sejmu wniosek o uchylenie immunitetu posłowi Pawłowi Jabłońskiemu (kiedyś PiS, teraz Rozwój Plus). Prokuratura chce mu przedstawić zarzuty w śledztwie dotyczącym niegospodarności przy budowie elektrowni Ostrołęka C. Jabłoński był wiceszefem rady nadzorczej "
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.91,
+    "items": [
+     {
+      "title": "Aviator Polska Edycja V. Lotnicza duma i mistrzowskie zegarmistrzostwo",
+      "url": "https://sukces.rp.pl/zegarki/art45577101-aviator-polska-edycja-v-lotnicza-duma-i-mistrzowskie-zegarmistrzostwo",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-04T15:12+01:00",
+      "teaser": "Wyjątkowy zegarek i historyczna misja polskiego pilota Stanisława Skarżyńskiego nad oceanem, o której przypomina."
      }
     ]
    }
   ],
   "Wirtschaft & Börse": [
    {
-    "sourceCount": 3,
-    "score": 5.95,
+    "sourceCount": 2,
+    "score": 3.99,
     "items": [
      {
       "title": "Anhörung vor dem Senat: Die Demontage von Jensen Huang",
@@ -668,46 +668,52 @@
       "source": "New York Times",
       "date": "2026-12-04T12:55+00:00",
       "teaser": "Lawmakers may haul Nvidia’s chief executive back for more questions about what he and the company knew about its chips being smuggled into China."
-     },
-     {
-      "title": "The humbling of Jensen Huang",
-      "url": "https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "date": "2026-12-04T11:00+00:00",
-      "teaser": "A gruelling three days in Washington leave Nvidia’s chief struggling to retain credibility with lawmakers and industry colleagues"
-     }
-    ]
-   },
-   {
-    "sourceCount": 3,
-    "score": 5.93,
-    "items": [
-     {
-      "title": "Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
-      "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
-      "source": "The Guardian",
-      "date": "2026-12-03T21:54+00:00",
-      "teaser": "Lawmakers argue that Nvidia CEO lied and endangered US national security in affair with alleged Chinese spy The Nvidia CEO Jensen Huang was accused of having “sold out” his country as he testified before the Senate after becoming embroiled in what US intelligence believes to be an international espi"
-     },
-     {
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-04T12:41+00:00",
-      "teaser": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns."
-     },
-     {
-      "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
-      "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html",
-      "source": "New York Times",
-      "date": "2026-12-04T01:51+00:00",
-      "teaser": "For about three hours, the questioning of the Nvidia chief executive was fierce. “You don’t have credibility here,” one senator told him."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.84,
+    "score": 3.96,
+    "items": [
+     {
+      "title": "UK’s FTSE 100 share index hits record high; US economy sheds jobs in November – business live",
+      "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
+      "source": "The Guardian",
+      "date": "2026-12-04T14:43+00:00",
+      "teaser": "London’s blue-chip share index has hit a new peak, as investors seek out ‘old economy’ stocks London’s FTSE 100 breaks through 11,000-point barrier for first time World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns Carmakers sold a record share of elec"
+     },
+     {
+      "title": "US economy unexpectedly loses 6,000 jobs in November",
+      "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "date": "2026-12-04T14:51+00:00",
+      "teaser": "Report comes ahead of Federal Reserve meeting next week"
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.93,
+    "items": [
+     {
+      "title": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
+      "url": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-04T15:27+01:00",
+      "teaser": "Nvidia-Chef Huang hat in einer stundenlangen Anhörung des US-Senats erstmals eingeräumt, dass Nvidia-Chips nach China gelangt sind. Die Senatoren schonten ihn nicht mit ihren Fragen - und nun geht auch US-Präsident Trump auf Distanz."
+     },
+     {
+      "title": "Nvidia-Affäre: Die Sicherheit verhökert",
+      "url": "https://www.faz.net/aktuell/wirtschaft/nvidia-affaere-wie-washington-zugesehen-hat-als-die-chips-nach-china-gelangten-201736280.html",
+      "source": "FAZ",
+      "date": "2026-12-03T12:55+00:00",
+      "teaser": "Nvidias Spitzenchips entscheiden die Zukunft der Welt. Trotzdem sind sie massenhaft nach China gelangt – weil Washington lange zugesehen hat."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.69,
     "items": [
      {
       "title": "Nord-Süd-\"Stromautobahn\" Ultranet geht in Betrieb",
@@ -726,48 +732,15 @@
     ]
    },
    {
-    "sourceCount": 2,
-    "score": 3.46,
-    "items": [
-     {
-      "title": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
-      "url": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html",
-      "source": "Tagesschau",
-      "date": "2026-12-04T08:01+01:00",
-      "teaser": "Nvidia-Chef Huang hat in einer stundenlangen Anhörung des US-Senats erstmals eingeräumt, dass Nvidia-Chips nach China gelangt sind. Die Senatoren schonten ihn nicht mit ihren Fragen - und nun geht auch US-Präsident Trump auf Distanz."
-     },
-     {
-      "title": "Nvidia-Affäre: Die Sicherheit verhökert",
-      "url": "https://www.faz.net/aktuell/wirtschaft/nvidia-chips-in-china-wie-washington-die-westliche-sicherheit-verspielte-201736280.html",
-      "source": "FAZ",
-      "date": "2026-12-03T12:55+00:00",
-      "teaser": "Nvidias Spitzenchips entscheiden die Zukunft der Welt. Trotzdem sind sie massenhaft nach China gelangt – weil Washington lange zugesehen hat."
-     }
-    ]
-   },
-   {
     "sourceCount": 1,
     "score": 2.0,
     "items": [
      {
-      "title": "Autobahn GmbH: Wissenschaftlicher Dienst äußert Zweifel Schuldenkonstrukt",
-      "url": "https://www.spiegel.de/wirtschaft/autobahn-gmbh-wissenschaftlicher-dienst-aeussert-zweifel-schuldenkonstrukt-a-d8d87c05-463d-4272-99c3-6d7ea65ea241#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-04T14:29+01:00",
-      "teaser": "Die Kritik an der geplanten Finanzreform für die Autobahn GmbH reißt nicht ab. Nach SPIEGEL-Informationen äußert nun auch der Wissenschaftliche Dienst des Bundestages Zweifel daran, dass die geplanten Schulden nicht dem Bund zuzurechnen wären."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 2.0,
-    "items": [
-     {
-      "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
-      "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "date": "2026-12-04T13:29+00:00",
-      "teaser": "World’s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power"
+      "title": "Dow, S&P 500, Nasdaq: Wall Street nach Jobdaten uneinheitlich – Nvidia-Aktie fällt sieben Prozent",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-nach-jobdaten-uneinheitlich-nvidia-aktie-faellt/100275073.html",
+      "source": "Handelsblatt (Finanzen)",
+      "date": "2026-12-04T14:58+00:00",
+      "teaser": "Anlegerinnen und Anleger an den US-Börsen können sich zum Wochenschluss nicht für eine Richtung entscheiden. Besonders auf die Stimmung drücken Sorgen rund um Künstliche Intelligenz."
      }
     ]
    },
@@ -776,11 +749,11 @@
     "score": 1.99,
     "items": [
      {
-      "title": "Porsche: Vertriebsvorstand Matthias Becker muss Sportwagenhersteller verlassen",
-      "url": "https://www.spiegel.de/wirtschaft/porsche-vertriebsvorstand-matthias-becker-muss-sportwagenhersteller-verlassen-a-a5514f98-a04f-4321-93de-0d4c18c8529f#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-04T14:23+01:00",
-      "teaser": "Porsche baut seine Führung weiter um: Vertriebschef Matthias Becker muss gehen. Der Sportwagenhersteller leidet derzeit massiv unter ‌dem Einbruch im Chinageschäft."
+      "title": "Declining Payrolls and Falling Unemployment? Get Used to It.",
+      "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
+      "source": "New York Times",
+      "date": "2026-12-04T15:13+00:00",
+      "teaser": "Changes in the trajectory of the U.S. population are affecting the shape of the work force."
      }
     ]
    },
@@ -789,11 +762,11 @@
     "score": 1.98,
     "items": [
      {
-      "title": "Mobilfunk: Vorstandsumbau bei Vodafone – Deutschlandchef erhält mehr Macht",
-      "url": "https://www.handelsblatt.com/technik/it-internet/mobilfunk-vorstandsumbau-bei-vodafone-deutschlandchef-erhaelt-mehr-macht/100275114.html",
+      "title": "Handel: Autos, Maschinenbau, Chemie – EU plant neue Ausgleichszölle gegen China",
+      "url": "https://www.handelsblatt.com/politik/international/handel-eu-plant-neue-ausgleichszoelle-gegen-billig-exporte-aus-china/100274111.html",
       "source": "Handelsblatt",
-      "date": "2026-12-04T13:15+00:00",
-      "teaser": "Deutschlandchef Marcel de Groot rückt in die Konzernspitze, der Einfluss von Geschäftskundenchef Hagen Rickmann wird beschnitten. Dahinter stehe ein besonderer Investor, vermutet ein Insider."
+      "date": "2026-12-04T15:06+00:00",
+      "teaser": "Die EU entwickelt neue Instrumente, um gegen Dumping aus China vorzugehen. Schon in den kommenden Wochen könnte Brüssel zudem weitere Schutzzölle auf Chemieprodukte verhängen."
      }
     ]
    },
@@ -802,11 +775,24 @@
     "score": 1.98,
     "items": [
      {
-      "title": "Geldanlage: Drei Ideen, wie sich jetzt 100.000 Euro anlegen lassen",
-      "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-drei-strategien-wie-sie-100.000-euro-auf-fuenf-jahre-anlegen-koennen/100261817.html",
-      "source": "Handelsblatt (Finanzen)",
-      "date": "2026-12-04T13:15+00:00",
-      "teaser": "Das Handelsblatt hat Anlagestrategen gefragt, wie sie ein Portfolio für vorsichtige Anleger aufstellen würden. Am Anleihemarkt sehen sie vor allem in einem Bereich Chancen."
+      "title": "Wall Street stocks fall after new AI fears spook investors",
+      "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "date": "2026-12-04T15:05+00:00",
+      "teaser": "Nasdaq 100 drops 2.1% as chip companies Nvidia and AMD slide"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.98,
+    "items": [
+     {
+      "title": "BA owner braced for ruling in £500mn Avios tax case",
+      "url": "https://www.ft.com/content/5d3b9d3d-f41b-4c75-afb7-81f29e2fb797?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "date": "2026-12-04T15:04+00:00",
+      "teaser": "International Airlines Group fights HMRC over demand for VAT on frequent-flyer points"
      }
     ]
    },
@@ -815,11 +801,24 @@
     "score": 1.97,
     "items": [
      {
-      "title": "Christian Klein: »Über Menschen entscheiden bei uns Menschen«",
-      "url": "https://www.zeit.de/2026/52/christian-klein-sap-ki-unternehmen-stellenabbau",
-      "source": "Zeit",
-      "date": "2026-12-04T13:08+00:00",
-      "teaser": "SAP-Chef Christian Klein muss Europas größten Softwarekonzern im KI-Zeitalter neu erfinden. Ein Gespräch über die Angst seiner Mitarbeiter und Einsamkeit an der Spitze"
+      "title": "Droht dem Bitcoin jetzt der Crash?",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/bitcoin-absturz-verschluesselung-kryptografie-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-04T15:57+01:00",
+      "teaser": "Der Bitcoin bleibt auch nach dem jüngsten heftigen Kursrutsch unter Druck. Risiken bei der Datenverschlüsselung sorgen für viel Verunsicherung. Sind Kryptowährungen insgesamt bedroht? Die wichtigsten Fragen und Antworten."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-04T14:59+00:00",
+      "teaser": "Economists had expected the economy to add 90,000 in the month."
      }
     ]
    },
@@ -828,24 +827,11 @@
     "score": 1.96,
     "items": [
      {
-      "title": "Pflege: Koalition einigt sich auf Änderungen der Pflegereform",
-      "url": "https://www.handelsblatt.com/politik/deutschland/pflege-koalition-einigt-sich-auf-aenderungen-der-pflegereform/100275097.html",
-      "source": "Handelsblatt",
-      "date": "2026-12-04T12:58+00:00",
-      "teaser": "Ein Spargesetz soll die Pflegeversicherung 2027 finanziell absichern. Die Regierungsfraktionen nehmen jetzt noch Korrekturen vor, die vor allem Angehörige schützen sollen."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.96,
-    "items": [
-     {
-      "title": "Grand Theft Auto VI: Rockstar wehrt sich gegen Gewerkschaft",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/gta-6-rockstar-games-wehrt-sich-gegen-gewerkschaft-iwgb-201744234.html",
-      "source": "FAZ",
-      "date": "2026-12-04T13:02+00:00",
-      "teaser": "Das Videospiel GTA VI hat Rekorde gebrochen. Doch bei Rockstar brodelt es: Das Studio übt Druck auf die Mitarbeiter aus – und die stimmen gegen die Anerkennung einer Gewerkschaft."
+      "title": "Are Tech Stocks a Bargain or Are They Heading for Trouble?",
+      "url": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
+      "source": "New York Times",
+      "date": "2026-12-04T14:50+00:00",
+      "teaser": "The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says."
      }
     ]
    }
@@ -853,7 +839,7 @@
   "Sport": [
    {
     "sourceCount": 1,
-    "score": 7.9399999999999995,
+    "score": 7.9,
     "favorite": true,
     "items": [
      {
@@ -867,35 +853,35 @@
    },
    {
     "sourceCount": 1,
-    "score": 7.92,
+    "score": 7.9,
     "favorite": true,
     "items": [
      {
-      "title": "El Barça empezará la Copa del Rey en Zaragoza",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259159/barca-empezara-copa-rey-zaragoza.html",
+      "title": "Carles Planas ve al Barça \"candidato a todo\" y espera un equipo \"autoritario\" ante el Celta",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259182/carles-planas.html",
       "source": "Mundo Deportivo (Barça)",
-      "date": "2026-12-04T13:30+01:00",
-      "teaser": "El FC Barcelona ya conoce a su primer rival en la Copa del Rey 2026-27. El sorteo celebrado este viernes en la Ciudad del Fútbol de Las Rozas ha emparejado al conjunto azulgrana con el Real Zaragoza , de Primera RFEF, en los dieciseisavos de final."
+      "date": "2026-12-04T15:03+01:00",
+      "teaser": "El Barça recibe este sábado al Celta en el Spotify Camp Nou con el objetivo de seguir afianzando su liderato en LaLiga . El conjunto de Hansi Flick llega reforzado tras su victoria ante el Atlético de Madrid , pero con la baja de Lamine Yamal tras ese encuentro, mientras que el equipo gallego atravi"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 7.86,
+    "score": 7.89,
     "favorite": true,
     "items": [
      {
-      "title": "Luis Díaz explica los motivos por los que eligió al Bayern por delante del Barça",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259136/luis-diaz-explica-motivos-eligio-bayern-delante-barca.html",
+      "title": "Fermín y Olmo sólo han coincidido una vez en el once del Barça 2026-27",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259097/fermin-olmo-han-coincidido-vez-once-barca-2026-27.html",
       "source": "Mundo Deportivo (Barça)",
-      "date": "2026-12-04T12:47+01:00",
-      "teaser": "Luis Díaz (29 años) explicó los motivos que le llevaron a elegir al Bayern de Múnich por delante del FC Barcelona el pasado verano. El extremo colombiano, de 29 años, fue distinguido por los usuarios de Sky Sport con el premio al 'Fichaje de la temporada 2025/26' y, durante la entrega del galardón, "
+      "date": "2026-12-04T14:56+01:00",
+      "teaser": "Lamine Yamal es baja hasta 2027 a causa de una lesión en el bíceps femoral de la pierna derecha y la baja del crack del FC Barcelona , un fijo en las alineaciones de Hansi Flick , abre el abanico de posibilidades para ocupar su vacante. El técnico azulgrana es casi siempre partidario de hacer cambio"
      }
     ]
    },
    {
     "sourceCount": 3,
-    "score": 5.99,
+    "score": 5.89,
     "items": [
      {
       "title": "DFB-Pokal: Leverkusens Facundo Medina nach Prügel-Attacke gesperrt",
@@ -912,17 +898,17 @@
       "teaser": "Im Pokalspiel gegen RB Leipzig sah Medina nach einer Schlägerei mit Brajan Gruda die Rote Karte. Das Sportgericht sperrt ihn für jeweils drei Pokal- und Bundesligaspiele."
      },
      {
-      "title": "Mega-Sperre für Leverkusens Medina",
+      "title": "Nach Rot im Pokal: Mega-Sperre für Leverkusens Facundo Medina",
       "url": "https://www.sportschau.de/regional/wdr/wdr-mega-sperre-fuer-leverkusens-medina-100.html",
       "source": "Sportschau (alle Sportarten)",
-      "date": "2026-12-04T14:24+01:00",
+      "date": "2026-12-04T14:56+01:00",
       "teaser": "Facundo Medina von Bayer Leverkusen ist nach seiner Tätlichkeit im Achtelfinale des DFB-Pokals für sechs Pflichtspiele gesperrt."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.71,
+    "score": 3.56,
     "items": [
      {
       "title": "Fußball: Spielergewerkschaft Fifpro fordert 14 Tage Freizeit am Stück für Profis",
@@ -942,7 +928,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 2.76,
+    "score": 2.61,
     "items": [
      {
       "title": "Bergvall’s slice of luck salvages point for Tottenham against wasteful Fulham",
@@ -962,14 +948,53 @@
    },
    {
     "sourceCount": 1,
+    "score": 2.0,
+    "items": [
+     {
+      "title": "Fernandes needs to show calmness and manners with officials - Pochettino",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-04T15:14+00:00",
+      "teaser": "Manchester United boss Mauricio Pochettino his told skipper Bruno Fernandes he needs to improve his manners when speaking to match officials"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.99,
+    "items": [
+     {
+      "title": "Pochettino says United ‘not in the best mental state’; Nyoni signs six-year Liverpool deal: football – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/04/premier-league-fa-cup-news-tottenham-revival-stalls-and-more-football-live",
+      "source": "The Guardian",
+      "date": "2026-12-04T15:08+00:00",
+      "teaser": "⚽ All the latest football news going into the weekend ⚽ Fixtures | Tables | Ten things to look out for | Mail John The weekend’s FA Cup fixtures here. Friday 4 December 7.30pm – Wimborne Town v Bradford City 7.45pm – Wycombe Wanderers v MK Dons 3pm – Chesterfield v Cheltenham Town 3pm – Wigan Athlet"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
     "score": 1.98,
     "items": [
      {
-      "title": "Fans to protest against Old Trafford plans; Maresca’s Pro Ref plea; Dutch FA condemns trio’s historical racist posts: football – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/04/premier-league-fa-cup-news-tottenham-revival-stalls-and-more-football-live",
-      "source": "The Guardian",
-      "date": "2026-12-04T13:16+00:00",
-      "teaser": "⚽ All the latest football news going into the weekend ⚽ Fixtures | Tables | Ten things to look out for | Mail Alex The weekend’s FA Cup fixtures here. Friday 4 December 7.30pm – Wimborne Town v Bradford City 7.45pm – Wycombe Wanderers v MK Dons 3pm – Chesterfield v Cheltenham Town 3pm – Wigan Athlet"
+      "title": "Die nächste Absagewelle in der Regionalliga droht",
+      "url": "https://www.kicker.de/die-naechste-absagewelle-in-der-regionalliga-droht-1277499/artikel#omrss",
+      "source": "kicker",
+      "date": "2026-12-04T15:01+00:00",
+      "teaser": "In den Regionalligen sorgen Schnee, Frost und Platzsperren schon vor dem Wochenende für die ersten Ausfälle. Besonders in Bayern hat das Folgen: Für einige Teams beginnt die Winterpause früher als geplant."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.98,
+    "items": [
+     {
+      "title": "\"Guter Nährboden für Stürmer\": Burkardt und Ebnoutalib setzen eine Frankfurter Tradition fort",
+      "url": "https://www.kicker.de/guter-naehrboden-fuer-stuermer-burkardt-und-ebnoutalib-setzen-eine-frankfurter-tradition-fort-1277675/artikel#omrss",
+      "source": "kicker",
+      "date": "2026-12-04T15:01+00:00",
+      "teaser": "Beim Top-Spiel zwischen Eintracht Frankfurt und Werder Bremen treffen am Samstagabend drei äußerst erfolgreiche deutsche Nationalspieler aufeinander. Trainer Adi Hütter ist voll des Lobes - und steht vor der Herausforderung, einen Platz für Can Uzun zu finden."
      }
     ]
    },
@@ -978,11 +1003,11 @@
     "score": 1.97,
     "items": [
      {
-      "title": "DFB stärkt Jablonski und gibt zu: Hofmann-Tor hätte zählen sollen",
-      "url": "https://www.kicker.de/dfb-staerkt-jablonski-und-gibt-zu-hofmann-tor-haette-zaehlen-sollen-1277747/artikel#omrss",
-      "source": "kicker",
-      "date": "2026-12-04T13:06+00:00",
-      "teaser": "Nach dem aberkannten Tor des VfL Bochum im Pokal gegen Augsburg war der Zweitligist alles andere als einverstanden mit der Schiedsrichter-Leistung. Der Revier-Klub wendete sich an den DFB, dieser ordnete die strittigen Szenen ein und wies eine systematische Benachteiligung entschieden zurück."
+      "title": "Time to bring in Bournemouth players? FPL gameweek 14 dilemmas",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw33g8ky4p0ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-04T14:58+00:00",
+      "teaser": "Are Bournemouth players the wise investment in your FPL team this weekend? BBC Sport FPL expert Heisenberg considers the dilemmas for gameweek 14."
      }
     ]
    },
@@ -991,66 +1016,20 @@
     "score": 1.97,
     "items": [
      {
-      "title": "Panini-Papa",
-      "url": "https://www.11freunde.de/international/panini-papa-a-09145232-2f45-4c81-a0a6-e0fc5e3819ea#ref=rss",
-      "source": "11 Freunde",
-      "date": "2026-12-04T14:07+01:00",
-      "teaser": "Jack Stephens spielt beim englischen Zweitligisten Southampton, sein Sohn sammelt Sticker. Als er seinen Vater endlich in einem Sammelpack zieht, kann er seinen Augen kaum trauen."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.96,
-    "items": [
-     {
-      "title": "DFB-Strafen für Bengalos: Länder verlangen strengere Linie",
-      "url": "https://www.kicker.de/dfb-strafen-fuer-bengalos-laender-verlangen-strengere-linie-1277749/artikel#omrss",
-      "source": "kicker",
-      "date": "2026-12-04T13:00+00:00",
-      "teaser": "Die Innenminister der Länder kritisieren, dass der DFB die Strafen für das Abbrennen von Pyrotechnik gesenkt hat. Ob die neuen Stadionverbotsregeln wirken, solle auch die Polizei beurteilen."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.95,
-    "items": [
-     {
-      "title": "Pichlers Pech: Zu oft Tribüne und zu wenig Tore",
-      "url": "https://www.kicker.de/pichlers-pech-zu-oft-tribuene-und-zu-wenig-tore-1277744/artikel#omrss",
-      "source": "kicker",
-      "date": "2026-12-04T12:57+00:00",
-      "teaser": "Wieder eine lange Verletzungspause: Benedikt Pichler fällt seit Wochen aus. Ein Comeback in diesem Jahr bleibt fraglich. 96 braucht dringend einen Stürmer und sucht längst nach Alternativen für die Spitze."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.95,
-    "items": [
-     {
-      "title": "Jetzt live - DSV-Athletinnen wohl ohne Podiums-Chancen",
-      "url": "https://www.sportschau.de/live-und-ergebnisse/nordische-kombination/co10844/trondheim/ma12318970/liveticker-list",
+      "title": "Nawrath holt erstes Saisonpodest",
+      "url": "https://www.sportschau.de/wintersport/biathlon/nawrath-holt-erstes-saisonpodest,biathlon-sprint-maenner-112.html",
       "source": "Sportschau (alle Sportarten)",
-      "date": "2026-12-04T13:53+01:00",
-      "teaser": "Startschuss für die Nordischen Kombiniererinnen! Im norwegischen Trondheim beginnt die Jagd auf die Kristallkugel. Kann Nathalie Armbruster gleich zum Saisonauftakt der starken Konkurrenz um Ida Marie Hagen Paroli bieten?"
+      "date": "2026-12-04T15:54+01:00",
+      "teaser": "Philipp Nawrath ist im Biathlon-Sprint in Hochfilzen aufs Podest gelaufen. Der Allgäuer musste sich nur dem Norweger Einar Hedegart geschlagen geben."
      }
     ]
    }
   ],
   "Tech & KI": [
    {
-    "sourceCount": 3,
-    "score": 5.93,
+    "sourceCount": 2,
+    "score": 3.99,
     "items": [
-     {
-      "title": "9 big moments from Jensen Huang’s hearing",
-      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-      "source": "The Verge",
-      "date": "2026-12-03T16:47-05:00",
-      "teaser": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvid"
-     },
      {
       "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
       "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
@@ -1069,27 +1048,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.84,
-    "items": [
-     {
-      "title": "10 Best Video Games of 2026: G.T.A. 6 and More",
-      "url": "https://www.nytimes.com/2026/12/04/arts/best-video-games-2026.html",
-      "source": "New York Times",
-      "date": "2026-12-04T10:00+00:00",
-      "teaser": "Many of the year’s standout games, including G.T.A. VI and Big Walk, are deeply concerned with relationships and what it means to find connection."
-     },
-     {
-      "title": "4 Best Alexa Speakers (2026): Echo Dot Max, Echo Show 11",
-      "url": "https://www.wired.com/gallery/best-alexa-and-amazon-echo-speakers/",
-      "source": "Wired",
-      "date": "2026-12-04T11:36+00:00",
-      "teaser": "I’ve rounded up the best smart speakers that let you talk to Alexa, from the popular Echo Dot to the new Echo Time."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 2.81,
+    "score": 2.66,
     "items": [
      {
       "title": "Silicon Valley, is this your king?",
@@ -1109,14 +1068,66 @@
    },
    {
     "sourceCount": 1,
+    "score": 1.99,
+    "items": [
+     {
+      "title": "Microsoft: Directstorage 1.4 soll PC-Spiele schrumpfen lassen",
+      "url": "https://www.golem.de/news/microsoft-directstorage-1-4-soll-pc-spiele-schrumpfen-lassen-2612-216019.html",
+      "source": "Golem",
+      "date": "2026-12-04T16:08+01:00",
+      "teaser": "Bei Texturdaten sind Einsparungen von bis zu 50 Prozent möglich. Mit verlustfreier Kompression sind die Werte niedriger. ( DirectX , Microsoft )"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.99,
+    "items": [
+     {
+      "title": "Stumme Sätze als KI-Text: Wie ein kleiner Adapter Hirndaten in das Sprachmodell Qwen leitet",
+      "url": "https://t3n.de/news/hirndaten-sprachmodell-qwen-stumme-saetze-1777090/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "source": "t3n",
+      "date": "2026-12-04T16:08+01:00",
+      "teaser": "Künstliche Intelligenz verarbeitet menschliche Sprache gewöhnlich erst dann, wenn jemand tippt oder laut in ein Mikrofon spricht. Ein Software-Versuch aus Niedersachsen setzt nun deutlich früher an und nutzt gespeicherte Messdaten aus der Medizinforschung. weiterlesen auf t3n.de"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.99,
+    "items": [
+     {
+      "title": "Taiwan Chip Giant’s U.S. Factory In Spotlight Amid Global A.I. Contest",
+      "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+      "source": "New York Times",
+      "date": "2026-12-04T15:08+00:00",
+      "teaser": "President Trump plans to visit the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world’s leading producer of advanced chips, on Friday."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
     "score": 1.98,
     "items": [
      {
-      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-04T13:17+00:00",
-      "teaser": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders."
+      "title": "Jensen Huang’s testimony does not compute",
+      "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+      "source": "The Verge",
+      "date": "2026-12-04T10:03-05:00",
+      "teaser": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone seems"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.98,
+    "items": [
+     {
+      "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
+      "url": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
+      "source": "The Verge",
+      "date": "2026-12-04T10:01-05:00",
+      "teaser": "Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest smartwatch. The 41mm, GPS-enabled Google Pixel Watch 5 is still going for $284.99 ($115 off) in black at Amazon, matching its Black Frida"
      }
     ]
    },
@@ -1125,63 +1136,24 @@
     "score": 1.97,
     "items": [
      {
-      "title": "E-Autos: Ministerium widerspricht Bericht über Kfz-Steuerreform",
-      "url": "https://www.golem.de/news/e-autos-ministerium-widerspricht-bericht-ueber-kfz-steuerreform-2612-216015.html",
+      "title": "An unprecedented El Niño is making a bad climate situation worse",
+      "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+      "source": "Ars Technica",
+      "date": "2026-12-04T14:59+00:00",
+      "teaser": "The weather pattern could push nearly 50 million more people into food insecurity."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.96,
+    "items": [
+     {
+      "title": "Reaktion auf Kritik: Bei Amazon gibt es kein KI-Spielzeug mehr",
+      "url": "https://www.golem.de/news/reaktion-auf-kritik-bei-amazon-gibt-es-kein-ki-spielzeug-mehr-2612-216033.html",
       "source": "Golem",
-      "date": "2026-12-04T14:09+01:00",
-      "teaser": "Kommt die Kfz-Steuer für E-Autos? Das Finanzministerium widerspricht einem Bericht: Entscheidungen stünden derzeit nicht an. ( Elektroauto , Politik )"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.96,
-    "items": [
-     {
-      "title": "Schnelle Fouriertransformation: WTF, FFT?! ... ...",
-      "url": "https://www.golem.de/news/schnelle-fouriertransformation-wtf-fft-oder-wie-gauss-das-nukleare-wettruesten-haette-verhindern-koennen-2612-215862.html",
-      "source": "Golem",
-      "date": "2026-12-04T14:00+01:00",
-      "teaser": "Was haben Musikdateien, WLAN und Kernwaffentests gemeinsam? Ein mathematischer Algorithmus hat die Verarbeitung von Signalen revolutioniert. Ein Deep Dive von Stefan Ruloff ( Wissen )"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.96,
-    "items": [
-     {
-      "title": "Anzeige: Gaming-Monitor mit 27'', WQHD, 144 Hz zum Tiefstpreis bei Amazon",
-      "url": "https://www.golem.de/news/anzeige-gaming-monitor-mit-27-wqhd-144-hz-zum-tiefstpreis-bei-amazon-2612-216030.html",
-      "source": "Golem",
-      "date": "2026-12-04T13:59+01:00",
-      "teaser": "Ein Gaming-Monitor von Acer mit 27''-IPS-Display, WQHD-Auflösung, 144 Hz und 2-W-Lautsprechern ist bei Amazon zum Tiefstpreis erhältlich. ( TV & Monitore , Display )"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.96,
-    "items": [
-     {
-      "title": "Bitcoin unter Druck: Warum Sicherheitsängste jetzt Anleger beunruhigen",
-      "url": "https://t3n.de/news/bitcoin-unter-druck-warum-sicherheitsaengste-jetzt-anleger-beunruhigen-1776987/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "source": "t3n",
-      "date": "2026-12-04T14:00+01:00",
-      "teaser": "Warnungen vor Sicherheitslücken setzen Bitcoin zu, der Kurs fällt auf den tiefsten Stand seit zwei Jahren. Zwar ist die Gefahr durch Quantencomputer nicht akut. Doch der Markt steht ohnehin schon unter Druck. weiterlesen auf t3n.de"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.96,
-    "items": [
-     {
-      "title": "Valve’s canceled indie showcase has left some developers scrambling",
-      "url": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
-      "source": "The Verge",
-      "date": "2026-12-04T08:00-05:00",
-      "teaser": "Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure. He planned to showcase the game during Steam's February Next Fest event, a virtual festival for titles coming to Valve's PC game store. \"Next Fest has al"
+      "date": "2026-12-04T15:46+01:00",
+      "teaser": "KI-fähiges Spielzeug ist bisher nicht reguliert. Mit Amazon reagiert ein erster Onlinehändler auf Kritik und nimmt solche Produkte aus dem Sortiment. ( Amazon , Onlineshop )"
      }
     ]
    },
@@ -1190,37 +1162,37 @@
     "score": 1.93,
     "items": [
      {
-      "title": "Bahnreisen zu Gerichtsterminen: Anwälte müssen für Bahnfahrten ausreichend Zeitpuffer einplanen",
-      "url": "https://www.golem.de/news/bahnreisen-zu-gerichtsterminen-anwalt-muessen-fuer-bahnfahrten-ausreichend-zeitpuffer-einplanen-2612-216027.html",
+      "title": "Cyberangriffe: Britischer KI-Minister schlägt Zweitkonto vor",
+      "url": "https://www.golem.de/news/cyberangriffe-britischer-ki-minister-schlaegt-zweitkonto-vor-2612-216031.html",
       "source": "Golem",
-      "date": "2026-12-04T13:42+01:00",
-      "teaser": "Ein Anwalt verpasst einen Gerichtstermin. Die Bahnverspätung akzeptiert das Gericht nicht als unverschuldet. ( Deutsche Bahn , Rechtsstreitigkeiten )"
+      "date": "2026-12-04T15:27+01:00",
+      "teaser": "Fällt die Bank aus, kann laut dem britischen KI-Minister ein Zweitkonto helfen. Die Regierung rät hingegen zu Bargeld. ( Onlinebanking , Cyberwar )"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.92,
+    "score": 1.93,
     "items": [
      {
-      "title": "(g+) Zentralisiertes Logging: Mit Loki und SeaweedFS Logs ressourcenschonend verwalten",
-      "url": "https://www.golem.de/news/zentralisiertes-logging-mit-loki-und-seaweedfs-logs-ressourcenschonend-verwalten-2612-216016.html",
+      "title": "Anzeige: Outdoor-Smartphone von Blackview mit riesigem Speicher für unter 200 Euro bei Amazon",
+      "url": "https://www.golem.de/news/anzeige-outdoor-smartphone-von-blackview-mit-riesigem-speicher-fuer-unter-200-euro-bei-amazon-2612-216035.html",
       "source": "Golem",
-      "date": "2026-12-04T13:30+01:00",
-      "teaser": "Mit Loki lassen sich Logs großer Plattformen zentral verwalten. Wir zeigen, wie der Aufbau mit SeaweedFS und Grafana gelingt. Eine Anleitung von Martin Loschwitz ( Linux , POSIX )"
+      "date": "2026-12-04T15:27+01:00",
+      "teaser": "Besondere Pläne erfordern besonderes Equipment: Für Outdoor-Abenteuer bietet Blackview ein spezielles Smartphone mit langer Akkulaufzeit. ( Technik/Hardware , Smartphone )"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.92,
+    "score": 1.93,
     "items": [
      {
-      "title": "Extremwetter 2026 in Europa: Forscher warnen vor Milliardenverlusten und steigenden Lebensmittelpreisen",
-      "url": "https://t3n.de/news/extremwetter-2026-in-europa-forscher-warnen-vor-milliardenverlusten-und-steigenden-lebensmittelpreisen-1776950/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "title": "Amazon Echo Dot 2026 ausprobiert: Diese 3 Dinge hat er dem Homepod Mini 2 voraus",
+      "url": "https://t3n.de/news/amazon-echo-doto-2026-test-review-1777056/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
       "source": "t3n",
-      "date": "2026-12-04T13:30+01:00",
-      "teaser": "Hitze, Dürren und Überschwemmungen im Sommer 2026 könnten die europäische Wirtschaftsleistung um 112 Milliarden Euro verringern – bis 2030 drohen Verluste von über 300 Milliarden Euro. Das könnte auch Konsequenzen für den Einkauf im Supermarkt haben. weiterlesen auf t3n.de"
+      "date": "2026-12-04T15:30+01:00",
+      "teaser": "Der neue Amazon Echo Dot hat sich optisch nicht verändert – und doch ist er deutlich besser als zuvor. Für wen er sich eignet und wie er klingt? Unser Autor hat es ausprobiert. weiterlesen auf t3n.de"
      }
     ]
    }
@@ -1297,7 +1269,7 @@
    "topic": "Welt & Politik",
    "source": "NPR (Politik)",
    "ok": true,
-   "items": 7
+   "items": 9
   },
   {
    "topic": "Welt & Politik",
@@ -1507,7 +1479,7 @@
    "topic": "Sport",
    "source": "Zeit",
    "ok": true,
-   "items": 4
+   "items": 5
   },
   {
    "topic": "Sport",
