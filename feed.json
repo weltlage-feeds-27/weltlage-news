@@ -1,10 +1,37 @@
 {
- "fetchedAt": "2026-12-04T04:25:36+00:00",
+ "fetchedAt": "2026-12-04T06:09:27+00:00",
  "topics": {
   "Welt & Politik": [
    {
-    "sourceCount": 6,
-    "score": 11.67,
+    "sourceCount": 4,
+    "score": 7.85,
+    "items": [
+     {
+      "title": "Venezuela opposition figure González Urrutia returns home from exile",
+      "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
+      "source": "France 24",
+      "date": "2026-12-04T03:49+00:00",
+      "teaser": "Former Venezuelan presidential candidate Edmundo González Urrutia returned home on Thursday after two years in exile, receiving a hero's welcome from supporters who see him as the rightful winner of the 2024 election. His return comes as the country navigates a political transition following the US "
+     },
+     {
+      "title": "Venezuela: Oppositionspolitiker Edmundo González ist wieder in Venezuela",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/edmundo-gonzalez-venezuela-nicolas-maduro-exil-spanien",
+      "source": "Zeit",
+      "date": "2026-12-04T03:19+00:00",
+      "teaser": "Der frühere Präsidentschaftskandidat Edmundo González ist nach Venezuela zurückgekehrt. Er wolle dazu beitragen, dass sein Land auf dem Weg zur Demokratie vorankomme."
+     },
+     {
+      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-04T04:22+00:00",
+      "teaser": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro."
+     }
+    ]
+   },
+   {
+    "sourceCount": 4,
+    "score": 7.44,
     "items": [
      {
       "title": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony",
@@ -14,24 +41,144 @@
       "teaser": "Senators from both sides of the aisle grilled Nvidia CEO Jensen Huang Thursday about his knowledge of the possible diversion of his company's chips to China, the national security implications and his relationship with President Donald Trump."
      },
      {
-      "title": "Nvidia: Jensen Huang im Livestream zu China-Chips und Alice Huang",
-      "url": "https://www.spiegel.de/ausland/nvidia-jensen-huang-im-livestream-zu-china-chips-und-alice-huang-a-bcbac159-8512-4f48-8498-784412f213e4#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-03T15:57+01:00",
-      "teaser": "Hightech-Chips gelangten offenbar nach China, die ehemalige chinesische Geliebte soll Zugang zu seinem Computer und Handy gehabt haben: In der Nvidia-Affäre sagt Unternehmenschef Jensen Huang erneut im US-Kongress aus. Diesmal öffentlich."
-     },
-     {
       "title": "Nvidia CEO Jensen Huang testifies to Senate committee",
       "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
       "source": "NPR (Politik)",
       "date": "2026-12-03T05:00-05:00",
       "teaser": "The CEO is facing questions over how his company's advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chinese intelligence."
+     },
+     {
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-03T23:02+00:00",
+      "teaser": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns."
      }
     ]
    },
    {
-    "sourceCount": 3,
-    "score": 5.92,
+    "sourceCount": 2,
+    "score": 4.0,
+    "items": [
+     {
+      "title": "Vatican panel report says some child sex abuse victims have felt gaslighted by Catholic orders, dioceses",
+      "url": "https://www.cbc.ca/news/world/vatican-pontifical-commission-abuse-3rd-report-9.7446641?cmp=rss",
+      "source": "CBC",
+      "date": "2026-12-03T14:05-05:00",
+      "teaser": "The Vatican's child protection commission on Thursday sharply criticized the Catholic Church's efforts to help survivors of sexual abuse by clergy, saying in an internal review that victims often report feeling manipulated by bishops."
+     },
+     {
+      "title": "Vatican panel faults Catholic Church for ‘gaslighting’ abuse victims",
+      "url": "https://www.thehindu.com/news/international/vatican-panel-faults-catholic-church-for-gaslighting-abuse-victims/article71775796.ece",
+      "source": "The Hindu",
+      "date": "2026-12-04T11:36+05:30",
+      "teaser": "Vatican commission criticises Church's efforts to help victims; prominent religious orders lack sufficient policies, report says"
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.98,
+    "items": [
+     {
+      "title": "Serbien: Ex-Regierungspartei SNS boykottiert Präsidentenwahl",
+      "url": "https://www.spiegel.de/ausland/serbien-ex-regierungspartei-sns-boykottiert-praesidentenwahl-a-0a9bb409-7f8f-446f-b24d-22136e5e24dc#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-12-04T06:52+01:00",
+      "teaser": "Nach der Wahlniederlage seiner Partei spricht Aleksandar Vučić von einer »Revolution« und verweigert der Präsidentenwahl die Legitimität. Seine Partei will keinen Kandidaten aufstellen."
+     },
+     {
+      "title": "Serbien: Serbiens Ex-Staatschef ruft zum Boykott der Präsidentenwahl auf",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/praesidentenwahl-serbien-aleksandar-vucic-boykott-sns-radomir-saicic",
+      "source": "Zeit",
+      "date": "2026-12-04T00:12+00:00",
+      "teaser": "Der abgewählte Machthaber Aleksandar Vučić schimpft weiter auf die regierende Studentenbewegung. Seine Partei SNS will die anstehende Präsidentenwahl nicht mittragen."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.94,
+    "items": [
+     {
+      "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
+      "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
+      "source": "The Guardian",
+      "date": "2026-12-04T05:24+00:00",
+      "teaser": "The verdict comes nearly four years after the discovery of parts of her dismembered body in the city A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong influencer and socialite Abby Choi guilty of murder, nearly four years after the discovery of parts of her dismembered body a"
+     },
+     {
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+      "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-04T04:38+00:00",
+      "teaser": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.94,
+    "items": [
+     {
+      "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+      "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+      "source": "The Guardian",
+      "date": "2026-12-04T05:24+00:00",
+      "teaser": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations Mark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure and incentives ahea"
+     },
+     {
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-04T01:41+00:00",
+      "teaser": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.92,
+    "items": [
+     {
+      "title": "Edmundo Gonzalez, widely recognised as Venezuela’s presidential election winner, returns from exile",
+      "url": "https://www.thehindu.com/news/international/edmundo-gonzalez-widely-recognised-as-venezuelas-presidential-election-winner-returns-from-exile/article71775709.ece",
+      "source": "The Hindu",
+      "date": "2026-12-04T08:28+05:30",
+      "teaser": "Gonzalez arrived at an airport outside Venezuela's capital, Caracas, on a flight from Spain, where he went into exile in September 2024"
+     },
+     {
+      "title": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-04T05:12+00:00",
+      "teaser": "Venezuelan opposition leader Edmundo Gonzalez received a hero’s welcome after two years in exile."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.91,
+    "items": [
+     {
+      "title": "Minnesota’s Jake Johnson becomes the 260th House Democrat after recount confirms his victory",
+      "url": "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813",
+      "source": "Politico",
+      "date": "2026-12-03T20:06-05:00",
+      "teaser": "Johnson ousts GOP Rep. Brad Finstad after a recount in Minnesota’s 1st District, the final race in Democrats’ historic Nov. 3 route."
+     },
+     {
+      "title": "Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount",
+      "url": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html",
+      "source": "New York Times (USA)",
+      "date": "2026-12-04T05:02+00:00",
+      "teaser": "Adding to the Democrats’ midterm wave, a former high school math teacher unseated a Republican incumbent in southern Minnesota."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.77,
     "items": [
      {
       "title": "After U.S. Arrests Russian Journalist, Moscow Warns of Payback",
@@ -39,13 +186,6 @@
       "source": "New York Times (USA)",
       "date": "2026-12-04T01:04+00:00",
       "teaser": "The Homeland Security Department said the reporter was a “criminal illegal alien.” The Russian Foreign Ministry denounced the arrest as “unlawful.”"
-     },
-     {
-      "title": "Moscow threatens response after US detains Russian state TV reporter",
-      "url": "https://kyivindependent.com/russia-threatens-response-after-us-detains-state-tv-reporter/",
-      "source": "Kyiv Independent",
-      "date": "2026-12-03T18:46+00:00",
-      "teaser": "Russian authorities claimed that Mikhail Akinchenko, a correspondent for Channel One, was detained by DHS agents in Washington on Dec. 2."
      },
      {
       "title": "Moscow warns of reciprocal action unless US frees Russian reporter",
@@ -57,82 +197,8 @@
     ]
    },
    {
-    "sourceCount": 3,
-    "score": 5.91,
-    "items": [
-     {
-      "title": "Venezuela: Oppositionspolitiker Edmundo González ist wieder in Venezuela",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/edmundo-gonzalez-venezuela-nicolas-maduro-exil-spanien",
-      "source": "Zeit",
-      "date": "2026-12-04T03:19+00:00",
-      "teaser": "Der frühere Präsidentschaftskandidat Edmundo González ist nach Venezuela zurückgekehrt. Er wolle dazu beitragen, dass sein Land auf dem Weg zur Demokratie vorankomme."
-     },
-     {
-      "title": "Edmundo Gonzalez, widely recognised as Venezuela’s presidential election winner, returns from exile",
-      "url": "https://www.thehindu.com/news/international/edmundo-gonzalez-widely-recognised-as-venezuelas-presidential-election-winner-returns-from-exile/article71775709.ece",
-      "source": "The Hindu",
-      "date": "2026-12-04T08:28+05:30",
-      "teaser": "Gonzalez arrived at an airport outside Venezuela's capital, Caracas, on a flight from Spain, where he went into exile in September 2024"
-     },
-     {
-      "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
-      "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
-      "source": "New York Times",
-      "date": "2026-12-04T02:36+00:00",
-      "teaser": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader."
-     }
-    ]
-   },
-   {
-    "sourceCount": 3,
-    "score": 5.43,
-    "items": [
-     {
-      "title": "Wladimir Putin zeichnet Ex-SED-Funktionär Egon Krenz mit Orden aus",
-      "url": "https://www.spiegel.de/ausland/wladimir-putin-zeichnet-ex-sed-funktionaer-egon-krenz-mit-orden-aus-a-335a5609-ef5f-4498-90a6-3469736195a7#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-03T18:27+01:00",
-      "teaser": "Egon Krenz gilt als letzter starker Mann des SED-Regimes. Nun erhält der frühere DDR-Staatsratsvorsitzende den russischen Freundschaftsorden. Wofür genau, darüber schweigt sich Putins Dekret aus."
-     },
-     {
-      "title": "Egon Krenz: Russischer Freundschaftsorden für den letzten DDR-Staatschef",
-      "url": "https://www.faz.net/aktuell/politik/ausland/kremlchef-putin-verleiht-egon-krenz-den-russischen-freundschaftsorden-201743073.html",
-      "source": "FAZ",
-      "date": "2026-12-03T21:33+00:00",
-      "teaser": "Wladimir Putin verleiht Egon Krenz den russischen Freundschaftsorden. Der 89-Jährige habe die Beziehungen zwischen Russland und Deutschland gestärkt, heißt es im Dekret."
-     },
-     {
-      "title": "Russischer Orden der Freundschaft: Putin zeichnet Egon Krenz mit russischem Freundschaftsorden aus",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/egon-krenz-wladimir-putin-orden-der-freundschaft-russland",
-      "source": "Zeit",
-      "date": "2026-12-03T19:54+00:00",
-      "teaser": "Der russische Präsident hat Egon Krenz einen Orden verliehen. Die deutsch-russischen Beziehungen sind wegen des Angriffskriegs auf die Ukraine stark angespannt."
-     }
-    ]
-   },
-   {
     "sourceCount": 2,
-    "score": 3.95,
-    "items": [
-     {
-      "title": "Venezuela opposition figure González Urrutia returns home from exile",
-      "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
-      "source": "France 24",
-      "date": "2026-12-04T03:49+00:00",
-      "teaser": "Former Venezuelan presidential candidate Edmundo González Urrutia returned home on Thursday after two years in exile, receiving a hero's welcome from supporters who see him as the rightful winner of the 2024 election. His return comes as the country navigates a political transition following the US "
-     },
-     {
-      "title": "Rapturous scenes as Venezuela opposition leader returns from exile",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss",
-      "source": "Al Jazeera",
-      "date": "2026-12-04T03:07+00:00",
-      "teaser": "Venezuelan opposition leader Edmundo Gonzalez has returned home after two years in exile."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.83,
+    "score": 3.68,
     "items": [
      {
       "title": "Internationale Truppe in Gaza kurz vor erstem Einsatz",
@@ -152,27 +218,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.81,
-    "items": [
-     {
-      "title": "Minnesota’s Jake Johnson becomes the 260th House Democrat after recount confirms his victory",
-      "url": "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813",
-      "source": "Politico",
-      "date": "2026-12-03T20:06-05:00",
-      "teaser": "Johnson ousts GOP Rep. Brad Finstad after a recount in Minnesota’s 1st District, the final race in Democrats’ historic Nov. 3 route."
-     },
-     {
-      "title": "Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount",
-      "url": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html",
-      "source": "New York Times (USA)",
-      "date": "2026-12-04T02:06+00:00",
-      "teaser": "Adding to the Democrats’ midterm wave, a former high school math teacher unseated a Republican incumbent in southern Minnesota."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.7,
+    "score": 3.56,
     "items": [
      {
       "title": "Washington judge halts new ban on transgender girls from girls school sports",
@@ -184,7 +230,7 @@
      {
       "title": "Judge Blocks Washington State’s Transgender Sports Ban for Now",
       "url": "https://www.nytimes.com/2026/12/03/us/politics/washington-state-transgender-girls-sports.html",
-      "source": "New York Times (USA)",
+      "source": "New York Times (Politik)",
       "date": "2026-12-04T00:50+00:00",
       "teaser": "Voters last month approved a ballot measure barring transgender girls from high school sports, but a judge stopped the law from taking effect."
      }
@@ -192,67 +238,21 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.61,
+    "score": 3.52,
     "items": [
      {
-      "title": "News Wrap: Execution of Fort Hood shooter rescheduled to Saturday",
-      "url": "https://www.pbs.org/newshour/show/news-wrap-execution-of-fort-hood-shooter-rescheduled-to-saturday",
-      "source": "PBS NewsHour",
-      "date": "2026-12-03T18:45-05:00",
-      "teaser": "In our news wrap Thursday, the Army said the execution of Fort Hood shooter Nidal Hasan has been rescheduled to Saturday after a federal appeals court allowed it to proceed, President Trump signed 63 pardons and commutations, including for people convicted on drug charges and Clean Air Act violation"
+      "title": "Jensen Huang: Wenn selbst Trump nicht mehr schützt",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/jensen-huang-nvidia-anhoerung-us-senat-china",
+      "source": "Zeit",
+      "date": "2026-12-03T23:27+00:00",
+      "teaser": "Jensen Huang muss sich vor dem US-Senat rechtfertigen. Die Anhörung zeigt, wie die Republikaner auf Distanz zu ihrem Präsidenten gehen und den Streit um China neu führen."
      },
      {
-      "title": "Fort Hood shooter asks U.S. Supreme Court to halt execution",
-      "url": "https://www.cbc.ca/news/world/fort-hood-shooter-nidal-hasan-appeals-court-9.7445631?cmp=rss",
-      "source": "CBC",
-      "date": "2026-12-02T17:43-05:00",
-      "teaser": "Nidal Hasan, the former U.S. Army major convicted of killing 13 people in 2009 at Fort Hood in Texas, asked the U.S. Supreme Court on Wednesday to temporarily halt his execution by firing squad while he mounts a legal challenge to his sentence."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.48,
-    "items": [
-     {
-      "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
-      "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
-      "source": "NPR (Politik)",
-      "date": "2026-12-02T23:32-05:00",
-      "teaser": "The Trump administration proposal calls for cutting sugar levels and boosting protein in student meals."
-     },
-     {
-      "title": "3 things to know about ultraprocessed food",
-      "url": "https://www.pbs.org/newshour/health/3-things-to-know-about-ultraprocessed-food",
-      "source": "PBS NewsHour",
-      "date": "2026-12-03T17:11-05:00",
-      "teaser": "Most Americans don't go a day — or often a single meal — without eating ultraprocessed foods."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.99,
-    "items": [
-     {
-      "title": "Chinese flier removed from first class, Hong Kong astronaut returns: SCMP’s 7 highlights",
-      "url": "https://www.scmp.com/news/world/article/3376705/chinese-flier-removed-first-class-hong-kong-astronaut-returns-scmps-7-highlights",
-      "source": "South China Morning Post",
-      "date": "2026-12-04T04:20+00:00",
-      "teaser": "We have selected seven stories from this week’s news across Hong Kong, mainland China, the wider Asia region and beyond that resonated with our readers and shed light on topical issues. If you would like to see more of our reporting, please consider subscribing. 1. ‘Is it because I am a Chinese woma"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.99,
-    "items": [
-     {
-      "title": "How soaring insurance costs threaten China’s new-energy truck revolution",
-      "url": "https://www.scmp.com/economy/china-economy/article/3376746/how-soaring-insurance-costs-threaten-chinas-new-energy-truck-revolution",
-      "source": "South China Morning Post",
-      "date": "2026-12-04T04:19+00:00",
-      "teaser": "China’s new-energy heavy-duty trucks are rapidly taking over the nation’s roads, with sales surpassing diesel models for the first time in October. Yet within the ecosystem, vehicle makers appear to be the only winners, with transport operators and insurers struggling under mounting financial pressu"
+      "title": "Jensen Huang’s New Jackets",
+      "url": "https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html",
+      "source": "New York Times (Politik)",
+      "date": "2026-12-04T00:26+00:00",
+      "teaser": "The chief executive of Nvidia ditched the leather at his congressional hearing. Why?"
      }
     ]
    }
@@ -260,14 +260,14 @@
   "Deutschland": [
    {
     "sourceCount": 3,
-    "score": 5.19,
+    "score": 5.97,
     "items": [
      {
       "title": "Sachsen-Anhalt: SPD und Grüne wollen Grimm-Benne als Ministerpräsidentin",
       "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html",
       "source": "Tagesschau",
-      "date": "2026-12-03T19:42+01:00",
-      "teaser": "Kommende Woche entscheidet sich, wer Sachsen-Anhalt künftig regiert. SPD und Grüne haben sich auf eine weitere Kandidatin geeinigt. Laut ARD-Hauptstadtstudio wollen sie, dass die SPD-Politikerin Grimm-Benne Ministerpräsidentin wird."
+      "date": "2026-12-04T06:44+01:00",
+      "teaser": "Kommende Woche entscheidet sich, wer Sachsen-Anhalt künftig regiert. Laut ARD-Hauptstadtstudio wollen SPD und Grüne, dass Sozialministerin Grimm-Benne Ministerpräsidentin wird. Bei Teilen der CDU stößt der Vorschlag auf Ablehnung."
      },
      {
       "title": "Sachsen-Anhalt: SPD und Grüne schicken Arbeitsministerin Grimm-Benne ins Rennen",
@@ -287,14 +287,14 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.99,
+    "score": 3.84,
     "items": [
      {
       "title": "Sachsen-Anhalt: AfD übernimmt Vorsitz im Verfassungsschutz-Kontrollgremium",
       "url": "https://www.tagesschau.de/inland/innenpolitik/kontrollgremium-sachsenanhalt-afd-100.html",
       "source": "Tagesschau",
       "date": "2026-12-04T05:15+01:00",
-      "teaser": "Vertreter der AfD sitzen nun im Gremium, das die Arbeit der Behörde kontrolliert, die ihren eigenen Landesverband beobachtet. Die AfD wird in Sachsen-Anhalt vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft."
+      "teaser": "Ein AfD-Politiker steht künftig an der Spitze des Kontrollgremiums in Sachsen-Anhalt, das die Arbeit des Verfassungsschutzes überwacht. Die AfD wird in Sachsen-Anhalt vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft."
      },
      {
       "title": "Sachsen-Anhalt: Was ein AfD-Zugriff auf den Verfassungsschutz bedeuten würde",
@@ -307,47 +307,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.93,
-    "items": [
-     {
-      "title": "Nvidia-Chef Huang: Kongress: „Sie haben Ihr Land verraten!“",
-      "url": "https://www.sueddeutsche.de/politik/huang-alice-spionage-sex-ki-kongress-senator-bankenausschuss-republikaner-demokraten-nvidia-trump-li.3590596",
-      "source": "Süddeutsche",
-      "date": "2026-12-04T03:34+00:00",
-      "teaser": "Republikaner und Demokraten befragen den Konzernchef zum Chip-Skandal – und sind in seltener Einigkeit entsetzt über dessen zur Schau gestellte Naivität. Ein US-Senator erklärt: „Ich glaube Ihnen kein Wort.“"
-     },
-     {
-      "title": "Nvidia-Chef Huang geht von Chips-Schmuggel nach China aus",
-      "url": "https://www.zdfheute.de/politik/ausland/huang-trump-nvidia-aussage-kongress-100.html",
-      "source": "ZDF",
-      "date": "2026-12-03T17:43+01:00",
-      "teaser": "Nvidia-Chef Huang hat sich bei einer Anhörung im US-Senat öffentlich zur Spionageaffäre geäußert. Er räumte dabei ein, dass Chips seines Konzerns nach China gelangt sein könnten."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.5,
-    "items": [
-     {
-      "title": "USA: „Glauben Sie, dass Elvis noch lebt?“: US-Senatoren befragen Nvidia-Chef",
-      "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-us-kongress-jeffrey-epstein-todesstrafe-li.3588754",
-      "source": "Süddeutsche",
-      "date": "2026-12-03T17:26+00:00",
-      "teaser": "Jensen Huang verteidigt sich im US-Kongress gegen Vorwürfe des massenhaften Chip-Schmuggels nach China – und räumt ein, von einem Fall zu wissen, in dem Computer mit Nvidia-Chips nach China umgeleitet worden seien."
-     },
-     {
-      "title": "\"Glauben Sie etwa, dass Elvis noch lebt?\"",
-      "url": "https://www.zdfheute.de/video/wirtschaft-jensen-huang-senat-befragung-100.html",
-      "source": "ZDF",
-      "date": "2026-12-03T23:23+01:00",
-      "teaser": "Jensen Huang musste sich in einer öffentlichen Anhörung den Fragen von US-Senatoren stellen. Dabei wurde es auch unangenehm für den Nvidia-Chef."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.03,
+    "score": 2.89,
     "items": [
      {
       "title": "Ministerpräsidentenwahl in Sachsen-Anhalt: Wer reicht ihm die Hand?",
@@ -367,27 +327,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 2.91,
-    "items": [
-     {
-      "title": "Regierung plant \"Sieben-Tage-Garantie\" für Facharzttermine",
-      "url": "https://www.tagesschau.de/inland/gesundheitsministerium-facharzt-termin-garantie-100.html",
-      "source": "Tagesschau",
-      "date": "2026-12-03T16:23+01:00",
-      "teaser": "Gesetzlich Versicherte sollen künftig schneller dringende Facharzttermine bekommen. Eine geplante \"Sieben-Tage-Garantie\" des Gesundheitsministeriums soll das ermöglichen. Bis die bundesweit kommt, dürfte es jedoch dauern."
-     },
-     {
-      "title": "Facharzttermine: Patienten sollen nicht länger als sieben Tage warten müssen",
-      "url": "https://www.sueddeutsche.de/politik/facharzttermin-sieben-tage-garantie-linnemann-li.3590459",
-      "source": "Süddeutsche",
-      "date": "2026-12-03T14:55+00:00",
-      "teaser": "Bundesgesundheitsminister Linnemann verspricht den Versicherten, dass sie künftig innerhalb einer Woche einen Termin beim Spezialisten bekommen. Zwei wichtige Punkte sind aber noch offen."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 2.79,
+    "score": 2.65,
     "items": [
      {
       "title": "Sachsen-Anhalt: Grüne ziehen wegen Ministerpräsidenten-Wahlverfahren vor Gericht",
@@ -407,66 +347,105 @@
    },
    {
     "sourceCount": 1,
-    "score": 2.0,
+    "score": 1.99,
     "items": [
      {
-      "title": "Frontal zusammengestoßen: Nach Auto-Unfall schwebt Mann in Lebensgefahr - zwei weitere Verletzte",
+      "title": "USA: Trump rückt von Nvidia-Chef Huang ab",
+      "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-huang-nvidia-li.3588754",
+      "source": "Süddeutsche",
+      "date": "2026-12-04T06:00+00:00",
+      "teaser": "Der US-Präsident geht im Spionage-Skandal zunehmend auf Distanz zu dem Konzernchef. Auslöser ist ein Bericht des Repräsentantenhauses. Führende Senatoren drohen zudem US-Handelsminister Howard Lutnick mit einer Vorladung."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.99,
+    "items": [
+     {
+      "title": "Argentinien: Milei teilt KI-Video mit Prügelattacke gegen bekannte Journalisten",
+      "url": "https://www.sueddeutsche.de/politik/javier-milei-argentinien-ki-video-journalisten-fopea-li.3590720",
+      "source": "Süddeutsche",
+      "date": "2026-12-04T05:59+00:00",
+      "teaser": "Argentiniens Präsident hat ein KI-generiertes Video verbreitet, in dem er Journalisten niederschlägt. Das Journalistenforum Fopea und der Medienverband Adepa verurteilen den Clip scharf."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.99,
+    "items": [
+     {
+      "title": "PISA-Schock als Weckruf für die Bildung: Was sich seit den ersten Ergebnissen verändert hat",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/pisa-schock-weckruf-fuer-die-bildung-100.html",
+      "source": "SWR",
+      "date": "2026-12-04T05:41+01:00",
+      "teaser": "Nach früheren Fortschritten verschlechtern sich die PISA-Ergebnisse wieder. Fachleute fordern mehr Wertschätzung für Bildung - und auch Ex-BW-Kultusministerin Schavan ärgert sich."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.99,
+    "items": [
+     {
+      "title": "Zwei Großbrände in einer Nacht: Feuer in Wohnhaus und Schreinerei verursachen Millionenschaden",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/heilbronn/zwei-schwere-braende-im-kreis-schwaebisch-hall-hoher-schaden-100.html",
+      "source": "SWR",
+      "date": "2026-12-04T07:04+01:00",
+      "teaser": "Gleich zwei schwere Brände haben die Feuerwehren im Kreis Schwäbisch Hall in Atem gehalten. Zuerst brannte ein Wohnhaus komplett aus, kurz darauf stand eine Schreinerei in Flammen."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "Drei Finanztipps zum Jahreswechsel",
+      "url": "https://www.zdfheute.de/video/ratgeber-finanztipps-jahreswechsel-2026-2027-100.html",
+      "source": "ZDF",
+      "date": "2026-12-04T06:47+01:00",
+      "teaser": "Im Alltag kann man schnell den Überblick über die Finanzen verlieren. Ein genauer Blick zum Jahreswechsel kann sich lohnen. Drei Tipps von ZDF-Finanzreporterin Sina Mainitz."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "Frontal zusammengestoßen: Bei einem Autounfall werden drei Menschen verletzt - einer lebensgefährlich",
       "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/friedrichshafen/unfall-bad-waldsee-110.html",
       "source": "SWR",
-      "date": "2026-12-04T05:23+01:00",
-      "teaser": "Ein Mann schwebt nach einem schweren Unfall in Lebensgefahr, zwei Frauen erleiden ebenfalls Verletzungen. Auch ein drittes Auto ist beteiligt - die Unfallursache ist offen."
+      "date": "2026-12-04T06:44+01:00",
+      "teaser": "Ein Mann und eine Frau werden bei einer Frontalkollision schwer verletzt, eine weitere Frau erleidet leichte Verletzungen. Die B30 bei Waldsee war stundenlang gesperrt."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.83,
+    "score": 1.93,
     "items": [
      {
-      "title": "Russell Brand legt Berufung gegen Urteil und Haftstrafe ein",
-      "url": "https://www.zdfheute.de/panorama/prominente/russell-brand-berufung-urteil-haftstrafe-100.html",
+      "title": "Newsblog zu KI: Bankenverband warnt: KI macht Betrüger schneller",
+      "url": "https://www.sueddeutsche.de/politik/ki-newsblog-space-x-satelliten-rechenzentren-banken-li.3586337",
+      "source": "Süddeutsche",
+      "date": "2026-12-04T05:16+00:00",
+      "teaser": "Laut einer Umfrage hat mehr als Drittel der Kunden in den vergangenen ein bis zwei Jahren Erfahrungen mit Online-Betrug gemacht. Der Bankenverband warnt vor einer neuen Dynamik."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.91,
+    "items": [
+     {
+      "title": "Schlagzeilen",
+      "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
       "source": "ZDF",
-      "date": "2026-12-04T03:20+01:00",
-      "teaser": "Der frühere britische Comedian wurde wegen Vergewaltigung und sexueller Nötigung zu mehr als zehn Jahren Haft verurteilt. Er bestreitet die Vorwürfe und legt Berufung ein."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.72,
-    "items": [
-     {
-      "title": "Sachsen-Anhalt: CDU-Politiker kritisieren Gegenkandidatin von SPD und Grünen",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenwahl-sachsen-anhalt-petra-grimm-benne-gegenkandidatin-kritik-cdu",
-      "source": "Zeit",
-      "date": "2026-12-04T01:00+00:00",
-      "teaser": "Petra Grimm-Benne soll bei der Ministerpräsidentenwahl gegen AfD-Politiker Ulrich Siegmund antreten. Ihr fehle »lagerübergreifende Strahlkraft«, heißt es aus der CDU."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.7,
-    "items": [
-     {
-      "title": "Lauterbach: Trump ist bei KI ein Sicherheitsrisiko",
-      "url": "https://www.zdfheute.de/politik/ausland/maybrit-illner-ki-boom-sicherheit-gesetze-100.html",
-      "source": "ZDF",
-      "date": "2026-12-04T01:48+01:00",
-      "teaser": "SPD-Politiker Lauterbach wünscht sich mehr Regulierung bei Künstlicher Intelligenz, wo eine Revolution kurz bevorstehe. Eine KI-Blase wird befürchtet. Europa sucht seine Rolle."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.7,
-    "items": [
-     {
-      "title": "SPD-Politiker Olaf Lies kritisiert SPD-Papier mit 111 Thesen",
-      "url": "https://www.zdfheute.de/politik/deutschland/lanz-spd-111-thesen-papier-programm-lies-weidenfeld-reddig-100.html",
-      "source": "ZDF",
-      "date": "2026-12-04T01:50+01:00",
-      "teaser": "Olaf Lies (SPD) fordert seine Partei auf, die \"wirklich wichtigen\" Themen zu betonen. Pascal Reddig (CDU) warnt die SPD vor einem Abdriften nach links."
+      "date": "2026-12-04T06:06+01:00",
+      "teaser": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker"
      }
     ]
    }
@@ -474,27 +453,14 @@
   "Polen": [
    {
     "sourceCount": 1,
-    "score": 1.99,
+    "score": 1.98,
     "items": [
      {
-      "title": "Treści i logo stworzone przez AI. Kiedy podlegają ochronie prawnej?",
-      "url": "https://pro.rp.pl/biznes/art45579591-tresci-i-logo-stworzone-przez-ai-kiedy-podlegaja-ochronie-prawnej",
+      "title": "Zbigniew Kapiński towarzyszył prezydentowi w TK. Sędziowie chcą dyscyplinarki",
+      "url": "https://www.rp.pl/sady-i-trybunaly/art45587351-zbigniew-kapinski-towarzyszyl-prezydentowi-w-tk-sedziowie-chca-dyscyplinarki",
       "source": "Rzeczpospolita",
-      "date": "2026-12-04T05:20+01:00",
-      "teaser": "Nie każdy tekst, prezentacja czy logotyp wygenerowane przez sztuczną inteligencję są chronione prawem autorskim. Kluczowe znaczenie ma wkład człowieka i sposób sformułowania promptu."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.99,
-    "items": [
-     {
-      "title": "Pomogli ściągnąć Foxconn do Polski, ale zostawili białe plamy w Afryce. Jak skuteczna jest sieć PAIH?",
-      "url": "https://www.rp.pl/gospodarka/art45487211-pomogli-sciagnac-foxconn-do-polski-ale-zostawili-biale-plamy-w-afryce-jak-skuteczna-jest-siec-paih",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-04T05:16+01:00",
-      "teaser": "Zagraniczne Biura Handlowe PAIH, będące filarami polskiej dyplomacji gospodarczej, doprowadziły w ubiegłym roku do podpisania przez polskie firmy prawie 700 kontraktów zagranicznych. Praktycy biznesu wskazują jednak obszary, w których system wymaga usprawnień."
+      "date": "2026-12-04T06:57+01:00",
+      "teaser": "Grupa sędziów Sądu Najwyższego zarzuca pełniącemu obowiązki I prezesa SN Zbigniewowi Kapińskiemu udział w wydarzeniu o charakterze politycznym z udziałem prezydenta Karola Nawrockiego. Wniosek o wszczęcie postępowania dyscyplinarnego trafił do rzecznika dyscyplinarnego SN – informuje portal OKO.pres"
      }
     ]
    },
@@ -503,11 +469,24 @@
     "score": 1.98,
     "items": [
      {
-      "title": "Pośrednie udziały nie wykluczają „uproszczonego” połączenia",
-      "url": "https://pro.rp.pl/biznes/art45579601-posrednie-udzialy-nie-wykluczaja-uproszczonego-polaczenia",
+      "title": "Sondaż: W Polsce jest więcej przeciwników strącania pocisków nad Ukrainą, niż zwolenników",
+      "url": "https://www.rp.pl/spoleczenstwo/art45587331-sondaz-w-polsce-jest-wiecej-przeciwnikow-stracania-pociskow-nad-ukraina-niz-zwolennikow",
       "source": "Rzeczpospolita",
-      "date": "2026-12-04T05:10+01:00",
-      "teaser": "Sąd rejestrowy uznał, że połączenie bez przyznawania udziałów lub akcji może być dopuszczalne także wtedy, gdy wspólnicy posiadają identyczne udziały pośrednio, a nie bezpośrednio."
+      "date": "2026-12-04T06:55+01:00",
+      "teaser": "Jedynie co trzeci Polak chciałby, aby Polska strącała rosyjskie pociski i drony już nad Ukrainą - wynika z sondażu SW Research dla rp.pl."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.98,
+    "items": [
+     {
+      "title": "Sikorski odpowiada na groźby Pieskowa. \"Polska ostatnim krajem\"",
+      "url": "https://wiadomosci.gazeta.pl/swiat/7,198077,33163955,sikorski-odpowiada-na-grozby-pieskowa-polska-ostatnim-krajem.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "source": "Gazeta Wyborcza",
+      "date": "2026-12-04T05:55+00:00",
+      "teaser": "Groźby Kremla nie zmieniają stanowiska Warszawy. Radosław Sikorski przekonuje, że Polska wraz z NATO analizuje możliwe scenariusze obrony przed rosyjskimi zagrożeniami i podkreśla, że to Władimir Putin, a nie Zachód, odpowiada za ryzyko dalszej eskalacji wojny."
      }
     ]
    },
@@ -516,76 +495,11 @@
     "score": 1.97,
     "items": [
      {
-      "title": "Mariusz Królikowski: Tragifarsa konstytucyjna",
-      "url": "https://www.rp.pl/opinie-prawne/art45576191-mariusz-krolikowski-tragifarsa-konstytucyjna",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-04T05:05+01:00",
-      "teaser": "Najgorsze, że wojna o TK doszła do punktu, z którego nie widać już sensownego wyjścia w obecnym stanie prawnym. Każda następna zmiana władzy będzie oznaczała kolejną siłową wymianę. Jedyną szansą na ocalenie TK wydaje się dziś reset konstytucyjny."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.97,
-    "items": [
-     {
-      "title": "„Nie do przyjęcia”. Spór graniczny nadal stoi na drodze rozszerzenia UE",
-      "url": "https://www.rp.pl/dyplomacja/art45587251-nie-do-przyjecia-spor-graniczny-nadal-stoi-na-drodze-rozszerzenia-ue",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-04T05:02+01:00",
-      "teaser": "Chorwacja odrzuciła przedstawioną przez Czarnogórę propozycję rozwiązania sporu granicznego, którego rozstrzygnięcia Zagrzeb oczekuje przed zakończeniem przez Podgoricę negocjacji akcesyjnych z Unią Europejską."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.96,
-    "items": [
-     {
-      "title": "Skanska szykuje biurowy drapacz chmur w Warszawie. Nowy wieżowiec zastąpi Ilmet",
-      "url": "https://www.rp.pl/nieruchomosci/art45485081-skanska-szykuje-biurowy-drapacz-chmur-w-warszawie-nowy-wiezowiec-zastapi-ilmet",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-04T05:00+01:00",
-      "teaser": "Mówimy o 60 tys. mkw. najmu w blisko 190-m wieży. Oczekiwania są bardzo duże: miasta, najemców, inwestorów, jak i nasze. Jesteśmy na etapie przygotowań – mówi Marek Stasieńko, dyrektor ds. najmu i aktywów w spółce biurowej Skanska."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.96,
-    "items": [
-     {
-      "title": "Od uchwytu na jajka po silnik wielkości walizki. Co doceniło jury AUTOBEST?",
-      "url": "https://moto.rp.pl/tu-i-teraz/art45581461-od-uchwytu-na-jajka-po-silnik-wielkosci-walizki-co-docenilo-jury-autobest",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-04T05:00+01:00",
-      "teaser": "Jury AUTOBEST, w którym zasiadają dziennikarze motoryzacyjni z 32 krajów Europy, w tym z Polski, ogłosiło laureatów nagród na 2027 rok. Wyróżnienia trafiły m.in. do elektrycznego Citroëna 2 CV Concept, koncernu Chery, Cupry Raval oraz He Xiaopenga, szefa marki Xpeng. Statuetki zostaną wręczone 7 sty"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.96,
-    "items": [
-     {
-      "title": "Jak nie wpaść w pułapkę zakazanej klauzuli upadłościowej",
-      "url": "https://pro.rp.pl/biznes/art45579611-jak-nie-wpasc-w-pulapke-zakazanej-klauzuli-upadlosciowej",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-04T05:00+01:00",
-      "teaser": "Próba zabezpieczenia się przed niewypłacalnym kontrahentem może zakończyć się nieważnością postanowienia, jeśli prowadzi ono do obejścia prawa."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.96,
-    "items": [
-     {
-      "title": "Benetton wskrzesza znaną włoską markę. To być produkt dla współczesnych nomadów",
-      "url": "https://sukces.rp.pl/moda/art45583421-benetton-wskrzesza-znana-wloska-marke-to-byc-produkt-dla-wspolczesnych-nomadow",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-04T05:00+01:00",
-      "teaser": "Włoska grupa Benetton postanowiła przywrócić do życia markę Killer Loop. Ma być ofertą dla aktywnych mieszkańców miast – i jednocześnie odpowiedzią na rosnący trend."
+      "title": "W Serbii zatrzymano dwóch Rosjan podejrzanych o wypranie 272 mln euro",
+      "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33163965,w-serbii-zatrzymano-dwoch-rosjan-podejrzanych-o-wypranie-272.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "source": "Gazeta Wyborcza",
+      "date": "2026-12-04T05:47+00:00",
+      "teaser": "W Belgradzie zatrzymano dwóch obywateli Rosji podejrzanych o zarządzanie platformą, która służyła do prania pieniędzy za pomocą kryptowalut."
      }
     ]
    },
@@ -594,76 +508,121 @@
     "score": 1.95,
     "items": [
      {
-      "title": "Strącanie rosyjskich rakiet nad Ukrainą? Radosław Sikorski: Chcieliśmy sprawdzić, co jest wykonalne",
-      "url": "https://www.rp.pl/konflikty-zbrojne/art45587221-stracanie-rosyjskich-rakiet-nad-ukraina-radoslaw-sikorski-chcielismy-sprawdzic-co-jest-wykonalne",
+      "title": "Dyrektor NCK: Przedstawiliśmy argumenty, żeby prezydent podpisał ustawę o artystach",
+      "url": "https://www.rp.pl/kultura/art45538771-dyrektor-nck-przedstawilismy-argumenty-zeby-prezydent-podpisal-ustawe-o-artystach",
       "source": "Rzeczpospolita",
-      "date": "2026-12-04T04:46+01:00",
-      "teaser": "Według mojej najlepszej wiedzy mamy ogromną przewagę nad Rosją, jeśli chodzi o potencjał lotniczy. Dysponujemy setkami myśliwców - mówił w rozmowie z CNN wicepremier i szef MSZ Radosław Sikorski."
+      "date": "2026-12-04T06:30+01:00",
+      "teaser": "Mój udział będzie oceniany po tym, w jakich sprawach zabiorę głos, czyje racje przedstawię i czy zachowam niezależność sądu - mówi Robert Piaskowski, dyrektor Narodowego Centrum Kultury, który przyjął zaproszenie do prezydenckiej Rady Kultury."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.41,
+    "score": 1.95,
     "items": [
      {
-      "title": "Podpalili stację Starlink na Mazowszu. Niemcy wydali Polsce dwóch obywateli Turcji",
-      "url": "https://wiadomosci.gazeta.pl/polska/7,198073,33163849,podpalili-stacje-starlink-na-mazowszu-niemcy-wydali-polsce.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "source": "Gazeta Wyborcza",
-      "date": "2026-12-03T21:20+00:00",
-      "teaser": "38-letni Umit E. oraz 34-letni Muslum T., podejrzani o podpalenie naziemnej stacji Starlink na Mazowszu, zostali przekazani polskim władzom - poinformowała prokuratura w Stuttgarcie."
+      "title": "Bitcoin nurkuje, polska energetyka kuleje, AI rewolucjonizuje rynek pracy",
+      "url": "https://www.rp.pl/biznes/art45587181-bitcoin-nurkuje-polska-energetyka-kuleje-ai-rewolucjonizuje-rynek-pracy",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-04T06:30+01:00",
+      "teaser": "Obawy o bezpieczeństwo cyfrowych aktywów wywołały wyprzedaż na rynku kryptowalut, polska energetyka mierzy się z rosnącym niedoborem mocy, a rozwój AI zmieni strukturę zatrudnienia. Analitycy wskazują też niedocenione spółki biotechnologiczne."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.34,
+    "score": 1.94,
     "items": [
      {
-      "title": "Nie będzie obowiązkowych badań dla myśliwych. Sejm odrzucił reformę prawa łowieckiego",
-      "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33163781,nie-bedzie-obowiazkowych-badan-dla-mysliwych-sejm-odrzucil.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "source": "Gazeta Wyborcza",
-      "date": "2026-12-03T20:30+00:00",
-      "teaser": "Sejm odrzucił obywatelski projekt reformy prawa łowieckiego, który zakładał między innymi obowiązkowe badania lekarskie i psychologiczne dla myśliwych oraz zakaz polowań z nagonką."
+      "title": "Przełomowy wyrok w Japonii. Sąd uznał małżeństwo jednopłciowe zawarte za granicą",
+      "url": "https://www.rp.pl/prawo-na-swiecie/art45587311-przelomowy-wyrok-w-japonii-sad-uznal-malzenstwo-jednoplciowe-zawarte-za-granica",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-04T06:26+01:00",
+      "teaser": "Japoński sąd rodzinny uznał ważność małżeństwa osób tej samej płci zawarty za granicą. To prawdopodobnie pierwsze orzeczenie tego rodzaju w Japonii, które może otworzyć drogę do uznawania kolejnych takich związków – poinformowali prawnicy reprezentujący parę."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.93,
+    "items": [
+     {
+      "title": "Adrian Cioroianu: Rzecznik proeuropejskiego kursu nad Morzem Czarnym",
+      "url": "https://www.rp.pl/spoleczenstwo/art45580931-adrian-cioroianu-rzecznik-proeuropejskiego-kursu-nad-morzem-czarnym",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-04T06:18+01:00",
+      "teaser": "Wśród tegorocznych nominowanych do Nagrody „Rzeczpospolitej” im. Jerzego Giedroycia znalazł się prof. Adrian Cioroianu, rumuński historyk, politolog, dyplomata i publicysta."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.91,
+    "items": [
+     {
+      "title": "Polska firma chce zmienić lotniska. Zapowiada rewolucję w systemie bagażowym",
+      "url": "https://turystyka.rp.pl/turystyka/art45582901-polska-firma-chce-zmienic-lotniska-zapowiada-rewolucje-w-systemie-bagazowym",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-04T06:02+01:00",
+      "teaser": "Systemy bagażowe na lotniskach nie zmieniają się od lat. Są rozległe i kosztowne. Polska firma wymyśliła nowe rozwiązanie. Przyglądają mu się lotniska z całego świata."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.9,
+    "items": [
+     {
+      "title": "Otyłość wystawia państwu rachunek",
+      "url": "https://www.rp.pl/choroby/art45586951-otylosc-wystawia-panstwu-rachunek",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-04T06:00+01:00",
+      "teaser": "Polska ponosi coraz większe koszty choroby otyłościowej, ale wciąż nie zapewnia pacjentom kompleksowej ścieżki leczenia. Wiele potrzebnych rozwiązań już istnieje. Brakuje decyzji, które pozwoliłyby je wdrożyć i połączyć."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.9,
+    "items": [
+     {
+      "title": "Teresa Siudem: Kiedy wytwór AI można uznać za utwór?",
+      "url": "https://pro.rp.pl/biznes/art45579581-teresa-siudem-kiedy-wytwor-ai-mozna-uznac-za-utwor",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-04T06:00+01:00",
+      "teaser": "Nie każdy wytwór AI będzie utworem w rozumieniu prawa autorskiego. Aby podlegał ochronie, musi spełniać określone warunki."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.9,
+    "items": [
+     {
+      "title": "Renault 4 wreszcie rozgrzeje baterię bez pytania nawigacji o drogę",
+      "url": "https://moto.rp.pl/na-prad/art45577071-renault-4-wreszcie-rozgrzeje-baterie-bez-pytania-nawigacji-o-droge",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-04T06:00+01:00",
+      "teaser": "Nawet jeśli drogę do ładowarki znało się na pamięć, zimą w Renault 4 warto było włączyć nawigację. Teraz kierowca sam uruchomi podgrzewanie baterii. W mroźny dzień może to skrócić postój."
      }
     ]
    }
   ],
   "Wirtschaft & Börse": [
    {
-    "sourceCount": 3,
-    "score": 5.17,
+    "sourceCount": 4,
+    "score": 7.92,
     "items": [
      {
-      "title": "Jensen Huang: Nvidia-Chef meldete Affäre mit Chinesin trotz Auflagen nicht",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-chef-wehrt-sich-im-us-senat-gegen-vorwuerfe-a-72b10886-c387-4244-9362-237123861e48#ref=rss",
+      "title": "Jensen Huang: Der »Ich weiß es nicht mehr so genau«-CEO von Nvidia in der Senatsanhörung",
+      "url": "https://www.spiegel.de/wirtschaft/jensen-huang-der-ich-weiss-es-nicht-mehr-so-genau-ceo-von-nvidia-in-der-senatsanhoerung-a-d990a694-fa70-4a57-a44e-8cefab48a228#ref=rss",
       "source": "Spiegel",
-      "date": "2026-12-03T19:30+01:00",
-      "teaser": "Der US-Senat nimmt Jensen Huang ins Verhör: Hat der Nvidia-Chef die nationale Sicherheit durch seine Affäre gefährdet? Huang meldete trotz Sicherheitsfreigabe nicht den Kontakt zu der mutmaßlichen chinesischen Spionin."
+      "date": "2026-12-03T23:15+01:00",
+      "teaser": "Der Nvidia-Chef wird vor dem US-Senat gegrillt – und macht keine gute Figur. Seine demonstrative Ahnungslosigkeit nervt Republikaner wie Demokraten, bis einer fragt: »Glauben Sie auch, Elvis lebt noch?«"
      },
      {
-      "title": "Nvidia-Affäre: Die Sicherheit verhökert",
-      "url": "https://www.faz.net/aktuell/wirtschaft/nvidia-chips-in-china-wie-washington-die-westliche-sicherheit-verspielte-201736280.html",
-      "source": "FAZ",
-      "date": "2026-12-03T12:55+00:00",
-      "teaser": "Nvidias Spitzenchips entscheiden die Zukunft der Welt. Trotzdem sind sie massenhaft nach China gelangt – weil Washington lange zugesehen hat."
-     },
-     {
-      "title": "A Timeline of Jensen Huang’s Exit and Return as Nvidia CEO",
-      "url": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-return-timeline.html",
-      "source": "New York Times",
-      "date": "2026-12-03T16:15+00:00",
-      "teaser": "In a matter of weeks, Jensen Huang left and returned to the chip company."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.97,
-    "items": [
-     {
-      "title": "Anhörung im US-Senat: „Sind Sie wirklich so naiv?“ – so lief die Befragung von Jensen Huang im Senat",
-      "url": "https://www.handelsblatt.com/ratgeber/politik/anhoerung-im-us-senat-sind-sie-wirklich-so-naiv-so-lief-die-befragung-von-jensen-huang/100274558.html",
+      "title": "Nvidia-Chef: „Sind Sie wirklich so naiv?“ – So lief die Befragung von Jensen Huang im US-Senat",
+      "url": "https://www.handelsblatt.com/ratgeber/politik/nvidia-sind-sie-wirklich-so-naiv-so-lief-die-befragung-von-jensen-huang/100274558.html",
       "source": "Handelsblatt",
       "date": "2026-12-03T21:52+00:00",
       "teaser": "Nvidia-Chef Jensen Huang ist in einer Anhörung im US-Senat mit ungewöhnlicher Härte befragt worden. Er nennt Details zu seiner Affäre – und beteuert, nichts von Chipschmuggel gewusst zu haben."
@@ -672,14 +631,14 @@
       "title": "Anhörung vor dem Senat: Die Demontage von Jensen Huang",
       "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/die-demontage-von-jensen-huang-accg-201743172.html",
       "source": "FAZ",
-      "date": "2026-12-04T04:03+00:00",
-      "teaser": "Der Nvidia-Chef gibt vor dem Senat ein desaströses Bild ab und weckt weitere Zweifel an seiner Glaubwürdigkeit. Huang ist irreversibel beschädigt."
+      "date": "2026-12-04T05:10+00:00",
+      "teaser": "Der Nvidia-Chef gibt vor dem Senat ein desaströses Bild ab und weckt weitere Zweifel an seiner Glaubwürdigkeit. Huang ist irreversibel beschädigt – und auch Trump rückt von ihm ab."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.79,
+    "score": 3.64,
     "items": [
      {
       "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
@@ -699,27 +658,47 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.72,
+    "score": 3.39,
     "items": [
      {
-      "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – as it happened",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+      "title": "The six biggest moments from Jensen Huang’s grilling in Congress",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-congress-biggest-moments",
       "source": "The Guardian",
-      "date": "2026-12-04T01:01+00:00",
-      "teaser": "This live blog is now closed. Jensen Huang accused of having ‘sold out’ US during tense Senate hearing Sign up for the Breaking News US email The Senate banking hearing, where Jensen Huang is facing lawmakers for the first time publicly since he was reinstated as Nvidia CEO, has begun. Huang will be"
+      "date": "2026-12-03T21:28+00:00",
+      "teaser": "The Nvidia CEO endured brutal questioning from Republicans and Democrats during a three-hour public hearing Jensen Huang faced tough questioning during a three-hour public hearing on Thursday, as members of the Senate banking committee pressed the chip mogul on the details of his affair with an alle"
      },
      {
-      "title": "Jensen Huang: Der »Ich weiß es nicht mehr so genau«-CEO von Nvidia in der Senatsanhörung",
-      "url": "https://www.spiegel.de/wirtschaft/jensen-huang-der-ich-weiss-es-nicht-mehr-so-genau-ceo-von-nvidia-in-der-senatsanhoerung-a-d990a694-fa70-4a57-a44e-8cefab48a228#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-03T23:15+01:00",
-      "teaser": "Der Nvidia-Chef wird vor dem US-Senat gegrillt – und macht keine gute Figur. Seine demonstrative Ahnungslosigkeit nervt Republikaner wie Demokraten, bis einer fragt: »Glauben Sie auch, Elvis lebt noch?«"
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-03T22:51+00:00",
+      "teaser": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 2.88,
+    "score": 3.03,
+    "items": [
+     {
+      "title": "Jensen Huang: Nvidia-Chef meldete Affäre mit Chinesin trotz Auflagen nicht",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-chef-wehrt-sich-im-us-senat-gegen-vorwuerfe-a-72b10886-c387-4244-9362-237123861e48#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-12-03T19:30+01:00",
+      "teaser": "Der US-Senat nimmt Jensen Huang ins Verhör: Hat der Nvidia-Chef die nationale Sicherheit durch seine Affäre gefährdet? Huang meldete trotz Sicherheitsfreigabe nicht den Kontakt zu der mutmaßlichen chinesischen Spionin."
+     },
+     {
+      "title": "Nvidia-Affäre: Die Sicherheit verhökert",
+      "url": "https://www.faz.net/aktuell/wirtschaft/nvidia-chips-in-china-wie-washington-die-westliche-sicherheit-verspielte-201736280.html",
+      "source": "FAZ",
+      "date": "2026-12-03T12:55+00:00",
+      "teaser": "Nvidias Spitzenchips entscheiden die Zukunft der Welt. Trotzdem sind sie massenhaft nach China gelangt – weil Washington lange zugesehen hat."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 2.74,
     "items": [
      {
       "title": "Börse: Bitcoin bricht wegen Sicherheitsbedenken nach KI-Fortschritten ein",
@@ -739,7 +718,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 2.61,
+    "score": 2.46,
     "items": [
      {
       "title": "Milliardäre: Zahl steigt auf Rekordhoch – Deutschland ist Spitzenreiter in Europa",
@@ -762,76 +741,76 @@
     "score": 1.97,
     "items": [
      {
-      "title": "Anthropic data centre partner looks to raise $5bn in first post-IPO deal",
-      "url": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56?syn-25a6b1a6=1",
+      "title": "Dachdecker wehren sich gegen Rolle in Rentendebatte",
+      "url": "https://www.spiegel.de/wirtschaft/soziales/dachdecker-wehren-sich-gegen-rolle-in-rentendebatte-a-c38dfd76-72d5-4c2a-9b7f-915e54757182#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-12-04T06:47+01:00",
+      "teaser": "SPD-Politiker führen in der Rentendiskussion oft die angebliche Not der Dachdecker an. Die finden das gar nicht hilfreich."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-04T05:45+00:00",
+      "teaser": "Some of the world's biggest tech firms have urged organisations to update their encryption systems."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.95,
+    "items": [
+     {
+      "title": "India raises rates by half a percentage point",
+      "url": "https://www.ft.com/content/95fa1e73-acfe-4cb2-aafd-48bea2a665a8?syn-25a6b1a6=1",
       "source": "Financial Times",
-      "date": "2026-12-04T04:00+00:00",
-      "teaser": "TeraWulf’s bond offering will cover cost of building Kentucky facility"
+      "date": "2026-12-04T05:37+00:00",
+      "teaser": "RBI’s larger than expected move comes as economic growth and rupee’s rebound create room to fight inflation"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.92,
+    "score": 1.95,
     "items": [
      {
-      "title": "Zölle: EU-Kommission will Brexit-Zölle auf europäische E-Autos abwehren",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/exportzoelle-elektroautos-grossbritannien-eu-kommission-brexit",
-      "source": "Zeit",
-      "date": "2026-12-04T03:27+00:00",
-      "teaser": "Die Briten kaufen mehr als ein Drittel aller europäischen Elektroautos. Ab 1. Januar wären auf diese Exporte zehn Prozent Zoll fällig. Die EU will das verhindern."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.9,
-    "items": [
-     {
-      "title": "Börse: KI-Firma Anthropic rückt in Nasdaq 100 auf",
-      "url": "https://www.handelsblatt.com/finanzen/maerkte/boerse-ki-firma-anthropic-rueckt-in-nasdaq-100-auf/100274952.html",
-      "source": "Handelsblatt",
-      "date": "2026-12-04T03:10+00:00",
-      "teaser": "Erst im November ist das Unternehmen an die Börse gegangen. Mit dem Aufstieg an die Technologiebörse folgt es anderen großen Tech-Firmen wie SpaceX. Ein Kursanstieg ist aber nicht garantiert."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.89,
-    "items": [
-     {
-      "title": "Korean stocks rally towards bull market as AI trade recovers",
+      "title": "Wall Street set to open lower after new AI fears spook investors",
       "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
       "source": "Financial Times",
-      "date": "2026-12-04T03:07+00:00",
-      "teaser": "Benchmark index is up 20% over the past seven sessions"
+      "date": "2026-12-04T05:35+00:00",
+      "teaser": "Asian markets go into reverse with OpenAI investor SoftBank among the biggest fallers"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.88,
+    "score": 1.95,
     "items": [
      {
-      "title": "Private Krankenversicherung: Gestiegene Leistungsausgaben – Mehr als jeder zweite Privatversicherte muss 2027 deutlich mehr zahlen",
-      "url": "https://www.handelsblatt.com/politik/deutschland/pkv-mehr-als-jeder-zweite-privatversicherte-muss-2027-deutlich-mehr-zahlen/100274029.html",
-      "source": "Handelsblatt",
-      "date": "2026-12-04T03:00+00:00",
-      "teaser": "Wegen steigender Kosten wollen Versicherer Behandlungen früher steuern. Eine Studie, die dem Handelsblatt exklusiv vorliegt, beziffert, was das bringt – und was ein Ökonom dazu vorschlägt."
+      "title": "FirstFT: Banks braced for multibillion-dollar bill to overhaul cyber security",
+      "url": "https://www.ft.com/content/534aa99e-3d52-42d8-87fc-4d8a69a40b9e?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "date": "2026-12-04T05:31+00:00",
+      "teaser": "Also in today’s newsletter: ‘existential’ threat to bitcoin and gold’s weirdness"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.88,
+    "score": 1.94,
     "items": [
      {
-      "title": "Handelsblatt-Auswertung: Trotz gestiegener Kurse: Bei diesen Aktien haben Insider aufgestockt",
-      "url": "https://www.handelsblatt.com/finanzen/maerkte/aktien/geldanlage-gestiegene-kurse-bei-diesen-aktien-haben-insider-aufgestockt/100272279.html",
-      "source": "Handelsblatt (Finanzen)",
-      "date": "2026-12-04T03:00+00:00",
-      "teaser": "Im November kauften Vorstände und Aufsichtsräte bei drei Unternehmen Aktien nach, obwohl die Kurse seit ihren letzten Käufen gestiegen waren. Analysten sehen die drei Fälle sehr unterschiedlich."
+      "title": "Kampf gegen Russlands Schattenflotte: Warum die Ölpreise 2027 sinken könnten",
+      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/oelpreis-prognose-2027-russland-schattenflotte-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-04T06:23+01:00",
+      "teaser": "Der Westen will den Druck auf Russlands Schattenflotte erhöhen. Die Entwicklung am weltweiten Ölmarkt könnte dabei helfen. Ein Überangebot würde Moskaus Öleinnahmen schmälern - und Benzin, Diesel und Heizöl günstiger machen. Von Angela Göpfert."
      }
     ]
    }
@@ -839,49 +818,49 @@
   "Sport": [
    {
     "sourceCount": 1,
-    "score": 7.96,
+    "score": 7.99,
     "favorite": true,
     "items": [
      {
-      "title": "Vuelve el Barça de los cuatro centrales",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004258889/vuelve-barca-cuatro-centrales.html",
+      "title": "El jugador silencioso",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004258996/jugador-silencioso.html",
       "source": "Mundo Deportivo (Barça)",
-      "date": "2026-12-04T04:55+01:00",
-      "teaser": "Después del partido ante el Atlético de Madrid , Hansi Flick se mostró satisfecho por haber hecho una cosa nueva y porqué le había salido bien. Se refería a la seguridad defensiva mostrada al haber alineado a Eric Garcia de central por la izquierda y haber devuelto a Gerard Martín al lateral."
+      "date": "2026-12-04T07:00+01:00",
+      "teaser": "Hay un futbolista en el Barça que no acapara portadas, que casi nunca sale en las fotos y que difícilmente se llevará el MVP del partido. Un jugador que luce poco en los ‘highlights’, que no es internacional absoluto y que no destaca en las redes sociales. Y a pesar de todo esto, es imprescindible p"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 7.8,
+    "score": 7.99,
     "favorite": true,
     "items": [
      {
-      "title": "El ceremonial del acoso",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004258739/ceremonial-acoso.html",
+      "title": "Hartos de las mandarinas de Llull y de tanto perder",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004258995/hartos-mandarinas-llull-tanto-perder.html",
       "source": "Mundo Deportivo (Barça)",
-      "date": "2026-12-04T03:00+01:00",
-      "teaser": "En esta sección siempre se ha criticado el denominado caso Negreira , tanto por contratar los servicios de un exvicepresidente del Comité Técnico de Árbitros (CTA ), como por pagarle unos emolumentos desorbitados y hacerlo a través de terceros. Si el FC Barcelona hubiera comprado un solo partido, cr"
+      "date": "2026-12-04T07:00+01:00",
+      "teaser": "Ninguna sorpresa. El Barça juega ante el Real Madrid de baloncesto y pierde. Así ha sido ya en 11 de las últimas 12 ocasiones que han jugado. Esta vez fue en la pista blanca y en Euroliga (89-77). Una más. No por acostumbrada, a la afición culé le duele menos. En plena revolución, se han fichado a d"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 7.53,
+    "score": 7.99,
     "favorite": true,
     "items": [
      {
-      "title": "El Barça tiene un 75% de opciones de que le toque un rival de 2ªRFEF en la Copa",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261203/1004258954/barca-75-opciones-le-toque-rival-2arfef-copa.html",
+      "title": "La nueva piel defensiva",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004258930/nueva-piel-defensiva.html",
       "source": "Mundo Deportivo (Barça)",
-      "date": "2026-12-03T23:49+01:00",
-      "teaser": "El FC Barcelona conocerá este viernes (13 horas) su rival en la ronda de los 1/16 de la Copa del Rey , la primera para el equipo de Hansi Flick en esta temporada 2026-27, después de que este jueves acabaran de definirse todos los equipos clasificados."
+      "date": "2026-12-04T07:00+01:00",
+      "teaser": "Cuando nos debatíamos entre la necesidad de aceptar las imperfecciones de un plan que genera un consenso orgulloso entre el barcelonismo o si algún matiz podía mejorar el rendimiento, la consistencia del Barça contra el Atlético ha sido un mensaje directo contra el escepticismo."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.51,
+    "score": 3.37,
     "items": [
      {
       "title": "Bergvall’s slice of luck salvages point for Tottenham against wasteful Fulham",
@@ -901,7 +880,7 @@
    },
    {
     "sourceCount": 3,
-    "score": 3.29,
+    "score": 3.15,
     "items": [
      {
       "title": "DFB-Pokal: RB Leipzig besiegt Bayer Leverkusen bei Neun-Tore-Spektakel",
@@ -918,17 +897,17 @@
       "teaser": "In einem unterhaltsamen Spiel mit wechselnden Führungen behält RB am Ende die Oberhand. In der Verlängerung fallen dabei drei weitere Treffer. Freiburg und Augsburg gewinnen knapp gegen Zweitligaklubs."
      },
      {
-      "title": "DFB-Pokal: Leipzig jubelt gegen Leverkusen",
-      "url": "https://www.sportschau.de/fussball/dfbpokal/dfb-pokal-bayer-04-leverkusen-rb-leipzig,highlights-bayer-leverkusen-rb-leipzig-100.html",
+      "title": "Nkunku schießt RB Leipzig gegen Bayer Leverkusen ins Viertelfinale",
+      "url": "https://www.sportschau.de/fussball/dfbpokal/das-neunte-tor-entscheidet-nkunku-schiesst-rb-weiter,spielbericht-dfb-pokal-bayer-leverkusen-rb-leipzig-100.html",
       "source": "Sportschau",
-      "date": "2026-12-02T18:25+01:00",
-      "teaser": "RB Leipzig setzt sich im DFB-Pokal nach einem spektakulären Schlagabtausch mit 5:4 n.V. gegen Bayer Leverkusen durch. Die Highlights im Video."
+      "date": "2026-12-02T20:42+01:00",
+      "teaser": "Leverkusen und Leipzig haben sich im Pokal-Achtelfinale ein Spektakel geliefert. Es brauchte neun Tore, ehe RB als Sieger feststand."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 2.48,
+    "score": 2.33,
     "items": [
      {
       "title": "DFB-Pokal: Eintracht Frankfurt nach Sieg über Borussia Dortmund im Viertelfinale",
@@ -948,7 +927,74 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.96,
+    "score": 1.99,
+    "items": [
+     {
+      "title": "Así se ha convertido Gerard Martín en el alumno más aventajado de Flick",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004258942/asi-convertido-gerard-martin-alumno-mas-aventajado-flick.html",
+      "source": "Mundo Deportivo (Barça)",
+      "date": "2026-12-04T07:00+01:00",
+      "teaser": "Gerard Martín (24 años) es de esos futbolistas que todo entrenador quiere tener en su plantilla. Fiable, comprometido y siempre dispuesto a cumplir las órdenes del técnico. Un soldado de Hansi Flick que volvió a demostrarlo ante el Atlético de Madrid, esta vez regresando al lateral izquierdo, su pos"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.95,
+    "favorite": true,
+    "items": [
+     {
+      "title": "El Barça, obligado a pedir jugar fuera en el debut de la próxima Liga",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259001/barca-obligado-pedir-jugar-fuera-debut-proxima-liga.html",
+      "source": "Mundo Deportivo (Barça)",
+      "date": "2026-12-04T06:30+01:00",
+      "teaser": "El FC Barcelona volverá a jugar, como mínimo, el primer tramo de la próxima temporada en el estadi Olímpic Lluís Companys debido a que a partir de junio, una vez concluya la presente campaña, empezarán las obras para coronar la cubierta del Spotify Camp Nou ."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.95,
+    "favorite": true,
+    "items": [
+     {
+      "title": "El Barça busca sellar su billete a cuartos de la Champions ante el MNK Olmissum",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004258692/barca-busca-sellar-billete-cuartos-champions-mnk-olmissum.html",
+      "source": "Mundo Deportivo (Barça)",
+      "date": "2026-12-04T06:30+01:00",
+      "teaser": "El Barça de fútbol sala afronta hoy viernes (20.30 h./Esport3) el partido de vuelta de los octavos de final de la UEFA Futsal Champions League , recibiendo al MNK Olmissum en el Palau Blaugrana con un average de 1-5 a favor del conjunto barcelonista , que cosechó el pasado 23 de noviembre en Croacia"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.93,
+    "items": [
+     {
+      "title": "Vier Minuten, die in die Bundesliga-Geschichte eingingen",
+      "url": "https://www.kicker.de/vier-minuten-die-in-die-bundesliga-geschichte-eingingen-1276959/video#omrss",
+      "source": "kicker",
+      "date": "2026-12-04T05:17+00:00",
+      "teaser": "Im Mai 2001 gehen vier Minuten Bundesliga in die Geschichtsbücher ein. Im vierten Türchen unseres Video-Adventskalenders zeigen wir das wohl legendärste Saisonfinale der Bundesliga."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.9,
+    "items": [
+     {
+      "title": "Wer überträgt FC Bayern München gegen SC Paderborn heute live im TV und Stream?",
+      "url": "https://www.kicker.de/wer-uebertraegt-fc-bayern-muenchen-gegen-sc-paderborn-heute-live-im-tv-und-stream-1276991/artikel#omrss",
+      "source": "kicker",
+      "date": "2026-12-04T05:00+00:00",
+      "teaser": "Nach dem geglückten Viertelfinaleinzug im DFB-Pokal steht für die Bayern das Heimspiel gegen den SC Paderborn an. Wo ihr die Partie heute live im TV und Stream verfolgen könnt, erfahrt ihr hier."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.82,
     "items": [
      {
       "title": "Este partido es mío",
@@ -958,77 +1004,12 @@
       "teaser": "Lástima la lesión de Lamine , pero vaya noche vivimos con su magia el pasado miércoles en el Spotify Camp Nou . Les voy a ser sincero. Ya sé que el bueno de Lamine siempre aporta y marca la diferencia, pero frente al Atlético fue más allá esta vez. Saltó al terreno de juego, pidió la pelota como hac"
      }
     ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.64,
-    "items": [
-     {
-      "title": "Who has made Troy's Premier League team of the week?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx5y125y0rr7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-04T00:04+00:00",
-      "teaser": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.63,
-    "items": [
-     {
-      "title": "Premier League: 10 things to look out for this weekend",
-      "url": "https://www.theguardian.com/football/2026/dec/04/premier-league-10-things-to-look-out-for-this-weekend",
-      "source": "The Guardian",
-      "date": "2026-12-04T00:01+00:00",
-      "teaser": "Alonso should unleash Estêvão, Bamford reveals ‘toxic’ Leeds lockout and will Everton’s wide men create a goal? Xabi Alonso was saved by a player who has struggled to earn his trust this season. It has not been easy for Estêvão Willian since Alonso arrived at Stamford Bridge, the 19-year-old has oft"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.54,
-    "items": [
-     {
-      "title": "Who is talking rubbish? Sutton's predictions v Count Binface",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr7821ved12po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-03T22:53+00:00",
-      "teaser": "BBC Sport football expert Chris Sutton takes on intergalactic space warrior Count Binface, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.53,
-    "items": [
-     {
-      "title": "Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-03T22:46+00:00",
-      "teaser": "Seeking a response after a poor first half against Fulham, Spurs manager Roberto de Zerbi made a triple substitution and changed his formation. Unfortunately for him, the man he really needed was in the stands."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.52,
-    "items": [
-     {
-      "title": "Sieben-Tore-Fest: Ajax mühelos im Achtelfinale",
-      "url": "https://www.kicker.de/sieben-tore-fest-ajax-muehelos-im-achtelfinale-1277627/video#omrss",
-      "source": "kicker",
-      "date": "2026-12-03T22:37+00:00",
-      "teaser": "Der niederländische Rekordpokalsieger Ajax ließ in der zweiten Pokalrunde im Duell mit dem FC Den Bosch nichts anbrennen. Mit fünf Treffern zog die Mannschaft von Trainer Miguel Angel Sanchez Munoz mühelos ins Achtelfinale."
-     }
-    ]
    }
   ],
   "Tech & KI": [
    {
-    "sourceCount": 5,
-    "score": 9.67,
+    "sourceCount": 4,
+    "score": 7.52,
     "items": [
      {
       "title": "9 big moments from Jensen Huang’s hearing",
@@ -1045,17 +1026,17 @@
       "teaser": "In his first public accounting for revelations of an affair with a woman who has been linked to Chinese intelligence, Jensen Huang repeatedly stumbled under withering questioning."
      },
      {
-      "title": "Jensen Huang’s ‘I Don’t Recall’ Testimony",
-      "url": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
-      "source": "Wired",
-      "date": "2026-12-03T21:35+00:00",
-      "teaser": "This week on “Uncanny Valley,” we tackle the Nvidia CEO’s congressional hearings, the false rumors that Anthropic broke encryption, and the earthquakes and storms that hit LA."
+      "title": "Nvidia-CEO: Jensen Huang gesteht, dass Nvidia-Chips nach China geschmuggelt wurden",
+      "url": "https://www.golem.de/news/nvidia-ceo-jensen-huang-gesteht-dass-nvidia-chips-nach-china-geschmuggelt-wurden-2612-215998.html",
+      "source": "Golem",
+      "date": "2026-12-04T00:21+01:00",
+      "teaser": "In der Anhörung vor dem US-Senat musste sich der Nvidia-CEO mehr als drei Stunden lang verantworten. Dabei kommen einige Geständnisse. ( Jensen Huang , Nvidia )"
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.57,
+    "score": 3.42,
     "items": [
      {
       "title": "Silicon Valley, is this your king?",
@@ -1075,7 +1056,59 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.65,
+    "score": 1.99,
+    "items": [
+     {
+      "title": "Reign of Ash: Spieleklassiker Thief geht neu auf Beutezug",
+      "url": "https://www.golem.de/news/reign-of-ash-spieleklassiker-thief-geht-neu-auf-beutezug-2612-215983.html",
+      "source": "Golem",
+      "date": "2026-12-04T07:03+01:00",
+      "teaser": "Mit Reign of Ash bringen zwei Macher des Schleichklassikers Thief eine neue Geschichte um Garretts Lehrling. ( Thief , Eidos )"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.99,
+    "items": [
+     {
+      "title": "Alo Discount Code: 20% Off December 2026",
+      "url": "https://www.wired.com/story/alo-yoga-discount-code/",
+      "source": "Wired",
+      "date": "2026-12-04T06:00+00:00",
+      "teaser": "Refresh your workout wardrobe. Save on buttery-soft leggings, chic streetwear, and activewear essentials with verified Alo Yoga discount codes, free shipping, and loyalty program perks."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-04T05:45+00:00",
+      "teaser": "Some of the world's biggest tech firms have urged organisations to update their encryption systems."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.9,
+    "items": [
+     {
+      "title": "Wenn die Sonne stirbt: So berechnen Forscher das Ende unseres Sonnensystems",
+      "url": "https://t3n.de/news/sonnensystem-zerfall-caltech-simulation-1767662/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "source": "t3n",
+      "date": "2026-12-04T06:00+01:00",
+      "teaser": "Bislang gingen Astronomen davon aus, dass unsere planetare Nachbarschaft noch etliche Milliarden Jahre friedlich ihre Kreise zieht. Neue Simulationsmodelle zeichnen nun ein radikal anderes Bild vom Ende unseres Sonnensystems. weiterlesen auf t3n.de"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.51,
     "items": [
      {
       "title": "Why people see totally different social media comments",
@@ -1088,7 +1121,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.64,
+    "score": 1.5,
     "items": [
      {
       "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
@@ -1101,7 +1134,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.55,
+    "score": 1.4,
     "items": [
      {
       "title": "Rumors of the encryption AI apocalypse keep coming",
@@ -1114,7 +1147,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.54,
+    "score": 1.39,
     "items": [
      {
       "title": "The biggest revelations of Jensen Huang's week in Washington",
@@ -1127,7 +1160,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.53,
+    "score": 1.38,
     "items": [
      {
       "title": "The NSA's six steps to prepare for post-quantum cryptography",
@@ -1140,7 +1173,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.5,
+    "score": 1.36,
     "items": [
      {
       "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
@@ -1148,58 +1181,6 @@
       "source": "Ars Technica",
       "date": "2026-12-03T22:27+00:00",
       "teaser": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.48,
-    "items": [
-     {
-      "title": "Jensen Huang’s Story Keeps Changing",
-      "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
-      "source": "Wired",
-      "date": "2026-12-03T22:13+00:00",
-      "teaser": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.43,
-    "items": [
-     {
-      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-      "source": "Ars Technica",
-      "date": "2026-12-03T21:38+00:00",
-      "teaser": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.43,
-    "items": [
-     {
-      "title": "Congress to Jensen: Seriously?",
-      "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
-      "source": "The Verge",
-      "date": "2026-12-03T16:36-05:00",
-      "teaser": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at the forefront of a rapidly developing technology. But for the"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.43,
-    "items": [
-     {
-      "title": "Twitch’s new CEO says gaming prepared him to become an executive",
-      "url": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
-      "source": "The Verge",
-      "date": "2026-12-03T16:33-05:00",
-      "teaser": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down. Gillett, who in 2019 published a blog post titled \"How Gaming Prepared Me for th"
      }
     ]
    }
@@ -1276,7 +1257,7 @@
    "topic": "Welt & Politik",
    "source": "NPR (Politik)",
    "ok": true,
-   "items": 10
+   "items": 9
   },
   {
    "topic": "Welt & Politik",
@@ -1288,7 +1269,7 @@
    "topic": "Welt & Politik",
    "source": "Politico",
    "ok": true,
-   "items": 3
+   "items": 4
   },
   {
    "topic": "Welt & Politik",
@@ -1456,7 +1437,7 @@
    "topic": "Wirtschaft & Börse",
    "source": "CNBC",
    "ok": true,
-   "items": 7
+   "items": 6
   },
   {
    "topic": "Wirtschaft & Börse",
@@ -1480,7 +1461,7 @@
    "topic": "Sport",
    "source": "Spiegel",
    "ok": true,
-   "items": 4
+   "items": 3
   },
   {
    "topic": "Sport",
