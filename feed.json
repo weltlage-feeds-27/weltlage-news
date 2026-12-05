@@ -1,18 +1,11 @@
 {
- "fetchedAt": "2026-12-05T01:33:10+00:00",
+ "fetchedAt": "2026-12-05T03:07:09+00:00",
  "topics": {
   "Welt & Politik": [
    {
-    "sourceCount": 10,
-    "score": 19.99,
+    "sourceCount": 7,
+    "score": 13.86,
     "items": [
-     {
-      "title": "US Supreme Court refuses to halt execution of Ford Hood shooter Nidal Hasan",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376938/us-supreme-court-refuses-halt-execution-ford-hood-shooter-nidal-hasan",
-      "source": "South China Morning Post",
-      "date": "2026-12-04T19:37+00:00",
-      "teaser": "The US Supreme Court refused on Friday to halt the firing squad execution of former Army major Nidal Hasan for killing 13 people at Fort Hood in Texas in 2009. The military is scheduled to carry out its first execution since 1961 on Saturday at Fort Hood after a last-minute court fight. The court ha"
-     },
      {
       "title": "Fort Hood shooter makes last-ditch attempt to block execution after Supreme Court denial",
       "url": "https://www.cbc.ca/news/world/supreme-court-fort-hood-shooter-execution-9.7448663?cmp=rss",
@@ -26,20 +19,20 @@
       "source": "Spiegel",
       "date": "2026-12-04T21:17+01:00",
       "teaser": "Es wäre die erste Exekution durch die US-Armee seit 65 Jahren: Das oberste US-Gericht hat einen Antrag des Attentäters von Fort Hood auf den Aufschub seiner Hinrichtung abgelehnt. Sie ist nun für Samstag angesetzt."
+     },
+     {
+      "title": "USA: Supreme Court erlaubt Militärhinrichtung von Attentäter",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-04T21:51+01:00",
+      "teaser": "Die Todesstrafe gegen den Ford-Hood-Attentäter Hasan darf vollstreckt werden. Der Supreme Court wies Hasans Bitte um Aufschub seiner Exekution ab. Nun soll er am Samstag von US-Soldaten erschossen werden."
      }
     ]
    },
    {
-    "sourceCount": 6,
-    "score": 12.0,
+    "sourceCount": 5,
+    "score": 9.89,
     "items": [
-     {
-      "title": "US F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot",
-      "source": "South China Morning Post",
-      "date": "2026-12-05T00:46+00:00",
-      "teaser": "President Donald Trump said on Friday that an F-16 fighter jet crashed in the Middle East but the pilot is “fine” and in “great shape”. The president, however, said it is unclear exactly what happened to the plane, whether it was shot down or had mechanical issues as the Iran war stretches past nine"
-     },
      {
       "title": "F-16 goes down over Strait of Hormuz and drone boat helps rescue pilot, U.S. says",
       "url": "https://www.pbs.org/newshour/world/f-16-goes-down-over-strait-of-hormuz-and-drone-boat-helps-rescue-pilot-u-s-says",
@@ -51,14 +44,48 @@
       "title": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
       "url": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
       "source": "New York Times (USA)",
-      "date": "2026-12-05T01:31+00:00",
+      "date": "2026-12-05T01:37+00:00",
       "teaser": "The reasons for the crash were unclear, including whether the jet was hit by an Iranian missile. The pilot was in the water for less than an hour before he was rescued, officials said."
+     },
+     {
+      "title": "F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump",
+      "url": "https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece",
+      "source": "The Hindu",
+      "date": "2026-12-05T07:19+05:30",
+      "teaser": "The President, however, said it’s unclear exactly what happened to the plane, whether it was shot down or had mechanical issues as the Iran war stretches past nine months"
      }
     ]
    },
    {
     "sourceCount": 4,
-    "score": 7.86,
+    "score": 7.87,
+    "items": [
+     {
+      "title": "Trump awards posthumous pardon to singer Billie Holiday for 1940s federal drug conviction",
+      "url": "https://www.pbs.org/newshour/politics/trump-awards-posthumous-pardon-to-singer-billie-holiday-for-1940s-federal-drug-conviction",
+      "source": "PBS NewsHour",
+      "date": "2026-12-04T18:31-05:00",
+      "teaser": "Holiday was one of 63 pardons and commutations that the White House said Trump signed Thursday. The Justice Department did not release a full list of those given clemency until Friday."
+     },
+     {
+      "title": "Billie Holiday Receives Posthumous Pardon From Trump",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-billie-holiday-posthumous-pardon.html",
+      "source": "New York Times (USA)",
+      "date": "2026-12-04T23:34+00:00",
+      "teaser": "The jazz singer was the most famous of a number of drug offenders to whom Mr. Trump granted clemency this week. He also pardoned people convicted of fraud."
+     },
+     {
+      "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for federal drug conviction",
+      "url": "https://www.thehindu.com/news/international/trump-awards-posthumous-pardon-to-celebrated-singer-billie-holiday-for-federal-drug-conviction/article71779860.ece",
+      "source": "The Hindu",
+      "date": "2026-12-05T07:04+05:30",
+      "teaser": "Holiday is broadly viewed as one of America's greatest jazz and swing artistes of the 20th century, but she also struggled with drug addiction"
+     }
+    ]
+   },
+   {
+    "sourceCount": 4,
+    "score": 7.73,
     "items": [
      {
       "title": "News Wrap: John Bolton sentenced to 6 months for mishandling classified information",
@@ -85,34 +112,34 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.84,
+    "score": 5.93,
     "items": [
      {
-      "title": "Trump awards posthumous pardon to singer Billie Holiday for 1940s federal drug conviction",
-      "url": "https://www.pbs.org/newshour/politics/trump-awards-posthumous-pardon-to-singer-billie-holiday-for-1940s-federal-drug-conviction",
-      "source": "PBS NewsHour",
-      "date": "2026-12-04T18:31-05:00",
-      "teaser": "Holiday was one of 63 pardons and commutations that the White House said Trump signed Thursday. The Justice Department did not release a full list of those given clemency until Friday."
+      "title": "Trump adviser-turned-critic John Bolton gets 6 months in prison in classified documents case",
+      "url": "https://www.cbc.ca/news/world/us-bolton-sentencing-9.7447727?cmp=rss",
+      "source": "CBC",
+      "date": "2026-12-04T13:45-05:00",
+      "teaser": "John Bolton, a former national security adviser to Donald Trump who later became a persistent critic of the U.S. president, was sentenced to six months in federal prison on Friday for illegally retaining classified information to prepare a memoir."
      },
      {
-      "title": "Billie Holiday Receives Posthumous Pardon From Trump",
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-billie-holiday-posthumous-pardon.html",
-      "source": "New York Times (USA)",
-      "date": "2026-12-04T23:34+00:00",
-      "teaser": "The jazz singer was the most famous of a number of drug offenders to whom Mr. Trump granted clemency this week. He also pardoned people convicted of fraud."
-     },
-     {
-      "title": "Trump posthumously pardons jazz legend Billie Holiday",
-      "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "date": "2026-12-04T21:55+00:00",
-      "teaser": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics."
+      "date": "2026-12-04T22:26+00:00",
+      "teaser": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
+     },
+     {
+      "title": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case",
+      "url": "https://www.thehindu.com/news/international/former-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-in-classified-documents-case/article71779882.ece",
+      "source": "The Hindu",
+      "date": "2026-12-05T07:47+05:30",
+      "teaser": "Bolton, ‌speaking ⁠in court ahead of the sentence, expressed “deep remorse” for his actions"
      }
     ]
    },
    {
     "sourceCount": 3,
-    "score": 5.53,
+    "score": 5.4,
     "items": [
      {
       "title": "USA: Trumps Ex-Sicherheitsberater Bolton muss 6 Monate in Haft",
@@ -138,42 +165,15 @@
     ]
    },
    {
-    "sourceCount": 3,
-    "score": 5.06,
-    "items": [
-     {
-      "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
-      "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
-      "source": "The Guardian",
-      "date": "2026-12-04T14:14+00:00",
-      "teaser": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South American country after more than two year"
-     },
-     {
-      "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
-      "source": "NPR",
-      "date": "2026-12-04T01:32-05:00",
-      "teaser": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest."
-     },
-     {
-      "title": "Edmundo González: Der Wahlsieger ist zurück in Venezuela",
-      "url": "https://www.faz.net/aktuell/politik/ausland/edmundo-gonzalez-kehrt-nach-venezuela-zurueck-was-plant-die-opposition-accg-201743159.html",
-      "source": "FAZ",
-      "date": "2026-12-04T07:07+00:00",
-      "teaser": "Der oppositionelle Wahlsieger von 2024, Edmundo González, ist nach Venezuela zurückgekehrt. Eine Wallfahrt könnte am Samstag zur Machtdemonstration der Opposition werden."
-     }
-    ]
-   },
-   {
     "sourceCount": 2,
-    "score": 3.99,
+    "score": 3.95,
     "items": [
      {
-      "title": "Liveblog Nahost: F-16 nahe Straße von Hormus abgestürzt – Drohnenboot rettet Piloten",
-      "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-f-16-nahe-strasse-von-hormus-abgestuerzt-drohnenboot-rettet-piloten-faz-200583539.html",
-      "source": "FAZ",
-      "date": "2026-12-05T01:26+00:00",
-      "teaser": "Womöglich wurde der US-Kampfjet abgeschossen +++ Kehrtwende: Netanjahu zeigt sich bereit, Untersuchungskommission zum 7. Oktober einzusetzen +++ Regierungsbildung in Israel steht offenbar unmittelbar bevor +++ alle Entwicklungen im Liveblog"
+      "title": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
+      "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-05T03:31+01:00",
+      "teaser": "Laut US-Präsident Trump ist vor der Küste der Straße von Hormus ein amerikanischer F-16-Kampfjet abgestürzt. Ob es sich um eine gezielte Attacke Irans, einen Defekt oder ein Versehen handelt, ist bisher unklar."
      },
      {
       "title": "US-Kampfjet F-16 nahe Straße von Hormus abgestürzt – Pilot wohlauf",
@@ -186,7 +186,47 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.99,
+    "score": 3.91,
+    "items": [
+     {
+      "title": "Kuba: Flugzeug wirft kritische Flugblätter über Havanna ab",
+      "url": "https://www.tagesschau.de/ausland/amerika/kuba-flugblaetter-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-05T03:03+01:00",
+      "teaser": "Ein Kleinflugzeug hat über Kubas Hauptstadt Havanna Flugblätter abgeworfen. Die regierungskritischen Botschaften umfassten die Forderung nach freien Wahlen und Meinungsfreiheit. Medienberichten zufolge steckt ein Kanadier hinter der Aktion."
+     },
+     {
+      "title": "Kuba: Flugzeug wirft kritische Flugblätter über Havanna ab",
+      "url": "https://www.faz.net/aktuell/politik/ausland/flugzeug-wirft-kritische-flugblaetter-ueber-havanna-ab-accg-201746855.html",
+      "source": "FAZ",
+      "date": "2026-12-05T01:50+00:00",
+      "teaser": "Kuba bestätigt den Vorfall und verurteilt die Verletzung seines Luftraums. Der Zwischenfall fällt in eine Phase wachsender Spannungen mit den USA."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.91,
+    "items": [
+     {
+      "title": "22 dead, 4 injured after truck catches fire inside tunnel in China’s Fujian province",
+      "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province",
+      "source": "South China Morning Post",
+      "date": "2026-12-05T01:44+00:00",
+      "teaser": "Twenty-two people were killed after a truck caught fire inside a tunnel in China’s southeastern Fujian province late on Friday, trapping 26 people behind the blaze, state broadcaster CCTV reported on Saturday. The accident occurred at about 11.50pm inside the Jikeng Tunnel on the Shenyang-Haikou Exp"
+     },
+     {
+      "title": "Fire breaks out in Chinese traffic tunnel, killing 22",
+      "url": "https://www.thehindu.com/news/international/fire-breaks-out-in-china-traffic-tunnel-killing-several/article71779877.ece",
+      "source": "The Hindu",
+      "date": "2026-12-05T07:35+05:30",
+      "teaser": "It was not immediately clear what caused the fire"
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.86,
     "items": [
      {
       "title": "ICE Agent Shoots a Man in San Antonio, the Police Say",
@@ -206,7 +246,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.96,
+    "score": 3.83,
     "items": [
      {
       "title": "Militants take hostages in Pakistan mining camp raid, including foreigners",
@@ -226,7 +266,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.94,
+    "score": 3.81,
     "items": [
      {
       "title": "Plane drops mashed potatoes and 'independence' leaflets over Havana",
@@ -243,52 +283,12 @@
       "teaser": "A Canadian pilot dropped leaflets over the Cuban capital, hoping to aid the fall of a government already under intense pressure from Washington. He also carried supplies like satellite phones and beef jerky he planned to drop on the island."
      }
     ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.79,
-    "items": [
-     {
-      "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
-      "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
-      "source": "Al Jazeera",
-      "date": "2026-12-04T23:02+00:00",
-      "teaser": "The accident is the latest deadly incident involving migrants attempting to cross the Mediterranean."
-     },
-     {
-      "title": "At least 23 African migrants die after boat sinks off Tunisia",
-      "url": "https://www.thehindu.com/news/international/several-african-migrants-die-after-boat-sinks-off-tunisia-updates/article71778822.ece",
-      "source": "The Hindu",
-      "date": "2026-12-05T02:35+05:30",
-      "teaser": "Fifteen others had been ‌rescued, ⁠while searches were underway ⁠for possible missing persons"
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.74,
-    "items": [
-     {
-      "title": "Trump adviser-turned-critic John Bolton gets 6 months in prison in classified documents case",
-      "url": "https://www.cbc.ca/news/world/us-bolton-sentencing-9.7447727?cmp=rss",
-      "source": "CBC",
-      "date": "2026-12-04T13:45-05:00",
-      "teaser": "John Bolton, a former national security adviser to Donald Trump who later became a persistent critic of the U.S. president, was sentenced to six months in federal prison on Friday for illegally retaining classified information to prepare a memoir."
-     },
-     {
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-04T22:26+00:00",
-      "teaser": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
-     }
-    ]
    }
   ],
   "Deutschland": [
    {
     "sourceCount": 3,
-    "score": 5.35,
+    "score": 5.22,
     "items": [
      {
       "title": "Grimm-Benne in Sachsen-Anhalt: \"AfD-Ministerpräsident ist verhinderbar\"",
@@ -315,7 +315,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.59,
+    "score": 3.46,
     "items": [
      {
       "title": "Schlagerkomponist und Produzent Ralph Siegel mit 81 Jahren gestorben",
@@ -335,7 +335,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.57,
+    "score": 3.44,
     "items": [
      {
       "title": "Maximilian Krah: AfD-Politiker wechselt von Sachsen nach Bayern",
@@ -355,7 +355,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.29,
+    "score": 3.16,
     "items": [
      {
       "title": "Deutschland Liveblog: Zwei CDU-Abgeordnete in Sachsen-Anhalt wollen auch AfD-Anträgen zustimmen",
@@ -375,7 +375,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 2.23,
+    "score": 2.09,
     "items": [
      {
       "title": "Sachsen-Anhalt: AfD übernimmt Vorsitz im Verfassungsschutz-Kontrollgremium",
@@ -395,7 +395,46 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.84,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "Regierungskoalition: Klingbeil warnt Union vor Blockade der Einkommensteuerreform",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/einkommensteuerreform-lars-klingbeil-union-reichensteuer-bundestag",
+      "source": "Zeit",
+      "date": "2026-12-05T02:43+00:00",
+      "teaser": "Die Reform der Einkommensteuer soll am 1. Januar in Kraft treten, nun stellt die Union neue Forderungen. Bundesfinanzminister Lars Klingbeil warnt: »Die Zeit wird knapp.«"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "Putin nimmt nicht an G20-Gipfel in den USA teil",
+      "url": "https://www.zdfheute.de/politik/ausland/g20-gipfel-usa-teilnahme-russland-putin-ukraine-krieg-100.html",
+      "source": "ZDF",
+      "date": "2026-12-05T03:42+01:00",
+      "teaser": "Wie von Donald Trump bereits angenommen, nimmt Wladimir Putin nicht am G20-Gipfel in Florida teil. Die USA hatten den Kremlchef dieses Jahr ausdrücklich zu dem Gipfel eingeladen."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.95,
+    "items": [
+     {
+      "title": "Krieg in Nahost: US-Kampfjet nahe Straße von Hormus abgestürzt, Pilot gerettet",
+      "url": "https://www.sueddeutsche.de/politik/liveblog-nahost-iran-news-israel-gaza-absturz-li.3591188",
+      "source": "Süddeutsche",
+      "date": "2026-12-05T02:30+00:00",
+      "teaser": "Der US-Präsident bestätigt den Vorfall. Laut Medienberichten kam bei der Rettung ein Drohnenboot zum Einsatz."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.71,
     "items": [
      {
       "title": "Grüne und AfD: „Jetzt bloß nicht weichen“",
@@ -408,7 +447,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.7,
+    "score": 1.57,
     "items": [
      {
       "title": "Emotionaler Abschied: Kretschmanns „versteckte“ Ansage an die Grünen",
@@ -421,7 +460,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.67,
+    "score": 1.53,
     "items": [
      {
       "title": "Chanukka-Leuchter in Berlin eingeweiht",
@@ -434,7 +473,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.65,
+    "score": 1.52,
     "items": [
      {
       "title": "Krieg in der Ukraine: Selenskij verdoppelt Mindest-Sold für Soldaten",
@@ -444,51 +483,12 @@
       "teaser": "Die ukrainischen Soldaten sollen mehr Geld bekommen. Zur Finanzierung seien etwa zwei Milliarden Euro nötig."
      }
     ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.54,
-    "items": [
-     {
-      "title": "Rentenreform: CDU-Arbeitnehmerflügel fordert mehr Zeit für Rentenreform",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/rentenreform-cda-dennis-radtke-alexander-schweitzer",
-      "source": "Zeit",
-      "date": "2026-12-04T20:03+00:00",
-      "teaser": "Bis Weihnachten soll der Kabinettsbeschluss zur Rentenreform stehen. Der CDU-Politiker Dennis Radtke kritisiert: Das geht zu schnell."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.5,
-    "items": [
-     {
-      "title": "Nach Einbruch bei Rüstungsfirma: Amnesty kritisiert lange U-Haft von \"Ulm 5\"",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/stuttgart/ulm5-elbit-prozess-amnesty-pk-100.html",
-      "source": "SWR",
-      "date": "2026-12-04T20:36+01:00",
-      "teaser": "Geht es bei dem Verfahren vor dem Landgericht Stuttgart gegen die \"Ulm 5\" fair zu? Amnesty International hat Bedenken. Das sind die Kritikpunkte."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.48,
-    "items": [
-     {
-      "title": "USA: Trumps früherer Sicherheitsberater Bolton muss in Haft",
-      "url": "https://www.sueddeutsche.de/politik/usa-trumps-frueherer-sicherheitsberater-bolton-muss-in-haft-li.3591155",
-      "source": "Süddeutsche",
-      "date": "2026-12-04T19:21+00:00",
-      "teaser": ""
-     }
-    ]
    }
   ],
   "Polen": [
    {
     "sourceCount": 2,
-    "score": 3.65,
+    "score": 3.52,
     "items": [
      {
       "title": "Alert RCB na Lubelszczyźnie odwołany. Rosyjski dron uderzył 7 km od granicy Polski",
@@ -508,7 +508,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.73,
+    "score": 1.6,
     "items": [
      {
       "title": "Hakerzy powiązani z Chinami mieli włamać się do systemów CIA i FBI. Wykorzystali AI",
@@ -521,7 +521,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.56,
+    "score": 1.43,
     "items": [
      {
       "title": "Budżet UE: 122 mld euro w kopercie dla Polski. A może być więcej",
@@ -534,7 +534,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.55,
+    "score": 1.42,
     "items": [
      {
       "title": "Śmiertelny wypadek na przejeździe kolejowym koło Grójca. Kierowca ominął rogatki",
@@ -547,7 +547,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.54,
+    "score": 1.41,
     "items": [
      {
       "title": "Rozwój Plus dogadał się z Konfederacją. Wspólny kandydat do Rady Mediów Narodowych",
@@ -560,7 +560,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.53,
+    "score": 1.4,
     "items": [
      {
       "title": "WHO: Palenie marihuany prawdopodobnie rakotwórcze. Pierwsza taka ocena",
@@ -573,7 +573,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.51,
+    "score": 1.38,
     "items": [
      {
       "title": "Ekstradycja Michała Kuczmierowskiego do Polski została wstrzymana",
@@ -586,7 +586,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.51,
+    "score": 1.38,
     "items": [
      {
       "title": "Nowe celowniki dla wojska. Kolejne zakupy optoelektroniki w tym roku",
@@ -599,7 +599,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.5,
+    "score": 1.37,
     "items": [
      {
       "title": "Kuczmierowski nie chce wracać do Polski. Jego obrońcy już podjęli kroki",
@@ -612,7 +612,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.47,
+    "score": 1.34,
     "items": [
      {
       "title": "Powiat tatrzański postawił na swoim. Konie wracają na całą trasę do Morskiego Oka",
@@ -625,7 +625,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.45,
+    "score": 1.32,
     "items": [
      {
       "title": "Edmund Hillary w cieniu Tenzinga Norgaya. Historyczne wejście z perspektywy Szerpy",
@@ -638,7 +638,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.44,
+    "score": 1.31,
     "items": [
      {
       "title": "Polish parliament rejects citizens’ bill to tighten hunting rules, exposing coalition divisions",
@@ -653,7 +653,7 @@
   "Wirtschaft & Börse": [
    {
     "sourceCount": 5,
-    "score": 9.4,
+    "score": 9.26,
     "items": [
      {
       "title": "Davos: Weltwirtschaftsforum wählt Christine Lagarde zur neuen Präsidentin",
@@ -680,7 +680,7 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.86,
+    "score": 5.95,
     "items": [
      {
       "title": "Trump champions tech CEOs a day after Jensen Huang’s crushing Senate grilling",
@@ -700,14 +700,14 @@
       "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
       "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "date": "2026-12-04T21:13+00:00",
+      "date": "2026-12-05T02:34+00:00",
       "teaser": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.87,
+    "score": 3.74,
     "items": [
      {
       "title": "Kryptowährung: Bitcoin verliert weiter – und rutscht unter 49.000 Dollar",
@@ -727,7 +727,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.84,
+    "score": 3.71,
     "items": [
      {
       "title": "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning",
@@ -747,7 +747,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 2.84,
+    "score": 2.7,
     "items": [
      {
       "title": "Nord-Süd-\"Stromautobahn\" Ultranet geht in Betrieb",
@@ -767,20 +767,72 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.94,
+    "score": 1.95,
+    "items": [
+     {
+      "title": "Parteitag: Abstimmung bis 1.09 Uhr – Grüne kippen vier Punkte ihrer Parteireform",
+      "url": "https://www.handelsblatt.com/politik/deutschland/parteitag-gruene-muessen-teile-der-neuen-parteistruktur-rueckabwickeln/100275251.html",
+      "source": "Handelsblatt",
+      "date": "2026-12-05T02:30+00:00",
+      "teaser": "Die Grünen wollen ihre Parteiarbeit professionalisieren. Nach einer Eilentscheidung scheiterten auf dem Parteitag vier Satzungsänderungen."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.92,
+    "items": [
+     {
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-05T02:08+00:00",
+      "teaser": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.9,
     "items": [
      {
       "title": "US pilot rescued after F-16 fighter jet downed near Iran",
       "url": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
       "source": "Financial Times",
-      "date": "2026-12-05T00:50+00:00",
+      "date": "2026-12-05T01:57+00:00",
       "teaser": "Donald Trump confirmed an incident near the Strait of Hormuz but did not say if the plane had been shot down"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.91,
+    "score": 1.87,
+    "items": [
+     {
+      "title": "Alleged assassination plot fuels febrile mood in Indonesian politics",
+      "url": "https://www.ft.com/content/266e9e90-5b04-42f7-bc0b-34858ab56b83?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "date": "2026-12-05T01:32+00:00",
+      "teaser": "Shock and incredulity in Jakarta as president alleges vast conspiracy including wiretap against him"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.81,
+    "items": [
+     {
+      "title": "Tech: Nvidia verschiebt Quartalsbericht wegen Untersuchung gegen Chef Huang",
+      "url": "https://www.handelsblatt.com/technik/ki/tech-nvidia-verschiebt-quartalsbericht-wegen-untersuchung-gegen-chef-huang/100275248.html",
+      "source": "Handelsblatt",
+      "date": "2026-12-05T00:49+00:00",
+      "teaser": "Der Chipkonzern prüft, ob Lieferungen in Taiwan gegen US-Exportauflagen verstießen. Nvidia will den Quartalsbericht innerhalb einer fünftägigen Nachfrist einreichen."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.78,
     "items": [
      {
       "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
@@ -793,7 +845,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.9,
+    "score": 1.77,
     "items": [
      {
       "title": "Chipkonzern in der Krise: Nvidia gibt „erhebliche Schwächen“ in interner Kontrolle zu",
@@ -803,64 +855,26 @@
       "teaser": "Der Chipkonzern sieht sich gezwungen, die Veröffentlichung seines Quartalsberichts zu verschieben – und bringt das direkt mit Jensen Huangs Affären in Verbindung. Auch eine weitere Liebschaft wird publik gemacht."
      }
     ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.8,
-    "items": [
-     {
-      "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
-      "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "date": "2026-12-04T23:08+00:00",
-      "teaser": "Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.69,
-    "items": [
-     {
-      "title": "Business-Ticker: TSMC investiert weitere 100 Milliarden Dollar in den USA",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-tsmc-investiert-weitere-100-milliarden-dollar-in-den-usa-faz-200452404.html",
-      "source": "FAZ",
-      "date": "2026-12-04T21:47+00:00",
-      "teaser": "OpenAI schwächelt und heizt KI-Sorgen an +++ Messe München profitiert von Auslandsgeschäft +++ Evonik gibt Wohnungssparte auf +++ alle Neuigkeiten im Unternehmen-Liveblog"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.69,
-    "items": [
-     {
-      "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
-      "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "date": "2026-12-04T21:53+00:00",
-      "teaser": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.69,
-    "items": [
-     {
-      "title": "Nvidia stock tumbles as new AI concerns spook investors",
-      "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "date": "2026-12-04T21:51+00:00",
-      "teaser": "Two-year Treasuries rally following weak US payrolls data"
-     }
-    ]
    }
   ],
   "Sport": [
    {
     "sourceCount": 1,
-    "score": 7.6899999999999995,
+    "score": 7.92,
+    "favorite": true,
+    "items": [
+     {
+      "title": "El Manchester City, a confirmar su reacción en Brentford antes de visitar al Barça",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259235/manchester-city-confirmar-reaccion-brentford-visitar-barca.html",
+      "source": "Mundo Deportivo (Barça)",
+      "date": "2026-12-05T03:10+01:00",
+      "teaser": "Corren aires renovados en el Manchester City antes de visitar hoy (21 h./DAZN) al Brentford y viajar a Barcelona para jugar el martes (21 h./Movistar Liga de Campeones) en el Spotify Camp Nou . El triunfo del miércoles ante el Leeds United (2-0) truncó una racha negativa del Manchester City de tres "
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 7.5600000000000005,
     "favorite": true,
     "items": [
      {
@@ -874,7 +888,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 7.49,
+    "score": 7.36,
     "favorite": true,
     "items": [
      {
@@ -887,22 +901,8 @@
     ]
    },
    {
-    "sourceCount": 1,
-    "score": 7.48,
-    "favorite": true,
-    "items": [
-     {
-      "title": "Deco y el mercado invernal: \"Si no sale nadie, es imposible fichar\"",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259285/deco2.html",
-      "source": "Mundo Deportivo (Barça)",
-      "date": "2026-12-04T20:15+01:00",
-      "teaser": "Anderson Luis de Souza, Deco, director deportivo del FC Barcelona , valoró el momento del equipo azulgrana, líder en Liga con seis puntos más que el Real Madrid y el Atlético de Madrid y cuarto en la fase liga de la Champions, antes de participar en la séptima edición del Partido Solidario de las Es"
-     }
-    ]
-   },
-   {
     "sourceCount": 2,
-    "score": 3.83,
+    "score": 3.7,
     "items": [
      {
       "title": "Jahresabschluss wie im Rausch: DFB-Frauen überrollen überfordertes Peru",
@@ -922,7 +922,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.22,
+    "score": 3.09,
     "items": [
      {
       "title": "How Lucy Bronze uses gadgets and grit to set gold standard before 150th England cap",
@@ -942,7 +942,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 3.06,
+    "score": 2.93,
     "items": [
      {
       "title": "Live hören: SC Freiburg gegen TSG Hoffenheim - Bundesliga",
@@ -955,7 +955,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 3.06,
+    "score": 2.93,
     "items": [
      {
       "title": "Live hören: Bayer Leverkusen gegen Borussia Mönchengladbach - Bundesliga",
@@ -968,7 +968,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 3.06,
+    "score": 2.93,
     "items": [
      {
       "title": "Live hören: 1. FC Union Berlin gegen Hamburger SV - Bundesliga",
@@ -981,7 +981,33 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.84,
+    "score": 1.99,
+    "items": [
+     {
+      "title": "Evolucionar y consolidarse",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259211/evolucionar-consolidarse.html",
+      "source": "Mundo Deportivo (Barça)",
+      "date": "2026-12-05T04:00+01:00",
+      "teaser": "Semana de consolidación, después de una gran segunda parte en Riazor y derrotar de nuevo al Atlético , en menos de un mes. Parece claro que la Liga va a ser cosa de dos y porque los árbitros van a seguir dando bola a Mourinho y los suyos. La cuestión es no distraerse y nosotros a lo nuestro."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.96,
+    "items": [
+     {
+      "title": "El posible once de Flick ante el Celta",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259314/posible-once-flick-celta.html",
+      "source": "Mundo Deportivo (Barça)",
+      "date": "2026-12-05T03:35+01:00",
+      "teaser": "Hansi Flick prepara una alineación para recibir al Celta sin demasiadas rotaciones, más allá de la obligada por la lesión de Lamine Yamal . Sí planea dar algún descanso, tanto de inicio como después, a lo largo del partido, a los jugadores que más lo necesitan por la saturación de partidos. Es el ca"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.71,
     "items": [
      {
       "title": "MK Dons beat League One rivals Wycombe to reach FA Cup third round",
@@ -994,7 +1020,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.83,
+    "score": 1.69,
     "items": [
      {
       "title": "Drama pur: Als Wirtz das Eröffnungsspiel in der 101. Minute entschied",
@@ -1004,38 +1030,32 @@
       "teaser": "Wenn ein Team Drama konnte, dann die Leverkusener unter Xabi Alonso. Nach ihrer, in Deutschland, ungeschlagenen Double-Saison eröffnet die Werkself die Spielzeit 24/25 in Gladbach - und liefert direkt wieder Drama pur."
      }
     ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.82,
-    "items": [
-     {
-      "title": "Willenborgs Münze streikt: Als Baumann die Platzwahl entschied",
-      "url": "https://www.kicker.de/willenborgs-muenze-streikt-als-baumann-die-platzwahl-entschied-1275739/video#omrss",
-      "source": "kicker",
-      "date": "2026-12-04T23:25+00:00",
-      "teaser": "Kurioser geht eine Platzwahl wohl kaum: Weil die Münze von Schiedsrichter Frank Willenborg zweimal im Rasen hängen bleibt, müssen die beiden Kapitäne kurzerhand selbst entscheiden."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.82,
-    "items": [
-     {
-      "title": "Zweimal sechs Monate: Die außergewöhnlichsten Sperren in der Bundesliga",
-      "url": "https://www.kicker.de/zweimal-sechs-monate-die-aussergewoehnlichsten-sperren-in-der-bundesliga-1277856/slideshow#omrss",
-      "source": "kicker",
-      "date": "2026-12-04T23:23+00:00",
-      "teaser": "Leverkusens Facundo Medina ist für seine Schlägerei mit Leipzigs Brajan Gruda im DFB-Pokal wettbewerbsübergreifend für sechs Spiele gesperrt worden. Einige Spieler und Trainer in der Bundesliga-Historie erwischte es aber noch deutlich länger. Ein Überblick ..."
-     }
-    ]
    }
   ],
   "Tech & KI": [
    {
-    "sourceCount": 3,
-    "score": 5.64,
+    "sourceCount": 2,
+    "score": 3.92,
+    "items": [
+     {
+      "title": "The Public Interrogation of Jensen Huang",
+      "url": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+      "source": "New York Times",
+      "date": "2026-12-04T15:08+00:00",
+      "teaser": "Huang, the reinstated chief executive of Nvidia, faced about three hours of fierce questioning. Here’s what happened."
+     },
+     {
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-05T02:08+00:00",
+      "teaser": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.51,
     "items": [
      {
       "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
@@ -1043,13 +1063,6 @@
       "source": "BBC",
       "date": "2026-12-04T12:41+00:00",
       "teaser": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns."
-     },
-     {
-      "title": "The Public Interrogation of Jensen Huang",
-      "url": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
-      "source": "New York Times",
-      "date": "2026-12-04T15:08+00:00",
-      "teaser": "Huang, the reinstated chief executive of Nvidia, faced about three hours of fierce questioning. Here’s what happened."
      },
      {
       "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
@@ -1062,7 +1075,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.2,
+    "score": 3.07,
     "items": [
      {
       "title": "Jensen Huang’s testimony does not compute",
@@ -1082,7 +1095,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 2.84,
+    "score": 2.71,
     "items": [
      {
       "title": "10 Best Video Games of 2026: G.T.A. 6 and More",
@@ -1102,7 +1115,20 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.95,
+    "score": 1.82,
+    "items": [
+     {
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-05T01:00+00:00",
+      "teaser": "The high-altitude balloons being deployed to power more accurate weather forecasts."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.82,
     "items": [
      {
       "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
@@ -1115,7 +1141,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.87,
+    "score": 1.74,
     "items": [
      {
       "title": "Nvidia Lays Out Internal Failures in Communications and Controls",
@@ -1128,7 +1154,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.83,
+    "score": 1.7,
     "items": [
      {
       "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
@@ -1141,7 +1167,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.78,
+    "score": 1.65,
     "items": [
      {
       "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
@@ -1154,7 +1180,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.78,
+    "score": 1.65,
     "items": [
      {
       "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
@@ -1167,7 +1193,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.78,
+    "score": 1.65,
     "items": [
      {
       "title": "Drugs aren’t good for everyone",
@@ -1180,7 +1206,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.72,
+    "score": 1.59,
     "items": [
      {
       "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
@@ -1188,32 +1214,6 @@
       "source": "Ars Technica",
       "date": "2026-12-04T22:14+00:00",
       "teaser": "LA used 100+ people and 2 helicopters in search for man."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.68,
-    "items": [
-     {
-      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
-      "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
-      "source": "The Verge",
-      "date": "2026-12-04T16:42-05:00",
-      "teaser": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Explor"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.64,
-    "items": [
-     {
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-04T21:14+00:00",
-      "teaser": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
      }
     ]
    }
@@ -1284,7 +1284,7 @@
    "topic": "Welt & Politik",
    "source": "NPR",
    "ok": true,
-   "items": 9
+   "items": 8
   },
   {
    "topic": "Welt & Politik",
@@ -1392,7 +1392,7 @@
    "topic": "Polen",
    "source": "Notes from Poland",
    "ok": true,
-   "items": 6
+   "items": 5
   },
   {
    "topic": "Polen",
@@ -1500,7 +1500,7 @@
    "topic": "Sport",
    "source": "Zeit",
    "ok": true,
-   "items": 9
+   "items": 8
   },
   {
    "topic": "Sport",
@@ -1512,7 +1512,7 @@
    "topic": "Sport",
    "source": "11 Freunde",
    "ok": true,
-   "items": 9
+   "items": 8
   },
   {
    "topic": "Sport",
