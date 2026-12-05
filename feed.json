@@ -1,10 +1,37 @@
 {
- "fetchedAt": "2026-12-05T14:16:55+00:00",
+ "fetchedAt": "2026-12-05T14:58:49+00:00",
  "topics": {
   "Welt & Politik": [
    {
     "sourceCount": 4,
-    "score": 7.82,
+    "score": 7.99,
+    "items": [
+     {
+      "title": "At least two Australians among hostages taken in attack at Pakistan mine",
+      "url": "https://www.abc.net.au/news/2026-12-05/at-least-two-australians-among-hostages-taken-at-pakistan-mine/107465848",
+      "source": "ABC Australia",
+      "date": "2026-12-05T04:37+00:00",
+      "teaser": "At least two Australians are among the hostages taken by separatist militants in an attack on a mining camp in Pakistan's south-west, according to the Department of Foreign Affairs and Trade."
+     },
+     {
+      "title": "Five killed, foreign nationals seized: Can Pakistan protect its mines?",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-05T11:55+00:00",
+      "teaser": "Pakistan’s security assurances under scrutiny after Baloch separatists stormed a camp at its biggest mining project."
+     },
+     {
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-05T14:54+00:00",
+      "teaser": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan."
+     }
+    ]
+   },
+   {
+    "sourceCount": 4,
+    "score": 7.76,
     "items": [
      {
       "title": "Fort Hood shooter makes last-ditch attempt to block execution after Supreme Court denial",
@@ -30,62 +57,62 @@
     ]
    },
    {
-    "sourceCount": 4,
-    "score": 7.81,
+    "sourceCount": 3,
+    "score": 5.96,
     "items": [
      {
-      "title": "News Wrap: John Bolton sentenced to 6 months for mishandling classified information",
-      "url": "https://www.pbs.org/newshour/show/news-wrap-john-bolton-sentenced-to-6-months-for-mishandling-classified-information",
-      "source": "PBS NewsHour",
-      "date": "2026-12-04T18:50-05:00",
-      "teaser": "In our news wrap Friday, former national security adviser John Bolton was sentenced to six months in federal prison for sending classified information to his relatives, the Supreme Court will not halt the firing squad execution of Fort Hood shooter Nidal Hasan and Russian authorities say a blast kil"
+      "title": "Ukraine: EU verurteilt russische Angriffe als mögliche Kriegsverbrechen",
+      "url": "https://www.spiegel.de/ausland/ukraine-eu-verurteilt-russische-angriffe-als-moegliche-kriegsverbrechen-a-18d18d7e-4a9e-4613-a510-a89a8b0e8499#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-12-05T14:04+01:00",
+      "teaser": "Gezielte Angriffe auf Zivilisten, selbst tagsüber: Die Europäische Union kritisiert die jüngsten russischen Militärmanöver gegen die Ukraine scharf. Und spricht von versuchtem Terror gegen die ukrainische Bevölkerung."
      },
      {
-      "title": "Donald Trump's former security advisor John Bolton sentenced to six months in prison",
-      "url": "https://www.france24.com/en/donald-trump-s-former-security-advisor-john-bolton-sentenced-to-six-months-in-prison",
-      "source": "France 24",
-      "date": "2026-12-05T11:56+00:00",
-      "teaser": "Another former national security advisor under Trump is in the news. John Bolton was sentenced to six months in prison for illegally sending classified information to relatives. Prosecutors described the crime as a threat to US national security. Story by Eliza Herbert."
+      "title": "Liveblog Ukrainekrieg: EU hält jüngste Angriffe auf Ukraine für mögliche Kriegsverbrechen",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-eu-haelt-juengste-angriffe-auf-ukraine-fuer-moegliche-kriegsverbrechen-faz-110683325.html",
+      "source": "FAZ",
+      "date": "2026-12-05T13:41+00:00",
+      "teaser": "Kallas verurteilt „anhaltende und systematische“ Attacken auf Zivilisten +++ Mindestens zwei Tote und 17 Verletzte nach Angriffen auf Kiew +++ Übergänge an Fluss Dnipro unter Beschuss +++ alle Neuigkeiten im Liveblog"
      },
      {
-      "title": "Former US national security advisor John Bolton sentenced to 6 months in prison",
-      "url": "https://kyivindependent.com/former-us-national-security-advisor-john-bolton-sentenced-to-6-months-in-prison/",
-      "source": "Kyiv Independent",
-      "date": "2026-12-05T03:17+00:00",
-      "teaser": "Bolton, who served in Trump's first administration, was convicted earlier this year after sending over 1,000 pages of diary entries and personal notes containing classified information to family members over text message."
-     }
-    ]
-   },
-   {
-    "sourceCount": 4,
-    "score": 7.8,
-    "items": [
-     {
-      "title": "At least two Australians among hostages taken in attack at Pakistan mine",
-      "url": "https://www.abc.net.au/news/2026-12-05/at-least-two-australians-among-hostages-taken-at-pakistan-mine/107465848",
-      "source": "ABC Australia",
-      "date": "2026-12-05T04:37+00:00",
-      "teaser": "At least two Australians are among the hostages taken by separatist militants in an attack on a mining camp in Pakistan's south-west, according to the Department of Foreign Affairs and Trade."
-     },
-     {
-      "title": "Five killed, foreign nationals seized: Can Pakistan protect its mines?",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
-      "source": "Al Jazeera",
-      "date": "2026-12-05T11:55+00:00",
-      "teaser": "Pakistan’s security assurances under scrutiny after Baloch separatists stormed a camp at its biggest mining project."
-     },
-     {
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-05T11:46+00:00",
-      "teaser": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan."
+      "title": "Krieg in der Ukraine: Russlands jüngste Angriffe könnten laut EU Kriegsverbrechen sein",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/russland-angriffe-ukraine-zivile-ziele-kriegsverbrechen-eu-gxe",
+      "source": "Zeit",
+      "date": "2026-12-05T14:29+00:00",
+      "teaser": "Die Attacken auf Wohngebiete und zivile Ziele könnten Kriegsverbrechen darstellen, sagt EU-Außenbeauftragte Kallas. Einige EU-Staaten fordern Gespräche mit Russland."
      }
     ]
    },
    {
     "sourceCount": 3,
-    "score": 5.88,
+    "score": 5.95,
+    "items": [
+     {
+      "title": "Trump picks UN Ambassador Mike Waltz as press secretary",
+      "url": "https://www.cbc.ca/news/world/mike-waltz-press-secretary-9.7449386?cmp=rss",
+      "source": "CBC",
+      "date": "2026-12-05T07:53-05:00",
+      "teaser": "U.S. President Donald Trump said United Nations Ambassador Mike Waltz, who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will be the next White House press secretary."
+     },
+     {
+      "title": "Trump Chooses Michael Waltz to Be White House Press Secretary",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html",
+      "source": "New York Times (USA)",
+      "date": "2026-12-05T14:20+00:00",
+      "teaser": "Mr. Waltz is the U.S. ambassador to the United Nations, and previously served as President Trump’s national security adviser."
+     },
+     {
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-05T10:04+00:00",
+      "teaser": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.82,
     "items": [
      {
       "title": "Geiselnahme an Kupfermine in Pakistan",
@@ -112,34 +139,7 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.88,
-    "items": [
-     {
-      "title": "Trump picks UN Ambassador Mike Waltz as press secretary",
-      "url": "https://www.cbc.ca/news/world/mike-waltz-press-secretary-9.7449386?cmp=rss",
-      "source": "CBC",
-      "date": "2026-12-05T07:53-05:00",
-      "teaser": "U.S. President Donald Trump said United Nations Ambassador Mike Waltz, who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will be the next White House press secretary."
-     },
-     {
-      "title": "Trump Chooses Michael Waltz to Be White House Press Secretary",
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html",
-      "source": "New York Times (USA)",
-      "date": "2026-12-05T06:05+00:00",
-      "teaser": "Mr. Waltz is the U.S. ambassador to the United Nations, and previously served as President Trump’s national security adviser."
-     },
-     {
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-05T10:04+00:00",
-      "teaser": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
-     }
-    ]
-   },
-   {
-    "sourceCount": 3,
-    "score": 5.84,
+    "score": 5.78,
     "items": [
      {
       "title": "Over 600,000 Russian troops killed in Ukraine: UK spy agency boss",
@@ -166,7 +166,7 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.8,
+    "score": 5.74,
     "items": [
      {
       "title": "Mark Carney: Kanadas Premier erhält Karlspreis 2027",
@@ -192,8 +192,55 @@
     ]
    },
    {
+    "sourceCount": 3,
+    "score": 5.03,
+    "items": [
+     {
+      "title": "News Wrap: John Bolton sentenced to 6 months for mishandling classified information",
+      "url": "https://www.pbs.org/newshour/show/news-wrap-john-bolton-sentenced-to-6-months-for-mishandling-classified-information",
+      "source": "PBS NewsHour",
+      "date": "2026-12-04T18:50-05:00",
+      "teaser": "In our news wrap Friday, former national security adviser John Bolton was sentenced to six months in federal prison for sending classified information to his relatives, the Supreme Court will not halt the firing squad execution of Fort Hood shooter Nidal Hasan and Russian authorities say a blast kil"
+     },
+     {
+      "title": "Former US national security advisor John Bolton sentenced to 6 months in prison",
+      "url": "https://kyivindependent.com/former-us-national-security-advisor-john-bolton-sentenced-to-6-months-in-prison/",
+      "source": "Kyiv Independent",
+      "date": "2026-12-05T03:17+00:00",
+      "teaser": "Bolton, who served in Trump's first administration, was convicted earlier this year after sending over 1,000 pages of diary entries and personal notes containing classified information to family members over text message."
+     },
+     {
+      "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+      "source": "NPR (Politik)",
+      "date": "2026-12-04T14:33-05:00",
+      "teaser": "Bolton was a former national security adviser to President Trump who later became a staunch critic of the president."
+     }
+    ]
+   },
+   {
     "sourceCount": 2,
-    "score": 3.98,
+    "score": 3.97,
+    "items": [
+     {
+      "title": "Trump says pilot rescued after US F-16 crashes in Strait of Hormuz",
+      "url": "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz",
+      "source": "France 24",
+      "date": "2026-12-05T14:34+00:00",
+      "teaser": "An F-16 fighter jet that crashed near the Strait of Hormuz on Friday appears to be the victim of friendly fire. Originally, Iran's military said it shot down the jet; it is now saying the plane was mistakenly downed by another US F-16. US Central Command has not yet confirmed this – and officials sa"
+     },
+     {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-05T12:28+00:00",
+      "teaser": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.92,
     "items": [
      {
       "title": "Saudi coalition says Houthi missile targeted Red Sea port",
@@ -213,27 +260,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.95,
-    "items": [
-     {
-      "title": "Ukraine: EU verurteilt russische Angriffe als mögliche Kriegsverbrechen",
-      "url": "https://www.spiegel.de/ausland/ukraine-eu-verurteilt-russische-angriffe-als-moegliche-kriegsverbrechen-a-18d18d7e-4a9e-4613-a510-a89a8b0e8499#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-05T14:04+01:00",
-      "teaser": "Gezielte Angriffe auf Zivilisten, selbst tagsüber: Die Europäische Union kritisiert die jüngsten russischen Militärmanöver gegen die Ukraine scharf. Und spricht von versuchtem Terror gegen die ukrainische Bevölkerung."
-     },
-     {
-      "title": "Liveblog Ukrainekrieg: EU hält jüngste Angriffe auf Ukraine für mögliche Kriegsverbrechen",
-      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-eu-haelt-juengste-angriffe-auf-ukraine-fuer-moegliche-kriegsverbrechen-faz-110683325.html",
-      "source": "FAZ",
-      "date": "2026-12-05T13:41+00:00",
-      "teaser": "Kallas verurteilt „anhaltende und systematische“ Attacken auf Zivilisten +++ Mindestens zwei Tote und 17 Verletzte nach Angriffen auf Kiew +++ Übergänge an Fluss Dnipro unter Beschuss +++ alle Neuigkeiten im Liveblog"
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.93,
+    "score": 3.87,
     "items": [
      {
       "title": "Trump awards posthumous pardon to singer Billie Holiday for 1940s federal drug conviction",
@@ -253,7 +280,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.91,
+    "score": 3.85,
     "items": [
      {
       "title": "Fire from truck tires in Chinese traffic tunnel kills 26",
@@ -270,32 +297,12 @@
       "teaser": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media."
      }
     ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.89,
-    "items": [
-     {
-      "title": "Europe pushes for Ukraine peace talks as Russia fuels new controversy",
-      "url": "https://www.france24.com/en/europe-pushes-for-ukraine-peace-talks-as-russia-fuels-new-controversy",
-      "source": "France 24",
-      "date": "2026-12-05T12:58+00:00",
-      "teaser": "Europe is once again urging Russia to the negotiation table to end the war in Ukraine. This comes after a transcript in Japanese surfaced this week of an ​alleged conversation between the leaders of Britain and France discussing the need ​to keep the ​war going. London and ​Paris have dismissed the "
-     },
-     {
-      "title": "Officials from Europe, Ukraine, US meet to align positions ahead of peace talks with Russia",
-      "url": "https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/",
-      "source": "Kyiv Independent",
-      "date": "2026-12-04T23:38+00:00",
-      "teaser": "\"We are fully aligned and fully prepared for peace talks with Russia to end the war in Ukraine,\" the European Commission said in a statement published after the meeting."
-     }
-    ]
    }
   ],
   "Deutschland": [
    {
-    "sourceCount": 6,
-    "score": 11.99,
+    "sourceCount": 5,
+    "score": 9.93,
     "items": [
      {
       "title": "Sachsen-Anhalt: Sepp Müller neuer CDU-Landeschef",
@@ -322,7 +329,7 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.84,
+    "score": 5.78,
     "items": [
      {
       "title": "Großspender treten nach Annäherung an AfD aus dem BSW aus",
@@ -349,7 +356,7 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.64,
+    "score": 5.58,
     "items": [
      {
       "title": "Lars Klingbeil warnt Union vor Blockade der Einkommensteuerreform",
@@ -376,7 +383,27 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.27,
+    "score": 3.77,
+    "items": [
+     {
+      "title": "Auszeichnung: Kanadischer Premierminister Carney erhält Karlspreis 2027",
+      "url": "https://www.faz.net/aktuell/politik/inland/mark-carney-erhaelt-internationalen-karlspreis-2027-in-aachen-accg-201747394.html",
+      "source": "FAZ",
+      "date": "2026-12-05T10:18+00:00",
+      "teaser": "Adenauer, Selenskyj und Draghi haben die wichtigste Auszeichnung für Verdienste um die europäische Einigung schon erhalten. Der nächste Preisträger kommt aus Kanada."
+     },
+     {
+      "title": "Mark Carney erhält Internationalen Karlspreis 2027",
+      "url": "https://www.zdfheute.de/video/politik-internationaler-karlspreis-2027-carney-video-100.html",
+      "source": "ZDF",
+      "date": "2026-12-05T13:11+01:00",
+      "teaser": "Der kanadische Premierminister Mark Carney erhält den Internationalen Karlspreis 2027. Das gab das Karlspreis-Direktorium in Aachen bekannt."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.21,
     "items": [
      {
       "title": "Bundesparteitag: Grüne wählen Parteivorsitz neu",
@@ -396,7 +423,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 2.51,
+    "score": 2.45,
     "items": [
      {
       "title": "Maximilian Krah: AfD-Politiker wechselt von Sachsen nach Bayern",
@@ -416,7 +443,33 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.98,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "Termin-Garantie beim Facharzt: Meinungsbild aus einer Praxis",
+      "url": "https://www.zdfheute.de/politik/deutschland/facharzt-termine-garantie-plaene-gesundheit-ministerium-linnemann-100.html",
+      "source": "ZDF",
+      "date": "2026-12-05T15:36+01:00",
+      "teaser": "Facharzt-Termine innerhalb von sieben Werktagen? Diese Garantie plant das Gesundheitsministerium. Was auf Ärzte und Patienten zukommen könnte - Stimmen aus einer Münchner Praxis."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.95,
+    "items": [
+     {
+      "title": "Union will Nachbesserungen: Energiepaket der Koalition verzögert sich",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/energiepolitik-reform-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-05T15:25+01:00",
+      "teaser": "Das Energiepaket von Union und SPD wird voraussichtlich nicht wie geplant in der kommenden Woche im Bundestag verabschiedet. Grund ist weiterer Abstimmungsbedarf innerhalb der Union. Auch Fraktionsvize Müller kündigte Widerstand an."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.92,
     "items": [
      {
       "title": "Schlagzeilen",
@@ -429,7 +482,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.97,
+    "score": 1.91,
     "items": [
      {
       "title": "So viel Weihnachtsgeld gibt es 2026 in Betrieben in Baden-Württemberg",
@@ -442,20 +495,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.92,
-    "items": [
-     {
-      "title": "\"Wie kann man in so einer Situation so positiv sein?\" Reaktionen auf Nachricht von Serkan Eren aus iranischem Gefängnis",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/stuttgart/serkan-eren-nachricht-iran-reaktionen-100.html",
-      "source": "SWR",
-      "date": "2026-12-05T14:20+01:00",
-      "teaser": "Serkan Eren reiste 2025 von Stuttgart in den Iran. Dort wurde der Gründer der Hilfsorganisation STELP verhaftet. Eine Nachricht von dort bewegt seine Community."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.91,
+    "score": 1.86,
     "items": [
      {
       "title": "Der Countdown zur Show mit Bill und Tom Kaulitz",
@@ -468,40 +508,14 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.88,
+    "score": 1.86,
     "items": [
      {
-      "title": "Bei Sven Ulreich wird Vincent Kompany emotional",
-      "url": "https://www.zdfheute.de/sport/video/vincent-kompany-ueber-sven-ulreich-100.html",
-      "source": "ZDF",
-      "date": "2026-12-05T13:51+01:00",
-      "teaser": "Kompany spricht über Ulreichs emotionale Geschichte und seine beeindruckende Rückkehr: Nach dem Schicksalsschlag zeigt der Bayern-Keeper außergewöhnliche Stärke."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.85,
-    "items": [
-     {
-      "title": "»Magdeburger Weg«: Weitere Gründungsmitglieder wenden sich wegen Rechtskurs vom BSW ab",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/bsw-spenden-grossspender-lotte-salingre-thomas-stanger-afd-gxe",
-      "source": "Zeit",
-      "date": "2026-12-05T12:32+00:00",
-      "teaser": "Das BSW verliert wegen der geplanten Zusammenarbeit mit der AfD zwei Großspender. Auch vier stellvertretende Bundesvorsitzende erklärten ihren Austritt."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.84,
-    "items": [
-     {
-      "title": "Wie ein Kater in Giengen strandete und zu seiner Familie in Norwegen zurückfand",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/ulm/kater-auf-irrwegen-nach-norwegen-100.html",
+      "title": "\"Wie kann man in so einer Situation so positiv sein?\" Reaktionen auf Nachricht von Serkan Eren aus iranischem Gefängnis",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/stuttgart/serkan-eren-nachricht-iran-reaktionen-100.html",
       "source": "SWR",
-      "date": "2026-12-05T13:24+01:00",
-      "teaser": "Abenteuerliche Reise durch halb Europa: Kater Patapouf strandet 3.000 Kilometer entfernt in Giengen an der Brenz und ist jetzt wieder daheim."
+      "date": "2026-12-05T14:20+01:00",
+      "teaser": "Serkan Eren reiste 2025 von Stuttgart in den Iran. Dort wurde der Gründer der Hilfsorganisation STELP verhaftet. Eine Nachricht von dort bewegt seine Community."
      }
     ]
    }
@@ -509,7 +523,7 @@
   "Polen": [
    {
     "sourceCount": 2,
-    "score": 3.9,
+    "score": 3.84,
     "items": [
      {
       "title": "„Prezydent Nawrocki organizuje pogrzeb”. Nie żyje pan Jerzy z Gdańska",
@@ -523,13 +537,78 @@
       "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33166240,nie-zyje-pan-jerzy-z-gdanska-super-express-nawrocki-pokryje.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
       "source": "Gazeta Wyborcza",
       "date": "2026-12-05T12:37+00:00",
-      "teaser": "Pan Jerzy spędził swoje ostatnie lata w domu pomocy społecznej. Jego historia stała się głośna za sprawą mieszkania, które trafiło do Karola Nawrockiego. Ostatecznie prezydent przekazał kawalerkę na cele charytatywne."
+      "teaser": "Pan Jerzy spędził swoje ostatnie lata w domu pomocy społecznej. Historia mężczyzny stała się głośna za sprawą jego kawalerki, która trafiła w ręce Karola Nawrockiego. Ostatecznie prezydent przekazał je na cele charytatywne."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 2.0,
+    "items": [
+     {
+      "title": "Nie żyje twórca kultowej tapety Windowsa XP. Charles O'Rear miał 84 lata",
+      "url": "https://www.rp.pl/spoleczenstwo/art45593211-nie-zyje-tworca-kultowej-tapety-windowsa-xp-charles-o-rear-mial-84-lata",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-05T15:56+01:00",
+      "teaser": "Fotografia jego autorstwa bywa określana mianem „najczęściej oglądanego zdjęcia w historii”. Odszedł Charles O'Rear."
      }
     ]
    },
    {
     "sourceCount": 1,
     "score": 1.99,
+    "items": [
+     {
+      "title": "Defender po chińsku, czyli kogo dotyczy wyrok w sprawie BYD Ti7",
+      "url": "https://www.rp.pl/opinie-prawne/art45590471-defender-po-chinsku-czyli-kogo-dotyczy-wyrok-w-sprawie-byd-ti7",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-05T15:50+01:00",
+      "teaser": "Sąd w Hadze zakazał grupie BYD wprowadzania modelu Ti7 na rynek UE, zanim choć jeden egzemplarz trafił do europejskiego salonu. Polskich dealerów wyrok formalnie nie wiąże. To jednak oni mogą być następni w kolejce."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "Kaczyński zapowiada likwidację rad nadzorczych. W tle ustalenia „Rz” o spółkach Skarbu Państwa",
+      "url": "https://www.rp.pl/polityka/art45593181-kaczynski-zapowiada-likwidacje-rad-nadzorczych-w-tle-ustalenia-rz-o-spolkach-skarbu-panstwa",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-05T15:37+01:00",
+      "teaser": "Prezes PiS Jarosław Kaczyński zapowiedział w sobotę, że jego ugrupowanie wkrótce przedstawi projekt ustawy dotyczący likwidacji rad nadzorczych w spółkach samorządowych i państwowych."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.95,
+    "items": [
+     {
+      "title": "Rośnie skala niewypłacalności firm w Rosji",
+      "url": "https://www.rp.pl/biznes/art45593071-rosnie-skala-niewyplacalnosci-firm-w-rosji",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-05T15:24+01:00",
+      "teaser": "Sytuacja finansowa rosyjskich firm pogarsza się z miesiąca na miesiąc, a wraz z nią znika zdolność do obsługi kredytów. Rosyjskie banki spodziewają się niewypłacalności korporacyjnych o równowartości 270 mld zł."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.94,
+    "items": [
+     {
+      "title": "„Tageszeitung”: Polki chcą odzyskać prawo do aborcji",
+      "url": "https://www.dw.com/pl/tageszeitung-polki-chcą-odzyskać-prawo-do-aborcji/a-80149928?maca=pol-rss-pol-all-1492-xml-mrss",
+      "source": "Deutsche Welle (Polen)",
+      "date": "2026-12-05T14:18+00:00",
+      "teaser": "Polski rząd, pomimo weta prezydenta Karola Nawrockiego, nie rezygnuje z liberalizacji restrykcyjnego prawa aborcyjnego. Polki domagają się przywrócenia prawa do przerywania ciąży – pisze „Tageszeitung”."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.93,
     "items": [
      {
       "title": "Jaki wniosek polscy menedżerowie mogą wyciągnąć ze sprawy prezesa Nvidii?",
@@ -542,7 +621,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.98,
+    "score": 1.92,
     "items": [
      {
       "title": "Pieniądze na drogi lokalne scentralizowane? Ministerstwo odpowiada na tekst „Rz”",
@@ -555,7 +634,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.96,
+    "score": 1.9,
     "items": [
      {
       "title": "Eksperci: otwarcie Portu Polska w 2032 r. nierealne. „To nie jest uczciwa informacja”",
@@ -568,7 +647,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.93,
+    "score": 1.87,
     "items": [
      {
       "title": "Z kim Polska zagra o Euro 2028? Kadra Jana Urbana sama utrudniła sobie sprawę",
@@ -581,7 +660,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.92,
+    "score": 1.86,
     "items": [
      {
       "title": "Kreml zaprasza na rozmowy do Moskwy. Chętnych w Europie nie widać",
@@ -594,59 +673,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.89,
-    "items": [
-     {
-      "title": "Waza do zupy jak dzieło sztuki ery rokoko. Należała do najbogatszych ludzi świata",
-      "url": "https://sukces.rp.pl/aukcje/art45584101-waza-do-zupy-jak-dzielo-sztuki-ery-rokoko-nalezala-do-najbogatszych-ludzi-swiata",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-05T14:00+01:00",
-      "teaser": "Ważące ok. 20 kilogramów i wykonane ze srebra arcydzieło ery rokoko trafiło na aukcję. XVIII-wieczna waza do zupy stworzona przez jednego z najlepszych złotników epoki, został sprzedany w domu aukcyjnym Christie's w Londynie."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.89,
-    "items": [
-     {
-      "title": "Gdzie najwięcej metrów mieszkania za pensję. Im gorzej z pracą, tym taniej",
-      "url": "https://www.rp.pl/nieruchomosci-mieszkaniowe/art45575521-gdzie-najwiecej-metrow-mieszkania-za-pensje-im-gorzej-z-praca-tym-taniej",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-05T14:00+01:00",
-      "teaser": "Za medianową miesięczną płacę można kupić od 0,27 metra mieszkania w powiecie tatrzańskim do 1,60 mkw. w górowskim w woj. dolnośląskim. Z tanich miejsc ludzie często jednak uciekają m.in. ze względu na bezrobocie."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.89,
-    "items": [
-     {
-      "title": "Grzegorz Motyka, czyli historyk, który nie boi się trudnych i bolesnych kart przeszłości",
-      "url": "https://www.rp.pl/spoleczenstwo/art45581051-grzegorz-motyka-czyli-historyk-ktory-nie-boi-sie-trudnych-i-bolesnych-kart-przeszlosci",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-05T14:00+01:00",
-      "teaser": "Jednym z tegorocznych nominowanych do Nagrody „Rzeczpospolitej” im. Jerzego Giedroycia jest prof. Grzegorz Motyka, historyk i nauczyciel akademicki, profesor nauk społecznych."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.85,
-    "items": [
-     {
-      "title": "Pożar na oddziale chirurgii w Kołobrzegu. Akcja służb i ewakuacja pacjentów",
-      "url": "https://www.rp.pl/spoleczenstwo/art45592981-pozar-na-oddziale-chirurgii-w-kolobrzegu-akcja-sluzb-i-ewakuacja-pacjentow",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-05T13:26+01:00",
-      "teaser": "Pożar w jednej z sal oddziału chirurgii Szpitala Regionalnego w Kołobrzegu wybuchł w nocy z piątku na sobotę. Palił się materac. Mimo szybkiej akcji gaśniczej, blisko 40 osób trzeba było ewakuować z części szpitala zagrożonej pożarem - podał rzecznik zachodniopomorskiej PSP asp. Dariusz Schacht."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.85,
+    "score": 1.79,
     "items": [
      {
       "title": "Sikorski wygrał z Nawrockim. Polacy wybrali w sondażu, komu ufają bardziej",
@@ -656,25 +683,12 @@
       "teaser": "Polacy bardziej ufają Radosławowi Sikorskiemu niż Karolowi Nawrockiemu - wynika z sondażu SW Research dla \"Rzeczpospolitej\". 16,1 proc. badanych odpowiedziało, że obu politykom \"nie ufają w takim samym stopniu\"."
      }
     ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.84,
-    "items": [
-     {
-      "title": "Mark Carney otrzyma Nagrodę Karola Wielkiego 2027",
-      "url": "https://www.dw.com/pl/mark-carney-otrzyma-nagrodę-karola-wielkiego-2027/a-80149393?maca=pol-rss-pol-all-1492-xml-mrss",
-      "source": "Deutsche Welle (Polen)",
-      "date": "2026-12-05T12:22+00:00",
-      "teaser": "Premier Kanady Mark Carney otrzyma Międzynarodową Nagrodę Karola Wielkiego za rok 2027. Informację tę ogłosiło w Akwizgranie jury Nagrody Karola Wielkiego."
-     }
-    ]
    }
   ],
   "Wirtschaft & Börse": [
    {
     "sourceCount": 3,
-    "score": 4.33,
+    "score": 4.28,
     "items": [
      {
       "title": "Davos: Weltwirtschaftsforum wählt Christine Lagarde zur neuen Präsidentin",
@@ -701,7 +715,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.93,
+    "score": 3.87,
     "items": [
      {
       "title": "Kryptowährung: Bitcoin verliert weiter – und rutscht unter 42.000 Dollar",
@@ -721,7 +735,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.64,
+    "score": 3.58,
     "items": [
      {
       "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
@@ -741,7 +755,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.55,
+    "score": 3.5,
     "items": [
      {
       "title": "Nvidia verzögert Quartalsbericht nach Affären von Jensen Huang",
@@ -761,7 +775,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.51,
+    "score": 3.45,
     "items": [
      {
       "title": "Jensen Huang said ‘I don’t recall’ 138 times during closed-door testimony, transcript shows",
@@ -781,7 +795,20 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.97,
+    "score": 1.95,
+    "items": [
+     {
+      "title": "Rund-um-die-Uhr-Versorgung: 1200 Orte in Deutschland wünschen sich eine Tante Enso",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/tante-enso-1200-orte-wollen-den-smarten-dorfladen-accg-201692364.html",
+      "source": "FAZ",
+      "date": "2026-12-05T14:26+00:00",
+      "teaser": "Von Alufolie bis Zitronen gibt es fast alles in den kleinen Läden von Tante Enso, und das zu Supermarktpreisen. Dass die Sache gut läuft, liegt auch in der Verantwortung der Kunden – und an intensivem Technikeinsatz."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.91,
     "items": [
      {
       "title": "Bitcoin plunges below $42,000 on fears AI could crack its security",
@@ -794,10 +821,10 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.96,
+    "score": 1.9,
     "items": [
      {
-      "title": "Nachlassplanung: Nachlassplanung: Wie das Erbe auch in einer Patchwork-Familie bei den Richtigen landet",
+      "title": "Nachlassplanung: Wie das Erbe auch in einer Patchwork-Familie bei den Richtigen landet",
       "url": "https://www.handelsblatt.com/finanzen/vorsorge/nachlass-wie-das-erbe-trotz-patchwork-familie-bei-den-richtigen-landet/100272925.html",
       "source": "Handelsblatt (Finanzen)",
       "date": "2026-12-05T13:49+00:00",
@@ -807,7 +834,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.96,
+    "score": 1.9,
     "items": [
      {
       "title": "Uncrustables Announced a Possible Shortage. Cue Panic.",
@@ -820,7 +847,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.94,
+    "score": 1.88,
     "items": [
      {
       "title": "Philippe Aghion: „Das Problem sind Sozialdemokraten, die nicht liefern“",
@@ -833,7 +860,20 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.91,
+    "score": 1.85,
+    "items": [
+     {
+      "title": "Neuaufstellung: Sepp Müller neuer CDU-Landeschef in Sachsen-Anhalt",
+      "url": "https://www.handelsblatt.com/politik/deutschland/neuaufstellung-sepp-mueller-neuer-cdu-landeschef-in-sachsen-anhalt/100275331.html",
+      "source": "Handelsblatt",
+      "date": "2026-12-05T13:11+00:00",
+      "teaser": "Nach der deutlichen Niederlage bei der Landtagswahl stellt die CDU in Sachsen-Anhalt ihre Führung neu auf. Welchen Kurs Sepp Müller jetzt als Landeschef einschlagen will."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.85,
     "items": [
      {
       "title": "DOSB: Der Traum von „Mister Olympia“ – Michael Mronz ist neuer Chef des Deutschen Olympischen Sportbunds",
@@ -843,59 +883,12 @@
       "teaser": "Der Unternehmer kennt Spitzenpolitiker, Konzernchefs und das IOC – nun ist er zum Präsidenten des DOSB gewählt worden. Interessenkonflikte und ein Gegenkandidat konnten ihn nicht aufhalten."
      }
     ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.91,
-    "items": [
-     {
-      "title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
-      "url": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
-      "source": "New York Times",
-      "date": "2026-12-05T13:13+00:00",
-      "teaser": "When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.89,
-    "items": [
-     {
-      "title": "+++ Politik +++: Sepp Müller neuer CDU-Landeschef in Sachsen-Anhalt",
-      "url": "https://www.handelsblatt.com/politik/deutschland/politik-sepp-mueller-neuer-cdu-landeschef-in-sachsen-anhalt/100137034.html",
-      "source": "Handelsblatt",
-      "date": "2026-12-05T13:00+00:00",
-      "teaser": "FDP wählt Henning Höne in NRW zum Spitzenkandidaten +++ Schulze übernimmt Hauptverantwortung für CDU-Wahldebakel +++ Klingbeil warnt vor Blockade der Einkommensteuerreform +++ Der Newsblog."
-     }
-    ]
    }
   ],
   "Sport": [
    {
-    "sourceCount": 2,
-    "score": 9.55,
-    "favorite": true,
-    "items": [
-     {
-      "title": "Real Madrid TV, contra Deco",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259422/real-madrid-tv-deco.html",
-      "source": "Mundo Deportivo (Barça)",
-      "date": "2026-12-05T09:55+01:00",
-      "teaser": "Deco , director deportivo del FC Barcelona , tomó parte este viernes en la séptima edición del Partido Solidario de las Estrellas que tuvo lugar en el Pabellón de Can Vinader en Castelldefels (Barcelona) y, preguntado por los medios de comunicación sobre las constantes referencias que desde el Real "
-     },
-     {
-      "title": "Transferticker: Fede Valverde verlängert vorzeitig bei Real Madrid",
-      "url": "https://www.faz.net/aktuell/sport/fussball/fussball-transferticker-fede-valverde-verlaengert-bei-real-madrid-18134600.html",
-      "source": "FAZ",
-      "date": "2026-12-04T13:49+00:00",
-      "teaser": "Wie wichtigsten Transfer-News im Fußball ▷ Transfermarkt, Vereinswechsel und Vertragsverlängerungen in der Bundesliga und international im Überblick bei der F.A.Z."
-     }
-    ]
-   },
-   {
     "sourceCount": 1,
-    "score": 7.9,
+    "score": 7.84,
     "favorite": true,
     "items": [
      {
@@ -909,7 +902,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 7.87,
+    "score": 7.8100000000000005,
     "favorite": true,
     "items": [
      {
@@ -922,8 +915,22 @@
     ]
    },
    {
+    "sourceCount": 1,
+    "score": 7.76,
+    "favorite": true,
+    "items": [
+     {
+      "title": "Ebrima Tunkara: \"Me gusta mucho Fermín\"",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259471/ebrima-tunkara-me-gusta-fermin.html",
+      "source": "Mundo Deportivo (Barça)",
+      "date": "2026-12-05T13:06+01:00",
+      "teaser": "Ebrima Tunkara está siendo la gran estrella del Mundial sub-17 , el lider de la selección española que aspira a coronarse en el torneo con el título de campeón. La nueva joya de la cantera del FC Barcelona es, a sus 16 años, el autor de cinco goles en cuatro partidos en el torneo más importante de l"
+     }
+    ]
+   },
+   {
     "sourceCount": 2,
-    "score": 3.76,
+    "score": 3.7,
     "items": [
      {
       "title": "Bundesliga: FC Bayern München nach Erfolg gegen Paderborn an Tabellenspitze",
@@ -943,7 +950,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.7,
+    "score": 3.64,
     "items": [
      {
       "title": "Deutschland vs. Peru: DFB-Frauen gewinnen 10:0",
@@ -963,7 +970,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 2.73,
+    "score": 2.68,
     "items": [
      {
       "title": "European football: Bayern scrape past Paderborn as Ulreich evokes memories of late son",
@@ -983,7 +990,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 2.47,
+    "score": 2.41,
     "items": [
      {
       "title": "Zweite Liga: Stille Nullnummer zwischen Bielefeld und Dresden",
@@ -1003,7 +1010,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 2.41,
+    "score": 2.36,
     "items": [
      {
       "title": "Ab 20.30 Uhr live - Hannover gegen Hertha im Samstags-Topspiel",
@@ -1016,53 +1023,53 @@
    },
    {
     "sourceCount": 1,
-    "score": 2.0,
+    "score": 2.19,
     "items": [
      {
-      "title": "Kaiserslautern kauft Fürth den Schneid ab",
-      "url": "https://www.sportschau.de/fussball/bundesliga2/kaiserslautern-kauft-fuerth-schneid-ab,spielbericht-kaiserslautern-greuther-fuerth-102.html",
-      "source": "Sportschau",
-      "date": "2026-12-05T15:14+01:00",
-      "teaser": "Der 1. FC Kaiserslautern hat mal wieder einen Dreier auf dem Betzenberg gefeiert. Gegen die SpVgg Greuther Fürth sah es danach zunächst nicht aus. Doch die Pfälzer kämpften sich frei und brachten den Sieg in Unterzahl nach Hause."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 2.0,
-    "items": [
-     {
-      "title": "Live hören: Bayer Leverkusen gegen Borussia Mönchengladbach - Bundesliga",
-      "url": "https://www.sportschau.de/fussball/bundesliga/bayer-leverkusen-gegen-borussia-moenchengladbach,audiostream-bayer-leverkusen-gegen-borussia-moenchengladbach-106.html",
-      "source": "Sportschau",
-      "date": "2026-12-05T15:15+01:00",
-      "teaser": "12. Spieltag: Anpfiff des Spiels ist am 05.12.2026 um 15:30 Uhr. Borussia Mönchengladbach spielt in Leverkusen."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 2.0,
-    "items": [
-     {
-      "title": "Live hören: 1. FC Union Berlin gegen Hamburger SV - Bundesliga",
-      "url": "https://www.sportschau.de/fussball/bundesliga/1-fc-union-berlin-gegen-hamburger-sv,audiostream-1-fc-union-berlin-gegen-hamburger-sv-102.html",
+      "title": "Live hören: Eintracht Frankfurt gegen Werder Bremen - Bundesliga",
+      "url": "https://www.sportschau.de/fussball/bundesliga/eintracht-frankfurt-gegen-werder-bremen,audiostream-eintracht-frankfurt-gegen-werder-bremen-108.html",
       "source": "Sportschau (alle Sportarten)",
-      "date": "2026-12-05T15:15+01:00",
-      "teaser": "12. Spieltag: Anpfiff des Spiels ist am 05.12.2026 um 15:30 Uhr. Hamburger SV spielt in Berlin."
+      "date": "2026-12-05T18:15+01:00",
+      "teaser": "12. Spieltag: Anpfiff des Spiels ist am 05.12.2026 um 18:30 Uhr. Werder Bremen spielt in Frankfurt am Main."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.99,
+    "score": 1.98,
     "items": [
      {
-      "title": "Santander - A Coruna: Tor zum 1:2 durch Aubameyang in der 47. Minute",
-      "url": "https://www.kicker.de/santander-a-coruna-tor-zum-1-2-durch-aubameyang-in-der-47-minute-1278067/video#omrss",
-      "source": "kicker",
-      "date": "2026-12-05T14:09+00:00",
-      "teaser": "Szene aus dem Spiel Racing Santander - Deportivo A Coruna (La Liga 2026/27, 15. Spieltag)."
+      "title": "Bochum schafft mit Sieg in Nürnberg Anschluss nach oben",
+      "url": "https://www.sportschau.de/fussball/bundesliga2/bochum-hat-leichtes-spiel-mit-desolatem-club,spielbericht-nuernberg-vfl-bochum-100.html",
+      "source": "Sportschau",
+      "date": "2026-12-05T15:46+01:00",
+      "teaser": "Bedenklich orientierungslos zeigte sich der 1. FC Nürnberg in der 2. Liga über weite Strecken gegen den VfL Bochum, der nach dem Auswärtssieg weiter nach oben gucken darf."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.98,
+    "items": [
+     {
+      "title": "Jetzt live - Gladbach führt, Leipzig gleicht aus gegen Mainz",
+      "url": "https://www.sportschau.de/live-und-ergebnisse/konferenz/ac4200/",
+      "source": "Sportschau",
+      "date": "2026-12-05T15:44+01:00",
+      "teaser": "Es geht torreich los in der Fußball-Bundesliga: Gladbach trifft früh in Leverkusen, Leipzig hat die frühe Mainzer Führung schon wieder ausgeglichen."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.98,
+    "items": [
+     {
+      "title": "Manchester United’s Premier League match against Coventry delayed by fan protest",
+      "url": "https://www.theguardian.com/football/2026/dec/05/manchester-united-players-blocked-from-leaving-training-ground-before-coventry-game-protest",
+      "source": "The Guardian",
+      "date": "2026-12-05T12:55+00:00",
+      "teaser": "Coach stopped as it attempted to leave Carrington base Another protest from fans taking place at Old Trafford Manchester United’s Premier League match against Coventry at Old Trafford on Saturday was delayed after more than 100 protestors prevented the team coach leaving the club’s Carrington traini"
      }
     ]
    }
@@ -1070,7 +1077,7 @@
   "Tech & KI": [
    {
     "sourceCount": 3,
-    "score": 4.99,
+    "score": 4.93,
     "items": [
      {
       "title": "Jensen Huang’s Testimony Was an Embarrassment",
@@ -1097,7 +1104,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 2.58,
+    "score": 2.52,
     "items": [
      {
       "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
@@ -1117,7 +1124,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.96,
+    "score": 1.9,
     "items": [
      {
       "title": "Nachbau: Oldtimer Bentley Blower als E-Auto",
@@ -1130,7 +1137,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.93,
+    "score": 1.88,
     "items": [
      {
       "title": "Datenschutz statt Big Tech: 5 E-Mail-Anbieter aus Europa im Check",
@@ -1143,20 +1150,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.9,
-    "items": [
-     {
-      "title": "Bundeswirtschaftsministerin: SPD greift Reiche wegen Energiereformen an",
-      "url": "https://www.golem.de/news/bundeswirtschaftsministerin-spd-greift-reiche-wegen-energiereformen-an-2612-216050.html",
-      "source": "Golem",
-      "date": "2026-12-05T14:07+01:00",
-      "teaser": "Geplante Energiereformen hätten eigentlich in der kommenden Woche auf der Tagesordnung des Bundestags stehen sollen. Der Zeitplan wackelt. ( Energiewende , Bundesregierung )"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.9,
+    "score": 1.85,
     "items": [
      {
       "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
@@ -1169,7 +1163,20 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.89,
+    "score": 1.84,
+    "items": [
+     {
+      "title": "Bundeswirtschaftsministerin: SPD greift Reiche wegen Energiereformen an",
+      "url": "https://www.golem.de/news/bundeswirtschaftsministerin-spd-greift-reiche-wegen-energiereformen-an-2612-216050.html",
+      "source": "Golem",
+      "date": "2026-12-05T14:07+01:00",
+      "teaser": "Geplante Energiereformen hätten eigentlich in der kommenden Woche auf der Tagesordnung des Bundestags stehen sollen. Der Zeitplan wackelt. ( Energiewende , Bundesregierung )"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.83,
     "items": [
      {
       "title": "Solitaire is having a moment",
@@ -1182,7 +1189,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.89,
+    "score": 1.83,
     "items": [
      {
       "title": "A great new app for saving almost anything",
@@ -1195,7 +1202,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.89,
+    "score": 1.83,
     "items": [
      {
       "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
@@ -1208,7 +1215,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.87,
+    "score": 1.81,
     "items": [
      {
       "title": "MIT-Experiment: KI-Agenten vertreiben sich auf einer Insel die Zeit mit selbst erfundenen Spielen",
@@ -1221,7 +1228,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.85,
+    "score": 1.79,
     "items": [
      {
       "title": "E195-E2: Embraer-Jet darf autonom starten",
@@ -1234,7 +1241,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.82,
+    "score": 1.76,
     "items": [
      {
       "title": "Stummes Diktieren: Kopfhörer lesen die Lippen",
@@ -1522,7 +1529,7 @@
    "topic": "Sport",
    "source": "Spiegel",
    "ok": true,
-   "items": 5
+   "items": 6
   },
   {
    "topic": "Sport",
