@@ -1,18 +1,11 @@
 {
- "fetchedAt": "2026-12-06T23:19:31+00:00",
+ "fetchedAt": "2026-12-07T07:59:58+00:00",
  "topics": {
   "Welt & Politik": [
    {
-    "sourceCount": 8,
-    "score": 15.99,
+    "sourceCount": 5,
+    "score": 9.58,
     "items": [
-     {
-      "title": "Israel’s Eisenkot announces new government, set to unseat Netanyahu",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3377043/israels-eisenkot-announces-new-government-set-unseat-netanyahu",
-      "source": "South China Morning Post",
-      "date": "2026-12-06T20:01+00:00",
-      "teaser": "Gadi ⁠Eisenkot, the ex-military chief seeking to oust ‌Prime Minister Benjamin Netanyahu, informed Israel’s president on Sunday that he ⁠has formed a government, with ‌a confidence vote expected ‌within days. The parliamentary ⁠vote ⁠of confidence ‌in his new government will ‌determine whether ‌Eise"
-     },
      {
       "title": "Liveblog Nahost: Eisenkot will Israel mit Minderheitsregierung führen",
       "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-eisenkot-will-israel-mit-minderheitsregierung-fuehren-faz-200583539.html",
@@ -21,77 +14,111 @@
       "teaser": "Israels langjähriger Regierungschef Netanjahu steht vor der Ablösung +++ Israelische Armee meldet Tötung des Hamas-Militärchefs im Gazastreifen +++ Steinmeier wirbt in Israel für Zweistaatenlösung +++ alle Entwicklungen im Liveblog"
      },
      {
-      "title": "Israel: Gadi Eisenkot will Minderheitsregierung bilden",
-      "url": "https://www.spiegel.de/ausland/eisenkot-will-israel-mit-minderheitsregierung-fuehren-a-b1750150-7372-4e23-8e8c-f378ec6cf0ac#ref=rss",
+      "title": "Israel: Gadi Eisenkot plant Minderheitsregierung - kann das gutgehen?",
+      "url": "https://www.spiegel.de/ausland/israel-gadi-eisenkot-plant-minderheitsregierung-kann-das-gutgehen-a-e145b38a-bd4d-47a4-8df7-89d5e3f56bb4#ref=rss",
       "source": "Spiegel",
-      "date": "2026-12-06T20:28+01:00",
-      "teaser": "In Israel zeichnet sich ein Machtwechsel ab: Oppositionsführer Gadi Eisenkot will eine Minderheitsregierung bilden – und damit auch Premier Benjamin Netanyahu aus dem Amt drängen. Das kündigte er kurz vor Ablauf einer Frist an."
-     }
-    ]
-   },
-   {
-    "sourceCount": 5,
-    "score": 9.44,
-    "items": [
-     {
-      "title": "Israeli military kills chief of Hamas's armed wing in Gaza strike",
-      "url": "https://www.cbc.ca/news/world/hamas-leader-killed-gaza-strike-israeli-military-9.7449984?cmp=rss",
-      "source": "CBC",
-      "date": "2026-12-06T08:23-05:00",
-      "teaser": "Israel's military said on Sunday it had killed the head of Hamas's armed wing in an overnight strike on Gaza that local residents and medics said had ‌killed six people in total, including two children."
+      "date": "2026-12-07T03:58+01:00",
+      "teaser": "Kurz vor Fristende hat Gadi Eisenkot in Israel eine Regierung präsentiert. Seine Partner eint wenig, schon der erste Streit könnte das Bündnis sprengen. Warum der Ex-Armeechef nicht länger warten wollte."
      },
      {
-      "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
-      "url": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike",
-      "source": "France 24",
-      "date": "2026-12-06T16:37+00:00",
-      "teaser": "Israel's military said on Sunday it had killed the head of Hamas' armed wing, Nafez Sbeih, in an overnight air strike on Gaza City that the militant group said had also killed three ​of its commanders."
-     },
-     {
-      "title": "Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza",
-      "url": "https://www.pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza",
-      "source": "PBS NewsHour",
-      "date": "2026-12-06T10:45-05:00",
-      "teaser": "Nafiz Sobaih was the third leader of Hamas' military wing killed by Israel since the militant group's longtime leader, Yahya Sinwar, was struck in October 2024."
-     }
-    ]
-   },
-   {
-    "sourceCount": 4,
-    "score": 7.98,
-    "items": [
-     {
-      "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+      "title": "Israel's Gadi Eisenkot announces formation of government",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
       "source": "NPR",
-      "date": "2026-12-06T12:13-05:00",
-      "teaser": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war."
-     },
-     {
-      "title": "Skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels",
-      "url": "https://www.thehindu.com/news/international/skyscraper-in-saudi-arabias-capital-hit-by-yemens-houthi-rebels/article71784649.ece",
-      "source": "The Hindu",
-      "date": "2026-12-06T22:17+05:30",
-      "teaser": "December 6 attack on Faisaliah Tower in Riyadh came a day after the Houthis threatened to hit the building as well as the headquarters of state-owned oil giant Aramco."
-     },
-     {
-      "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
-      "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
-      "source": "New York Times",
-      "date": "2026-12-06T23:01+00:00",
-      "teaser": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month."
+      "date": "2026-12-06T17:49-05:00",
+      "teaser": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister."
      }
     ]
    },
    {
     "sourceCount": 4,
-    "score": 7.95,
+    "score": 7.97,
+    "items": [
+     {
+      "title": "Israel’s Eisenkot says ready for minority government to oust Netanyahu",
+      "url": "https://www.thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece",
+      "source": "The Hindu",
+      "date": "2026-12-07T13:05+05:30",
+      "teaser": "Three hours before his mandate was set to expire, Mr. Eisenkot informed President Isaac Herzog that he would bring a government before parliament this week for approval to replace Mr. Netanyahu, Israel’s longest-serving Prime Minister"
+     },
+     {
+      "title": "Israeli opposition leader Eisenkot says he has formed a new government for parliament approval",
+      "url": "https://www.pbs.org/newshour/world/israeli-opposition-leader-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval",
+      "source": "PBS NewsHour",
+      "date": "2026-12-06T15:07-05:00",
+      "teaser": "The Knesset, or parliament, will vote in the coming days on approval of the government, followed by swearing-in and an official handoff of power. The vote must take place within seven days of Eisenkot's notification."
+     },
+     {
+      "title": "Eisenkot says he has formed a government that, pending approval, would oust Israel's Netanyahu",
+      "url": "https://www.cbc.ca/news/world/eisenkot-government-israel-9.7450272?cmp=rss",
+      "source": "CBC",
+      "date": "2026-12-06T14:27-05:00",
+      "teaser": "After weeks of trying to form a coalition to oust Israeli Prime Minister Benjamin Netanyahu, opposition leader Gadi Eisenkot says he has formed a new government for parliament's approval."
+     }
+    ]
+   },
+   {
+    "sourceCount": 4,
+    "score": 7.93,
+    "items": [
+     {
+      "title": "Gambian President Adama Barrow secures third term",
+      "url": "https://www.pbs.org/newshour/world/gambian-president-adama-barrow-secures-third-term",
+      "source": "PBS NewsHour",
+      "date": "2026-12-06T18:14-05:00",
+      "teaser": "Barrow had been criticized for seeking a third presidential term after he had pledged earlier to introduce a two-term limit."
+     },
+     {
+      "title": "Gambia’s Barrow wins third term despite broken term-limit pledge",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/gambias-barrow-wins-third-term-despite-broken-term-limit-pledge?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-07T07:09+00:00",
+      "teaser": "Gambian President Adama Barrow has won a third term, nearly a decade after promising a short transitional presidency."
+     },
+     {
+      "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
+      "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
+      "source": "New York Times",
+      "date": "2026-12-06T21:15+00:00",
+      "teaser": "Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation."
+     }
+    ]
+   },
+   {
+    "sourceCount": 4,
+    "score": 7.75,
+    "items": [
+     {
+      "title": "Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party",
+      "url": "https://www.cbc.ca/news/world/chuck-schumer-retiring-2028-senate-democrats-9.7449986?cmp=rss",
+      "source": "CBC",
+      "date": "2026-12-06T08:21-05:00",
+      "teaser": "New York Sen. Chuck Schumer, after fending off a bid to oust him as the Democratic leader, said Sunday that he will not seek reelection in 2028, making way for generational change after his decades-long run as a dominant force in the party."
+     },
+     {
+      "title": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028",
+      "url": "https://www.thehindu.com/news/international/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028/article71785687.ece",
+      "source": "The Hindu",
+      "date": "2026-12-07T10:31+05:30",
+      "teaser": "Schumer says he's stepping aside while Democrats are in a strong position; says he will use remaining months to push party's economic initiatives"
+     },
+     {
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-06T18:02+00:00",
+      "teaser": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\"."
+     }
+    ]
+   },
+   {
+    "sourceCount": 4,
+    "score": 7.62,
     "items": [
      {
       "title": "F-16 crashed in West Asia after ‘incorrect targeting’ by another U.S. aircraft, military says",
       "url": "https://www.thehindu.com/news/international/f-16-crashed-in-west-asia-after-incorrect-targeting-by-another-us-aircraft-military-says/article71784998.ece",
       "source": "The Hindu",
-      "date": "2026-12-07T04:15+05:30",
+      "date": "2026-12-07T08:54+05:30",
       "teaser": "Chief Pentagon spokesman Sean Parnell said on social media that the Pentagon was no longer going to use the term “friendly fire.”; “Going forward, the Department will use ‘Incorrect Targeting’ to describe the engagement of U.S. or allied forces by friendly units,” he said"
      },
      {
@@ -111,62 +138,89 @@
     ]
    },
    {
-    "sourceCount": 4,
-    "score": 7.83,
+    "sourceCount": 3,
+    "score": 5.97,
     "items": [
      {
-      "title": "Incumbent Gambian President Barrow secures third term after marble count",
-      "url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count",
+      "title": "Malaysia resumes search for missing flight MH370 in a bid to provide ‘closure’ to families",
+      "url": "https://www.france24.com/en/asia-pacific/20261207-malaysia-resumes-search-for-missing-flight-mh370-in-a-bid-to-provide-closure-to-families",
       "source": "France 24",
-      "date": "2026-12-06T16:07+00:00",
-      "teaser": "Gambian President Adama Barrow has won in the nation's presidential election, according to Gambia's electoral commission. His win comes in spite of concerns around rising prices, unemployment, and irregular migration. The leader's success marks his third term as president, following initial appointm"
+      "date": "2026-12-07T06:27+00:00",
+      "teaser": "Malaysia’s transport ministry on Monday said the search for flight MH370, which disappeared over the Southern Indian Ocean in March 2014, had resumed. The search is aimed at “providing closure to the families affected by this tragedy\", the ministry said."
      },
      {
-      "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
-      "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
-      "source": "New York Times",
-      "date": "2026-12-06T21:15+00:00",
-      "teaser": "Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation."
-     },
-     {
-      "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
-      "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
-      "source": "Al Jazeera",
-      "date": "2026-12-06T21:19+00:00",
-      "teaser": "Results show Barrow wins 39 percent of the vote, defeating main opposition candidate Ousainou Darboe."
-     }
-    ]
-   },
-   {
-    "sourceCount": 4,
-    "score": 7.77,
-    "items": [
-     {
-      "title": "Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party",
-      "url": "https://www.cbc.ca/news/world/chuck-schumer-retiring-2028-senate-democrats-9.7449986?cmp=rss",
+      "title": "Families say search for missing MH370 plane resumes",
+      "url": "https://www.cbc.ca/news/world/search-for-missing-mh370-plane-resumes-9.7449971?cmp=rss",
       "source": "CBC",
-      "date": "2026-12-06T08:21-05:00",
-      "teaser": "New York Sen. Chuck Schumer, after fending off a bid to oust him as the Democratic leader, said Sunday that he will not seek reelection in 2028, making way for generational change after his decades-long run as a dominant force in the party."
+      "date": "2026-12-06T08:35-05:00",
+      "teaser": "The search for the wreckage of Malaysia Airlines flight MH370, missing for over 12 years, was resuming on Sunday, families of the victims ‌said, renewing hope for loved ones still waiting for answers."
      },
      {
-      "title": "Chuck Schumer, Senate Democratic Leader, Won’t Seek Re-Election in 2028, Ending a Nearly Half-Century Run",
-      "url": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
-      "source": "New York Times (Politik)",
-      "date": "2026-12-06T20:34+00:00",
-      "teaser": "The New York Democrat refused to commit to leaving until he had secured the post of majority leader for the next Congress, saying he wanted to retire on his own terms."
-     },
-     {
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "date": "2026-12-06T18:02+00:00",
-      "teaser": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\"."
+      "date": "2026-12-07T07:39+00:00",
+      "teaser": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history."
      }
     ]
    },
    {
     "sourceCount": 3,
-    "score": 5.96,
+    "score": 5.86,
+    "items": [
+     {
+      "title": "Malaysia begins second round of migrant repatriations to war-torn Myanmar",
+      "url": "https://www.france24.com/en/asia-pacific/20261207-malaysia-begins-second-round-of-migrant-repatriations-to-war-torn-myanmar",
+      "source": "France 24",
+      "date": "2026-12-07T04:18+00:00",
+      "teaser": "Malaysia began a second round of repatriations to Myanmar on Monday, AFP reported, under a plan that rights groups fear could endanger migrants returned to the war-torn country. AFP counted at least 20 buses entering the Lumut naval base, where the migrants were expected to board Myanmar navy vessel"
+     },
+     {
+      "title": "Malaysia sends nearly 1,500 Myanmar nationals home in new wave of return",
+      "url": "https://www.thehindu.com/news/international/malaysia-sends-nearly-1500-myanmar-nationals-home-in-new-wave-of-return/article71785767.ece",
+      "source": "The Hindu",
+      "date": "2026-12-07T10:51+05:30",
+      "teaser": "The sea-based repatriation is the second in less than three months, as rights groups voice concern that returnees could face persecution"
+     },
+     {
+      "title": "Malaysia sends more Myanmar nationals home in second repatriation round",
+      "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-07T05:15+00:00",
+      "teaser": "The move comes only weeks after the UN's top court found Myanmar guilty of genocide."
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.25,
+    "items": [
+     {
+      "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+      "source": "NPR",
+      "date": "2026-12-06T12:13-05:00",
+      "teaser": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war."
+     },
+     {
+      "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+      "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+      "source": "New York Times",
+      "date": "2026-12-06T23:01+00:00",
+      "teaser": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month."
+     },
+     {
+      "title": "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+      "url": "https://www.pbs.org/newshour/world/skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis",
+      "source": "PBS NewsHour",
+      "date": "2026-12-06T13:34-05:00",
+      "teaser": "The strike on Faisaliah Tower in Riyadh came a day after the Houthis threatened to hit the building as well as the headquarters of state-owned oil giant Aramco."
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.23,
     "items": [
      {
       "title": "Chuck Schumer Announces Retirement After Recent Criticisms From Democrats",
@@ -193,41 +247,14 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.9,
+    "score": 4.58,
     "items": [
      {
-      "title": "Israel’s Eisenkot says ready for minority government to oust Netanyahu",
-      "url": "https://www.thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece",
-      "source": "The Hindu",
-      "date": "2026-12-07T03:39+05:30",
-      "teaser": "Three hours before his mandate was set to expire, Mr. Eisenkot informed President Isaac Herzog that he would bring a government before parliament this week for approval to replace Mr. Netanyahu, Israel’s longest-serving Prime Minister"
-     },
-     {
-      "title": "Israeli opposition leader Eisenkot says he has formed a new government for parliament approval",
-      "url": "https://www.pbs.org/newshour/world/israeli-opposition-leader-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval",
-      "source": "PBS NewsHour",
-      "date": "2026-12-06T15:07-05:00",
-      "teaser": "The Knesset, or parliament, will vote in the coming days on approval of the government, followed by swearing-in and an official handoff of power. The vote must take place within seven days of Eisenkot's notification."
-     },
-     {
-      "title": "Eisenkot says he has formed a government that, pending approval, would oust Israel's Netanyahu",
-      "url": "https://www.cbc.ca/news/world/eisenkot-government-israel-9.7450272?cmp=rss",
+      "title": "Israeli military kills chief of Hamas's armed wing in Gaza strike",
+      "url": "https://www.cbc.ca/news/world/hamas-leader-killed-gaza-strike-israeli-military-9.7449984?cmp=rss",
       "source": "CBC",
-      "date": "2026-12-06T14:27-05:00",
-      "teaser": "After weeks of trying to form a coalition to oust Israeli Prime Minister Benjamin Netanyahu, opposition leader Gadi Eisenkot says he has formed a new government for parliament's approval."
-     }
-    ]
-   },
-   {
-    "sourceCount": 3,
-    "score": 5.74,
-    "items": [
-     {
-      "title": "Eisenkot meldet Regierungsbildung in Israel",
-      "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html",
-      "source": "Tagesschau",
-      "date": "2026-12-06T21:10+01:00",
-      "teaser": "Israel könnte vor einem Machtwechsel stehen: Ex-Militärchef Eisenkot teilte kurz vor Ablauf einer Frist mit, er habe erfolgreich eine Koalition geschmiedet. Um die Regierung Netanjahu abzulösen, muss er ein Vertrauensvotum im Parlament gewinnen."
+      "date": "2026-12-06T08:23-05:00",
+      "teaser": "Israel's military said on Sunday it had killed the head of Hamas's armed wing in an overnight strike on Gaza that local residents and medics said had ‌killed six people in total, including two children."
      },
      {
       "title": "Israel meldet Tötung des Hamas-Militärchefs im Gazastreifen",
@@ -237,51 +264,80 @@
       "teaser": "Das Büro von Premier Netanjahu teilte mit, die israelische Armee habe den Chef des bewaffneten Arms der Hamas, Nafez Sabih, \"ausgeschaltet\". Er soll bei einem Angriff in Gaza-Stadt getötet worden sein."
      },
      {
-      "title": "Gazastreifen: Israel tötet Militärkommandeur der Hamas",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/gazastreifen-nafez-sabih-hamas-schin-bet-luftangriff-gxe",
-      "source": "Zeit",
-      "date": "2026-12-06T11:18+00:00",
-      "teaser": "Israels Armee hat den Militärchef der Hamas, Nafez Sabih, bei einem Luftangriff auf ein Hochhaus in Gaza-Stadt getötet. Insgesamt starben bei dem Angriff sechs Menschen."
+      "title": "Israeli strike kills Hamas military chief in Gaza",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+      "source": "NPR",
+      "date": "2026-12-06T09:55-05:00",
+      "teaser": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.98,
+    "score": 4.0,
     "items": [
      {
-      "title": "Bei Straße von Hormus: Absturz von US-Kampfjet durch eigene Streitkräfte verursacht",
-      "url": "https://www.spiegel.de/ausland/bei-strasse-von-hormus-absturz-von-us-kampfjet-durch-eigene-streitkraefte-verursacht-a-764194bd-728e-46c5-a4c7-749ef629781e#ref=rss",
+      "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+      "source": "NPR",
+      "date": "2026-12-06T15:46-05:00",
+      "teaser": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister."
+     },
+     {
+      "title": "Gadi Eisenkot: What to know about Yashar party leader set to be Israel’s next Prime Minister",
+      "url": "https://www.thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece",
+      "source": "The Hindu",
+      "date": "2026-12-07T13:27+05:30",
+      "teaser": "Gadi Eisenkot, Israel’s 66-year-old former IDF chief and leader of the centrist Yashar party, is poised to unseat Prime Minister Benjamin Netanyahu; know more about the incoming Israel PM"
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.94,
+    "items": [
+     {
+      "title": "Kaja Kallas kritisiert Donald Trump und Jared Kushner für Wladimir-Putin-Lob",
+      "url": "https://www.spiegel.de/ausland/kaja-kallas-kritisiert-donald-trump-und-jared-kushner-fuer-wladimir-putin-lob-a-d9df3926-2db1-4852-9823-572ca244528e#ref=rss",
       "source": "Spiegel",
-      "date": "2026-12-06T23:03+01:00",
-      "teaser": "Die Rede ist von »fehlerhafter Zielerfassung«: Für den Absturz eines eigenen F-16-Kampfflugzeugs nahe der Straße von Hormus ist das US-Militär wohl selbst verantwortlich. Der Pilot konnte sich per Schleudersitz retten."
+      "date": "2026-12-07T02:59+01:00",
+      "teaser": "Ein »Freund« und »Großmeister der Politik«: Der US-Präsident und sein Schwiegersohn sind zuletzt mit lobenden Worten über Wladimir Putin aufgefallen. Die EU-Außenbeauftragte Kaja Kallas schickt nun eine Warnung hinterher."
      },
      {
-      "title": "Irankrieg: US-Militär hat Absturz von F-16-Kampfjet selbst verursacht",
-      "url": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live",
+      "title": "Russland-Beziehungen: Kaja Kallas kritisiert Trump und Kushner nach Äußerungen über Putin",
+      "url": "https://www.zeit.de/politik/2026-12/kaja-kallas-donald-trump-jared-kushner-wladimir-putin-gxe",
       "source": "Zeit",
-      "date": "2026-12-06T23:05+00:00",
-      "teaser": "Eigene Streitkräfte hätten das Kampfflugzeug fehlerhaft als Ziel erfasst, teilt das US-Militär mit. Huthis haben einen Wolkenkratzer in Riad getroffen. Mehr im Liveblog"
+      "date": "2026-12-07T07:13+00:00",
+      "teaser": "Der US-Präsident bezeichnet Wladimir Putin als Freund, der US-Ukraine-Gesandte Jared Kushner nennt ihn einen Großmeister der Politik. Die EU-Außenauftragte widerspricht."
      }
     ]
-   },
+   }
+  ],
+  "Deutschland": [
    {
-    "sourceCount": 2,
-    "score": 3.82,
+    "sourceCount": 6,
+    "score": 11.85,
     "items": [
      {
-      "title": "Brazil court backs law that could cut ex-president Jair Bolsonaro’s 27-year sentence",
-      "url": "https://www.scmp.com/news/world/americas/article/3377041/brazil-court-backs-law-could-cut-ex-president-jair-bolsonaros-27-year-sentence",
-      "source": "South China Morning Post",
-      "date": "2026-12-06T18:14+00:00",
-      "teaser": "Brazil’s Supreme Court on Sunday moved closer to upholding a law that would reduce prison sentences for former president Jair Bolsonaro and others convicted over the 2022 coup attempt. A majority of justices voted to uphold the constitutionality of the law, passed in 2025, which reduces sentences an"
+      "title": "CDU einigt sich auf Zieschang als Kandidatin in Sachsen-Anhalt",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-kandidatin-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-06T22:43+01:00",
+      "teaser": "Kurz vor der Ministerpräsidentenwahl in Sachsen-Anhalt hat sich die CDU offenbar auf eine Kandidatin geeinigt: Die bisherige Innenministerin Zieschang soll nach ARD-Informationen am Dienstag gegen den AfD-Politiker Siegmund antreten."
      },
      {
-      "title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
-      "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
-      "source": "Al Jazeera",
-      "date": "2026-12-06T21:07+00:00",
-      "teaser": "The Dosimetry Law could reduce add-on sentences for crimes against Brazil's democracy, despite Lula's opposition."
+      "title": "Sachsen-Anhalt: CDU benennt eigene Kandidatin für Ministerpräsidentenwahl",
+      "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-benennt-eigene-kandidatin-fuer-ministerpraesidentenwahl-innenministerin-tamara-zieschang-tritt-an-a-ae4b78c4-b331-4a7e-8f9e-5787c605c245#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-12-06T21:35+01:00",
+      "teaser": "Kann sie die Wahl eines AfD-Ministerpräsidenten verhindern? Die CDU schickt bei der Abstimmung in Sachsen-Anhalt nach SPIEGEL-Informationen die bisherige Innenministerin Tamara Zieschang ins Rennen."
+     },
+     {
+      "title": "Sachsen-Anhalt: CDU will Tamara Zieschang für Ministerpräsidentenwahl aufstellen",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/cdu-will-tamara-zieschang-fuer-ministerpraesidentenwahl-aufstellen",
+      "source": "Zeit",
+      "date": "2026-12-07T02:06+00:00",
+      "teaser": "Die CDU hat offenbar eine Kandidatin für die Ministerpräsidentenwahl in Sachsen-Anhalt gefunden: Tamara Zieschang. Sie ist zurzeit Landesministerin für Inneres und Sport."
      }
     ]
    },
@@ -290,100 +346,64 @@
     "score": 3.8,
     "items": [
      {
-      "title": "Trump’s Renaming of California Landmarks for John Wayne Is a ‘Waste of Time,’ Some Say",
-      "url": "https://www.nytimes.com/2026/12/06/us/california-trump-john-wayne-renaming.html",
-      "source": "New York Times (USA)",
-      "date": "2026-12-06T20:54+00:00",
-      "teaser": "President Trump announced plans to rename two California landmarks for John Wayne after local officials voted to remove his name from an airport."
-     },
-     {
-      "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
-      "source": "NPR (Politik)",
-      "date": "2026-12-05T19:28-05:00",
-      "teaser": "President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\""
-     }
-    ]
-   }
-  ],
-  "Deutschland": [
-   {
-    "sourceCount": 5,
-    "score": 9.89,
-    "items": [
-     {
-      "title": "Deutschland Liveblog: CDU will Tamara Zieschang für Ministerpräsidentenwahl in Sachsen-Anhalt aufstellen",
-      "url": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-cdu-will-tamara-zieschang-fuer-ministerpraesidentenwahl-in-sachsen-anhalt-aufstellen-faz-110093143.html",
-      "source": "FAZ",
-      "date": "2026-12-06T21:18+00:00",
-      "teaser": "CDU Sachsen-Anhalt schlägt laut Medienberichten Innenministerin Zieschang vor +++ Müller: „Person, die dem Land dient und im Landtag weithin wählbar ist“ +++ Universität prüft Plagiatsvorwurf gegen BSW-Vize Wittig +++ alle Entwicklungen im Liveblog"
-     },
-     {
-      "title": "CDU einigt sich auf Tamara Zieschang als Kandidatin in Sachsen-Anhalt",
-      "url": "https://www.tagesschau.de/inland/cdu-kandidatin-100.html",
-      "source": "Tagesschau",
-      "date": "2026-12-06T22:43+01:00",
-      "teaser": "Kurz vor der Ministerpräsidentenwahl in Sachsen-Anhalt hat sich die CDU offenbar auf eine Kandidatin geeinigt: Die bisherige Innenministerin Zieschang soll nach ARD-Informationen am Dienstag gegen den AfD-Politiker Siegmund antreten."
-     },
-     {
-      "title": "Sachsen-Anhalt: CDU benennt eigene Kandidatin für Ministerpräsidentenwahl – Innenministerin Tamara Zieschang tritt an",
-      "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-benennt-eigene-kandidatin-fuer-ministerpraesidentenwahl-innenministerin-tamara-zieschang-tritt-an-a-ae4b78c4-b331-4a7e-8f9e-5787c605c245#ref=rss",
+      "title": "Sachsen-Anhalt: CDU-Generalsekretärin Hoppermann droht Siegmund-Unterstützern",
+      "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-generalsekretaerin-franziska-hoppermann-droht-siegmund-unterstuetzern-a-bf0912c7-aa1f-4f0c-81de-e26bcb3f17ee#ref=rss",
       "source": "Spiegel",
-      "date": "2026-12-06T21:35+01:00",
-      "teaser": "Kann sie die Wahl eines AfD-Ministerpräsidenten verhindern? Die CDU schickt bei der Abstimmung in Sachsen-Anhalt nach SPIEGEL-Informationen die bisherige Innenministerin Tamara Zieschang ins Rennen."
-     }
-    ]
-   },
-   {
-    "sourceCount": 3,
-    "score": 3.99,
-    "items": [
-     {
-      "title": "Grünen-Bundesparteitag: Brantner als Co-Vorsitzende wiedergewählt",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/gruene-brantner-vorsitzende-100.html",
-      "source": "Tagesschau",
-      "date": "2026-12-05T19:20+01:00",
-      "teaser": "Die Co-Vorsitzende der Grünen, Franziska Brantner, bleibt an der Spitze ihrer Partei. Auf der Bundesdelegiertenkonferenz in Berlin erhielt sie gut 80 Prozent der Delegiertenstimmen."
+      "date": "2026-12-06T00:08+01:00",
+      "teaser": "Helfen Christdemokraten einem AfD-Politiker an die Macht? Vor der Ministerpräsidentenwahl in Sachsen-Anhalt wendet sich CDU-Generalsekretärin Franziska Hoppermann an ihre Parteikollegen – mit einer deutlichen Warnung."
      },
      {
-      "title": "Die Grünen: Franziska Brantner und Felix Banaszak als Chefs wiedergewählt",
-      "url": "https://www.spiegel.de/politik/deutschland/franziska-brantner-als-gruenenchefin-wiedergewaehlt-a-12da6476-6bcd-4be3-a58a-499b2e3f7774#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-05T18:59+01:00",
-      "teaser": "Mehr als 80 Prozent der Stimmen: Franziska Brantner und Felix Banaszak bleiben Vorsitzende der Grünen. Beim Parteitag wurden sie von den Delegierten im Amt bestätigt."
-     },
-     {
-      "title": "Parteitag der Grünen: Brantner und Banaszak als Grünenvorsitzende wiedergewählt",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/franziska-brantner-gruene-parteivorsitzende-bundesparteitag-berlin-gxe",
-      "source": "Zeit",
-      "date": "2026-12-05T23:13+00:00",
-      "teaser": "Franziska Brantner und Felix Banaszak führen die Grünen für zwei weitere Jahre. Das entschied die Partei mit eindeutiger Mehrheit auf ihrem Parteitag."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.73,
-    "items": [
-     {
-      "title": "Israel: Eisenkot will Israel mit Minderheitsregierung führen",
-      "url": "https://www.sueddeutsche.de/politik/eisenkot-netanjahu-israel-premier-li.3591766",
+      "title": "Sachsen-Anhalt: Ulrich Siegmund will sich nicht verbiegen, oder doch?",
+      "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-ulrich-siegmund-ministerpraesident-afd-landtagswahl-li.3590772",
       "source": "Süddeutsche",
-      "date": "2026-12-06T20:03+00:00",
-      "teaser": "Der Vorsitzende der Mitte-Partei Jaschar teilte Staatspräsident Herzog mit, er habe erfolgreich eine Koalition geschmiedet. Die Abstimmung im Parlament wird binnen Tagen erwartet."
-     },
-     {
-      "title": "Eisenkot will Israel mit Minderheitsregierung führen",
-      "url": "https://www.zdfheute.de/politik/ausland/eisenkot-minderheitsregierung-netanjahu-israel-nahost-100.html",
-      "source": "ZDF",
-      "date": "2026-12-06T20:28+01:00",
-      "teaser": "Gadi Eisenkot will in Israel eine Minderheitsregierung bilden und so Benjamin Netanjahu ablösen. Eisenkot teilte Israels Präsident Herzog mit, er habe eine Koalition geschmiedet."
+      "date": "2026-12-07T05:37+00:00",
+      "teaser": "Der AfD-Politiker wird am Dienstag bei der Wahl des Ministerpräsidenten von Sachsen-Anhalt kandidieren. Dabei hatte Siegmund genau das ohne absolute Mehrheit im Landtag ausgeschlossen."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.4,
+    "score": 3.72,
+    "items": [
+     {
+      "title": "News: Israel, CDU in Sachsen-Anhalt, Urteil im Prozess gegen »White Tiger«",
+      "url": "https://www.spiegel.de/politik/deutschland/news-gadi-eisenkot-will-minderheitsregierung-bilden-cdu-in-sachsen-anhalt-nominiert-tamara-zieschang-urteil-im-prozess-gegen-white-tiger-a-7c9466a9-9026-4f91-b860-816cf7066ded#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-12-07T05:26+01:00",
+      "teaser": "Gadi Eisenkot will Benjamin Netanyahu mit einer Minderheitsregierung ablösen. Die CDU in Sachsen-Anhalt findet eine Siegmund-Gegenkandidatin. Und in Hamburg urteilt das Landgericht über einen mutmaßlichen Onlinemörder. Das ist die Lage am Montagmorgen."
+     },
+     {
+      "title": "Urteil gegen \"White Tiger\" erwartet: Worum es geht",
+      "url": "https://www.zdfheute.de/panorama/kriminalitaet/white-tiger-urteil-prozess-hamburg-100.html",
+      "source": "ZDF",
+      "date": "2026-12-07T05:35+01:00",
+      "teaser": "Im Fall des Online-Sadisten-Netzwerks 764 soll nun in Hamburg gegen den Angeklagten \"White Tiger\" ein Urteil ergehen. Worum es in dem Gerichtsprozess konkret geht - ein Überblick."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.6,
+    "items": [
+     {
+      "title": "Sachsen-Anhalt: Das Wichtigste zur Ministerpräsidentenwahl im Landtag",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/wahl-ministerpraesident-sachsen-anhalt-102.html",
+      "source": "Tagesschau",
+      "date": "2026-12-07T04:09+01:00",
+      "teaser": "Nach der Landtagswahl in Sachsen-Anhalt will AfD-Spitzenkandidat Siegmund Ministerpräsident werden. Ihm fehlen nur drei Stimmen zur Mehrheit, die anderen Parteien suchen Alternativen. Wie wird der Wahltag laufen? Ein Überblick."
+     },
+     {
+      "title": "Newsblog zu den Landtagswahlen: Sachsen-Anhalt: CDU will Zieschang für Ministerpräsidentenwahl nominieren",
+      "url": "https://www.sueddeutsche.de/politik/landtagswahlen-deutschland-sachsen-anhalt-ministerpraesidentenwahl-cdu-kandidat-li.3590083",
+      "source": "Süddeutsche",
+      "date": "2026-12-06T22:00+00:00",
+      "teaser": "Der neue CDU-Vorstand in Sachsen-Anhalt macht den Weg für einen eigenen Kandidaten bei der Wahl zum Ministerpräsidenten frei - und einigt sich auf die Innenministerin."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 2.67,
     "items": [
      {
       "title": "CDU-Landesvorstand öffnet Weg für eigenen Kandidaten in Sachsen-Anhalt",
@@ -403,120 +423,40 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.93,
+    "score": 2.0,
     "items": [
      {
-      "title": "Schlagzeilen",
-      "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
-      "source": "ZDF",
-      "date": "2026-12-06T23:30+01:00",
-      "teaser": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.88,
-    "items": [
-     {
-      "title": "Aktionstag der Linken: Tür auf, Tür zu",
-      "url": "https://www.sueddeutsche.de/politik/vonovia-die-linke-mieten-luigi-pantisano-berlin-li.3591743",
-      "source": "Süddeutsche",
-      "date": "2026-12-06T21:50+00:00",
-      "teaser": "Aktivisten der Linken klingeln bundesweit bei Mietern in Siedlungen des Wohnkonzerns Vonovia. Parteichef Luigi Pantisano vermutet überhöhte Nebenkosten. Der Konzern bestreitet das."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.87,
-    "items": [
-     {
-      "title": "Vogelwild in Elversberg: VfB Stuttgart geht beim Aufsteiger baden",
-      "url": "https://www.swr.de/sport/fussball/vfb-stuttgart-in-elversberg-reaktionen-100.html",
+      "title": "Neue Entwicklungen bei Mercedes und Audi ++ Lkw in Flammen auf Autobahn-Rastplatz ++ Horber Brücke fasziniert ++ Baden-Württemberger stirbt in Lawine ++",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/bw-newsticker-am-morgen-2026-12-07-100.html",
       "source": "SWR",
-      "date": "2026-12-06T22:47+01:00",
-      "teaser": "Der VfB Stuttgart leistet sich in Elversberg schwere individuelle Patzer. In dieser Verfassung wird es schwer zu punkten, stellt VfB-Trainer Sebastian Hoeneß fest."
+      "date": "2026-12-07T08:57+01:00",
+      "teaser": "Kurz und informativ - das Wichtigste für den Morgen und den Tag. Aktuelle Nachrichten für Baden-Württemberg live in unserem SWR Aktuell Newsticker."
      }
     ]
    },
-   {
-    "sourceCount": 1,
-    "score": 1.86,
-    "items": [
-     {
-      "title": "Krieg in Nahost: USA: Kampfjet-Absturz durch eigene Streitkräfte verursacht",
-      "url": "https://www.sueddeutsche.de/politik/liveblog-nahost-iran-news-israel-gaza-absturz-li.3591188",
-      "source": "Süddeutsche",
-      "date": "2026-12-06T21:40+00:00",
-      "teaser": "Vor wenigen Tagen stürzte ein US-Flugzeug in der Nähe der Straße von Hormus ab. Nun macht das US-Militär erstmals Angaben zu der Ursache. Israel tötet Hamas-Kommandeur in Gaza."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.85,
-    "items": [
-     {
-      "title": "Feuer an der A6 bei Hockenheim: Sattelzug brennt vollständig aus",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/mannheim/hockenheim-rastplatz-lkw-brennt-aus-100.html",
-      "source": "SWR",
-      "date": "2026-12-06T22:33+01:00",
-      "teaser": "Auf einer Raststätte an der Autobahn 6 ist der Sattelzug eines Lkw in Brand geraten. Auf der Autobahn kam es deshalb zu Sichtbehinderungen."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.84,
-    "items": [
-     {
-      "title": "Sachsen-Anhalt: Bundes-CDU erhöht Druck auf Landesverband",
-      "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-ministerpraesidentenwahl-cdu-afd-ulrich-siegmund-li.3591528",
-      "source": "Süddeutsche",
-      "date": "2026-12-06T21:24+00:00",
-      "teaser": "Die Parteiführung der Christdemokraten appelliert an die Fraktion in Sachsen-Anhalt, geschlossen gegen die AfD zu stehen."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.83,
-    "items": [
-     {
-      "title": "Handball: Smits 3 Monate nach Geburt wieder auf dem Parkett",
-      "url": "https://www.zdfheute.de/sport/video/xenia-smits-104.html",
-      "source": "ZDF",
-      "date": "2026-12-06T22:16+01:00",
-      "teaser": "Nur dreieinhalb Monate nach der Entbindung steht Xenia Smits schon wieder mit den DHB-Frauen auf dem Parkett."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.77,
-    "items": [
-     {
-      "title": "Israel: „Ich werde die volle Verantwortung für die Folgen übernehmen“",
-      "url": "https://www.sueddeutsche.de/politik/israel-gadi-eisenkot-minderheitsregierung-frank-walter-steinmeier-li.3590867",
-      "source": "Süddeutsche",
-      "date": "2026-12-06T20:31+00:00",
-      "teaser": "Just während des Besuchs von Bundespräsident Frank-Walter Steinmeier verkündet Gadi Eisenkot, eine Minderheitsregierung bilden zu wollen. Doch sind viele Details noch offen, fest steht nur: Israels künftige Regierung wird fragil."
-     }
-    ]
-   }
-  ],
-  "Polen": [
    {
     "sourceCount": 1,
     "score": 1.98,
     "items": [
      {
-      "title": "Tygodniowy flesz - terminy, wskaźniki, stawki: 7 – 13 grudnia 2026 r.",
-      "url": "https://pro.rp.pl/kalendarium/art45596151-tygodniowy-flesz-terminy-wskazniki-stawki-7-13-grudnia-2026-r",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-07T00:07+01:00",
-      "teaser": "Najważniejsze terminy na ten tydzień. Aktualne wskaźniki i stawki - informacje przydatne dla księgowych, podatników i kadrowych. Jakie akty prawne wchodzą w życie."
+      "title": "Umfrage: Gesetzlich Versicherte warten 14 Tage auf Facharzttermin",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/umfrage-facharzttermine-wartezeit-krankenversicherungen-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-07T08:44+01:00",
+      "teaser": "Die Wartezeit für einen Termin beim Facharzt hat sich für gesetzlich Versicherte verlängert: von im Schnitt zehn auf 14 Tage. Das ist das Ergebnis einer Umfrage der gesetzlichen Krankenkassen. Diese fordern Reformen."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.98,
+    "items": [
+     {
+      "title": "Parteitag der Grünen: „Sie, Herr Merz, würden das mit Ihrem Nervenkostüm nie aushalten“",
+      "url": "https://www.faz.net/aktuell/politik/inland/nach-chaos-beginn-wie-banaszak-und-brantner-den-gruenen-parteitag-in-griff-kriegten-accg-201749437.html",
+      "source": "FAZ",
+      "date": "2026-12-07T07:43+00:00",
+      "teaser": "Die Vorsitzenden der Grünen mussten auf dem Parteitag Chaos bändigen und Wogen glätten. Und nebenbei für ihre Wiederwahl werben. Zum Beispiel mit Kritik am Kanzler."
      }
     ]
    },
@@ -525,141 +465,208 @@
     "score": 1.97,
     "items": [
      {
-      "title": "Strategia Citi Handlowy na lata 2027–2029: globalny bank dla polskich firm i inwestorów ze świata",
-      "url": "https://www.rp.pl/banki/art45590631-strategia-citi-handlowy-na-lata-2027-2029-globalny-bank-dla-polskich-firm-i-inwestorow-ze-swiata",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-07T00:00+01:00",
-      "teaser": "Citi Handlowy chce być partnerem numer 1 dla firm z międzynarodowymi potrzebami i aspiracjami. Zamierza kontynuować wspieranie dużych inwestycji w Polsce w obszarze obronności i energetyki oraz pomagać polskim firmom w ekspansji zagranicznej. W 2029 roku bank zakłada ROE około 18% oraz wypłatę co na"
+      "title": "Lanz und Precht über die Arbeitswelt",
+      "url": "https://www.zdfheute.de/video/lup-arbeit-video-100.html",
+      "source": "ZDF",
+      "date": "2026-12-07T08:38+01:00",
+      "teaser": "In der aktuellen Podcast-Folge sprechen Markus Lanz und Richard David Precht über Sinn und soziale Funktion von Büro- und Verwaltungsjobs."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.86,
+    "score": 1.97,
     "items": [
      {
-      "title": "Robotyzacja jako element polityki demograficznej",
-      "url": "https://cyfrowa.rp.pl/technologie/art45596781-robotyzacja-jako-element-polityki-demograficznej",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-06T22:41+01:00",
-      "teaser": "Starzejące się społeczeństwo oznacza mniej pracowników. Nie musi jednak oznaczać mniejszej produkcji - pod warunkiem że część zadań przejmą maszyny - pisze Patryk Szymczak, założyciel Si Robotics."
+      "title": "60-jähriger Deutscher stirbt bei Lawinenabgang in den Vorarlberger Alpen",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/friedrichshafen/deutscher-stirbt-bei-lawinenabgang-in-oesterreichischen-alpen-100.html",
+      "source": "SWR",
+      "date": "2026-12-07T08:36+01:00",
+      "teaser": "Im Vorarlberger Skiort Gargellen sind zwei deutsche Skitourengeher von einer Lawine erfasst worden. Einer überlebte das Unglück nicht, ein anderer konnte sich selbst befreien."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.82,
+    "score": 1.97,
     "items": [
      {
-      "title": "Niemowlę z obrażeniami głowy. Sąd zdecydował o aresztowaniu rodziców",
-      "url": "https://wiadomosci.gazeta.pl/polska/7,198073,33167113,niemowle-z-obrazeniami-glowy-sad-zdecydowal-o-aresztowaniu.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "title": "Flugzeugabsturz und verunglückte Wanderer: Katastropheneinsätze für die Bergwacht am Feldberg",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/freiburg/bergwacht-uebt-katastropheneinsatz-am-feldberg-100.html",
+      "source": "SWR",
+      "date": "2026-12-07T08:41+01:00",
+      "teaser": "Die Bergwacht hat am Wochenende am Feldberg ein fiktives Winter-Katastrophenszenario geübt. So liefen die Einsätze in höchster Not bei Starkregen, Orkanböen und extremer Kälte."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.96,
+    "items": [
+     {
+      "title": "Deutschland Liveblog: BSW lehnt CDU-Kandidatin Zieschang ab",
+      "url": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-bsw-lehnt-cdu-kandidatin-zieschang-ab-faz-110093143.html",
+      "source": "FAZ",
+      "date": "2026-12-07T07:32+00:00",
+      "teaser": "Wittig: Amtierende Ministerin ist ungeeignet als Ministerpräsidentin von Sachsen-Anhalt +++ Müller: „Person, die dem Land dient und im Landtag weithin wählbar ist“ +++ alle Entwicklungen im Liveblog"
+     }
+    ]
+   }
+  ],
+  "Polen": [
+   {
+    "sourceCount": 1,
+    "score": 2.0,
+    "items": [
+     {
+      "title": "Nowe stawki podatków dla księży na 2027 r. Nawet ponad 9,7 tys. zł rocznie",
+      "url": "https://www.rp.pl/podatki/art45597351-nowe-stawki-podatkow-dla-ksiezy-na-2027-r-nawet-ponad-9-7-tys-zl-rocznie",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-07T08:58+01:00",
+      "teaser": "Minister Finansów i Gospodarki ogłosił nowe kwartalne stawki ryczałtu od przychodu proboszczów i wikariuszy, które będą obowiązywać w 2027 r. Opublikowane w „Monitorze Polskim” rozporządzenie przewiduje podwyżki we wszystkich progach — najwyższy roczny podatek przekroczy 9700 zł."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.99,
+    "items": [
+     {
+      "title": "Nowy terminal na JFK. „W Nowym Jorku rozpoczyna się złota era podróży lotniczych”",
+      "url": "https://turystyka.rp.pl/lotniska/art45597541-nowy-terminal-na-jfk-w-nowym-jorku-rozpoczyna-sie-zlota-era-podrozy-lotniczych",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-07T08:55+01:00",
+      "teaser": "Na lotnisku Johna F. Kennedy’ego w Nowym Jorku po czterech latach budowy otwarto pierwszą część nowego Terminalu 6. Inwestycja o wartości 4,2 miliarda dolarów ma poprawić obsługę ruchu międzynarodowego. Z terminalu będzie korzystać 15 linii lotniczych."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.98,
+    "items": [
+     {
+      "title": "Popularne ładowarki wycofane ze sprzedaży. Jest wyrok sądu w sporze Ankera z Philipsem",
+      "url": "https://cyfrowa.rp.pl/smartfony/art45597511-popularne-ladowarki-wycofane-ze-sprzedazy-jest-wyrok-sadu-w-sporze-ankera-z-philipsem",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-07T08:43+01:00",
+      "teaser": "Anker przegrał z Philipsem w sporze patentowym dotyczącym urządzeń wykorzystujących standardy Qi i produktów kompatybilnych z systemem MagSafe. W efekcie wybrane ładowarki bezprzewodowe Ankera zostaną wycofane ze sprzedaży w Niemczech i kilku innych krajach w Europie, pisze serwis ITHardware.pl"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "Eisenkot ogłasza utworzenie rządu w Izraelu. Media: Walka dopiero się zaczyna",
+      "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33167346,eisenkot-oglasza-utworzenie-rzadu-w-izraelu-media-walka-dopiero.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
       "source": "Gazeta Wyborcza",
-      "date": "2026-12-06T21:13+00:00",
-      "teaser": "Sąd w Łodzi zadecydował w niedzielę o zastosowaniu trzymiesięcznego aresztu wobec ojca i matki czteromiesięcznego chłopca, który trafił do szpitala z poważnymi, zagrażającymi życiu obrażeniami głowy."
+      "date": "2026-12-07T07:41+00:00",
+      "teaser": "Lider partii Jaszar Gadi Eisenkot zdecydował się na ryzykowny manewr i ogłosił powołanie nowego gabinetu w Izraelu. Choć były szef sztabu generalnego armii ma szansę odsunąć od władzy Benjamina Netanjahu, to izraelscy publicyści ostrzegają przed wysoką ceną tego kompromisu."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.8,
+    "score": 1.96,
     "items": [
      {
-      "title": "Lekcja z upadku Weil Gotshal & Manges",
-      "url": "https://www.rp.pl/w-kancelariach/art45549551-lekcja-z-upadku-weil-gotshal-manges",
+      "title": "Od warsztatów perfumeryjnych po zwiedzanie toalet – co turyści planują w 2027 roku",
+      "url": "https://turystyka.rp.pl/nowe-trendy/art45597461-od-warsztatow-perfumeryjnych-po-zwiedzanie-toalet-co-turysci-planuja-w-2027-roku",
       "source": "Rzeczpospolita",
-      "date": "2026-12-06T21:56+01:00",
-      "teaser": "Jak uniknąć rozpadu dużej kancelarii? Partnerzy polskich firm prawniczych stawiają diagnozę: rozsądne wynagradzanie partnerów i ich zespołów, wspólna wizja firmy i wychowanie następców."
+      "date": "2026-12-07T08:33+01:00",
+      "teaser": "W 2027 roku najlepsze wspomnienia z podróży będą pochodzić z warsztatów perfumeryjnych, wizyty w browarze, spotkania z pszczelarzem czy partyjki Schafkopfa. Do lamusa odchodzi też „holidaymaxxing”, czyli intensywne, zaplanowane co do minuty wakacje – mówi raport „Hidden Trends”."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.77,
+    "score": 1.94,
     "items": [
      {
-      "title": "Izrael przed zmianą władzy. Gadi Eisenkot utworzył rząd",
-      "url": "https://www.rp.pl/polityka/art45596611-izrael-przed-zmiana-wladzy-gadi-eisenkot-utworzyl-rzad",
+      "title": "Przełomowe odkrycie. Polscy archeolodzy potwierdzili istnienie tajemniczego króla",
+      "url": "https://www.rp.pl/archeologia/art45597481-przelomowe-odkrycie-polscy-archeolodzy-potwierdzili-istnienie-tajemniczego-krola",
       "source": "Rzeczpospolita",
-      "date": "2026-12-06T21:34+01:00",
-      "teaser": "Gadi Eisenkot zdołał porozumieć się w sprawie utworzenia nowego rządu, który ma połączyć ugrupowania z różnych stron sceny politycznej. Do odsunięcia Benjamina Netanjahu od władzy potrzebne będzie jeszcze wotum zaufania Knesetu."
+      "date": "2026-12-07T08:20+01:00",
+      "teaser": "Dokument odnaleziony przez polskich archeologów potwierdza, że król Qaszqasz był postacią historyczną. Rękopis z przełomu XVI i XVII wieku odkryty w Sudanie pozwala również lepiej poznać funkcjonowanie średniowiecznego królestwa Dongoli w okresie postępującej islamizacji."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.74,
+    "score": 1.94,
     "items": [
      {
-      "title": "Samolot Departamentu Sprawiedliwości USA w Moskwie. Nie wiadomo, kto był na pokładzie",
-      "url": "https://www.rp.pl/polityka/art45596641-samolot-departamentu-sprawiedliwosci-usa-w-moskwie-nie-wiadomo-kto-byl-na-pokladzie",
+      "title": "Szczucki o słowach Kaczyńskiego: Nikt procesowo nie udowodnił zamachu w Smoleńsku",
+      "url": "https://www.rp.pl/polityka/art45597491-szczucki-o-slowach-kaczynskiego-nikt-procesowo-nie-udowodnil-zamachu-w-smolensku",
       "source": "Rzeczpospolita",
-      "date": "2026-12-06T21:14+01:00",
-      "teaser": "Amerykański samolot rządowy Boeing 757-200 wylądował w niedzielę wieczorem w Moskwie, a nieco ponad godzinę później odleciał z powrotem na Łotwę. Maszyna należy do rządu USA i jest wykorzystywana przez Departament Sprawiedliwości. Nie wiadomo, kto znajdował się na jej pokładzie ani jaki był cel wizy"
+      "date": "2026-12-07T08:19+01:00",
+      "teaser": "- Jako prawnik uważam, że takich spraw nie należy przyjmować na wiarę – powiedział w radiu RMF FM Krzysztof Szczucki, poseł Rozwój Plus. Tak skomentował wypowiedź Jarosława Kaczyńskiego w wywiadzie dla „Rzeczpospolitej”, mówiąc, że nikt procesowo nie udowodnił, ze doszło do zamachu w Smoleńsku."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.7,
+    "score": 1.93,
     "items": [
      {
-      "title": "Główny rywal Netanjahu poinformował prezydenta Izraela o utworzeniu rządu",
-      "url": "https://wiadomosci.gazeta.pl/polityka/7,198013,33167117,glowny-rywal-netanjahu-poinformowal-prezydenta-o-utworzeniu.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "source": "Gazeta Wyborcza",
-      "date": "2026-12-06T19:43+00:00",
-      "teaser": "Lider partii Jaszar Gadi Eisenkot poinformował prezydenta Izraela, że udało mu się sformować rząd."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.69,
-    "items": [
-     {
-      "title": "Amerykański samolot rządowy wylądował w Moskwie. Po godzinie odleciał",
-      "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33167114,amerykanski-samolot-rzadowy-wyladowal-w-moskwie-po-godzinie.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "source": "Gazeta Wyborcza",
-      "date": "2026-12-06T19:38+00:00",
-      "teaser": "Amerykańskie władze nie podają informacji o żadnej wizycie przedstawicieli amerykańskiej administracji w Moskwie. Samolot, który wyleciał w niedzielę z Rygi, zatrzymał się w Moskwie na około godzinę."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.67,
-    "items": [
-     {
-      "title": "Andrzej Duda wesprze ruch Mateusza Morawieckiego. Rozwój Plus szykuje się na wybory",
-      "url": "https://www.rp.pl/polityka/art45596431-andrzej-duda-wesprze-ruch-mateusza-morawieckiego-rozwoj-plus-szykuje-sie-na-wybory",
+      "title": "Tomasz Gawlik: JSW musi być niezależne od rynkowych wahań",
+      "url": "https://energia.rp.pl/wegiel/art45597471-tomasz-gawlik-jsw-musi-byc-niezalezne-od-rynkowych-wahan",
       "source": "Rzeczpospolita",
-      "date": "2026-12-06T20:21+01:00",
-      "teaser": "Były prezydent Andrzej Duda zaangażuje się w prace programowe Rozwoju Plus, inicjatywy politycznej Mateusza Morawieckiego. Były premier wyraził nadzieję, że ta współpraca doprowadzi „obóz patriotyczny, ruch Rozwój Plus, do zwycięstwa w 2027 roku i odsunięcia fatalnego rządu od władzy”."
+      "date": "2026-12-07T08:09+01:00",
+      "teaser": "Chcemy zbudować model działalności JSW, który pozwoli spółce funkcjonować także w mniej sprzyjających warunkach rynkowych, a okresy dobrej koniunktury wykorzystywać do odbudowy bufora gotówkowego, ograniczania zadłużenia i finansowania rozwoju - mówi Tomasz Gawlik, p.o. prezesa JSW."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.65,
+    "score": 1.93,
     "items": [
      {
-      "title": "Wpadka Trumpa na forum bezpieczeństwa. Mówił o wyborczym zwycięstwie republikanów",
-      "url": "https://www.rp.pl/polityka/art45596481-wpadka-trumpa-na-forum-bezpieczenstwa-mowil-o-wyborczym-zwyciestwie-republikanow",
+      "title": "Wokół Polski firmy kurierskie konsolidują się",
+      "url": "https://logistyka.rp.pl/firmy/art45597431-wokol-polski-firmy-kurierskie-konsoliduja-sie",
       "source": "Rzeczpospolita",
-      "date": "2026-12-06T20:08+01:00",
-      "teaser": "Donald Trump przekonywał, że republikanie odnieśli wielkie zwycięstwo w wyborach 3 listopada i dzięki temu uratowali Amerykę. Po słowach prezydenta na sali zapadła cisza."
+      "date": "2026-12-07T08:07+01:00",
+      "teaser": "Na północ i na południe od Polski dochodzi do konsolidacji firm kurierskich. Rynek wymaga mocnych graczy, zdolnych do inwestycji w punkty odbioru poza domem."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.64,
+    "score": 1.92,
     "items": [
      {
-      "title": "Łukasz Kupis: Notariusz i maszyna, która nie myśli",
-      "url": "https://www.rp.pl/rzecz-o-prawie/art45566411-lukasz-kupis-notariusz-i-maszyna-ktora-nie-mysli",
+      "title": "Chwilowe okno dla unijnych sprzedawców",
+      "url": "https://logistyka.rp.pl/produkty-i-uslugi/art45597401-chwilowe-okno-dla-unijnych-sprzedawcow",
       "source": "Rzeczpospolita",
-      "date": "2026-12-06T20:03+01:00",
-      "teaser": "Sztuczna inteligencja nie rozumie aktu notarialnego. Przewiduje tylko, jakie słowo powinno paść jako następne. Kto o tym zapomni, może zapłacić za błąd, którego nie popełnił osobiście, ale za który odpowiada w całości. W oczekiwaniu na rekomendacje samorządu proponuję dekalog."
+      "date": "2026-12-07T08:02+01:00",
+      "teaser": "Cła i opłaty dla paczek małej wartości spoza Unii Europejskiej przyhamowały import, ale już widać, że chińskie firmy zmieniają model logistyki, aby obciążenia nie uderzały w konsumentów."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.92,
+    "items": [
+     {
+      "title": "Niemiecka prasa: Chadecja nad przepaścią, chaos służy AfD",
+      "url": "https://www.dw.com/pl/niemiecka-prasa-chadecja-nad-przepaścią-chaos-służy-afd/a-80153930?maca=pol-rss-pol-all-1492-xml-mrss",
+      "source": "Deutsche Welle (Polen)",
+      "date": "2026-12-07T07:05+00:00",
+      "teaser": "Niemiecka prasa ocenia, że brak jedności chadeków stwarza ryzyko, że władzę w Saksonii-Anhalcie przejmie kandydat skrajnie prawicowej AfD."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.91,
+    "items": [
+     {
+      "title": "Atak na obywatela Ukrainy w warszawskim tramwaju. 26-latka usłyszała zarzuty",
+      "url": "https://www.rp.pl/przestepczosc/art45597311-atak-na-obywatela-ukrainy-w-warszawskim-tramwaju-26-latka-uslyszala-zarzuty",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-07T07:57+01:00",
+      "teaser": "Warszawscy policjanci zatrzymali kobietę, która miała uderzyć i znieważyć obywatela Ukrainy z powodu jego narodowości. Do zdarzenia doszło w tramwaju na Bemowie. Podejrzanej grozi do trzech lat pozbawienia wolności."
      }
     ]
    }
@@ -667,34 +674,34 @@
   "Wirtschaft & Börse": [
    {
     "sourceCount": 3,
-    "score": 3.51,
+    "score": 5.92,
     "items": [
      {
-      "title": "Mercedes-Benz will alle deutschen Werke erhalten",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html",
-      "source": "Tagesschau",
-      "date": "2026-12-05T18:24+01:00",
-      "teaser": "Seit Wochen gibt es Streit bei Mercedes-Benz: Das Unternehmen will sparen, die Arbeitnehmer sind besorgt. Auch Werksschließungen standen zuletzt im Raum. Die sind nun vom Tisch. Beide Seiten einigten sich auf einen Kompromiss. Wie sieht er aus?"
+      "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+      "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+      "source": "The Guardian",
+      "date": "2026-12-06T14:39+00:00",
+      "teaser": "Move prompted by popularity of global retail trading apps and 24-hour dealing in assets such as crypto and FX The ringing of the opening and closing bell has marked the start and end of trading on Wall Street for more than 100 years . But those chimes will become less significant as the US stock mar"
      },
      {
-      "title": "Mercedes schafft 35-Stunden-Woche befristet ab und schließt dafür keine deutschen Werke",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/mercedes-schafft-die-35-stunden-woche-befristet-ab-und-schliesst-dafuer-keine-deutschen-werke-a-2f3c5300-7e8d-43ed-a409-51c042c1a8ae#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-05T17:40+01:00",
-      "teaser": "Seit Monaten tobt bei Mercedes ein harter Konflikt. Nun haben sich Konzern, Betriebsrat und IG Metall geeinigt. Was jetzt gilt und warum die Gewerkschaft zumindest vorübergehend einen ihrer größten Erfolge opfert."
+      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-07T04:25+00:00",
+      "teaser": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day."
      },
      {
-      "title": "Autoindustrie: Mercedes-Benz will alle Werke in Deutschland erhalten",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/mercedes-benz-will-alle-werke-in-deutschland-erhalten",
-      "source": "Zeit",
-      "date": "2026-12-05T17:25+00:00",
-      "teaser": "Mercedes-Benz und die Arbeitnehmerseite haben einen Streit um Arbeitskosten beendet. Um alle deutschen Standorte zu erhalten, werden Beschäftigte mehr arbeiten."
+      "title": "Wall Street begins 23-hour trading",
+      "url": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "date": "2026-12-07T07:01+00:00",
+      "teaser": "Start of US stock exchange activity moves up to Asia morning"
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.08,
+    "score": 2.35,
     "items": [
      {
       "title": "Handel attestiert Weihnachtsgeschäft ‌»Startschwierigkeiten«",
@@ -713,139 +720,132 @@
     ]
    },
    {
-    "sourceCount": 2,
-    "score": 2.96,
-    "items": [
-     {
-      "title": "Kryptowährung: War’s das jetzt für den Bitcoin?",
-      "url": "https://www.zeit.de/geld/2026-12/bitcoin-kurs-absturz-krise-ki-sicherheit",
-      "source": "Zeit",
-      "date": "2026-12-05T15:57+00:00",
-      "teaser": "Der Bitcoin ist binnen einer Woche um 25 Prozent abgestürzt. Anleger fürchten um die Sicherheit ihrer digitalen Vermögen. Denn die Kryptowährung ist verwundbar."
-     },
-     {
-      "title": "Kryptowährung: Nach zeitweiser Panik und Absturz unter 41.000 Dollar: Wie sicher ist der Bitcoin noch?",
-      "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/bitcoin-wie-sicher-ist-die-kryptowaehrung-wirklich/100275016.html",
-      "source": "Handelsblatt",
-      "date": "2026-12-06T10:48+00:00",
-      "teaser": "Die Verunsicherung am Kryptomarkt ist so groß wie lange nicht mehr. Eines der wichtigsten Verkaufsargumente für den Bitcoin steht infrage – zu Recht?"
-     }
-    ]
-   },
-   {
     "sourceCount": 1,
-    "score": 1.89,
+    "score": 1.99,
     "items": [
      {
-      "title": "UK’s online creators risk losing audience trust by flouting ad rules, report warns",
-      "url": "https://www.theguardian.com/media/2026/dec/06/online-creators-risk-losing-audience-trust-by-flouting-ad-rules-report-warns",
-      "source": "The Guardian",
-      "date": "2026-12-06T22:00+00:00",
-      "teaser": "Exclusive: While 2026 was a bumper year for influencer profits, impact of AI and online harassment has taken a toll Online creators risk losing their audiences’ trust by flouting advertising rules despite 2026 being a bumper year for them, according to a report. The Downing Street reception row asid"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.86,
-    "items": [
-     {
-      "title": "Sachsen-Anhalt: CDU schlägt offenbar Zieschang für Ministerpräsidentenwahl vor",
-      "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-cdu-schlaegt-offenbar-zieschang-fuer-ministerpraesidentenwahl-vor/100275494.html",
-      "source": "Handelsblatt",
-      "date": "2026-12-06T21:35+00:00",
-      "teaser": "Am Dienstag kommt in Magdeburg der Landtag zusammen, um einen Ministerpräsidenten zu wählen. Ulrich Siegmund von der AfD hat nun drei Gegenkandidatinnen."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.85,
-    "items": [
-     {
-      "title": "Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu",
-      "url": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
-      "source": "Financial Times",
-      "date": "2026-12-06T21:30+00:00",
-      "teaser": "Former military chief’s plan to be put to a Knesset vote in move that could herald end of current prime minister’s long tenure as leader"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.85,
-    "items": [
-     {
-      "title": "Crashed US F-16 was mistakenly shot down by American aircraft",
-      "url": "https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "date": "2026-12-06T21:28+00:00",
-      "teaser": "Military says pilot is in good condition after friendly fire incident over Strait of Hormuz"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.83,
-    "items": [
-     {
-      "title": "Brazil’s Supreme Court clears path for possible cut to Bolsonaro’s sentence",
-      "url": "https://www.ft.com/content/84ff22a1-6ee0-4362-b1ac-3bd3fcdb6f5e?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "date": "2026-12-06T21:13+00:00",
-      "teaser": "Justices affirm coup-related law that could shave years off prison terms of former president and his supporters"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.76,
-    "items": [
-     {
-      "title": "After Four Messy Years, Kohl’s Finally Picks Up the Clutter",
-      "url": "https://www.nytimes.com/2026/12/06/business/kohls-holiday-shopping-chief-executive.html",
-      "source": "New York Times",
-      "date": "2026-12-06T20:30+00:00",
-      "teaser": "Michael Bender, the chief executive, has returned the department store to growth by tidying stores and getting back to basics."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.72,
-    "items": [
-     {
-      "title": "Israel: Eisenkot meldet Regierungsbildung – Schritt zur Ablösung Netanjahus",
-      "url": "https://www.handelsblatt.com/politik/international/israel-eisenkot-meldet-regierungsbildung-schritt-zur-abloesung-netanjahus/100275484.html",
-      "source": "Handelsblatt",
-      "date": "2026-12-06T19:55+00:00",
-      "teaser": "Israels langjähriger Regierungschef Netanjahu steht vor der Ablösung. Ex-Militärchef Eisenkot will eine Minderheitsregierung bilden – welche Rollen spielen arabische Abgeordnete?"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.64,
-    "items": [
-     {
-      "title": "Ladendiebstahl : »Dann klaue ich eben ein bisschen was«",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/ladendiebstahl-rewe-supermarkt-geschaeftsfuehrung-lebensmittel",
-      "source": "Zeit",
-      "date": "2026-12-06T19:03+00:00",
-      "teaser": "Noch nie sei in seinen Supermärkten so viel gestohlen worden, sagt Sulaf Ahmed, Inhaber von drei Rewe-Märkten in Berlin. Die Diebe kommen aus der Mitte der Gesellschaft."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.62,
-    "items": [
-     {
-      "title": "The powerful figures and detail behind Man City deception - over 958 pages",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+      "title": "'You do you' - three ways to stop overspending in December",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "date": "2026-12-06T18:46+00:00",
-      "teaser": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches."
+      "date": "2026-12-07T07:51+00:00",
+      "teaser": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.98,
+    "items": [
+     {
+      "title": "Stuhl miT Rollen: Monobloc auf Reisen",
+      "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/monobloc-auf-rollen-mschf-gibt-dem-plastik-klassiker-ein-upgrade-accg-201736287.html",
+      "source": "FAZ",
+      "date": "2026-12-07T07:47+00:00",
+      "teaser": "Der meistverkaufte Stuhl der Welt hat schon so einiges mitgemacht. Nun hat ihm ein New Yorker Künstlerkollektiv auch noch Rollen verpasst."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.98,
+    "items": [
+     {
+      "title": "Kolumne „Hanks Welt“: Ewiges Leben, aber ohne Kinder",
+      "url": "https://www.faz.net/aktuell/wirtschaft/hanks-welt/geburtenrueckgang-weltweit-warum-immer-weniger-menschen-kinder-wollen-accg-201741113.html",
+      "source": "FAZ",
+      "date": "2026-12-07T07:45+00:00",
+      "teaser": "Selbst in Entwicklungsländern bekommen die Menschen weniger Nachwuchs. Eine Gesellschaft ohne Nachkommen führt zu Widersprüchen."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "UK housing market ‘subdued’ despite first monthly rise since June – business live",
+      "url": "https://www.theguardian.com/business/live/2026/dec/07/uk-housing-market-subdued-prices-rise-lloyds-stock-markets-ftse-pound-latest-news-updates",
+      "source": "The Guardian",
+      "date": "2026-12-07T07:37+00:00",
+      "teaser": "Rolling coverage of the latest economic and financial news, as Lloyds reports a small rise in UK house prices last month House prices in the capital are more than 5% below their record high, Lloyds reports. It says that in London, the average property now costs £524,530, around -5.1% below the peak "
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.96,
+    "items": [
+     {
+      "title": "Business-Ticker: Bitcoin erholt sich vom Preisrutsch – Kurs über 48.000 Dollar",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-bitcoin-erholt-sich-nach-preisrutsch-auf-ueber-48-000-dollar-faz-200452404.html",
+      "source": "FAZ",
+      "date": "2026-12-07T07:33+00:00",
+      "teaser": "Großes Auftragsminus in der deutschen Industrie +++ TSMC investiert 100 Milliarden Dollar in den USA +++ alle Neuigkeiten im Unternehmen-Liveblog"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.95,
+    "items": [
+     {
+      "title": "Einkommen: Anteil der Niedriglohnjobs gesunken",
+      "url": "https://www.handelsblatt.com/finanzen/einkommen-anteil-der-niedriglohnjobs-gesunken/100275567.html",
+      "source": "Handelsblatt (Finanzen)",
+      "date": "2026-12-07T07:23+00:00",
+      "teaser": "Im April 2026 arbeiteten weniger Menschen im Niedriglohnbereich als noch 2025. Grund dafür ist der gestiegene Mindestlohn. Zwischen den Geschlechtern kam es zu einer auffälligen Entwicklung."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.94,
+    "items": [
+     {
+      "title": "Von Pattinson bis Schwarzer: Fünf Köpfe, auf die Sie diese Woche achten sollten",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/robert-pattinson-alice-schwarzer-und-co-diese-koepfe-praegen-die-woche-accg-201734391.html",
+      "source": "FAZ",
+      "date": "2026-12-07T07:14+00:00",
+      "teaser": "Von der Feministin Alice Schwarzer bis zum neuen James-Bond-Darsteller Robert Pattinson: Wer von Montag bis Sonntag eine Rolle spielt – und warum."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.94,
+    "items": [
+     {
+      "title": "EU-Parlament: Die Deutsche Börse soll die Kapitalmarktunion nicht ausbremsen",
+      "url": "https://www.faz.net/aktuell/wirtschaft/kapitalmarktunion-europaparlament-stellt-sich-gegen-ausnahmen-fuer-deutsche-boerse-accg-201734053.html",
+      "source": "FAZ",
+      "date": "2026-12-07T07:13+00:00",
+      "teaser": "Die Kapitalunion soll Start-ups in Europa halten und Privatanlegern das Handeln mit Aktien erleichtern. Die EU-Staaten aber bremsen. Nun geht das Europarlament auf Konfrontationskurs."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.91,
+    "items": [
+     {
+      "title": "Steuern: Wie Sie Ihre Erbschaft anzeigen müssen und wann Strafen drohen",
+      "url": "https://www.handelsblatt.com/finanzen/steuern-recht/recht/finanzamt-diese-zehn-teuren-fehler-sollten-erben-vermeiden/100233322.html",
+      "source": "Handelsblatt (Finanzen)",
+      "date": "2026-12-07T06:58+00:00",
+      "teaser": "Schon um die Frage, wann man eine Erbschaftsteuererklärung erstellen muss, gibt es viel Unsicherheit. Komplex kann es mit Immobilien werden. Diese zehn Fehler sollten Sie vermeiden."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.88,
+    "items": [
+     {
+      "title": "Marktbericht: Fed-Zinsentscheid macht Anleger unruhig",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-07T07:30+01:00",
+      "teaser": "Vor dem Zinsentscheid der US-Notenbank am Mittwoch bleiben die Anleger zurückhaltend. Nach zwei Gewinnwochen in Folge dürften einige auch zu Gewinnmitnahmen neigen. Der Bitcoin bleibt ebenfalls ein Thema."
      }
     ]
    }
@@ -853,69 +853,49 @@
   "Sport": [
    {
     "sourceCount": 1,
-    "score": 7.93,
+    "score": 7.83,
     "favorite": true,
     "items": [
      {
-      "title": "El Barça, más líder que nunca tras otro tropiezo del Madrid y del Atlético",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261206/1004259952/barca-lider-nunca-pinchazo-madrid-san-mames.html",
+      "title": "El City se ha gastado 1000 millones más en fichajes que el Barça",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261207/1004259969/city-gastado-1000-millones-fichajes-barca.html",
       "source": "Mundo Deportivo (Barça)",
-      "date": "2026-12-06T23:30+01:00",
-      "teaser": "El FC Barcelona dio un paso más hacia el título de Liga . Después de cumplir con su trabajo y golear este sábado al Celta de Vigo en el Spotify Camp Nou (4-1), el equipo azulgrana se ha visto beneficiado también por el pinchazo del Real Madrid de este domingo en el estadio de San Mamés . Los de Mour"
+      "date": "2026-12-07T07:00+01:00",
+      "teaser": "Desde el regreso de Joan Laporta a la presidencia en 2021, el Barça ha realizado un gasto de fichajes con muchas restricciones, mientras que el Manchester City, su rival en la Champions League , ha podido sostener un volumen de inversión considerablemente superior. Se enfrentan, pues dos realidades "
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 7.59,
+    "score": 7.83,
     "favorite": true,
     "items": [
      {
-      "title": "European football: Real Madrid held at Athletic Club after Tchouaméni sees red",
-      "url": "https://www.theguardian.com/football/2026/dec/06/european-football-real-madrid-borussia-dortmund-lazio-juventus",
-      "source": "The Guardian",
-      "date": "2026-12-06T18:24+00:00",
-      "teaser": "Madrid trail Barça by eight points after 1-1 Bilbao draw Dortmund’s derby win at Schalke marred by fan clashes Ez Abde struck in the final seconds to earn Real Betis a sensational 6-5 victory at Atlético Madrid in one of the wildest matches in La Liga history. Marc Pubill and Giuliano Simeone fired "
+      "title": "El Barça de Flick lleva 18 goles más que en el récord 2011-2012",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261207/1004259887/barca-flick-lleva-18-goles-ano-record.html",
+      "source": "Mundo Deportivo (Barça)",
+      "date": "2026-12-07T07:00+01:00",
+      "teaser": "El vendaval ofensivo del Barça no amaina. Después de la goleada al Celta por 4-1, la media de casi cuatro tantos por partido, sea en LaLiga o en la Champions League , se mantiene. El equipo de Hansi Flick suma un total de 80 goles en los primeros 21 partidos de esta temporada, 62 en las 16 jornadas "
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 7.29,
+    "score": 7.83,
     "favorite": true,
     "items": [
      {
-      "title": "Emotivo mensaje de Gavi: \"¡Gracias siempre a los que están conmigo a muerte!\"",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261206/1004259855/gavi.html",
+      "title": "El desquite pendiente de Flick con Maresca",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261207/1004259853/desquite-pendiente-flick-maresca.html",
       "source": "Mundo Deportivo (Barça)",
-      "date": "2026-12-06T15:50+01:00",
-      "teaser": "El sábado fue el día de Gavi (22 años). El centrocampista de Los Palacios salió de titular en el lugar de Pedri y abrió el camino de la goleada ante el Celta (4-1) en el Spotify Camp Nou . Un potente remate suyo, que superó los 116 km/h, sirvió para adelantar al FC Barcelona y desatar la ovación del"
+      "date": "2026-12-07T07:00+01:00",
+      "teaser": "Los grandes partidos suelen deparar a su vez grandes desafíos internos. En el inminente Barça-City de este martes en el Spotify Camp Nou el cara a cara entre dos colosos de Europa se puede presentar como un pulso entre supergoleadores con Raphinha Dias y Erling Haaland , un debate de porterías de al"
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.87,
-    "items": [
-     {
-      "title": "EM-Quali-Auslosung: Warum Deutschlands Gegner erst Ende März feststehen",
-      "url": "https://www.spiegel.de/sport/fussball/auslosung-der-em-qualifikation-warum-deutschlands-gegner-erst-ende-maerz-feststehen-a-d47a30ec-6230-4e44-932e-487f4b03f2fc#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-06T19:01+01:00",
-      "teaser": "Die Qualifikationsgruppen zur EM 2028 in England sind ausgelost, doch es gibt einen Haken: Teams aus Lostopf eins wie Deutschland kennen ihre Gegner endgültig erst nach dem Nations-League-Viertelfinale Ende März."
-     },
-     {
-      "title": "Warum die deutschen Qualifikationsgegner erst Ende März feststehen",
-      "url": "https://www.kicker.de/warum-die-deutschen-qualifikationsgegner-erst-ende-maerz-feststehen-1278684/artikel#omrss",
-      "source": "kicker",
-      "date": "2026-12-06T21:48+00:00",
-      "teaser": "Auch nach der Auslosung der Gruppen für die EM-Qualifikation ist noch unklar, gegen wen die deutsche Nationalmannschaft antreten wird. Das hat mit den Nations-League-Partien gegen Belgien im März zu tun."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.72,
+    "score": 3.0,
     "items": [
      {
       "title": "Gabriel rescues derby point for Arsenal after Kudus’s spectacular Spurs strike",
@@ -935,7 +915,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.64,
+    "score": 2.92,
     "items": [
      {
       "title": "Bundesliga: SV Elversberg stoppt Negativserie gegen Stuttgart",
@@ -955,7 +935,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.64,
+    "score": 2.91,
     "items": [
      {
       "title": "Tuchel optimistic over Kane’s fitness and England’s Euro 2028 qualifying draw",
@@ -975,66 +955,79 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.99,
+    "score": 1.95,
     "items": [
      {
-      "title": "Schroers zaubert auf: Alemannia fertigt Havelse ab",
-      "url": "https://www.kicker.de/schroers-zaubert-auf-alemannia-fertigt-havelse-ab-1278745/video#omrss",
+      "title": "Antwerpen trennt sich von Compper - Mink muss bei Fortuna Köln gehen",
+      "url": "https://www.kicker.de/transferticker-953155/artikel#omrss",
       "source": "kicker",
-      "date": "2026-12-06T23:10+00:00",
-      "teaser": "Hier gibt es die Highlights von Alemannia Aachen gegen TSV Havelse."
+      "date": "2026-12-07T07:26+00:00",
+      "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.97,
+    "score": 1.95,
     "items": [
      {
-      "title": "Schlimme Patzer in Serie: Fünferpack! Elversberg bestraft Stuttgarter Slapstick-Abwehr",
-      "url": "https://www.sportschau.de/fussball/bundesliga/elversberg-bestraft-stuttgarter-slapstick-abwehr-gnadenlos,spielbericht-sv-elversberg-vfb-stuttgart-100.html",
-      "source": "Sportschau",
-      "date": "2026-12-07T00:01+01:00",
-      "teaser": "Aufsteiger SV Elversberg hat Stuttgart regelrecht überrannt und ist in der Tabelle wieder am VfB vorbeigezogen. Der Champions-League-Klub leistete sich dabei hanebüchene Abwehrpatzer."
+      "title": "Whitecaps-Coach Sörensen über Müller: \"Die beste Leistung seit langem\"",
+      "url": "https://www.kicker.de/whitecaps-coach-soerensen-ueber-mueller-die-beste-leistung-seit-langem-1278787/video#omrss",
+      "source": "kicker",
+      "date": "2026-12-07T07:21+00:00",
+      "teaser": "Jesper Sörensen, Trainer der Vancouver Whitecaps, zeigte sich nach dem Sieg gegen San Jose sehr zufrieden mit seinem Team. Angesprochen auf Thomas Müller lobte er den Einfluss des Routiniers auf das Spiel."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.97,
+    "score": 1.92,
     "items": [
      {
-      "title": "Glück und Guirassy: BVB gewinnt Revierderby auf Schalke",
-      "url": "https://www.sportschau.de/regional/wdr/wdr-bvb-gewinnt-derby-mit-glueck-und-guirassy-100.html",
-      "source": "Sportschau",
-      "date": "2026-12-07T00:01+01:00",
-      "teaser": "Schalke zeigt nach dem Paderborn-Debakel eine starke Reaktion. Das Derby geht aber an den BVB, der damit wieder Spitzenreiter ist."
+      "title": "Taktikanalyse: Wie viel Klopp-Fußball steckt noch in der Bundesliga?",
+      "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/taktik-analyse-wie-viel-juergen-klopp-dna-steckt-in-der-bundesliga-accg-201722710.html",
+      "source": "FAZ",
+      "date": "2026-12-07T07:02+00:00",
+      "teaser": "Der Bundestrainer ist kein Fan der Manndeckung. In der Bundesliga liegt sie aber im Trend. Die Taktikanalyse zeigt: Es gibt noch immer Klopp-DNA im deutschen Fußball. Doch er hat auch Grund zur Sorge."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.97,
+    "score": 1.91,
     "items": [
      {
-      "title": "Borussia Dortmund zittert sich zum Derbysieg",
-      "url": "https://www.sportschau.de/fussball/bundesliga/borussia-dortmund-zittert-sich-zum-derbysieg,video-bundesliga-schalke-04-borussia-dortmund-zusammenfassung-100.html",
-      "source": "Sportschau",
-      "date": "2026-12-07T00:00+01:00",
-      "teaser": "Der FC Schalke 04 bekommt im eigenen Stadion weiterhin keine Tore zustande. Borussia Dortmund \"bedankt\" sich im Revierderby dafür und nimmt durch ein frühes Tor den Sieg mit."
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr930jd78dzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-07T06:55+00:00",
+      "teaser": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.97,
+    "score": 1.9,
     "items": [
      {
-      "title": "Ulreich rettet Bayerns Zittersieg gegen Paderborn",
-      "url": "https://www.sportschau.de/fussball/bundesliga/ulreich-rettet-bayerns-zittersieg-gegen-paderborn,video-bundesliga-fc-bayern-muenchen-sc-paderborn-zusammenfassung-100.html",
-      "source": "Sportschau",
-      "date": "2026-12-07T00:00+01:00",
-      "teaser": "Die Bayern haben sich gegen einen frechen Aufsteiger aus Paderborn vor allem dank ihres dritten Torwarts zu einem knappen Sieg gearbeitet."
+      "title": "10. Partie der Schach-WM: Gukesh verpasst seine größte Chance auf einen Sieg",
+      "url": "https://www.zeit.de/video/2026-12/schach-weltmeisterschaft-javokhir-sindarov-gukesh-dommaraju-partie-10",
+      "source": "Zeit",
+      "date": "2026-12-07T06:49+00:00",
+      "teaser": "Die zehnte Partie der Schach-WM in Genf endet mit einem Remis. Dabei hätte Weltmeister Gukesh das Match für sich entscheiden können. Die Videoanalyse"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.89,
+    "items": [
+     {
+      "title": "City unter Druck: Kommission erhebt schwere Vorwürfe",
+      "url": "https://www.kicker.de/city-unter-druck-kommission-erhebt-schwere-vorwuerfe-1278773/artikel#omrss",
+      "source": "kicker",
+      "date": "2026-12-07T06:42+00:00",
+      "teaser": "Im Finanzskandal um Manchester City hat die Premier League ihre vollständige Entscheidung veröffentlicht und eine Klärung der möglichen Sanktionen in Aussicht gestellt."
      }
     ]
    }
@@ -1042,7 +1035,7 @@
   "Tech & KI": [
    {
     "sourceCount": 2,
-    "score": 3.56,
+    "score": 2.84,
     "items": [
      {
       "title": "Sabotage und kognitive Kriegsführung: MI6-Chefin warnt vor „potenziell katastrophalen Risiken“ durch KI",
@@ -1062,7 +1055,111 @@
    },
    {
     "sourceCount": 1,
+    "score": 1.98,
+    "items": [
+     {
+      "title": "Fast Tech: Warum elektrische Handwärmer wenig kosten und trotzdem einen hohen Preis haben",
+      "url": "https://t3n.de/news/fast-tech-gadgets-preis-lebensdauer-ressourcen-1777213/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "source": "t3n",
+      "date": "2026-12-07T08:45+01:00",
+      "teaser": "Kleine LED-Leselampen, elektrische Handwärmer oder blinkende Leuchtdeko: Auch in diesem Jahr dürften sich viele solcher Gadgets unter dem Baum finden – mit einem unsichtbaren Preis. weiterlesen auf t3n.de"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.96,
+    "items": [
+     {
+      "title": "Kundendaten erbeutet: Hoster Webgo meldet Cyberangriff mit Datenklau",
+      "url": "https://www.golem.de/news/kundendaten-erbeutet-hoster-webgo-meldet-cyberangriff-mit-datenklau-2612-216064.html",
+      "source": "Golem",
+      "date": "2026-12-07T08:29+01:00",
+      "teaser": "Unbefugte sind unter anderem an Bank- und Vertragsdaten der Kundschaft von Webgo gelangt. Der Hoster rät zum Passwort-Wechsel. ( Datenleck , Cyberwar )"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.92,
+    "items": [
+     {
+      "title": "5 Dinge, die du diese Woche wissen musst: Ein CEO mit Second Brain",
+      "url": "https://t3n.de/news/5-dinge-die-du-diese-woche-wissen-musst-ein-ceo-mit-second-brain-1776911/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "source": "t3n",
+      "date": "2026-12-07T08:00+01:00",
+      "teaser": "Jeden Montagmorgen berichten wir über fünf Dinge, die zum Wochenstart wichtig sind. Diesmal geht es um das Second Brain eines CEO, Fritzbox mit Sicherheitslücken, Ladegeräte von Anker, Seevögel mit GPS-Empfängern und einfache Dokumentenverwaltung für Freelancer und Privatpersonen. weiterlesen auf t3"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.91,
+    "items": [
+     {
+      "title": "165 Server abgeschaltet: Razzia gegen illegales Pay-TV-Netzwerk mit Millioneneinnahmen",
+      "url": "https://www.golem.de/news/165-server-abgeschaltet-razzia-gegen-illegales-pay-tv-netzwerk-mit-millioneneinnahmen-2612-216063.html",
+      "source": "Golem",
+      "date": "2026-12-07T07:56+01:00",
+      "teaser": "Eine Gruppe soll mehrere Jahre lang illegal Pay-TV-Inhalte weiterverbreitet und damit schätzungsweise 28 Millionen Euro eingenommen haben. ( Streaming , Politik )"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.88,
+    "items": [
+     {
+      "title": "Cyberwar? Warum Hackerangriffe keine Kriege ausgelöst haben",
+      "url": "https://t3n.de/news/cyberwar-warum-hackerangriffe-keine-kriege-ausgeloest-haben-1776961/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "source": "t3n",
+      "date": "2026-12-07T07:30+01:00",
+      "teaser": "Gehackte Kühlanlagen in Frankreich, KI-gestützte Exploits, ein BSI-Lagebericht, der die Lage als „angespannt bis kritisch“ bezeichnet: Die Angst vor einem Cyber weiterlesen auf t3n.de"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
     "score": 1.85,
+    "items": [
+     {
+      "title": "Anzeige: Unternehmensdaten mit Microsoft Purview gezielt schützen",
+      "url": "https://www.golem.de/news/anzeige-unternehmensdaten-mit-microsoft-purview-gezielt-schuetzen-2612-215888.html",
+      "source": "Golem",
+      "date": "2026-12-07T07:15+01:00",
+      "teaser": "Microsoft Purview verbindet Datenklassifizierung und Schutzmechanismen in Microsoft 365. Ein Online-Workshop der Golem Karrierewelt vermittelt deren praktische Anwendung. ( Golem Karrierewelt , Server-Applikationen )"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.42,
+    "items": [
+     {
+      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+      "source": "The Verge",
+      "date": "2026-12-06T20:05-05:00",
+      "teaser": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US T"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.37,
+    "items": [
+     {
+      "title": "India wants to be a chip powerhouse. What's standing in its way?",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-07T00:28+00:00",
+      "teaser": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.13,
     "items": [
      {
       "title": "Größtes digitales Konzert der Welt: Drake spielt vor 19 Millionen Fans in Fortnite",
@@ -1075,7 +1172,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.66,
+    "score": 0.93,
     "items": [
      {
       "title": "Widerstand gegen Überwachung: Warum Flock jetzt Hunderte Mitarbeiter entlässt",
@@ -1088,7 +1185,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.66,
+    "score": 0.93,
     "items": [
      {
       "title": "Apple could build an App Store for AI agents",
@@ -1096,110 +1193,6 @@
       "source": "The Verge",
       "date": "2026-12-06T14:11-05:00",
       "teaser": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company m"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.63,
-    "items": [
-     {
-      "title": "Kurioser Diebstahl bei der Nasa: Mann bietet Mondrover-Rad auf Facebook an",
-      "url": "https://t3n.de/news/nasa-mondrover-rad-diebstahl-facebook-1777197/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "source": "t3n",
-      "date": "2026-12-06T19:55+01:00",
-      "teaser": "Auf digitalen Marktplätzen stehen täglich gebrauchte Autoreifen und Felgen für kleines Geld zum Verkauf. Als im Sommer 2025 jedoch ein einzelnes Metallrad im Netz auftauchte, schalteten sich US-Bundesermittler:innen ein. weiterlesen auf t3n.de"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.59,
-    "items": [
-     {
-      "title": "The uncredited father of the CD has died",
-      "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
-      "source": "The Verge",
-      "date": "2026-12-06T13:25-05:00",
-      "teaser": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops. Unlike CDs, his version of optical mu"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.51,
-    "items": [
-     {
-      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
-      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
-      "source": "Ars Technica",
-      "date": "2026-12-06T17:29+00:00",
-      "teaser": "\"We will transform you from tools of the military into symbols of prosperity.\""
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.49,
-    "items": [
-     {
-      "title": "Bußgelder drohen: Warum du nicht einfach planlos eine Ring-Kamera installieren solltest",
-      "url": "https://t3n.de/news/ring-kamera-bussgelder-regeln-1773735/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "source": "t3n",
-      "date": "2026-12-06T18:10+01:00",
-      "teaser": "Smarte Türklingeln und Videotürspione sollen User:innen vor ungebetenen Gästen schützen. Doch wer einfach eine der Überwachungslösungen wie eine Ring-Kamera an die Haustür hängt, könnte schnell Ärger bekommen. Denn vor der Nutzung muss der Datenschutz garantiert sein. Was du beachten musst. weiterle"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.48,
-    "items": [
-     {
-      "title": "Nach KI-Warnung von US-Behörden: Chrome und Edge sperren ab März verbreitete HTTPS-Zertifikate",
-      "url": "https://t3n.de/news/chrome-edge-https-zertifikate-sperre-1777182/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "source": "t3n",
-      "date": "2026-12-06T18:03+01:00",
-      "teaser": "Beim Laden einer verschlüsselten Website prüft der Browser im Hintergrund digitale Ausweise auf ihre Echtheit. Normalerweise ändern sich die Regeln für dieses weltweite Vertrauenssystem eher evolutionär, über Jahre hinweg, doch ein kurzfristiger Umbau bricht nun mit dieser Routine. weiterlesen auf t"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.42,
-    "items": [
-     {
-      "title": "KI-Euphorie vs. Realität: Warum mathematische Erfolge nicht automatisch medizinische Wunder bedeuten",
-      "url": "https://t3n.de/news/ki-riemannsche-vermutung-medizin-huerden-1776395/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "source": "t3n",
-      "date": "2026-12-06T17:25+01:00",
-      "teaser": "KI-Unternehmen wollen Krankheiten ein für alle Mal besiegen. Doch anders als in der Mathematik reichen in der Medizin Computerbeweise allein nicht aus – und das weiterlesen auf t3n.de"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.42,
-    "items": [
-     {
-      "title": "James Russell Has Died. He Created the Technology Behind Compact Discs.",
-      "url": "https://www.nytimes.com/2026/12/06/science/james-russell-dead.html",
-      "source": "New York Times",
-      "date": "2026-12-06T16:24+00:00",
-      "teaser": "He conceived the idea of optical digital encoding and built the first device, but he never received credit — or much in the way of profit. He was 95."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.42,
-    "items": [
-     {
-      "title": "YouTube is demonetizing AI music",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "source": "The Verge",
-      "date": "2026-12-06T11:21-05:00",
-      "teaser": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators th"
      }
     ]
    }
@@ -1216,7 +1209,7 @@
    "topic": "Welt & Politik",
    "source": "Deutsche Welle",
    "ok": true,
-   "items": 10
+   "items": 8
   },
   {
    "topic": "Welt & Politik",
@@ -1270,13 +1263,13 @@
    "topic": "Welt & Politik",
    "source": "NPR",
    "ok": true,
-   "items": 9
+   "items": 8
   },
   {
    "topic": "Welt & Politik",
    "source": "NPR (Politik)",
    "ok": true,
-   "items": 10
+   "items": 6
   },
   {
    "topic": "Welt & Politik",
@@ -1288,7 +1281,7 @@
    "topic": "Welt & Politik",
    "source": "Politico",
    "ok": true,
-   "items": 3
+   "items": 1
   },
   {
    "topic": "Welt & Politik",
@@ -1306,7 +1299,7 @@
    "topic": "Welt & Politik",
    "source": "CBC",
    "ok": true,
-   "items": 10
+   "items": 9
   },
   {
    "topic": "Welt & Politik",
@@ -1396,7 +1389,7 @@
    "topic": "Polen",
    "source": "Deutsche Welle (Polen)",
    "ok": true,
-   "items": 10
+   "items": 9
   },
   {
    "topic": "Wirtschaft & Börse",
@@ -1414,7 +1407,7 @@
    "topic": "Wirtschaft & Börse",
    "source": "Handelsblatt (Finanzen)",
    "ok": true,
-   "items": 5
+   "items": 10
   },
   {
    "topic": "Wirtschaft & Börse",
@@ -1426,13 +1419,13 @@
    "topic": "Wirtschaft & Börse",
    "source": "Spiegel",
    "ok": true,
-   "items": 6
+   "items": 7
   },
   {
    "topic": "Wirtschaft & Börse",
    "source": "Zeit",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "topic": "Wirtschaft & Börse",
@@ -1480,7 +1473,7 @@
    "topic": "Sport",
    "source": "Spiegel",
    "ok": true,
-   "items": 7
+   "items": 5
   },
   {
    "topic": "Sport",
@@ -1498,7 +1491,7 @@
    "topic": "Sport",
    "source": "11 Freunde",
    "ok": true,
-   "items": 4
+   "items": 3
   },
   {
    "topic": "Sport",
@@ -1552,31 +1545,31 @@
    "topic": "Tech & KI",
    "source": "BBC",
    "ok": true,
-   "items": 2
+   "items": 3
   },
   {
    "topic": "Tech & KI",
    "source": "New York Times",
    "ok": true,
-   "items": 4
+   "items": 2
   },
   {
    "topic": "Tech & KI",
    "source": "Ars Technica",
    "ok": true,
-   "items": 4
+   "items": 3
   },
   {
    "topic": "Tech & KI",
    "source": "The Verge",
    "ok": true,
-   "items": 10
+   "items": 9
   },
   {
    "topic": "Tech & KI",
    "source": "Wired",
    "ok": true,
-   "items": 8
+   "items": 5
   }
  ]
 }
