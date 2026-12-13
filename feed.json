@@ -1,127 +1,45 @@
 {
- "fetchedAt": "2026-12-12T11:01:57+00:00",
+ "fetchedAt": "2026-12-13T02:50:44+00:00",
  "topics": {
   "Welt & Politik": [
    {
-    "sourceCount": 4,
-    "score": 13.99,
-    "favorite": true,
+    "sourceCount": 5,
+    "score": 9.94,
     "items": [
      {
-      "title": "Katalonien: Separatistenführer Carles Puigdemont ist zurück in Spanien",
-      "url": "https://www.spiegel.de/ausland/katalonien-separatistenfuehrer-carles-puigdemont-ist-zurueck-in-spanien-a-018268cf-2faf-4637-9aa8-bf548fa02fa5#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-12T11:58+01:00",
-      "teaser": "Carles Puigdemont ließ über die Unabhängigkeit der spanischen Region Katalonien abstimmen und floh dann nach Belgien. Nun ist er in die Heimat zurückgekehrt – zu einem politisch heiklen Zeitpunkt."
-     },
-     {
-      "title": "Katalanischer Separatistenführer Puigdemont zurück in Spanien",
-      "url": "https://www.tagesschau.de/ausland/europa/puigdemont-rueckkehr-barcelona-100.html",
-      "source": "Tagesschau",
-      "date": "2026-12-12T11:31+01:00",
-      "teaser": "Der katalanische Separatistenführer Puigdemont ist zurück in Spanien. Nach Jahren im Exil in Belgien kehrte er nach Barcelona zurück. Dort wurde er von seinen Anhängern empfangen."
-     },
-     {
-      "title": "Nach neun Jahren: Separatistenführer Puigdemont ist wieder in Spanien",
-      "url": "https://www.faz.net/aktuell/politik/ausland/separatistenfuehrer-puigdemont-zurueck-in-spanien-accg-201769455.html",
-      "source": "FAZ",
-      "date": "2026-12-12T10:42+00:00",
-      "teaser": "2017 floh der katalanische Regierungschef vor der spanischen Justiz nach Belgien. Nun kehrt er nach Barcelona zurück. Doch Carles Puigdemont hat stark an Einfluss verloren."
-     }
-    ]
-   },
-   {
-    "sourceCount": 7,
-    "score": 13.96,
-    "items": [
-     {
-      "title": "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
-      "url": "https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+      "title": "Serbia: Massive blasts at explosives factory, hundreds wounded",
+      "url": "https://www.france24.com/en/serbia-massive-blasts-at-explosives-factory-hundreds-wounded",
       "source": "France 24",
-      "date": "2026-12-12T08:36+00:00",
-      "teaser": "A huge blast early Saturday at an explosives factory near the Serbian capital Belgrade caused fatalities, injured hundreds, damaged houses and forced the evacuation of residents. At least one firefighter was killed and more than 600 people injured, according to Serbian officials. FRANCE 24's Laurent"
+      "date": "2026-12-12T17:39+00:00",
+      "teaser": "A state of emergency has been declared after a major explosion at an explosives factory near the town of Baric, in Serbia, on Saturday. The death toll currently stands at 11, including a firefighter, while around 1,600 people have been injured. Nearby homes have been damaged, forcing authorities to "
      },
      {
-      "title": "Blast at Serbia explosives factory leaves fatalities, hundreds injured",
-      "url": "https://www.scmp.com/news/world/europe/article/3377833/blast-serbia-explosives-factory-leaves-fatalities-hundreds-injured",
-      "source": "South China Morning Post",
-      "date": "2026-12-12T09:12+00:00",
-      "teaser": "Massive blasts at an explosives factory in Serbia on Saturday lit up the sky over Belgrade, injuring at least 700 people and leaving an unknown number of dead. The blasts occurred shortly after 3am local time at the Prva Iskra factory in Baric, a town of some 6,600 residents around 30km (20 miles) s"
+      "title": "Huge blast at Serbian explosives factory kills at least 11 people",
+      "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+      "source": "The Guardian",
+      "date": "2026-12-13T01:18+00:00",
+      "teaser": "More than 1,700 injured after explosion rips through homes in industrial area near Belgrade A powerful blast at a Serbian explosives factory has killed at least 11 people and injured more than 1,700, ripping through homes in an industrial area near Belgrade. The explosion occurred at about 3am local"
      },
      {
-      "title": "Massive blast at Serbian explosives factory leaves at least 1 dead, hundreds injured and town evacuated",
-      "url": "https://www.cbc.ca/news/world/serbia-industrial-explosion-9.7458927?cmp=rss",
-      "source": "CBC",
-      "date": "2026-12-12T05:30-05:00",
-      "teaser": "A huge blast early Saturday at an explosives factory in Baric, about 29 kilometres from the Serbian capital, Belgrade, caused fatalities, injured hundreds, damaged houses and forced evacuations, officials said."
-     }
-    ]
-   },
-   {
-    "sourceCount": 7,
-    "score": 13.68,
-    "items": [
-     {
-      "title": "Gunman opens fire at Milwaukee mosque in 'targeted attack'",
-      "url": "https://www.pbs.org/newshour/show/gunman-opens-fire-at-milwaukee-mosque-in-targeted-attack",
-      "source": "PBS NewsHour",
-      "date": "2026-12-11T18:57-05:00",
-      "teaser": "Authorities in Milwaukee are investigating a deadly shooting at a mosque. Police say one person is dead and a second was injured after an armed man tried to enter the building in a targeted attack. The gunman was shot by a bystander. The suspect had multiple guns and ballistic armor that featured a "
-     },
-     {
-      "title": "Gunman with swastika conducts deadly ‘targeted attack’ at US mosque",
-      "url": "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque",
-      "source": "France 24",
-      "date": "2026-12-12T06:28+00:00",
-      "teaser": "​A heavily armed gunman wearing ballistic armor with a swastika opened fire outside an Islamic centre in Milwaukee, killing one person and wounding another before he was shot dead by an observer. Police have called the shooting \"a targeted attack on the Muslim community\"."
-     },
-     {
-      "title": "Gunman who opened fire at Islamic centre mounted 'targeted attack' on Muslim community: police",
-      "url": "https://www.cbc.ca/news/world/milwaukee-islamic-dawah-center-shooting-9.7458142?cmp=rss",
-      "source": "CBC",
-      "date": "2026-12-11T15:51-05:00",
-      "teaser": "A heavily armed gunman with a swastika on his ballistic armour opened fire outside a Milwaukee Islamic centre on Friday, killing ‌one person and wounding another before he was himself shot dead by an armed bystander, police said, calling it a targeted attack on Muslims."
+      "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
+      "source": "New York Times",
+      "date": "2026-12-12T19:41+00:00",
+      "teaser": "It was not immediately clear what caused the huge multiple explosions at a TNT plant near Belgrade, but officials said that sabotage could yet not be ruled out."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 7.9,
+    "score": 6.93,
     "favorite": true,
     "items": [
      {
-      "title": "Catalan separatist leader Puigdemont arrives in Spain after self-imposed exile",
-      "url": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
-      "source": "France 24",
-      "date": "2026-12-12T09:48+00:00",
-      "teaser": "Carles Puigdemont, who led Catalonia's failed 2017 bid for independence, returned to Spain on Saturday after nine years of self-imposed exile, without facing arrest. His return follows last month's Spanish Supreme Court ruling that granted Puigdemont amnesty and shelved criminal charges against him."
-     }
-    ]
-   },
-   {
-    "sourceCount": 4,
-    "score": 7.8,
-    "items": [
-     {
-      "title": "U.S. Senate passes stopgap Bill to avert govt. shutdown, sends to Trump's desk for signature",
-      "url": "https://www.thehindu.com/news/international/us-senate-passes-stopgap-bill-to-avert-govt-shutdown-sends-to-trumps-desk-for-signature/article71806826.ece",
-      "source": "The Hindu",
-      "date": "2026-12-12T14:07+05:30",
-      "teaser": "Senators voted on the narrower House legislation to keep the government open after trying to assemble a much broader package that included multiple year-end priorities before Democrats take over both chambers in January"
-     },
-     {
-      "title": "Senate passes stopgap bill to extend government funding, averting a shutdown",
-      "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
-      "source": "NPR (Politik)",
-      "date": "2026-12-11T05:00-05:00",
-      "teaser": "The legislation extends most government funding at current levels for three months. Its passage came just hours ahead of a midnight shutdown deadline."
-     },
-     {
-      "title": "Senate passes funding bill to avert US government shutdown",
-      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-12T03:54+00:00",
-      "teaser": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump."
+      "title": "Nach neun Jahren: Separatistenführer Puigdemont ist wieder in Spanien",
+      "url": "https://www.faz.net/aktuell/politik/ausland/separatistenfuehrer-puigdemont-zurueck-in-spanien-accg-201769455.html",
+      "source": "FAZ",
+      "date": "2026-12-12T14:01+00:00",
+      "teaser": "2017 floh der katalanische Regierungschef vor der spanischen Justiz nach Belgien. Nun kehrt er nach Barcelona zurück. Doch Carles Puigdemont hat stark an Einfluss verloren."
      }
     ]
    },
@@ -130,145 +48,254 @@
     "score": 5.98,
     "items": [
      {
-      "title": "Tote und Verletzte bei Explosion in Munitionsfabrik in Serbien",
-      "url": "https://www.dw.com/de/tote-und-verletzte-bei-explosion-in-munitionsfabrik-in-serbien/a-80207586?maca=de-rss-de-all-1119-xml-mrss",
-      "source": "Deutsche Welle",
-      "date": "2026-12-12T10:47+00:00",
-      "teaser": "Verwüstete Gebäude, brennende Wohnhäuser und überfüllte Krankenhäuser: Nach der Explosion in einer Rüstungsfabrik in Barič bei Belgrad herrscht Ausnahmezustand. Die Ursache des Unglücks ist noch unklar."
-     },
-     {
-      "title": "Serbien: Hunderte Verletzte bei Explosion in Rüstungsfabrik nahe Belgrad",
-      "url": "https://www.spiegel.de/ausland/serbien-hunderte-verletzte-bei-explosion-in-ruestungsfabrik-nahe-belgrad-a-fe812ccb-66b7-4570-bcd5-3c58e85d166a#ref=rss",
+      "title": "Waldimir Putin nimmt laut Donald Trump virtuell an G20-Gipfel teil",
+      "url": "https://www.spiegel.de/ausland/waldimir-putin-nimmt-laut-donald-trump-virtuell-an-g20-gipfel-teil-a-50757647-283a-4c24-9ac3-038574d1b15b#ref=rss",
       "source": "Spiegel",
-      "date": "2026-12-12T10:03+01:00",
-      "teaser": "Auf dem Gelände einer Sprengstofffabrik im Belgrader Vorort Barič ist es zu einer schweren Detonation gekommen. Bisher gibt es keine Angaben zur Ursache. Das Live-Update."
+      "date": "2026-12-13T03:33+01:00",
+      "teaser": "Trotz Einladung kommt Wladimir Putin nicht zum G20-Treffen nach Florida. Russlands Präsident soll aber per Video zugeschaltet werden. Zuvor hatte Donald Trump erklärt, er rechne nicht mit einer russischen Eskalation im Ukrainekrieg."
      },
      {
-      "title": "Hunderte Opfer: Verheerende Explosion in serbischer Munitionsfabrik",
-      "url": "https://www.faz.net/aktuell/politik/ausland/tote-und-verletzte-nach-explosion-in-munitionsfabrik-in-serbien-accg-201769306.html",
+      "title": "Liveblog Ukrainekrieg: Putin nimmt virtuell an G20-Gipfel teil, Selenskyj nicht eingeladen",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-selenskyj-laedt-trump-nach-waffenruhe-verkuendung-in-die-ukraine-ein-i-faz-110683325.html",
       "source": "FAZ",
-      "date": "2026-12-12T08:48+00:00",
-      "teaser": "Nach einer Explosion in einer Munitionsfabrik nahe Belgrad gibt es mehrere Tote und Hunderte Verletzte. War es ein Unfall oder ein Anschlag?"
+      "date": "2026-12-13T02:32+00:00",
+      "teaser": "Selenskyj zeigt sich über Nichteinladung enttäuscht +++ Ukraine lädt Trump nach Kiew ein +++ Trump: Putin hat Feuerpausen zugestimmt +++ Nach Autoexplosion: Kiew verdächtigt Ex-Soldaten +++ alle Neuigkeiten im Liveblog"
+     },
+     {
+      "title": "G20-Gipfel in Miami: Donald Trump will Xi Jinping nach G20-Gipfel treffen",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/g20-gipfel-miami-einladung-donald-trump-xi-jinping-abendessen-ukraine",
+      "source": "Zeit",
+      "date": "2026-12-12T17:33+00:00",
+      "teaser": "Zum Abschluss des G20-Gipfels lädt der US-Präsident Chinas Staatschef zu einem Abendessen ein. Die Ukraine ist in Miami nicht dabei, Präsident Selenskyj kritisiert das."
      }
     ]
    },
    {
-    "sourceCount": 2,
-    "score": 3.86,
+    "sourceCount": 3,
+    "score": 5.94,
     "items": [
      {
-      "title": "Putin agrees to holiday ceasefire",
-      "url": "https://www.france24.com/en/putin-agrees-to-holiday-ceasefire",
-      "source": "France 24",
-      "date": "2026-12-12T09:21+00:00",
-      "teaser": "Ukraine says it is ready for a ceasefire over Christmas and the New Year, although Kyiv and Moscow have yet to agree on the exact dates. French President Emmanuel Macron is urging Donald Trump to invite Volodymyr Zelensky to next week’s G20 summit in Miami, hoping the meeting could pave the way for "
+      "title": "Canada and India reach free trade deal as Modi echoes Carney's Davos message",
+      "url": "https://www.pbs.org/newshour/world/canada-and-india-conclude-trade-talks-to-cut-or-eliminate-tariffs-on-over-95-of-trade-carney-says",
+      "source": "PBS NewsHour",
+      "date": "2026-12-12T17:41-05:00",
+      "teaser": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi head next to President Donald Trump's Group of 20 summit in Florida with a trade deal between their countries as both seek to diversify away from the U.S."
      },
      {
-      "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
-      "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+      "title": "Canada and India Reach Sweeping Trade Deal",
+      "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
       "source": "New York Times",
-      "date": "2026-12-11T21:05+00:00",
-      "teaser": "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap. Ukraine’s president, Volodymyr Zelensky, said he supports the pause in fighting."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.71,
-    "items": [
-     {
-      "title": "Kuba: USA bieten offenbar Exil in der Türkei an - oder Invasion",
-      "url": "https://www.spiegel.de/ausland/kuba-usa-bieten-offenbar-exil-in-der-tuerkei-an-oder-invasion-a-5207e043-fe12-4731-a423-2f494e965fc2#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-12T07:06+01:00",
-      "teaser": "Die Trump-Regierung erhöht laut übereinstimmenden Medienberichten den Druck auf Kubas Kommunisten: Die Topkader sollen in das Nato-Land Türkei gehen, andernfalls droht eine Militäroperation – möglicherweise noch vor Neujahr."
+      "date": "2026-12-12T23:22+00:00",
+      "teaser": "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade."
      },
      {
-      "title": "USA und Kuba: USA legen Kubas Führung offenbar Exil nahe – und drohen mit Invasion",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/usa-kuba-exil-tuerkei-machtwechsel-gxe",
-      "source": "Zeit",
-      "date": "2026-12-12T07:35+00:00",
-      "teaser": "Die USA haben Kubas Regierung Berichten zufolge aufgefordert, das Land zu verlassen. Sollten sie ablehnen, drohe ein Militäreinsatz ähnlich wie in Venezuela."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.69,
-    "items": [
-     {
-      "title": "Who was affected in the global passport data breach? Data of PM Modi, Macron, and Sam Altman among those exposed",
-      "url": "https://www.thehindu.com/news/international/global-passport-data-breach-exposes-world-leaders-what-you-need-to-know-harry-megan-modi-cybersecurity-breach/article71806970.ece",
+      "title": "Modi, Carney announce India-Canada trade deal and a new era in ties",
+      "url": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece",
       "source": "The Hindu",
-      "date": "2026-12-12T12:51+05:30",
-      "teaser": "A major international passport data breach exposed the records of world leaders, royals, and high-profile figures after U.S. cybersecurity researcher Eaton Zveare accessed passport data from six countries: Nigeria, Zambia, Fiji, Ethiopia, Sri Lanka and Ghana, during system updates in 2025"
-     },
-     {
-      "title": "Security flaws exposed passport data of Modi, Macron and other world leaders",
-      "url": "https://www.cbc.ca/news/world/nigeria-immigration-agency-hack-9.7457056?cmp=rss",
-      "source": "CBC",
-      "date": "2026-12-11T06:54-05:00",
-      "teaser": "Britain said ‌on Friday it was urgently investigating a potential breach of British nationals' data after security flaws in immigration systems across six countries exposed records linked to Prince Harry, Meghan and millions of other travellers."
+      "date": "2026-12-13T07:35+05:30",
+      "teaser": "Commerce Minister Piyush Goyal who led the negotiations for India said the agreement will be operational “within four to five months”"
      }
     ]
    },
    {
-    "sourceCount": 2,
-    "score": 3.4,
+    "sourceCount": 3,
+    "score": 5.92,
     "items": [
      {
-      "title": "US-Kongress verabschiedet Haushaltsgesetz und wendet Shutdown ab",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html",
-      "source": "Tagesschau",
-      "date": "2026-12-12T04:46+01:00",
-      "teaser": "In letzter Sekunde ein Haushaltsgesetz verabschiedet: Der von Republikanern geführte US-Senat hat einen drohenden Stillstand der Regierungsgeschäfte verhindert. Von Präsident Trump gibt es schon eine Reaktion."
+      "title": "US-Vizepräsident Vance ruft in Rede »Ende des Globalismus« aus – und warnt vor einer Revolution",
+      "url": "https://www.spiegel.de/ausland/us-vizepraesident-vance-ruft-in-rede-ende-des-globalismus-aus-und-warnt-vor-einer-revolution-a-a904b05b-6d95-41b7-84a3-1064e79f4fce#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-12-12T23:55+01:00",
+      "teaser": "In einer Rede vor Konzernchefs setzt US-Vize JD Vance seine Hinwendung zum Populismus fort: Er fordert, die Produktion in den USA zu halten und Arbeiter am Profit durch KI zu beteiligen – sonst drohe eine Revolution."
      },
      {
-      "title": "Haushaltssperre in den USA: US-Kongress verabschiedet Haushaltsgesetz und wendet Shutdown ab",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/haushaltssperre-usa-kongress-senat-uebergangsbudget-donald-trump",
+      "title": "Vor G20 in Miami: JD Vance ruft »Ende des Globalismus« aus",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/jd-vance-globalismus-g20-usa",
       "source": "Zeit",
-      "date": "2026-12-12T03:31+00:00",
-      "teaser": "Kurz vor Auslaufen der Frist hat sich der US-Kongress auf einen Übergangshaushalt geeinigt. Damit sind die meisten Regierungsgeschäfte bis zum 19. März gesichert."
+      "date": "2026-12-13T01:53+00:00",
+      "teaser": "Vor Wirtschaftsvertretern in Florida fordert der US-Vizepräsident unternehmerische Verantwortung. Der Kapitalismus müsse verteidigt und der Sozialismus abgewehrt werden."
+     },
+     {
+      "title": "USA unter Trump: US-Vizepräsident Vance ruft „Ende des Globalismus“ aus",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-us-praesident-will-xi-nach-g-20-gipfel-zu-abendessen-empfangen-i-faz-19444916.html",
+      "source": "FAZ",
+      "date": "2026-12-13T01:33+00:00",
+      "teaser": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ"
      }
     ]
    },
    {
-    "sourceCount": 2,
-    "score": 2.71,
+    "sourceCount": 3,
+    "score": 5.52,
     "items": [
      {
-      "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
-      "source": "The Guardian",
-      "date": "2026-12-11T11:48+00:00",
-      "teaser": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country. Yemane Meskel, Eritrea’s information minister, told Agence France-Presse on Friday that his count"
+      "title": "Day after 'targeted attack,' Milwaukee mosque reopens with calls for strength, devotion",
+      "url": "https://www.cbc.ca/news/world/milwaukee-mosque-attack-charity-9.7459237?cmp=rss",
+      "source": "CBC",
+      "date": "2026-12-12T15:30-05:00",
+      "teaser": "Imam Mohamed Camara, in a statement posted on the website of the Milwaukee Islamic Dawah Center, urged members of the community not to be changed by fear, or to abandon their worship."
      },
      {
-      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-      "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+      "title": "Attack at Milwaukee mosque caps a year of both trauma and triumph for Muslim Americans",
+      "url": "https://www.pbs.org/newshour/nation/attack-at-milwaukee-mosque-caps-a-year-of-both-trauma-and-triumph-for-muslim-americans",
+      "source": "PBS NewsHour",
+      "date": "2026-12-12T16:02-05:00",
+      "teaser": "Police say it was a \"targeted attack\" on the Muslim community, carried out by a 19-year-old man armed with multiple weapons and wearing ballistic armor with a swastika on it."
+     },
+     {
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "date": "2026-12-11T19:32+00:00",
-      "teaser": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns."
+      "date": "2026-12-12T14:21+00:00",
+      "teaser": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it."
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.48,
+    "items": [
+     {
+      "title": "Houthis say 55 killed in prison strike",
+      "url": "https://www.france24.com/en/houthis-say-55-killed-in-prison-strike",
+      "source": "France 24",
+      "date": "2026-12-12T15:01+00:00",
+      "teaser": "Three powerful explosions have been heard in the southern Yemeni city of Aden, as the country remains mired in a civil war that began in 2014. The conflict escalated after Iran-backed Houthi rebels seized control of the capital, Sanaa, forcing the internationally recognised government to relocate to"
+     },
+     {
+      "title": "Baby in Gaza is delivered alive but in critical condition after Israeli strike kills his mother",
+      "url": "https://www.pbs.org/newshour/world/baby-in-gaza-is-delivered-alive-but-in-critical-condition-after-israeli-strike-kills-his-mother",
+      "source": "PBS NewsHour",
+      "date": "2026-12-12T15:34-05:00",
+      "teaser": "The strike killed the baby's parents, Tawfiq Abu Mousa, 38, and his wife, Rawia Abu Mousa, 35, when their tent was hit in the Muwasi area of Khan Younis."
+     },
+     {
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-12T12:44+00:00",
+      "teaser": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot."
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.38,
+    "items": [
+     {
+      "title": "Catalan separatist leader returns to Spain after nine years in exile",
+      "url": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile",
+      "source": "The Guardian",
+      "date": "2026-12-12T14:52+00:00",
+      "teaser": "Carles Puigdemont reiterates call for an independent Catalonia as he is greeted by thousands of supporters Carles Puigdemont, the leader of Catalonia’s failed attempt at independence in 2017, returned to Spain after nine years in exile and reiterated his call for an independent Catalonia. Puigdemont"
+     },
+     {
+      "title": "The Return of the Catalan Separatist",
+      "url": "https://www.france24.com/en/tv-shows/spotlight/20261212-the-return-of-the-spanish-separatist",
+      "source": "France 24",
+      "date": "2026-12-12T19:23+00:00",
+      "teaser": "Gavin Lee speaks to Carles Puigdemont’s former spokesman Joan Maria Piqué about the return from exile of the Separatist former president of Catalonia, and as he arrives back in Spain asks “what now” for the Catalan independence movement?"
+     },
+     {
+      "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+      "source": "NPR",
+      "date": "2026-12-12T09:05-05:00",
+      "teaser": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional."
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.37,
+    "items": [
+     {
+      "title": "Serbien: Tote und mehr als 1.700 Verletzte bei Explosionen in Sprengstofffabrik",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-12T20:18+01:00",
+      "teaser": "Apokalyptische Bilder in Serbien: Bei Explosionen in einer Sprengstofffabrik nahe Belgrad hat es mehrere Todesopfer gegeben. Mehr als 1.700 Menschen wurden verletzt. Der Verteidigungsminister schließt Sabotage nicht aus."
+     },
+     {
+      "title": "Tote und Verletzte bei Explosionen in Munitionsfabrik in Serbien",
+      "url": "https://www.dw.com/de/tote-und-verletzte-bei-explosionen-in-munitionsfabrik-in-serbien/a-80207586?maca=de-rss-de-all-1119-xml-mrss",
+      "source": "Deutsche Welle",
+      "date": "2026-12-12T15:30+00:00",
+      "teaser": "Verwüstete Gebäude, brennende Wohnhäuser und überfüllte Krankenhäuser: Nach den Explosionen in einer Rüstungsfabrik in Barič bei Belgrad herrscht Ausnahmezustand. Die Ursache des Unglücks ist noch unklar."
+     },
+     {
+      "title": "Serbien: Elf Tote und mehr als 1600 Verletzte nach Explosion in Munitionsfabrik",
+      "url": "https://www.faz.net/aktuell/politik/ausland/mehr-als-1000-verletzte-und-viele-tote-nach-explosion-in-munitionsfabrik-in-serbien-accg-201769306.html",
+      "source": "FAZ",
+      "date": "2026-12-12T13:48+00:00",
+      "teaser": "Nach einer Explosion in einer Munitionsfabrik nahe Belgrad gibt es mehrere Tote und mehr als Tausend Verletzte. War es ein Unfall oder ein Anschlag?"
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.35,
+    "items": [
+     {
+      "title": "Belgian prime minister resigns after failure to agree cost-cutting budget",
+      "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+      "source": "The Guardian",
+      "date": "2026-12-12T18:38+00:00",
+      "teaser": "Bart De Wever’s five-party coalition was unable to reach a deal on austerity savings The Belgian prime minister, Bart De Wever, has resigned and expressed “profound” disappointment after his five-party coalition government failed to agree a cost-cutting budget after months of negotiations. Despite e"
+     },
+     {
+      "title": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html",
+      "source": "New York Times",
+      "date": "2026-12-12T17:38+00:00",
+      "teaser": "The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil."
+     },
+     {
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-12T19:03+00:00",
+      "teaser": "Bart De Wever quits after months of failed negotiations over the country's budget."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 2.62,
+    "score": 3.96,
     "items": [
      {
-      "title": "Guggenheim Abu Dhabi eröffnet",
-      "url": "https://www.dw.com/de/guggenheim-abu-dhabi-eröffnet/a-80193185?maca=de-rss-de-all-1119-xml-mrss",
-      "source": "Deutsche Welle",
-      "date": "2026-12-11T13:00+00:00",
-      "teaser": "20 Jahre nach der Ankündigung öffnet das von Frank Gehry entworfene Museum seine Türen. Mit der prunkvollen Museumsinsel am Arabischen Golf will das Emirat sein konservatives Image aufbessern."
+      "title": "Vance tells U.S. executives at G20 ‘era of globalism is over’",
+      "url": "https://www.thehindu.com/news/international/vance-tells-us-executives-at-g20-era-of-globalism-is-over/article71809900.ece",
+      "source": "The Hindu",
+      "date": "2026-12-13T07:50+05:30",
+      "teaser": "J.D. Vance warned corporate leaders that sending jobs and factories oversees was no longer celebrated as \"efficiency\" and was instead a liability"
      },
      {
-      "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
-      "url": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
-      "source": "NPR",
-      "date": "2026-12-11T13:26-05:00",
-      "teaser": "Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art."
+      "title": "WATCH: 'The era of globalism is over,' Vance tells business leaders in Florida ahead of G20 summit",
+      "url": "https://www.pbs.org/newshour/politics/watch-the-era-of-globalism-is-over-vance-tells-business-leaders-in-florida-ahead-of-g20-summit",
+      "source": "PBS NewsHour",
+      "date": "2026-12-12T19:00-05:00",
+      "teaser": "The vice president said that Trump has shifted the tenor of the debate across party lines on immigration."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.9,
+    "items": [
+     {
+      "title": "Milwaukee Muslims Mourn After Shooting at Mosque",
+      "url": "https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-dawah-center-grief.html",
+      "source": "New York Times (USA)",
+      "date": "2026-12-13T01:38+00:00",
+      "teaser": "Members of the Islamic Dawah Center gathered to pray on Saturday as Muslim leaders called for urgent action to address Islamophobia."
+     },
+     {
+      "title": "Trump condemns Milwaukee mosque shooting",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-12T23:35+00:00",
+      "teaser": "US President Donald Trump condemned the deadly Milwaukee mosque shooting, describing it as a \"terrible thing\"."
      }
     ]
    }
@@ -276,206 +303,199 @@
   "Deutschland": [
    {
     "sourceCount": 3,
-    "score": 5.75,
+    "score": 5.32,
     "items": [
      {
-      "title": "Sachsen-Anhalt: Staatssekretärin Flora Höner zu Altenschildesche tritt Amt nicht an",
-      "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-staatssekretaerin-flora-hoener-zu-altenschildesche-tritt-amt-nicht-an-a-66ef0cc8-17b4-4c34-b483-1118426391ff#ref=rss",
+      "title": "Sachsen-Anhalt und die CDU: Der Deutungskampf um die Wahl von Ulrich Siegmund",
+      "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-und-die-cdu-der-deutungskampf-um-die-wahl-von-ulrich-siegmund-a-6000be81-3ad7-4177-86c3-ca9f671f1b07#ref=rss",
       "source": "Spiegel",
-      "date": "2026-12-11T20:26+01:00",
-      "teaser": "Flora Höner zu Altenschildesche sollte in der AfD-Regierung zur Staatssekretärin ernannt werden. Doch sie tritt ihr Amt nicht an. Auch bei der Kündigung der Rundfunkstaatsverträge holpert es."
+      "date": "2026-12-12T13:25+01:00",
+      "teaser": "Viele sind überzeugt: CDU-Stimmen verhalfen dem AfD-Mann Ulrich Siegmund an die Macht. Doch Kanzler Merz gibt sich sicher, dass es anders war. Das ist das Szenario, auf das die CDU sich stützt."
      },
      {
-      "title": "Beamte in Sachsen-Anhalt: »Es ist ein bisschen wie in der DDR«",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/beamte-sachsen-anhalt-afd-machtwechsel-veraenderung",
+      "title": "AfD in Sachsen-Anhalt: Rehlinger fordert von Siegmund Verzicht auf Mittel aus Sondervermögen",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/infrastruktur-sondervermoegen-anke-rehlinger-ulrich-siegmund-afd-sachsen-anhalt",
       "source": "Zeit",
-      "date": "2026-12-11T18:13+00:00",
-      "teaser": "Seit die AfD die Macht in Sachsen-Anhalt hat, herrsche in den Ministerien das Misstrauen, sagen Beamte. Mit wem kann man offen reden? Und wie leistet man Widerstand?"
+      "date": "2026-12-12T11:43+00:00",
+      "teaser": "Saarlands Regierungschefin Rehlinger macht Druck auf Ulrich Siegmund. Der AfD-Ministerpräsident will das Sondervermögen nutzen, das seine Partei »Geld der Schande« nennt."
      },
      {
-      "title": "Newsblog zu Sachsen-Anhalt: Staatssekretärin in Siegmunds Regierung tritt Amt nicht an",
-      "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-wahl-2026-live-news-staatssekretaerin-absage-einsparung-li.3591920",
-      "source": "Süddeutsche",
-      "date": "2026-12-12T08:04+00:00",
-      "teaser": "Als Grund wird eine private Unternehmensbeteiligung angegeben. Am heutigen Samstag sind bundesweit Demonstrationen gegen die AfD geplant."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.75,
-    "items": [
-     {
-      "title": "USA: US-Kongress stimmt für Übergangshaushalt, um Shutdown abzuwenden",
-      "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-repraesentantenhaus-iran-krieg-republikaner-shutdown-li.3593852",
-      "source": "Süddeutsche",
-      "date": "2026-12-12T02:38+00:00",
-      "teaser": "Kurz vor Fristende verabschiedet auch der Senat ein Ausgabenpaket, um den Regierungsbetrieb aufrechtzuerhalten. Es soll bis 19. März gelten – und liegt nun bei Präsident Trump."
-     },
-     {
-      "title": "Shutdown abgewendet: US-Kongress billigt Haushalt",
-      "url": "https://www.zdfheute.de/politik/ausland/usa-kongress-haushalt-einigung-102.html",
-      "source": "ZDF",
-      "date": "2026-12-12T09:05+01:00",
-      "teaser": "Wenige Stunden vor Ablauf der Frist hat der Kongress einen Übergangshaushalt verabschiedet. Damit ist ein Stillstand von Behörden und Ministerien voraussichtlich abgewendet."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 2.73,
-    "items": [
-     {
-      "title": "Lars Klingbeil: Er macht den Weg frei",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/spd-partei-vorsitz-lars-klingbeil-manuela-schwesig",
-      "source": "Zeit",
-      "date": "2026-12-11T19:50+00:00",
-      "teaser": "Jahrelang rieb er sich auf, zuletzt fehlte ihm der Rückhalt: Lars Klingbeil gibt den SPD-Vorsitz auf – und versucht jetzt, über seine Nachfolge mitzubestimmen."
-     },
-     {
-      "title": "SPD: Lars Klingbeil tritt nicht erneut als Parteichef an",
-      "url": "https://www.spiegel.de/politik/deutschland/spd-lars-klingbeil-tritt-nicht-erneut-als-parteichef-an-a-9ebcf7cb-232f-47fb-9a71-07e5f0ae7f20#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-11T17:14+01:00",
-      "teaser": "Er habe es sich gründlich überlegt: Lars Klingbeil wird nicht erneut als Chef seiner SPD kandidieren. Es gehe jetzt um Geschlossenheit, sagt der Vizekanzler."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 2.64,
-    "items": [
-     {
-      "title": "Klingbeil kandidiert nicht wieder als SPD-Chef",
-      "url": "https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html",
-      "source": "Tagesschau",
-      "date": "2026-12-11T19:45+01:00",
-      "teaser": "SPD-Chef Lars Klingbeil will künftig nicht mehr an der Spitze der Partei stehen. Er werde auf dem Parteitag im Januar nicht erneut für den Vorsitz kandidieren und habe sich das \"gründlich überlegt\", sagte der Vizekanzler."
-     },
-     {
-      "title": "SPD: Moin und Tschüss: Klingbeil tritt nicht mehr als SPD-Chef an",
-      "url": "https://www.sueddeutsche.de/politik/spd-parteivorsitz-lars-klingbeil-verzicht-li.3594942",
-      "source": "Süddeutsche",
-      "date": "2026-12-11T18:21+00:00",
-      "teaser": "Der Noch-Parteivorsitzende hält den Widerstand gegen eine Kandidatur wohl für zu groß. Wer neben Manuela Schwesig die Doppelspitze bildet, ist offen – zwei Männer wollen nicht."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 2.47,
-    "items": [
-     {
-      "title": "Bewerber für SPD-Vorsitz: Schwesig, Heil - und was ist mit Klingbeil?",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-schwesig-heil-klingbeil-100.html",
-      "source": "Tagesschau",
-      "date": "2026-12-11T13:39+01:00",
-      "teaser": "Im Januar will die SPD ihre Führung neu aufstellen. Bislang gibt es zwei offizielle Kandidaturen und ein Vielleicht. Wer ist im Rennen - und wer hat die besten Chancen? Hoffnungsträger, Angezählte und Wunschkandidaten - ein Überblick."
-     },
-     {
-      "title": "Neuaufstellung: Klingbeil gibt SPD-Vorsitz ab",
-      "url": "https://www.faz.net/aktuell/politik/inland/lars-klingbeil-gibt-spd-vorsitz-ab-201768408.html",
-      "source": "FAZ",
-      "date": "2026-12-11T16:39+00:00",
-      "teaser": "Der Vizekanzler kündigt an, im Januar nicht wieder als Parteichef anzutreten. Bremens Regierungschef Bovenschulte will ihm nicht folgen. Wer tritt an die Seite von Manuela Schwesig?"
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 2.41,
-    "items": [
-     {
-      "title": "Gesellschaft für deutsche Sprache - \"Anpassungskrise\" ist Wort des Jahres",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/wort-des-jahres-anpassungskrise-100.html",
-      "source": "Tagesschau",
-      "date": "2026-12-11T12:00+01:00",
-      "teaser": "\"Anpassungskrise\" ist von der Gesellschaft für deutsche Sprache zum Wort des Jahres 2026 gekürt worden. Der Begriff stehe unter anderem für Sorgen und Ängste der Menschen angesichts zahlreicher aktueller Krisen."
-     },
-     {
-      "title": "Wort des Jahres 2026: Ein Wort für mehr als ein Jahr",
-      "url": "https://www.faz.net/aktuell/politik/inland/wort-des-jahres-2026-warum-anpassungskrise-201767160.html",
-      "source": "FAZ",
-      "date": "2026-12-11T15:54+00:00",
-      "teaser": "Warum wurde „Anpassungskrise“ zum Wort des Jahres gewählt und nicht „digitale Gewalt“ oder „Brandmauer“? Wir haben eine Erklärung."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.95,
-    "items": [
-     {
-      "title": "Kanzleramt: Merz’ wohltemperierte Vollstreckerin",
-      "url": "https://www.faz.net/aktuell/politik/inland/nina-warken-die-stille-managerin-im-kanzleramt-accg-201745434.html",
-      "source": "FAZ",
-      "date": "2026-12-12T10:29+00:00",
-      "teaser": "Kanzleramtsministerin Nina Warken: Merz' stille Managerin"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.93,
-    "items": [
-     {
-      "title": "Mode für Menschen im Rollstuhl",
-      "url": "https://www.zdfheute.de/video/panorama-mode-inklusiv-barrierefrei-video-100.html",
-      "source": "ZDF",
-      "date": "2026-12-12T11:10+01:00",
-      "teaser": "Hosentaschen, die auch im Sitzen gut erreichbar sind: Für Menschen im Rollstuhl ist das ein echter Gamechanger. Die Bielefelder Studentin Isabel Niemann entwirft inklusive Mode."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.91,
-    "items": [
-     {
-      "title": "Schlagzeilen",
-      "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
-      "source": "ZDF",
-      "date": "2026-12-12T10:54+01:00",
-      "teaser": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.86,
-    "items": [
-     {
-      "title": "Explosion in Serbien: Tote und Hunderte Verletzte",
-      "url": "https://www.zdfheute.de/politik/ausland/serbien-sprengstofffabrik-explosionen-100.html",
-      "source": "ZDF",
-      "date": "2026-12-12T10:22+01:00",
-      "teaser": "Nach Explosionen in einer Sprengstofffabrik im serbischen Barič gibt es Tote und Hunderte Verletzte. Der Verteidigungsminister schließt Sabotage als Ursache nicht aus."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.81,
-    "items": [
-     {
-      "title": "Schiefe Töne, gute Laune: Neuer Männerchor Goldstadt Kehlchen von Pepe Palme in Pforzheim",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/karlsruhe/pepe-palme-goldstadt-kehlchen-konzert-pforzheim-100.html",
+      "title": "Was beschäftigt die Menschen nach der MP-Wahl in Sachsen-Anhalt?",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/stuttgart/mehrere-demos-pruef-genz-100.html",
       "source": "SWR",
-      "date": "2026-12-12T09:46+01:00",
-      "teaser": "Der Männerchor Goldstadt Kehlchen kommt zwar aus Pforzheim, aber goldene Kehlen hat er nicht. Bei diesem Chor kann jeder Mann mitmachen, auch ohne Gesangstalent. Das kommt an."
+      "date": "2026-12-12T19:44+01:00",
+      "teaser": "In Stuttgart hat die Initiative \"PRÜF\" heute mit mehreren tausend Teilnehmenden demonstriert. Gefordert wurde die Prüfung eines Verbots von rechtsextremen Parteien."
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 4.78,
+    "items": [
+     {
+      "title": "SPD: Manuela Schwesig als Parteichefin nominiert",
+      "url": "https://www.spiegel.de/politik/deutschland/spd-praesidium-nominiert-manuela-schwesig-als-parteichefin-a-1dc70335-c38f-4e1d-a970-40240b3e05a3#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-12-12T13:03+01:00",
+      "teaser": "Manuela Schwesig soll SPD-Vorsitzende werden, dieses Vorhaben hat das Parteipräsidium geschlossen abgesegnet. Wer zusammen mit ihr die Partei führt, kann Mecklenburg-Vorpommerns Ministerpräsidentin nun selbst vorschlagen."
+     },
+     {
+      "title": "SPD nominiert Schwesig als \"Teil einer Doppelspitze\"",
+      "url": "https://www.zdfheute.de/politik/deutschland/spd-vorsitz-schwesig-kandidaten-100.html",
+      "source": "ZDF",
+      "date": "2026-12-12T12:55+01:00",
+      "teaser": "Die SPD kommt bei Suche nach einer neuen Parteispitze ein kleines Stück voran. Die Parteigremien haben Manuela Schwesig das Vorschlagsrecht für eine künftige Doppelspitze erteilt."
+     },
+     {
+      "title": "Manuela Schwesig: SPD-Präsidium nominiert Manuela Schwesig einstimmig für Parteivorsitz",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/manuela-schwesig-spd-parteivorsitz-kandidatur-gxe",
+      "source": "Zeit",
+      "date": "2026-12-12T12:14+00:00",
+      "teaser": "Die SPD-Führung spricht sich geschlossen für Manuela Schwesig als neue Parteichefin aus. Sie soll nun einen Partner für die künftige Doppelspitze suchen."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.98,
+    "items": [
+     {
+      "title": "Krieg in Nahost: Zusammenstöße bei Demonstration gegen neue Regierung in Israel",
+      "url": "https://www.sueddeutsche.de/politik/liveblog-nahost-israel-trump-netanjahu-eisenkot-proteste-li.3591188",
+      "source": "Süddeutsche",
+      "date": "2026-12-13T01:27+00:00",
+      "teaser": "Anhänger des früheren Ministerpräsident Netanjahu machen ihrem Zorn bei einer Autobahnblockade Luft. Die Polizei setzt auch Wasserwerfer und Blendgranaten ein."
+     },
+     {
+      "title": "Israel: Ausschreitungen bei Protesten gegen neue Regierung",
+      "url": "https://www.zdfheute.de/politik/ausland/israel-tel-aviv-wahlen-eisenkot-netanjahu-proteste-100.html",
+      "source": "ZDF",
+      "date": "2026-12-13T03:37+01:00",
+      "teaser": "Der Regierungswechsel in Israel polarisiert. Anhänger von Ex-Ministerpräsident Netanjahu blockierten eine zentrale Straße. Die Polizei setzte Wasserwerfer ein."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.46,
+    "items": [
+     {
+      "title": "Explosion in Serbien: Tote und Verletzte",
+      "url": "https://www.zdfheute.de/video/politik-explosion-serbien-video-100.html",
+      "source": "ZDF",
+      "date": "2026-12-12T21:25+01:00",
+      "teaser": "Eine Explosion in einer Rüstungs- und Sprengstofffabrik hat Barič erschüttert. Laut Behörden starben mindestens elf Menschen, über 1.600 wurden verletzt. Die Ursache ist unklar."
+     },
+     {
+      "title": "Serbien: Elf Tote und fast 1800 Verletzte bei Explosion in Munitionsfabrik",
+      "url": "https://www.sueddeutsche.de/politik/explosion-sprengstofffabrik-belgrad-serbien-prva-iskra-li.3595143",
+      "source": "Süddeutsche",
+      "date": "2026-12-12T17:26+00:00",
+      "teaser": "Bei dem Unglück sterben mehrere Menschen, enorm viele werden verletzt. Verteidigungsminister Bratislav Gašić schließt die Möglichkeit von Sabotage nicht aus."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.8,
+    "score": 1.87,
     "items": [
      {
-      "title": "SPD-Vorsitz: Bekannte SPD-Politiker plädieren für Hubertus Heil als Co-Chef",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/spd-vorsitz-unterstuetzung-hubertus-heil-doppelspitze-mit-manuela-schwesig-gxe",
+      "title": "Deutschland Liveblog: SPD-Politiker werben für Städtetagspräsident Jung als Co-Parteichef",
+      "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-zehntausende-demonstrieren-bundesweit-gegen-die-afd-faz-110093143.html",
+      "source": "FAZ",
+      "date": "2026-12-13T01:17+00:00",
+      "teaser": "Parteifreunde plädieren für den Leipziger Oberbürgermeister als Teil einer Doppelspitze +++ Bundesweite Demos gegen die AfD +++ Banaszak kritisiert fehlende Präsenz der CDU bei Protesten +++ alle Entwicklungen im Liveblog"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.66,
+    "items": [
+     {
+      "title": "Debatte über neue SPD-Führung: Heil, Jung oder Lauterbach als Co von Schwesig?",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteifuehrung-debatte-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-12T23:44+01:00",
+      "teaser": "Die Sozialdemokraten suchen neue Parteichefs. Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig wurde bereits nominiert. Doch wer soll mit ihr antreten: Heil, Jung oder Lauterbach? Die Namensliste wird länger."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.62,
+    "items": [
+     {
+      "title": "\"Ursache immer noch unklar\"",
+      "url": "https://www.zdfheute.de/video/heute-journal/bewerunge-sgs-sievers-100.html",
+      "source": "ZDF",
+      "date": "2026-12-12T23:15+01:00",
+      "teaser": "Nach Worten des Werksleiters sei eine Detonation in der Sprengstofftrocknung der Auslöser, andere vermuten einen russischen Sabotageakt. Die Ursache sei unklar, so ZDF-Korrespondent Bewerunge."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.54,
+    "items": [
+     {
+      "title": "Clubsterben: Jeder vierte Club in BW geschlossen",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/karlsruhe/clubsterben-haben-wir-feiern-verlernt-karlsruhe-360-grad-100.html",
+      "source": "SWR",
+      "date": "2026-12-12T22:18+01:00",
+      "teaser": "Jeder vierte Club in BW musste in den letzten Jahren schließen. Die Gründe: Hohe Preise, weniger Alkohol, gesünderer Lifestyle. Das Nachtleben verändert sich. Auch in Karlsruhe."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.48,
+    "items": [
+     {
+      "title": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-12T21:35+01:00",
+      "teaser": "Trotz Regen und Kälte haben bundesweit Zehntausende gegen die AfD und für ein mögliches Verbotsverfahren demonstriert. In vielen der 40 Städte kamen deutlich mehr Menschen als erwartet. Die Proteste blieben meist friedlich."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.45,
+    "items": [
+     {
+      "title": "Demonstrationen gegen die AfD: Es braucht neue Formen des Protests? Erst mal braucht es diesen hier",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/demonstrationen-berlin-afd-siegmund-banaszak-neubauer",
       "source": "Zeit",
-      "date": "2026-12-12T08:39+00:00",
-      "teaser": "In der SPD läuft die Suche nach einer neuen Parteiführung. Mehrere Sozialdemokraten wünschen sich Hubertus Heil als zweiten Teil einer Doppelspitze mit Manuela Schwesig."
+      "date": "2026-12-12T20:14+00:00",
+      "teaser": "Stellen Sie sich vor, an diesem Wochenende wäre niemand gegen die AfD demonstrieren gegangen. Was wäre das für ein Signal für die Demokratie gewesen?"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.45,
+    "items": [
+     {
+      "title": "USA: Trump unterschreibt Übergangshaushalt",
+      "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-haushalt-li.3593852",
+      "source": "Süddeutsche",
+      "date": "2026-12-12T20:17+00:00",
+      "teaser": "Kurz vor Fristende verabschiedet der Kongress ein Ausgabenpaket, um den Regierungsbetrieb aufrechtzuerhalten. Es soll bis 19. März gelten."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.43,
+    "items": [
+     {
+      "title": "SPD-Vorsitz: Oberbürgermeister werben für Burkhard Jung als SPD-Co-Chef",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/spd-parteivorsitz-burkhard-jung-leipzig-oberbuergermeister-manuela-schwesig",
+      "source": "Zeit",
+      "date": "2026-12-12T20:00+00:00",
+      "teaser": "Mehrere SPD-Kommunalpolitiker werben für Leipzigs Oberbürgermeister in einer Doppelspitze neben Manuela Schwesig. In der NRW-SPD gibt es Widerstand gegen Hubertus Heil."
      }
     ]
    }
@@ -483,157 +503,157 @@
   "Polen": [
    {
     "sourceCount": 1,
-    "score": 2.0,
+    "score": 1.78,
     "items": [
      {
-      "title": "Rada UE bez stanowiska ws. ETS. Polska ostrzega przed rosnącą niechęcią do UE",
-      "url": "https://energia.rp.pl/co2/art45627481-rada-ue-bez-stanowiska-ws-ets-polska-ostrzega-przed-rosnaca-niechecia-do-ue",
+      "title": "Niezbędnik przedsiębiorcy: firmowe auta w KUP * świąteczne paczki, bony i karty przedpłacone a PIT * służbowy samochód i prywatne używanie * raportowanie MDR * VAT od usług nauczyciela * przetargi z local content * refor",
+      "url": "https://pro.rp.pl/niezbednik-przedsiebiorcy/art45628621-niezbednik-przedsiebiorcy-firmowe-auta-w-kup-swiateczne-paczki-bony-i-karty-przedplacone-a-pit-sluzbowy-samochod-i-prywatne-uzywanie-raportowanie-mdr-vat-od-uslug-nauczyciela-przetargi-z-local-content-reforma-pip",
       "source": "Rzeczpospolita",
-      "date": "2026-12-12T12:00+01:00",
-      "teaser": "Rada UE ds. środowiska, mimo zabiegów irlandzkiej prezydencji, nie uzgodniła 11 grudnia wspólnego stanowiska w sprawie zaproponowanej przez KE reformy systemu handlu uprawnieniami do emisji CO2. Włochy, kraje Grupy Wyszehradzkiej oraz Rumunia domagały się, aby uwzględniało ono także kolejne przesuni"
+      "date": "2026-12-13T01:12+01:00",
+      "teaser": "• Wyższe koszty za firmowe auta. Zdecyduje nie tylko CEPiK • Świąteczna paczka dla pracownika bez żadnego podatku? Oto najnowsza interpretacja fiskusa • Bony, vouchery, karty przedpłacone. Kiedy pobrać PIT? • Prywatne używanie służbowego samochodu a rozliczenie paliwa. Ważny wyrok NSA • Mniej biurok"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 2.0,
+    "score": 1.67,
     "items": [
      {
-      "title": "„Atak” i „zamach” mogą być polskim słowem roku. Austriacy wybrali „promień kapcia”",
-      "url": "https://www.rp.pl/plus-minus/art45623421-atak-i-zamach-moga-byc-polskim-slowem-roku-austriacy-wybrali-promien-kapcia",
+      "title": "Hakerzy zaatakowali trzy francuskie ministerstwa. Wykorzystali błąd",
+      "url": "https://cyfrowa.rp.pl/bezpieczenstwo/art45628511-hakerzy-zaatakowali-trzy-francuskie-ministerstwa-wykorzystali-blad",
       "source": "Rzeczpospolita",
-      "date": "2026-12-12T12:00+01:00",
-      "teaser": "Plebiscyt Uniwersytetu Warszawskiego na polskie słowo roku trwa, a wyniki zostaną ogłoszone w styczniu. Można głosować na jedno z dwudziestu kilku słów. Swoje słowo roku wybrała za to młodzież, której konkurs cieszy się większą popularnością niż uniwersytecki."
+      "date": "2026-12-12T23:53+01:00",
+      "teaser": "We Francji resorty pracy, finansów i zdrowia padły w ostatnim czasie ofiarą cyberataków – podała agencja AFP. Według francuskich władz nie doszło do kradzieży danych."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.97,
+    "score": 1.64,
     "items": [
      {
-      "title": "„FAZ”: Kaczyński gotowy do współpracy z antysemitą Braunem",
-      "url": "https://www.dw.com/pl/faz-kaczyński-gotowy-do-współpracy-z-antysemitą-braunem/a-80207734?maca=pol-rss-pol-all-1492-xml-mrss",
-      "source": "Deutsche Welle (Polen)",
-      "date": "2026-12-12T10:39+00:00",
-      "teaser": "Żeby pokonać Donalda Tuska i powrócić do władzy, prezes PiS Jarosław Kaczyński narusza tabu i jest gotowy do współpracy z antysemitą Grzegorzem Braunem – pisze „Frankfurter Allgemeine Zeitung”."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.93,
-    "items": [
-     {
-      "title": "Mała Moskwa na południu Europy. Rosyjski na plaży słychać tu częściej od hiszpańskiego",
-      "url": "https://www.rp.pl/spoleczenstwo/art45605961-mala-moskwa-na-poludniu-europy-rosyjski-na-plazy-slychac-tu-czesciej-od-hiszpanskiego",
+      "title": "Korea Północna grozi Japonii. „Jej instalacje wojskowe staną się naszymi celami”",
+      "url": "https://www.rp.pl/polityka/art45628591-korea-polnocna-grozi-japonii-jej-instalacje-wojskowe-stana-sie-naszymi-celami",
       "source": "Rzeczpospolita",
-      "date": "2026-12-12T11:09+01:00",
-      "teaser": "Pięć lat po inwazji na Ukrainę Rosjanie wciąż mogą wygrzewać się zimą na Costa del Sol. Podobnie jak na francuskim Lazurowym Wybrzeżu i we włoskim Rimini."
+      "date": "2026-12-12T23:31+01:00",
+      "teaser": "Korea Północna ostrzegła w sobotę, że japońskie obiekty wojskowe, w których rozmieszczono broń dalekiego zasięgu, staną się celami jej strategicznych systemów uzbrojenia - podaje Reuters, powołując się na północnokoreańską agencję KCNA. Pjongjang oskarżył Tokio o prowadzenie niebezpiecznej ekspansji"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.89,
+    "score": 1.63,
     "items": [
      {
-      "title": "MSZ odpowiada na oskarżenia Rosji. \"Konsekwencja działań Kremla\"",
-      "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33177172,msz-odpowiada-na-oskarzenia-rosji-konsekwencja-dzialan-kremla.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "title": "Czworo wybitnych przedstawicieli branży turystycznej z nagrodami Orły Turystyki „Rzeczpospolitej”",
+      "url": "https://turystyka.rp.pl/nowe-trendy/art45628561-czworo-wybitnych-przedstawicieli-branzy-turystycznej-z-nagrodami-orly-turystyki-rzeczpospolitej",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-12T23:22+01:00",
+      "teaser": "Podczas uroczystości w ramach cyklicznych konferencji branży turystycznej Spotkania Liderów Turystyki redakcja „Rzeczpospolitej” i serwisu Turystyka.rp.pl wręczyły wybitnym przedstawicielom branży turystycznej nagrody Orłów Turystyki „Rzeczpospolitej”."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.57,
+    "items": [
+     {
+      "title": "Radosław Sikorski: Zestrzeliwanie rosyjskich rakiet nad Ukrainą to obrona własna",
+      "url": "https://www.rp.pl/wojsko/art45628531-radoslaw-sikorski-zestrzeliwanie-rosyjskich-rakiet-nad-ukraina-to-obrona-wlasna",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-12T22:42+01:00",
+      "teaser": "Zestrzeliwanie rosyjskich rakiet zmierzających w kierunku Polski jeszcze nad terytorium Ukrainy mieści się w definicji obrony własnej – ocenił szef MSZ Radosław Sikorski w TVN24."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.55,
+    "items": [
+     {
+      "title": "J.D. Vance ostrzega przed „rewolucją” w USA. Wstęp do walki o Biały Dom",
+      "url": "https://www.rp.pl/polityka/art45628521-j-d-vance-ostrzega-przed-rewolucja-w-usa-wstep-do-walki-o-bialy-dom",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-12T22:25+01:00",
+      "teaser": "Wiceprezydent USA J.D. Vance ostrzega przed „rewolucją” w kraju, jeśli republikanie nie odpowiedzą na problemy ekonomiczne Amerykanów."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.51,
+    "items": [
+     {
+      "title": "Eisenkot wskazał nowego ambasadora w USA. To weteran izraelskiej dyplomacji",
+      "url": "https://www.rp.pl/dyplomacja/art45628481-eisenkot-wskazal-nowego-ambasadora-w-usa-to-weteran-izraelskiej-dyplomacji",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-12T21:58+01:00",
+      "teaser": "Premier Izraela Gadi Eisenkot mianował ambasadora tego kraju w Niemczech Rona Prosora na nowego przedstawiciela dyplomatycznego w Stanach Zjednoczonych. Zastąpi on Jechiela Leitera, który objął placówkę w Waszyngtonie na początku 2025 roku."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.51,
+    "items": [
+     {
+      "title": "USA nie zrealizują gróźb o wycofaniu wojsk? Trump podpisał budżet, nie dojdzie do shutdownu",
+      "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33177757,usa-nie-zrealizuja-grozb-o-wycofaniu-wojsk-trump-podpisal-budzet.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
       "source": "Gazeta Wyborcza",
-      "date": "2026-12-12T09:46+00:00",
-      "teaser": "Polska nie wydała wiz rosyjskiej delegacji, która chciała wziąć udział w posiedzeniu międzynarodowego konsorcjum w Szczecinie. \"Decyzje o wjeździe obywateli Federacji Rosyjskiej podejmowane są z uwzględnieniem sytuacji bezpieczeństwa\" - przekazało MSZ w oświadczeniu przesłanym redakcji Gazeta.pl."
+      "date": "2026-12-12T20:57+00:00",
+      "teaser": "Prezydent USA Donald Trump poinformował o podpisaniu ustawy przedłużającej prowizorium budżetowe do 19 marca. Decyzja zapobiegła zawieszeniu działalności rządu federalnego i oddaliła wcześniejszą groźbę wycofania amerykańskich wojsk z Europy."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.85,
+    "score": 1.44,
     "items": [
      {
-      "title": "Pierwszy stan USA wprowadza stan wyjątkowy z powodu cyberataków. Powodem rozwój AI",
-      "url": "https://www.rp.pl/polityka/art45627341-pierwszy-stan-usa-wprowadza-stan-wyjatkowy-z-powodu-cyberatakow-powodem-rozwoj-ai",
+      "title": "Netanjahu zapowiada walkę z nowym rządem Izraela. „Ulice staną w płomieniach”",
+      "url": "https://www.rp.pl/polityka/art45628431-netanjahu-zapowiada-walke-z-nowym-rzadem-izraela-ulice-stana-w-plomieniach",
       "source": "Rzeczpospolita",
-      "date": "2026-12-12T10:14+01:00",
-      "teaser": "Seria ataków na systemy informatyczne amerykańskich instytucji publicznych skłoniła gubernatora Maryland do ogłoszenia stanu wyjątkowego. Władze stanowe apelują do Waszyngtonu o pomoc i uregulowanie sztucznej inteligencji."
+      "date": "2026-12-12T21:09+01:00",
+      "teaser": "Były premier Izraela Beniamin Netanjahu miał skierować „bardzo ostre słowa” pod adresem nowego szefa rządu Gadiego Eisenkota podczas przekazania władzy – informuje w sobotę portal Times of Israel. „Sprawimy, że ulice staną w płomieniach” – miał zapowiedzieć Netanjahu."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.83,
+    "score": 1.41,
     "items": [
      {
-      "title": "Zrabowane dzieła sztuki na celowniku AfD. Były ambasador USA: Dla mnie to ma wymiar głęboko osobisty",
-      "url": "https://www.rp.pl/opinie-polityczno-spoleczne/art45611721-zrabowane-dziela-sztuki-na-celowniku-afd-byly-ambasador-usa-dla-mnie-to-ma-wymiar-gleboko-osobisty",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-12T10:00+01:00",
-      "teaser": "Czy AfD ostatecznie zatrzyma zwrot dzieł sztuki zrabowanych w epoce nazizmu? W Saksonii-Anhlacie, gdzie władzę właśnie przejmuje, mieści się najważniejsza instytucja dokumentująca dobra kultury bezprawnie skonfiskowane w czasach III Rzeszy – ostrzega James D. Bindenagel, były specjalny ambasador USA"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.81,
-    "items": [
-     {
-      "title": "Śnieżyca i arktyczne powietrze w Polsce. Spadnie nawet 40 cm śniegu",
-      "url": "https://wiadomosci.gazeta.pl/pogoda-i-klimat/7,198071,33177154,sniezyca-i-arktyczne-powietrze-w-polsce-spadnie-nawet-40-cm.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "title": "Burzliwa rozmowa prezydentów USA i Ukrainy. Trump kazał Zełenskiemu \"jechać do Moskwy\"",
+      "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33177647,burzliwa-rozmowa-prezydentow-usa-i-ukrainy-trump-kazal-zelenskiemu.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
       "source": "Gazeta Wyborcza",
-      "date": "2026-12-12T08:45+00:00",
-      "teaser": "W górach temperatura może spaść w trakcie weekendu do -15 stopni Celsjusza. Instytut Meteorologii i Gospodarki Wodnej prognozuje również intensywne opady śniegu."
+      "date": "2026-12-12T19:49+00:00",
+      "teaser": "Prezydent USA Donald Trump podczas rozmowy telefonicznej zarzucił prezydentowi Ukrainy Wołodymyrowi Zełenskiemu utrudnianie rozmów pokojowych i polecił mu wyjazd do Moskwy na bezpośrednie negocjacje z Władimirem Putinem - informują \"Financial Times\" oraz portal Axios."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.8,
+    "score": 1.36,
     "items": [
      {
-      "title": "UE ograniczy „turystykę tytoniową”. Cios dla niemieckich palaczy",
-      "url": "https://www.dw.com/pl/ue-ograniczy-turystykę-tytoniową-cios-dla-niemieckich-palaczy/a-80205940?maca=pol-rss-pol-all-1492-xml-mrss",
-      "source": "Deutsche Welle (Polen)",
-      "date": "2026-12-12T08:36+00:00",
-      "teaser": "Niemieccy palacze chętnie wyprawiają się po tańsze papierosy na polskie bazary przy granicy. Teraz ta „turystyka tytoniowa” zostanie ukrócona."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.79,
-    "items": [
-     {
-      "title": "Czego Niemcy mogą nauczyć się od Polaków, Rumunów i Bułgarów?",
-      "url": "https://www.dw.com/pl/czego-niemcy-mogą-nauczyć-się-od-polaków-rumunów-i-bułgarów/a-80204767?maca=pol-rss-pol-all-1492-xml-mrss",
-      "source": "Deutsche Welle (Polen)",
-      "date": "2026-12-12T08:32+00:00",
-      "teaser": "Coraz więcej Polaków, Bułgarów i Rumunów opuszcza Niemcy i wraca do ojczyzny. Dla ekonomisty Stefana Koleva to sygnał alarmowy. Jego zdaniem Niemcy powinny uczyć się od krajów Europy Środkowo-Wschodniej."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.76,
-    "items": [
-     {
-      "title": "Hasło Hitlerjugend jako znak towarowy? Prawo polskie tego chronić nie powinno",
-      "url": "https://www.rp.pl/prawo-w-polsce/art45625381-haslo-hitlerjugend-jako-znak-towarowy-prawo-polskie-tego-chronic-nie-powinno",
+      "title": "„Najmłodszy sierota na świecie”. Zmiana premiera Izraela nie zatrzymała ataków",
+      "url": "https://www.rp.pl/konflikty-zbrojne/art45628401-najmlodszy-sierota-na-swiecie-zmiana-premiera-izraela-nie-zatrzymala-atakow",
       "source": "Rzeczpospolita",
-      "date": "2026-12-12T09:11+01:00",
-      "teaser": "Próba rejestracji znaku towarowego kojarzącego się z faszyzmem powinna być zastopowana już przy złożeniu wniosku – uważają eksperci. Jednak Urząd Patentowy wstępnie przyjął zgłoszenie takiego znaku od poznańskiego neonazisty."
+      "date": "2026-12-12T20:13+01:00",
+      "teaser": "Lekarze ze Strefy Gazy uratowali noworodka, którego matka zginęła w izraelskim nalocie. Zagraniczne media zwracają uwagę, że kolejne izraelskie ataki podważają nadzieje Palestyńczyków związane z objęciem urzędu premiera Izraela przez Gadiego Eisenkota."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.76,
+    "score": 1.33,
     "items": [
      {
-      "title": "Włodzimierz Dzierżanowski: Drobne omyłki w ofertach warte miliardy",
-      "url": "https://pro.rp.pl/pro/art45621811-wlodzimierz-dzierzanowski-drobne-omylki-w-ofertach-warte-miliardy",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-12T09:09+01:00",
-      "teaser": "Ciekawe byłoby sprawdzenie, jaki skutek finansowy dla sektora finansów publicznych ma zaniechanie poprawiania drobnych omyłek w ofertach i przyjmowanie tych droższych. Przypuszczam, że można go szacować w miliardach."
+      "title": "Strażacy zapobiegli \"katastrofie na niewyobrażalną skalę\". Ogłoszono żałobę narodową w Serbii",
+      "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33177630,strazacy-zapobiegli-katastrofie-na-niewyobrazalna-skale-ogloszono.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "source": "Gazeta Wyborcza",
+      "date": "2026-12-12T18:51+00:00",
+      "teaser": "Co najmniej 11 osób zginęło, a 1772 trafiły do szpitali po nocnej serii ponad dziesięciu eksplozji w zakładach zbrojeniowych Prva Iskra Namenska pod Belgradem. W związku z tragedią premier Serbii Djuro Macut ogłosił trzydniową żałobę narodową, a władze sąsiedniej Czarnogóry wprowadziły dwa dni żałob"
      }
     ]
    }
@@ -641,27 +661,7 @@
   "Wirtschaft & Börse": [
    {
     "sourceCount": 2,
-    "score": 3.72,
-    "items": [
-     {
-      "title": "Ryanair data breach exposes details of half a million passengers",
-      "url": "https://www.theguardian.com/business/2026/dec/11/ryanair-data-breach-exposes-details-of-half-a-million-passengers",
-      "source": "The Guardian",
-      "date": "2026-12-11T19:46+00:00",
-      "teaser": "Incident involving names, booking references and contact details occurred in systems of payment platform Apexx Private details of 500,000 Ryanair passengers have been subject to a data breach suffered by one of its third-party payment service providers, the airline has said. The breach did not affec"
-     },
-     {
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-12T07:37+00:00",
-      "teaser": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.44,
+    "score": 2.1,
     "items": [
      {
       "title": "Ryanair, Wizz Air, Jet2: Hacker erbeuten Daten von fast 600.000 Billig-Airline-Kunden",
@@ -671,148 +671,154 @@
       "teaser": "Über einen Zahlungsdienstleister haben sich Hacker Zugriff auf Passagierdaten von drei Airlines verschafft. Es geht um Hunderttausende Namen und Kontaktdaten, offenbar jedoch nicht um Zahlungsinformationen. Betroffen ist auch die größte Fluglinie Europas."
      },
      {
-      "title": "Cyberangriff: Hacker erbeuten Daten von fast 600.000 Billigflieger-Kunden",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/cyberangriff-daten-von-575-000-ryanair-kunden-gestohlen-accg-201769226.html",
-      "source": "FAZ",
-      "date": "2026-12-12T04:21+00:00",
-      "teaser": "Die Angreifer hätten Namen, Kontaktdaten und Buchungsnummern von Fluggästen erbeutet, aber keine Zahlungsinformationen. Betroffene Kunden wurden informiert."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 2.71,
-    "items": [
-     {
-      "title": "Sachsen-Anhalt: „Der Erfolg der AfD ist möglich, weil andere versagt haben“",
-      "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-der-erfolg-der-afd-ist-moeglich-weil-andere-versagt-haben/100275931.html",
-      "source": "Handelsblatt",
-      "date": "2026-12-11T19:35+00:00",
-      "teaser": "Der Princeton-Politologe Jan-Werner Müller erklärt, welche historische Rolle Friedrich Merz ausgeschlagen hat, warum die Bundesregierung so ein schlechtes Bild abgibt – und wie das der AfD nützt."
-     },
-     {
-      "title": "AfD in Sachsen-Anhalt: Wie die AfD Sachsen-Anhalt wirtschaftlich schaden wird",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/afd-sachsen-anhalt-ministerpraesidentenwahl-verteilungsgerechtigkeit",
-      "source": "Zeit",
-      "date": "2026-12-11T13:22+00:00",
-      "teaser": "Neue Sozialleistungen, Steuersenkungen, keine neuen Schulden: All dies verspricht die erste AfD-Landesregierung. Der Schaden wird groß sein – vor allem für AfD-Wähler."
+      "title": "Cyberangriff auf Fluggesellschaften Ryanair, Wizz Air und Jet2",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-12T05:00+01:00",
+      "teaser": "Bei mehreren Fluggesellschaften kam es offenbar zu Cyberangriffen. Hunderttausende Kunden sind betroffen. Wizz Air fordert seine Kunden dazu auf, Passwörter zu ändern. Bei Ryanair und Jet2 ist ein Zahlungsdienstleister betroffen."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.99,
+    "score": 1.88,
     "items": [
      {
-      "title": "Business-Ticker: OpenAI präsentiert sein KI-Gerät wohl erst nächstes Jahr",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-openai-praesentiert-sein-ki-geraet-wohl-erst-naechstes-jahr-faz-200452404.html",
-      "source": "FAZ",
-      "date": "2026-12-12T10:52+00:00",
-      "teaser": "Anthropic kommt kurz vor Weihnachten in den Nasdaq 100 +++ Philips verklagt Gillette in den USA wegen limettengrüner Rasierer +++ alle Neuigkeiten im Unternehmen-Liveblog"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.96,
-    "items": [
-     {
-      "title": "Konkurrenz zu China: Strukturwandel ja. Industrielle Selbstaufgabe nein.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/markus-steilemann-fordert-erneuerung-statt-industrieller-selbstaufgabe-accg-201738748.html",
-      "source": "FAZ",
-      "date": "2026-12-12T10:35+00:00",
-      "teaser": "Volkswagen nach China verkaufen? Damit macht man es sich viel zu einfach. Es braucht mutigen Wandel in Deutschland, fordert der Präsident des Verbandes der Chemischen Industrie."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.96,
-    "items": [
-     {
-      "title": "Koreas Ministerpräsidentin: Die Google-Bändigerin",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/han-seong-sook-wie-naver-google-in-suedkorea-schlaegt-accg-201713066.html",
-      "source": "FAZ",
-      "date": "2026-12-12T10:33+00:00",
-      "teaser": "In Deutschland geht ohne die Techkonzerne aus Amerika wenig. In Südkorea hält ein einheimisches Unternehmen dagegen. Dessen frühere Chefin ist inzwischen sogar Ministerpräsidentin des Landes."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.95,
-    "items": [
-     {
-      "title": "neue Nebenstrecken: Die Bahn kehrt aufs Land zurück",
-      "url": "https://www.faz.net/aktuell/wirtschaft/reaktivierung-von-nebenstrecken-die-bahn-kehrt-aufs-land-zurueck-accg-201759244.html",
-      "source": "FAZ",
-      "date": "2026-12-12T10:23+00:00",
-      "teaser": "Am Sonntag werden so viele Nebenstrecken wieder in Betrieb genommen wie seit Jahren nicht mehr. Noch mehr werden folgen. Woran liegt das?"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.92,
-    "items": [
-     {
-      "title": "TIAA Added Random People to a Woman’s Retirement Account. Why?",
-      "url": "https://www.nytimes.com/2026/12/12/business/tiaa-trusted-contacts.html",
+      "title": "The Lavish Company Holiday Party Is Back. $20,000 Tuna Anyone?",
+      "url": "https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html",
       "source": "New York Times",
-      "date": "2026-12-12T10:01+00:00",
-      "teaser": "TIAA asked a retired professor to name a trusted contact, in case it had concerns about her well-being. Then it added two people she’d never met."
+      "date": "2026-12-13T01:22+00:00",
+      "teaser": "Larger and more expensive parties fit into a wider spending trend."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.92,
+    "score": 1.85,
+    "items": [
+     {
+      "title": "El Niño casts another cloud over south-east Asia’s data centre boom",
+      "url": "https://www.ft.com/content/f2ef0436-22c0-46f3-91f0-27896bc340cf?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "date": "2026-12-13T01:00+00:00",
+      "teaser": "Higher temperatures, erratic rainfall and haze could affect operation and construction projects in the region"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.8,
+    "items": [
+     {
+      "title": "Presidential candidate’s convoy attacked in southern Nigeria",
+      "url": "https://www.ft.com/content/26fd3749-d068-4c38-be78-5c8fef95dcc6?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "date": "2026-12-13T00:26+00:00",
+      "teaser": "Atiku Abubakar’s party says gunmen were part of an ‘assassination attempt’"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.71,
+    "items": [
+     {
+      "title": "Vance declares end of globalism as he hones populist pitch",
+      "url": "https://www.ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "date": "2026-12-12T23:24+00:00",
+      "teaser": "Vice-president tells business executives they face socialist ‘retribution’ if workers do not share in economic success"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.71,
+    "items": [
+     {
+      "title": "Canada and India sign deal to cut or lower 95% of tariffs",
+      "url": "https://www.ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "date": "2026-12-12T23:21+00:00",
+      "teaser": "Agreement comes at the close of Narendra Modi’s visit and marks a turnaround in relations between the two nations"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.54,
     "items": [
      {
       "title": "The Electrical Grid That Couldn’t Stay Current",
       "url": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
       "source": "New York Times",
-      "date": "2026-12-12T10:01+00:00",
+      "date": "2026-12-12T21:22+00:00",
       "teaser": "Once on the cutting edge, PJM Interconnection, the country’s largest power network, is now stressed by the demands of data centers and failing to add new power sources. The result? Surging prices."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.92,
+    "score": 1.49,
     "items": [
      {
-      "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
-      "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
-      "source": "New York Times",
-      "date": "2026-12-12T10:01+00:00",
-      "teaser": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain."
+      "title": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
+      "url": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "date": "2026-12-12T20:40+00:00",
+      "teaser": "US president urges Ukrainian counterpart to travel to Moscow for direct negotiations with Vladimir Putin in 50-minute call between the leaders"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.92,
+    "score": 1.44,
     "items": [
      {
-      "title": "Iran War Could Usher in a New Energy World Order",
-      "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+      "title": "A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.",
+      "url": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html",
       "source": "New York Times",
-      "date": "2026-12-12T10:01+00:00",
-      "teaser": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?"
+      "date": "2026-12-12T20:09+00:00",
+      "teaser": "New restrictions on the sale of hemp-derived products began on Friday, effectively outlawing a multibillion-dollar industry of beverages, gummies, cookies and vapes."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.91,
+    "score": 1.39,
     "items": [
      {
-      "title": "Immobilien: Leidenschaft trifft Kalkül – so wird der Traum vom eigenen Weingut wahr",
-      "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-so-erzielen-sie-zehn-prozent-rendite-mit-dem-eigenen-weingut/100272529.html",
-      "source": "Handelsblatt (Finanzen)",
-      "date": "2026-12-12T10:00+00:00",
-      "teaser": "Die Deutschen trinken weniger Wein, und Banken sind bei Krediten vorsichtig. Dennoch gibt es Menschen, die als Quereinsteiger Weingüter kaufen. Ein Vermittler verrät, für wen sich das lohnt."
+      "title": "11 dead and over 1,700 injured in Serbian arms factory explosions",
+      "url": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "date": "2026-12-12T19:31+00:00",
+      "teaser": "Authorities are investigating potential sabotage as incident devastates small town south-west of Belgrade"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.33,
+    "items": [
+     {
+      "title": "Die Macht der Superreichen: Was Luther Techmilliardären sagen würde",
+      "url": "https://www.faz.net/aktuell/wirtschaft/was-martin-luther-tech-milliardaeren-ueber-reichtum-und-macht-sagen-wuerde-201753892.html",
+      "source": "FAZ",
+      "date": "2026-12-12T18:50+00:00",
+      "teaser": "Mit Warren Buffett ist der prominenteste Fürsprecher des Schenkens gestorben. Sein „Giving Pledge“ zeigt aber auch, wie schwer es Superreichen fällt, sich von ihrem Geld zu trennen. Sie sollten Luther lesen."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.33,
+    "items": [
+     {
+      "title": "Belgian government collapses over budget crisis",
+      "url": "https://www.ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "date": "2026-12-12T18:50+00:00",
+      "teaser": "Prime Minister Bart De Wever’s resignation is accepted by King Philippe"
      }
     ]
    }
@@ -820,79 +826,52 @@
   "Sport": [
    {
     "sourceCount": 1,
-    "score": 7.86,
+    "score": 7.65,
     "favorite": true,
     "items": [
      {
-      "title": "El Barça mira a La Masia antes de fichar",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261212/1004262089/barca-mira-masia-fichar.html",
+      "title": "'Barça Team': goleada azulgrana, liderato histórico y mensaje de Flick",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261212/1004262375/barca-team-goleada-azulgrana-liderato-historico-mensaje-flick.html",
       "source": "Mundo Deportivo (Barça)",
-      "date": "2026-12-12T10:24+01:00",
-      "teaser": "El FC Barcelona trató de ofrecerle un defensa más a Hansi Flick durante el mercado veraniego, pero finalmente ninguna de las opciones que había sobre la mesa, por un u otro motivo, se acabaron dando. Tampoco firmará el club este invierno. Uno de los motivos, pues ningún potencial fichaje convence pl"
+      "date": "2026-12-12T23:40+01:00",
+      "teaser": "El Barça sigue lanzado y volvió a demostrar su enorme potencial ofensivo con una goleada por 0-6 ante el Málaga . El equipo de Hansi Flick pasó por encima del conjunto andaluz con los dobletes de Fermín López y Gabriel Jesús , además de los tantos de Raphinha , de penalti, y Adeyemi ."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 7.79,
+    "score": 7.64,
     "favorite": true,
     "items": [
      {
-      "title": "Is teenage superstar Lamine Yamal at risk of burnout?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-12T08:31+00:00",
-      "teaser": "Barcelona and Spain have a generational talent in Lamine Yamal, but a growing list of fitness problems and a huge workload are raising questions about how carefully his career is being managed."
+      "title": "European football: López and Jesus star as Barcelona hit Málaga for six",
+      "url": "https://www.theguardian.com/football/2026/dec/12/european-football-borussia-dortmund-barcelona-psg",
+      "source": "The Guardian",
+      "date": "2026-12-12T22:31+00:00",
+      "teaser": "Dortmund’s Veerman sets up four in win over Augsburg PSG win Paris derby 2-0 to extend Ligue 1 lead Fermín López and Gabriel Jesus struck twice each as Barcelona thrashed Málaga 6-0 to move 11 points clear at the top of La Liga. Raphinha and Karim Adeyemi were also on target for Hansi Flick’s domina"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 7.75,
+    "score": 7.62,
     "favorite": true,
     "items": [
      {
-      "title": "El último gol de Alexanco se lo llevó el Tenerife",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/barca-goles/20261212/1004262077/ultimo-gol-alexanco-llevo-tenerife.html",
+      "title": "Gerard Martín: \"El día del Clásico parecía todo un caos y ahora estamos a 11\"",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261212/1004262323/gerard-martin-teniamos-salir-actitud-city.html",
       "source": "Mundo Deportivo (Barça)",
-      "date": "2026-12-12T09:01+01:00",
-      "teaser": "El papel de José Ramón Alexanco no fue el de marcar goles, sino el de colaborar a impedirlos. El defensa vasco, que aterrizó en el Barça en 1980 procedente del Athletic de Bilbao , fue durante toda su etapa blaugrana un baluarte defensivo. Pero sí marcó algunos goles, el último de ellos el 7 de dici"
-     }
-    ]
-   },
-   {
-    "sourceCount": 4,
-    "score": 6.61,
-    "items": [
-     {
-      "title": "Fußball-WM 2027: DFB-Team der Frauen trifft unter anderem auf Norwegen und Südkorea",
-      "url": "https://www.spiegel.de/sport/fussball/fussball-wm-2027-dfb-team-trifft-unter-anderem-auf-norwegen-und-suedkorea-a-84f90ee7-7436-440d-8301-6de27f27aae8#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-11T19:11+01:00",
-      "teaser": "Für die Fußball-WM der Frauen in Brasilien im kommenden Jahr will die Fifa bereits 600.000 Tickets verkauft haben. Deutschland hat bei der Auslosung für das Turnier machbare Aufgaben erwischt. Ein Gegner steht noch nicht fest."
-     },
-     {
-      "title": "Fußball-WM der Frauen 2027: Deutsche Fußballerinnen treffen bei WM 2027 auf Norwegen und Südkorea",
-      "url": "https://www.zeit.de/sport/2026-12/fussball-wm-frauen-2027-auslosung-gruppen-deutschland-norwegen-suedkorea",
-      "source": "Zeit",
-      "date": "2026-12-11T18:23+00:00",
-      "teaser": "Bei der Weltmeisterschaft 2027 in Brasilien treffen die deutschen Frauen auf Norwegen und Südkorea. Ob sie außerdem gegen Ghana oder Haiti spielen, wird noch ermittelt."
-     },
-     {
-      "title": "Auslosung in Rio: DFB-Frauen treffen bei WM auf Norwegen und Südkorea",
-      "url": "https://www.faz.net/aktuell/sport/fussball/dfb-team-mit-loesbaren-aufgaben-bei-auslosung-zur-frauenfussball-wm-2027-201768598.html",
-      "source": "FAZ",
-      "date": "2026-12-11T17:46+00:00",
-      "teaser": "Deutschlands Fußball-Frauen haben bei der Auslosung zur WM im kommenden Jahr lösbare Aufgaben erhalten. Ein Gruppengegner muss jedoch erst noch ausgespielt werden."
+      "date": "2026-12-12T21:14+01:00",
+      "teaser": "En la previa del partido se hablaba que el partido contra el Málaga es de esos que se llaman 'trampa'. El Barça se enfrentaba al colista de LaLiga y no podía permitirse levantar el pie del acelerador si querían seguir manteniendo el ritmo en el campeonato regular. Así fue, ya que los azulgranas sali"
      }
     ]
    },
    {
     "sourceCount": 3,
-    "score": 5.88,
+    "score": 4.57,
     "items": [
      {
-      "title": "Fußball-Bundesliga: Schalke 04 siegt beim Hamburger SV",
+      "title": "Bundesliga: Schalke 04 siegt beim Hamburger SV",
       "url": "https://www.spiegel.de/sport/fussball/fussball-bundesliga-schalke-04-siegt-beim-hamburger-sv-a-e316c174-3a09-40fc-98f8-44d32ee8e946#ref=rss",
       "source": "Spiegel",
       "date": "2026-12-12T10:38+01:00",
@@ -916,154 +895,121 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.94,
+    "score": 3.63,
     "items": [
      {
-      "title": "Nationalspieler Bisseck in Autounfall verwickelt",
-      "url": "https://www.kicker.de/nationalspieler-bisseck-in-autounfall-verwickelt-1280345/artikel#omrss",
+      "title": "\"Wie ein kleines Kind\": Matthäus legt gegenüber Undav nach",
+      "url": "https://www.kicker.de/wie-ein-kleines-kind-matthaeus-legt-gegenueber-undav-nach-1280547/artikel#omrss",
       "source": "kicker",
-      "date": "2026-12-12T10:20+00:00",
-      "teaser": "Yann Aurel Bisseck erlebte in der Nacht auf Samstag einen Schreckmoment: Der Nationalspieler verlor die Kontrolle über seinen Wagen und prallte gegen einen Lichtmast - glücklicherweise ging der Unfall offenbar glimpflich aus."
+      "date": "2026-12-12T22:15+00:00",
+      "teaser": "Inmitten der durchwachsenen Saison von Stuttgarts Deniz Undav geht der öffentliche Streit zwischen dem VfB-Kapitän und Rekordnationalspieler Lothar Matthäus in die dritte Runde. Auch Sportvorstand Fabian Wohlgemuth bezieht Stellung."
      },
      {
-      "title": "Fußball: Nationalspieler Yann Aurel Bisseck in Autounfall verwickelt",
-      "url": "https://www.spiegel.de/sport/fussball/fussball-nationalspieler-yann-aurel-bisseck-in-autounfall-verwickelt-a-04548d92-ea04-49a3-bedf-6f69f35b9d84#ref=rss",
+      "title": "Deniz Undav: Lothar Matthäus legt im Streit um Rolls-Royce nach",
+      "url": "https://www.spiegel.de/sport/fussball/deniz-undav-lothar-matthaeus-legt-im-streit-um-rolls-royce-nach-a-99aeef5a-5a6d-4eb2-a2a3-216df25c8cb5#ref=rss",
       "source": "Spiegel",
-      "date": "2026-12-12T11:18+01:00",
-      "teaser": "Der zweimalige deutsche Nationalspieler krachte im nächtlichen Mailand mit seinem Wagen gegen einen Lichtmast und eine Werbeanlage. Yann Aurel Bisseck soll sich Prellungen und Blutergüsse zugezogen haben."
+      "date": "2026-12-12T23:27+01:00",
+      "teaser": "Lothar Matthäus stellte einen Zusammenhang zwischen dem kriselnden VfB Stuttgart und dem Auto von Deniz Undav her. Nach einer Antwort des Stürmers erneuert Matthäus die Kritik: Undav müsse die Regeln des Vereins respektieren."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.74,
+    "score": 3.52,
     "items": [
      {
-      "title": "Enzo Maresca relishing Chelsea reunion after ‘divorce’ and happy despite City strife",
-      "url": "https://www.theguardian.com/football/2026/dec/11/enzo-maresca-chelsea-reunion-manchester-city-no-regrets",
+      "title": "Rogers and Palmer earn Chelsea chaotic draw at Manchester City amid VAR drama",
+      "url": "https://www.theguardian.com/football/2026/dec/12/manchester-city-chelsea-premier-league-match-report",
       "source": "The Guardian",
-      "date": "2026-12-11T20:00+00:00",
-      "teaser": "Manager is content with Manchester City life and the hierarchy as he prepares to face club he left acrimoniously Enzo Maresca would like to talk about his Chelsea exit but, as he explains, he cannot. The Italian’s 18 months at Stamford Bridge earned him a Europa Conference League title and Club Worl"
+      "date": "2026-12-12T19:54+00:00",
+      "teaser": "Enzo Maresca spent the first Christmas after his “divorce” from Chelsea by inviting his former family to a pantomime with his Manchester City stepkids. It was a ludicrous production full of comedy, drama and bizarre use of technology to keep everyone on the edge of their seats to the end. Keeping up"
      },
      {
-      "title": "Maresca faces Chelsea reunion after bitter separation",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c52e8y0gvp1ro?at_medium=RSS&at_campaign=rss",
+      "title": "Man City draw with Chelsea in six-goal thriller after late own goal",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "date": "2026-12-12T07:54+00:00",
-      "teaser": "Manchester City manager Enzo Maresca says he is \"very happy\" with his Chelsea experience but will celebrate if he beats his former club on Saturday."
+      "date": "2026-12-12T21:01+00:00",
+      "teaser": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium."
      }
     ]
    },
-   {
-    "sourceCount": 1,
-    "score": 2.27,
-    "items": [
-     {
-      "title": "Live hören: Borussia Dortmund gegen FC Augsburg - Bundesliga",
-      "url": "https://www.sportschau.de/fussball/bundesliga/borussia-dortmund-gegen-fc-augsburg,audiostream-borussia-dortmund-gegen-fc-augsburg-108.html",
-      "source": "Sportschau",
-      "date": "2026-12-12T15:15+01:00",
-      "teaser": "13. Spieltag: Anpfiff des Spiels ist am 12.12.2026 um 15:30 Uhr. FC Augsburg spielt in Dortmund."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 2.27,
-    "items": [
-     {
-      "title": "Live hören: VfB Stuttgart gegen 1. FC Union Berlin - Bundesliga",
-      "url": "https://www.sportschau.de/fussball/bundesliga/vfb-stuttgart-gegen-1-fc-union-berlin,audiostream-vfb-stuttgart-gegen-1-fc-union-berlin-110.html",
-      "source": "Sportschau",
-      "date": "2026-12-12T15:15+01:00",
-      "teaser": "13. Spieltag: Anpfiff des Spiels ist am 12.12.2026 um 15:30 Uhr. 1. FC Union Berlin spielt in Stuttgart."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 2.26,
-    "items": [
-     {
-      "title": "Live hören: Die Konferenz - 13. Spieltag | Fußball Bundesliga",
-      "url": "https://www.sportschau.de/fussball/bundesliga/13-spieltag-die-konferenz,audiostream-13-spieltag-die-konferenz-138.html",
-      "source": "Sportschau",
-      "date": "2026-12-12T15:10+01:00",
-      "teaser": "Bundesliga live - alle Spiele am 12.12.2026 um 15:30 Uhr in der Konferenz."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.99,
-    "items": [
-     {
-      "title": "Senft bleibt \"unabhängig vom Ergebnis in Braunschweig\" Trainer des KSC",
-      "url": "https://www.kicker.de/senft-bleibt-unabhaengig-vom-ergebnis-in-braunschweig-trainer-des-ksc-1280353/artikel#omrss",
-      "source": "kicker",
-      "date": "2026-12-12T10:54+00:00",
-      "teaser": "Der Karlsruher SC ist seit drei Spielen tor- und sieglos und damit Schlusslicht der 2. Bundesliga. Am Stuhl von Trainer Maximilian Senft wird bei den Badenern jedoch nicht gesägt, selbst im Falle einer weiteren Niederlage in Braunschweig hält Geschäftsführer Mario Eggimann am Österreicher fest."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.99,
-    "items": [
-     {
-      "title": "Liverpool face in-form Leeds and Manchester City tackle Chelsea – matchday live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/12/liverpool-face-in-form-leeds-and-manchester-city-tackle-chelsea-matchday-live",
-      "source": "The Guardian",
-      "date": "2026-12-12T10:52+00:00",
-      "teaser": "All the latest news before Saturday’s major action Today’s fixtures | Latest tables | And mail Sarah Chelsea will be without a myriad of stars including Lauren James, Mayra Ramirez and Melvine Malard because of injury. The manager Sonia Bompastor said: We have a couple of players back in training bu"
-     }
-    ]
-   }
-  ],
-  "Tech & KI": [
    {
     "sourceCount": 2,
-    "score": 3.55,
+    "score": 3.4,
     "items": [
      {
-      "title": "This is Microsoft’s new Windows 11 wallpaper",
-      "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
-      "source": "The Verge",
-      "date": "2026-12-11T13:10-05:00",
-      "teaser": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers, with a series of designs replacing Bloom, the current default. Th"
+      "title": "Bundesliga: Wael Mohya trifft sensationell – Gladbach bleibt nach Remis gegen Frankfurt Tabellenletzter",
+      "url": "https://www.spiegel.de/sport/fussball/bundesliga-wael-mohya-trifft-sensationell-gladbach-bleibt-nach-remis-gegen-frankfurt-tabellenletzter-a-b6536412-d8f3-4df1-b684-706e5f0a683b#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-12-12T20:40+01:00",
+      "teaser": "Borussia Mönchengladbach tritt auf der Stelle – und das ist weiterhin Tabellenplatz 18. Ein sensationelles Tor von Youngster Wael Mohya reicht gegen Eintracht Frankfurt nicht für einen Heimsieg."
      },
      {
-      "title": "Windows 11: So löst Microsoft ein Jahrzehnte altes Explorer-Problem",
-      "url": "https://t3n.de/news/windows-11-datei-explorer-blockierende-apps-anzeigen-1777241/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "source": "t3n",
-      "date": "2026-12-12T06:35+01:00",
-      "teaser": "Wer in Windows 11 einen Ordner bearbeiten wollte, scheiterte oft an der Fehlermeldung, dass dieser aktuell von einer App verwendet wird. Welche das war, blieb offen. Das soll sich mit einem Update endlich ändern. weiterlesen auf t3n.de"
+      "title": "Gladbach vergeigt Befreiungsschlag auch gegen Frankfurt",
+      "url": "https://www.sportschau.de/fussball/bundesliga/gladbach-vergeigt-befreiungsschlag-auch-gegen-frankfurt,spielbericht-gladbach-frankfurt-106.html",
+      "source": "Sportschau",
+      "date": "2026-12-12T20:23+01:00",
+      "teaser": "Wieder war Borussia Mönchengladbach nah dran, wieder reichte es nicht zum Sieg: Das Schlusslicht lag gegen Eintracht Frankfurt zweimal vorn, teilte sich aber nur die Punkte."
      }
     ]
    },
    {
-    "sourceCount": 1,
-    "score": 1.96,
+    "sourceCount": 2,
+    "score": 3.39,
     "items": [
      {
-      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-      "source": "Wired",
-      "date": "2026-12-12T10:30+00:00",
-      "teaser": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users."
+      "title": "Bundesliga, 13. Spieltag – Samstag: Gladbach und Frankfurt spielen remis – Dortmund schlägt Augsburg",
+      "url": "https://www.zeit.de/sport/2026-12/borussia-dortmund-fc-augsburg-1-fc-koeln-rb-leipzig-vfb-stuttgart-union-berlin-gxe",
+      "source": "Zeit",
+      "date": "2026-12-12T19:33+00:00",
+      "teaser": "Der Tabellenletzte kann sich gegen Frankfurt ein Unentschieden erarbeiten. Dortmund bleibt Tabellenerster. Köln, Elversberg und Stuttgart gewinnen. Die Spielberichte"
+     },
+     {
+      "title": "Bundesliga: BVB schlägt Augsburg und verteidigt die Tabellenführung",
+      "url": "https://www.sportschau.de/fussball/bundesliga/veerman-flankt-bvb-richtung-wintermeisterschaft,spielbericht-borussia-dortmund-augsburg-100.html",
+      "source": "Sportschau",
+      "date": "2026-12-12T18:41+01:00",
+      "teaser": "Der Tabellenführer ist plötzlich auch König des ruhenden Balles: Die Hereingaben von Joey Veerman ebneten Borussia Dortmund den Weg zum Sieg gegen den FC Augsburg."
      }
     ]
    },
    {
-    "sourceCount": 1,
-    "score": 1.96,
+    "sourceCount": 2,
+    "score": 3.25,
     "items": [
      {
-      "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
-      "url": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
-      "source": "Wired",
-      "date": "2026-12-12T10:30+00:00",
-      "teaser": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going."
+      "title": "4:1 gegen Leipzig: Köln zeigt sein Feiertagsgesicht",
+      "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/1-fc-koeln-gewinnt-4-1-gegen-rb-leipzig-in-fussball-bundesliga-accg-201720308.html",
+      "source": "FAZ",
+      "date": "2026-12-12T16:34+00:00",
+      "teaser": "Gegen enttäuschende Leipziger spielt sich der FC in Adventsstimmung und verschafft seinem Trainer Wagner Beinfreiheit. Vor allem Solokünstler Moore und Ersatztorwart Zieler überzeugen."
+     },
+     {
+      "title": "Mit Moore und El Mala - 1. FC Köln zu schnell für RB Leipzig",
+      "url": "https://www.sportschau.de/fussball/bundesliga/koeln-kontert-leipzig-eiskalt-aus,spielbericht-koeln-rbl-100.html",
+      "source": "Sportschau",
+      "date": "2026-12-12T18:49+01:00",
+      "teaser": "Der 1. FC Köln hat in der Bundesliga einen Sieg gegen RB Leipzig eingefahren - dank Torwart Ron-Robert Zieler und einem exzellenten Konterspiel."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.16,
+    "items": [
+     {
+      "title": "Fußball-Bundesliga: Borussia Dortmund glänzt eine Halbzeit, Elversberg dominiert Paderborn",
+      "url": "https://www.spiegel.de/sport/fussball/fussball-bundesliga-borussia-dortmund-glaenzt-eine-halbzeit-elversberg-dominiert-paderborn-a-53fb8508-83a9-4926-a6ef-1a3a1d4b0ef6#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-12-12T17:46+01:00",
+      "teaser": "Borussia Dortmund macht es sich nach vier Standardtoren fast zu gemütlich. Die Partie zwischen Köln und RB Leipzig bietet wie erwartet Spektakel. Und: Elversberg dominiert im Duell der »Rock-’n’-Roll-Aufsteiger«."
+     },
+     {
+      "title": "4:1 in Paderborn: Elversberg peilt Europapokal an",
+      "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/sv-elversberg-gewinnt-4-1-im-aussenseiter-duell-der-fussball-bundesliga-accg-201720312.html",
+      "source": "FAZ",
+      "date": "2026-12-12T16:42+00:00",
+      "teaser": "Die SV Elversberg gewinnt das Außenseiter-Duell der Fußball-Bundesliga bei Mitaufsteiger SC Paderborn verdient mit 4:1 – und kann nun nach Höherem streben."
      }
     ]
    },
@@ -1072,115 +1018,182 @@
     "score": 1.95,
     "items": [
      {
-      "title": "GPT-6.3 Astra: Astra hört zu und denkt länger nach",
-      "url": "https://www.golem.de/news/gpt-6-3-astra-astra-hoert-zu-und-denkt-laenger-nach-2612-216310.html",
-      "source": "Golem",
-      "date": "2026-12-12T11:29+01:00",
-      "teaser": "OpenAIs neues Modell GPT-6.3 Astra soll Audio und Video besser verstehen und technische Arbeiten erleichtern. ( OpenAI , KI )"
+      "title": "Jack Harrison leads New England Revolution’s return to MLS Cup with 2-0 win over Charlotte",
+      "url": "https://www.theguardian.com/football/2026/dec/12/mls-playoffs-new-england-revolution-charlotte-fc-vancouver-whitecaps-st-louis",
+      "source": "The Guardian",
+      "date": "2026-12-13T02:13+00:00",
+      "teaser": "Former Leeds and Everton man assists twice in win Charlotte had a possible goal denied by VAR Revs will face Vancouver v St Louis winner New England Revolution edged closer to their dream of a first Major League Soccer championship on Saturday after defeating Charlotte FC to reach the MLS Cup final."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.92,
+    "score": 1.72,
     "items": [
      {
-      "title": "Iran War Could Usher in a New Energy World Order",
-      "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+      "title": "13 Sekunden: Ein unrühmlicher Rekord der Bundesliga",
+      "url": "https://www.kicker.de/13-sekunden-ein-unruehmlicher-rekord-der-bundesliga-1279475/video#omrss",
+      "source": "kicker",
+      "date": "2026-12-12T23:31+00:00",
+      "teaser": "Leon Goretzka stellte im Jahr 2019 einen Rekord auf, auf den er nicht stolz sein dürfte. Welchen, seht ihr im Video-Adventskalender in Türchen 13."
+     }
+    ]
+   }
+  ],
+  "Tech & KI": [
+   {
+    "sourceCount": 1,
+    "score": 1.75,
+    "items": [
+     {
+      "title": "San Francisco Hosts a Jensen Huang Look-Alike Contest",
+      "url": "https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html",
       "source": "New York Times",
-      "date": "2026-12-12T10:01+00:00",
-      "teaser": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?"
+      "date": "2026-12-12T23:53+00:00",
+      "teaser": "A dozen people donned leather jackets on Saturday in San Francisco to appear most like Nvidia’s embattled chief executive, a local hero who has become a pop-culture figure. The cash prize was $100."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.91,
+    "score": 1.36,
     "items": [
      {
-      "title": "Nano Banana 3: Googles Bild-KI bearbeitet jetzt einzelne Bildelemente",
-      "url": "https://t3n.de/news/nano-banana-3-google-gemini-bild-ki-1777522/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "title": "Neues KI-Modell von Deepmind: Wie Googles Alphafold die Kommunikation in unseren Zellen kartiert",
+      "url": "https://t3n.de/news/alphafold-kinome-google-deepmind-zellsignale-1778414/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
       "source": "t3n",
-      "date": "2026-12-12T11:00+01:00",
-      "teaser": "Google hat eine neue Version seiner Bild-KI veröffentlicht. Nano Banana 3 kommt erneut direkt in Gemini zum Einsatz und soll im Vergleich mit dem Vorgänger noch präziser arbeiten. Welche Verbesserungen auf Nutzer:innen warten. weiterlesen auf t3n.de"
+      "date": "2026-12-12T20:07+01:00",
+      "teaser": "Die räumliche Form von Millionen Proteinen ist in wissenschaftlichen Datenbanken heute bereits erfasst. Welches Molekül diese Bausteine im Gewebe gezielt aktiviert oder bremst, ist an fast allen bekannten Schaltstellen bislang offen. weiterlesen auf t3n.de"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.91,
+    "score": 1.36,
     "items": [
      {
-      "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
-      "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
-      "source": "New York Times",
-      "date": "2026-12-12T10:00+00:00",
-      "teaser": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads."
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge",
+      "date": "2026-12-12T14:13-05:00",
+      "teaser": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in thei"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.89,
+    "score": 1.26,
     "items": [
      {
-      "title": "Jubiläum: Apple soll neue Luxusklasse oberhalb der Pro-iPhones planen",
-      "url": "https://www.golem.de/news/jubilaeum-apple-soll-neue-luxusklasse-oberhalb-der-pro-iphones-planen-2612-216309.html",
-      "source": "Golem",
-      "date": "2026-12-12T10:43+01:00",
-      "teaser": "Wer das tollste iPhone möchte, muss 2027 wohl noch mehr Geld ausgeben: Apple soll zwei besonders aufwendige Jubiläumsmodelle planen. ( iPhone , Smartphone )"
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "source": "The Verge",
+      "date": "2026-12-12T13:00-05:00",
+      "teaser": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 "
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.89,
+    "score": 1.24,
     "items": [
      {
-      "title": "Anzeige: Govee smarte RGBIC-Deckenleuchte mit Alexa und App unter 50 Euro bei Amazon",
-      "url": "https://www.golem.de/news/anzeige-govee-smarte-rgbic-deckenleuchte-mit-alexa-und-app-unter-50-euro-bei-amazon-2612-216286.html",
-      "source": "Golem",
-      "date": "2026-12-12T10:40+01:00",
-      "teaser": "Die Govee Deckenleuchte kombiniert weißes Hauptlicht mit einem farbigen RGBIC-Ring und reagiert auf App, Matter und Sprachbefehle. ( Technik/Hardware , Smart Home )"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.85,
-    "items": [
-     {
-      "title": "Fritz-Angebote bei Mediamarkt: Bei welchen Routern und Repeatern du kurz vor Weihnachten sparst",
-      "url": "https://t3n.de/news/fritz-angebote-bei-mediamarkt-bei-welchen-routern-und-repeatern-du-kurz-vor-weihnachten-sparst-1778198/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "title": "Nvidia will einen Chief Compliance Officer einstellen: Kommt dieser Schritt zu spät?",
+      "url": "https://t3n.de/news/nvidia-will-einen-chief-compliance-officer-einstellen-kommt-dieser-schritt-zu-spaet-1778409/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
       "source": "t3n",
-      "date": "2026-12-12T10:15+01:00",
-      "teaser": "Geräte des deutschen Herstellers Fritz sind oft teurer, bieten im heimischen WLAN-Netz aber viele Vorteile. Mediamarkt hat bei einigen jetzt die Preise reduziert. Wir verraten dir, wie gut die Deals wirklich sind. weiterlesen auf t3n.de"
+      "date": "2026-12-12T18:46+01:00",
+      "teaser": "Bisher hat der Chiphersteller auf die Position verzichtet und Expert:innen stellen sich die Frage: Warum eigentlich? Jetzt versucht Nvidia, schnell eine passende Person zu finden, um weiteren Schaden abzuwenden. weiterlesen auf t3n.de"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.84,
+    "score": 1.22,
     "items": [
      {
-      "title": "Ungeplantes Windows-Update und Update-Probleme",
-      "url": "https://www.heise.de/news/Ungeplantes-Windows-Update-und-Update-Probleme-11558454.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "heise online",
-      "date": "2026-12-12T10:10+01:00",
-      "teaser": "Microsoft verteilt ein weiteres ungeplantes Windows-Update. Die Patchday-Updates können zudem Probleme machen."
+      "title": "Solarzellen am Elektroauto: 20 Kilometer pro Tag simuliert, aber nur 2,8 gemessen",
+      "url": "https://t3n.de/news/solarzellen-elektroauto-reichweite-test-1778407/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "source": "t3n",
+      "date": "2026-12-12T18:31+01:00",
+      "teaser": "Solarzellen auf dem Autodach sollen Elektroautos seit Jahren unabhängiger von der Ladesäule machen. Ein Forschungsteam aus China hat nun eine neue Zellgeneration monatelang im Alltag getestet – mit zwei sehr unterschiedlichen Zahlen als Ergebnis. weiterlesen auf t3n.de"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.83,
+    "score": 1.21,
     "items": [
      {
-      "title": "(g+) Agentic Coding: Erst Rausch, dann Rechnung",
-      "url": "https://www.golem.de/news/agentic-coding-erst-rausch-dann-rechnung-2612-216289.html",
-      "source": "Golem",
-      "date": "2026-12-12T10:00+01:00",
-      "teaser": "20 Kundenprojekte, Agenten in jeder Pipeline: Die Zeit, die beim Schreiben von Code frei wird, taucht beim Prüfen wieder auf. Was von Agentic Coding übrig bleibt, wenn der Lärm aus den Timelines verschwunden ist. Ein Erfahrungsbericht von Rene Koch ( Softwareentwicklung , KI )"
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge",
+      "date": "2026-12-12T12:24-05:00",
+      "teaser": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughl"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.21,
+    "items": [
+     {
+      "title": "Ledger tells Taproot users to move funds",
+      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "source": "The Verge",
+      "date": "2026-12-12T12:20-05:00",
+      "teaser": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the who"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.1,
+    "items": [
+     {
+      "title": "Boys Noize on his tech obsessions and investing in yourself",
+      "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+      "source": "The Verge",
+      "date": "2026-12-12T11:00-05:00",
+      "teaser": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the festival circuit. We want"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.05,
+    "items": [
+     {
+      "title": "ChatGPT bleibt in China gesperrt – OpenAI gründet dort trotzdem eine Firma",
+      "url": "https://t3n.de/news/openai-china-tochter-shanghai-hardware-1778404/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "source": "t3n",
+      "date": "2026-12-12T16:28+01:00",
+      "teaser": "OpenAI hält seine KI-Dienste seit Jahren von einem der größten Märkte der Welt fern und wirbt in Washington für noch mehr Abstand. Ein Eintrag in einem Firmenregister zeigt jetzt, dass diese Linie an einer Stelle endet. weiterlesen auf t3n.de"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.02,
+    "items": [
+     {
+      "title": "Nokia will ins All: Wie zwei finnische Unternehmen Europas Abhängigkeit von Elon Musk verringern wollen",
+      "url": "https://t3n.de/news/nokia-iceye-satellitenfunk-spacex-europa-1778398/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "source": "t3n",
+      "date": "2026-12-12T16:08+01:00",
+      "teaser": "Wenn Mobilfunkmasten und Glasfaserkabel im Krieg oder bei Katastrophen ausfallen, bleibt Staaten oft nur der Funkweg über das Weltall. Dort dominiert bislang ein einziges US-Unternehmen, von dessen Entscheidungen ganze Regierungen abhängen. weiterlesen auf t3n.de"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.02,
+    "items": [
+     {
+      "title": "Laufen mit Claude und Strava: Wie gut ist ein KI-Trainer, der jeden deiner Kilometer kennt?",
+      "url": "https://t3n.de/news/claude-strava-ki-trainingsplan-halbmarathon-1776722/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "source": "t3n",
+      "date": "2026-12-12T16:05+01:00",
+      "teaser": "Unser Autor wollte seine Bestzeit im Halbmarathon verbessern und griff dafür auf einen von Claude generierten Trainingsplan und die Daten von Strava zurück. Wie weiterlesen auf t3n.de"
      }
     ]
    }
@@ -1197,7 +1210,7 @@
    "topic": "Welt & Politik",
    "source": "Deutsche Welle",
    "ok": true,
-   "items": 10
+   "items": 8
   },
   {
    "topic": "Welt & Politik",
@@ -1251,7 +1264,7 @@
    "topic": "Welt & Politik",
    "source": "NPR",
    "ok": true,
-   "items": 6
+   "items": 8
   },
   {
    "topic": "Welt & Politik",
@@ -1269,7 +1282,7 @@
    "topic": "Welt & Politik",
    "source": "Politico",
    "ok": true,
-   "items": 3
+   "items": 0
   },
   {
    "topic": "Welt & Politik",
@@ -1287,7 +1300,7 @@
    "topic": "Welt & Politik",
    "source": "CBC",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "topic": "Welt & Politik",
@@ -1317,7 +1330,7 @@
    "topic": "Deutschland",
    "source": "Tagesschau",
    "ok": true,
-   "items": 10
+   "items": 9
   },
   {
    "topic": "Deutschland",
@@ -1359,7 +1372,7 @@
    "topic": "Polen",
    "source": "Notes from Poland",
    "ok": true,
-   "items": 3
+   "items": 1
   },
   {
    "topic": "Polen",
@@ -1383,7 +1396,7 @@
    "topic": "Wirtschaft & Börse",
    "source": "Tagesschau",
    "ok": true,
-   "items": 10
+   "items": 8
   },
   {
    "topic": "Wirtschaft & Börse",
@@ -1395,7 +1408,7 @@
    "topic": "Wirtschaft & Börse",
    "source": "Handelsblatt (Finanzen)",
    "ok": true,
-   "items": 10
+   "items": 7
   },
   {
    "topic": "Wirtschaft & Börse",
@@ -1413,13 +1426,13 @@
    "topic": "Wirtschaft & Börse",
    "source": "Zeit",
    "ok": true,
-   "items": 10
+   "items": 4
   },
   {
    "topic": "Wirtschaft & Börse",
    "source": "BBC",
    "ok": true,
-   "items": 10
+   "items": 7
   },
   {
    "topic": "Wirtschaft & Börse",
@@ -1461,7 +1474,7 @@
    "topic": "Sport",
    "source": "Spiegel",
    "ok": true,
-   "items": 5
+   "items": 8
   },
   {
    "topic": "Sport",
@@ -1473,13 +1486,13 @@
    "topic": "Sport",
    "source": "FAZ",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "topic": "Sport",
    "source": "11 Freunde",
    "ok": true,
-   "items": 10
+   "items": 4
   },
   {
    "topic": "Sport",
@@ -1503,7 +1516,7 @@
    "topic": "Sport",
    "source": "The Guardian (Barcelona)",
    "ok": true,
-   "items": 0
+   "items": 1
   },
   {
    "topic": "Sport",
@@ -1515,7 +1528,7 @@
    "topic": "Tech & KI",
    "source": "heise online",
    "ok": true,
-   "items": 8
+   "items": 2
   },
   {
    "topic": "Tech & KI",
@@ -1533,13 +1546,13 @@
    "topic": "Tech & KI",
    "source": "BBC",
    "ok": true,
-   "items": 10
+   "items": 6
   },
   {
    "topic": "Tech & KI",
    "source": "New York Times",
    "ok": true,
-   "items": 8
+   "items": 5
   },
   {
    "topic": "Tech & KI",
