@@ -1,10 +1,37 @@
 {
- "fetchedAt": "2026-12-19T14:06:22+00:00",
+ "fetchedAt": "2026-12-19T18:22:38+00:00",
  "topics": {
   "Welt & Politik": [
    {
+    "sourceCount": 5,
+    "score": 9.73,
+    "items": [
+     {
+      "title": "US soldier convicted of wire fraud involving bets on Maduro’s ousting",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting",
+      "source": "South China Morning Post",
+      "date": "2026-12-19T13:31+00:00",
+      "teaser": "An Army soldier on the team that captured ex-Venezuelan President Nicolas Maduro has been convicted of wire fraud after he was accused of using military secrets to win over US$400,000 in Polymarket bets involving Maduro’s downfall. A Manhattan federal court jury returned the guilty verdict on Friday"
+     },
+     {
+      "title": "U.S. soldier convicted of wire fraud in case involving Polymarket bets and Nicolás Maduro raid",
+      "url": "https://www.cbc.ca/news/world/soldier-convicted-polymarket-maduro-betting-9.7468301?cmp=rss",
+      "source": "CBC",
+      "date": "2026-12-18T18:48-05:00",
+      "teaser": "A U.S. army soldier on the team that captured ex-Venezuelan president Nicolás Maduro has been convicted of wire fraud in a case involving accusations that he used inside knowledge to win $400,000 US in Polymarket bets involving Maduro's downfall."
+     },
+     {
+      "title": "U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela",
+      "url": "https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela",
+      "source": "PBS NewsHour",
+      "date": "2026-12-18T19:13-05:00",
+      "teaser": "A Manhattan federal court jury returned the guilty verdict Friday against U.S. Special Forces soldier Gannon Ken Van Dyke. It acquitted him of four other charges involving allegations that he used military secrets for personal gain."
+     }
+    ]
+   },
+   {
     "sourceCount": 4,
-    "score": 7.98,
+    "score": 7.62,
     "items": [
      {
       "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
@@ -30,169 +57,135 @@
     ]
    },
    {
-    "sourceCount": 4,
-    "score": 7.95,
+    "sourceCount": 3,
+    "score": 5.91,
     "items": [
      {
-      "title": "US soldier convicted of wire fraud involving bets on Maduro’s ousting",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting",
+      "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+      "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
       "source": "South China Morning Post",
-      "date": "2026-12-19T13:31+00:00",
-      "teaser": "An Army soldier on the team that captured ex-Venezuelan President Nicolas Maduro has been convicted of wire fraud after he was accused of using military secrets to win over US$400,000 in Polymarket bets involving Maduro’s downfall. A Manhattan federal court jury returned the guilty verdict on Friday"
+      "date": "2026-12-19T15:39+00:00",
+      "teaser": "Romania’s president on Saturday accused Russia of launching drone attacks a day earlier in the Black Sea that struck three merchant ships, leaving one ablaze. “There is absolutely no doubt: this is Russian aggression against commercial vessels,” Nicusor Dan told a press conference, adding that Roman"
      },
      {
-      "title": "U.S. soldier convicted of wire fraud in case involving Polymarket bets and Nicolás Maduro raid",
-      "url": "https://www.cbc.ca/news/world/soldier-convicted-polymarket-maduro-betting-9.7468301?cmp=rss",
-      "source": "CBC",
-      "date": "2026-12-18T18:48-05:00",
-      "teaser": "A U.S. army soldier on the team that captured ex-Venezuelan president Nicolás Maduro has been convicted of wire fraud in a case involving accusations that he used inside knowledge to win $400,000 US in Polymarket bets involving Maduro's downfall."
-     },
-     {
-      "title": "U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela",
-      "url": "https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela",
-      "source": "PBS NewsHour",
-      "date": "2026-12-18T19:13-05:00",
-      "teaser": "A Manhattan federal court jury returned the guilty verdict Friday against U.S. Special Forces soldier Gannon Ken Van Dyke. It acquitted him of four other charges, including allegations that he used military secrets for personal gain."
-     }
-    ]
-   },
-   {
-    "sourceCount": 3,
-    "score": 5.76,
-    "items": [
-     {
-      "title": "US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert",
-      "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html",
-      "source": "Tagesschau",
-      "date": "2026-12-18T05:00+01:00",
-      "teaser": "Das US-Präsidenten-Veto wurde überwältigend überstimmt, bei zusammen nur sechs Gegenstimmen. Das zweite Epstein-Transparenz-Gesetz ist damit in Kraft. Seine Republikaner marschieren offenbar nicht mehr im Gleichschritt hinter ihm her. Von C. Kühntopp."
-     },
-     {
-      "title": "Südkorea: Donald Trump droht mit Truppenabzug wegen Militärkosten und Defizit",
-      "url": "https://www.spiegel.de/ausland/donald-trump-hofft-auf-treffen-mit-nordkoreas-diktator-und-droht-suedkorea-a-b7b90bb6-152c-4170-b31c-d29c7f999e08#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-19T03:46+01:00",
-      "teaser": "Der US-Präsident möchte Nordkoreas Machthaber Kim Jong Un im nächsten Jahr unbedingt treffen. Südkorea drohte er wegen der aufwendigen US-Militärpräsenz und des hohen Handelsdefizits mit einem Truppenabzug."
-     },
-     {
-      "title": "Präsident Trump droht Südkorea mit US-Truppenabzug",
-      "url": "https://www.dw.com/de/präsident-trump-droht-südkorea-mit-us-truppenabzug/a-80265835?maca=de-rss-de-all-1119-xml-mrss",
-      "source": "Deutsche Welle",
-      "date": "2026-12-19T11:11+00:00",
-      "teaser": "In seinem Handelsstreit mit zahlreichen Ländern nimmt der US-Präsident jetzt Südkorea ins Visier. Vor Journalisten richtet Trump an den wichtigen Verbündeten markige Worte."
-     }
-    ]
-   },
-   {
-    "sourceCount": 3,
-    "score": 5.2,
-    "items": [
-     {
-      "title": "Frankreich: Regierung von Sébastien Lecornu setzt Etat 2027 im Dezember durch",
-      "url": "https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch-a-b9d1f656-7333-4983-8630-313df0e45569#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-18T23:17+01:00",
-      "teaser": "Die Regierung von Sébastien Lecornu hat die letzten Misstrauensvoten überstanden. Damit ist der Sparhaushalt für das hoch verschuldete Frankreich noch vor dem Jahreswechsel verabschiedet – auch dank Zugeständnissen an die Rechtspopulisten."
-     },
-     {
-      "title": "vor der Präsidentschaftswahl: Frankreich setzt umstrittenen Sparhaushalt für 2027 durch",
-      "url": "https://www.faz.net/aktuell/politik/ausland/frankreich-setzt-umstrittenen-sparhaushalt-fuer-2027-durch-accg-201791033.html",
-      "source": "FAZ",
-      "date": "2026-12-19T04:27+00:00",
-      "teaser": "Premierminister Sébastien Lecornu übersteht vier weitere Misstrauensvoten, weil Le Pens Partei nicht mitzieht. Die Schulden steigen auf fast 122 Prozent der Wirtschaftsleistung."
-     },
-     {
-      "title": "Frankreich: Frankreichs Regierung setzt umstrittenen Haushalt durch",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/frankreich-haushalt-2027-sebastien-lecornu-marine-le-pen-misstrauensvotum-staatsverschuldung",
-      "source": "Zeit",
-      "date": "2026-12-18T23:33+00:00",
-      "teaser": "Der französische Premier Lecornu bringt den Haushalt für 2027 durchs Parlament. Dabei stützt er sich auf die Hilfe des rechtspopulistischen Rassemblement National."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.97,
-    "items": [
-     {
-      "title": "France deploys police nationwide ahead of cost-of-living protests",
-      "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
-      "source": "Al Jazeera",
-      "date": "2026-12-19T13:26+00:00",
-      "teaser": "Interior Ministry bans protests in key cities following October 17 clashes and looting incidents."
-     },
-     {
-      "title": "Fresh nationwide protests in France, thousands of police officers deployed",
-      "url": "https://www.france24.com/en/fresh-nationwide-protests-in-france-thousands-of-police-officers-deployed",
-      "source": "France 24",
-      "date": "2026-12-19T13:47+00:00",
-      "teaser": "Carys Garland is live from Paris."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.94,
-    "items": [
-     {
-      "title": "Russian attack on Zaporizhzhia kills 1, injures 3, including 5-year-old child",
-      "url": "https://kyivindependent.com/russian-attack-on-zaporizhzhia-kills-1-injures-3-including-5-year-old-child/",
+      "title": "Romanian F-16 pilots shoot down drone over Black Sea",
+      "url": "https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/",
       "source": "Kyiv Independent",
-      "date": "2026-12-19T01:00+00:00",
-      "teaser": "A 44-year-old man was killed, Zaporizhzhia Oblast Governor Mykhailo Semikin said, adding that a 5-year-old girl, a 58-year-old man, and a 60-year-old woman were injured in the Russian attack."
+      "date": "2026-12-19T17:20+00:00",
+      "teaser": "The interception comes a day after three ships off Romania's Black Sea coast were hit in a drone attack, an incident Bucharest blamed on Russia's \"war of aggression against Ukraine.\""
      },
      {
-      "title": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
-      "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
+      "title": "Romanian President blames Russia for drone attacks against 3 ships in Black Sea",
+      "url": "https://www.thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece",
+      "source": "The Hindu",
+      "date": "2026-12-19T22:22+05:30",
+      "teaser": "The President’s remarks also came days after the Defense Ministry said a string of sabotage attempts allegedly coordinated by Russia had been foiled in recent months"
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.99,
+    "items": [
+     {
+      "title": "Liveblog Ukrainekrieg: Drei Handelsschiffe im Schwarzen Meer von Drohnen getroffen",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-schroeder-verlaesst-aufsichtsrat-in-russland-wegen-sanktionen-faz-110683325.html",
+      "source": "FAZ",
+      "date": "2026-12-19T05:37+00:00",
+      "teaser": "Rumänien macht Russland für die Angriffe verantwortlich +++ Kreml wirft Ukraine Eskalation vor +++ Putin stockt Russlands Streitkräfte auf +++ alle Neuigkeiten im Liveblog"
+     },
+     {
+      "title": "Krieg gegen die Ukraine: Drohnen treffen drei Handelsschiffe im Schwarzen Meer",
+      "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+      "source": "Zeit",
+      "date": "2026-12-19T18:15+00:00",
+      "teaser": "Rumänien macht Russland für Angriffe auf Schiffe im Schwarzen Meer verantwortlich. Ukraines Ex-Armeechef Saluschnyj gibt Botschafterposten in London auf. Das Liveblog"
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.83,
+    "items": [
+     {
+      "title": "Somali refugees without permanent residence can be deported, Rubio determines",
+      "url": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines",
+      "source": "PBS NewsHour",
+      "date": "2026-12-18T19:31-05:00",
+      "teaser": "The State Department said Rubio made the decision Friday and it would allow the Department of Homeland Security to begin removal proceedings of all Somali refugees who have not become lawful permanent residents."
+     },
+     {
+      "title": "US says Somali refugees without permanent residence can be deported",
+      "url": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported",
+      "source": "France 24",
+      "date": "2026-12-19T16:22+00:00",
+      "teaser": "The US State Department said Friday that Somali refugees living in the United States who lack permanent resident status could be deported because they \"present serious adverse foreign policy consequences.\""
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.8,
+    "items": [
+     {
+      "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
+      "url": "https://www.thehindu.com/news/international/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-four-peacekeepers/article71835827.ece",
+      "source": "The Hindu",
+      "date": "2026-12-19T21:31+05:30",
+      "teaser": "The killings ​were the deadliest incident for the UN Disengagement ⁠Observer Force in decades and prompted international pressure on Israel to halt its military operations in southern Syria and pull back from the UN-maintained buffer zone"
+     },
+     {
+      "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+      "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
       "source": "Al Jazeera",
-      "date": "2026-12-19T13:21+00:00",
-      "teaser": "Ukrainian drone attacks overnight injured several people in Russia's Rostov region and damaged power lines."
+      "date": "2026-12-19T15:45+00:00",
+      "teaser": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.88,
+    "score": 3.71,
     "items": [
      {
-      "title": "The nation’s cartoonists on the week in politics",
-      "url": "https://www.politico.com/gallery/2026/12/18/the-nations-cartoonists-on-the-week-in-politics-01220245",
-      "source": "Politico",
-      "date": "2026-12-18T05:00-05:00",
-      "teaser": "Every week political cartoonists throughout the country and across the political spectrum apply their ink-stained skills to capture the foibles, memes, hypocrisies and other head-slapping events in the world of politics. The fruits of these labors are hundreds of cartoons that entertain and enrage r"
-     },
-     {
-      "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia",
-      "source": "NPR (Politik)",
-      "date": "2026-12-19T07:37-05:00",
-      "teaser": "Congress overrode President Trump's veto of the Epstein Files Transparency Act, after he accused them of having the \"Epstein yips.\" And Commerce Secretary Howard Lutnick had a rough hearing on Nvidia."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.86,
-    "items": [
-     {
-      "title": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
-      "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
-      "source": "Tagesschau",
-      "date": "2026-12-19T13:25+01:00",
-      "teaser": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich."
-     },
-     {
-      "title": "Rumänien: Drei Handelsschiffe vor Küste angegriffen – Vorwürfe gegen Russland",
-      "url": "https://www.spiegel.de/ausland/drei-handelsschiffe-vor-rumaeniens-kueste-von-drohnen-getroffen-a-db10bf87-7dd8-49c9-b761-db10cec9a993#ref=rss",
+      "title": "Lampedusa: Sieben Kinder unter Toten bei Bootsunglück im Mittelmeer",
+      "url": "https://www.spiegel.de/ausland/lampedusa-mindestens-17-tote-bei-bootsunglueck-im-mittelmeer-a-d8ad1e55-0dc9-4895-93c3-10fc94a293cb#ref=rss",
       "source": "Spiegel",
-      "date": "2026-12-19T00:31+01:00",
-      "teaser": "Rumänien meldet neue Drohnenangriffe auf Handelsschiffe im Schwarzen Meer. Der Kapitän eines Tankers werde vermisst. Das Außenministerium macht Russland für die Attacken verantwortlich."
+      "date": "2026-12-19T14:01+01:00",
+      "teaser": "Ausgerechnet am Welttag der Migranten sind bei einer Havarie vor der Mittelmeerinsel Lampedusa zahlreiche Flüchtende ums Leben gekommen. Unter den Opfern sind besonders viele Frauen und Minderjährige."
+     },
+     {
+      "title": "Lampedusa: Zahl der Toten nach Bootsunglück vor Lampedusa steigt auf 20",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/lampedusa-bootsunglueck-migranten-mittelmeer-gxe",
+      "source": "Zeit",
+      "date": "2026-12-19T14:53+00:00",
+      "teaser": "Vor der Küste von Lampedusa sind vier weitere Leichen gefunden worden. Palermos Erzbischof spricht von »Opfern eines Unrechts«. Er sieht die Schuld auch bei der EU."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.72,
+    "score": 3.69,
+    "items": [
+     {
+      "title": "Ukraine's drone chief Magyar on record Russian losses, isolating Crimea, and the future of war",
+      "url": "https://kyivindependent.com/ukraines-drone-chief-magyar-on-record-russian-losses-isolating-crimea-and-the-future-of-war/",
+      "source": "Kyiv Independent",
+      "date": "2026-12-19T14:38+00:00",
+      "teaser": "EASTERN UKRAINE - At 9 a.m. every morning, the staff at Ukraine's 414th Unmanned Systems Brigade's secretive command post rise from their seats to observe the nationwide minute of silence in memory of those killed in Russia's war against Ukraine. In the background,"
+     },
+     {
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-19T05:13+00:00",
+      "teaser": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.68,
     "items": [
      {
       "title": "Liveblog Nahost: US-Regierung genehmigt Waffenlieferung an Israel",
@@ -212,70 +205,77 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.69,
+    "score": 3.68,
     "items": [
      {
-      "title": "UN Security Council to appoint caretaker after failing to agree on new secretary-general, diplomats say",
-      "url": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say/",
-      "source": "Kyiv Independent",
-      "date": "2026-12-19T02:21+00:00",
-      "teaser": "Three diplomats, speaking on the condition of anonymity, told reporters in New York that Catherine Pollard, who currently serves as undersecretary-general for management strategy, policy and compliance, will be considered for appointment as caretaker at a Security Council meeting on Monday."
+      "title": "Italy death toll in migrant shipwreck rises to 17, all women and children",
+      "url": "https://www.scmp.com/news/world/europe/article/3378721/italy-death-toll-migrant-shipwreck-rises-17-all-women-and-children",
+      "source": "South China Morning Post",
+      "date": "2026-12-19T12:02+00:00",
+      "teaser": "Italian firefighters recovered two more bodies on Saturday after a rubber dinghy hit rocks and sank the previous day off Italy’s Lampedusa island, raising the death toll to 17 migrants, all women and children. Nine women and eight children died, while 32 people were rescued. Authorities had initiall"
      },
      {
-      "title": "UN Security Council agrees to a senior official as caretaker after failing to pick a new leader",
-      "url": "https://www.thehindu.com/news/international/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader/article71834583.ece",
+      "title": "Death toll in migrant shipwreck off Italy rises to 19, including nine children",
+      "url": "https://www.thehindu.com/news/international/death-toll-in-migrant-shipwreck-off-italy-rises-to-19-including-nine-children/article71835559.ece",
       "source": "The Hindu",
-      "date": "2026-12-19T15:55+05:30",
-      "teaser": "The United Nations Security Council has agreed to have a senior U.N. official lead the global organization as a caretaker for a short period after it failed to choose a new secretary-general for the first time since 1961"
+      "date": "2026-12-19T20:04+05:30",
+      "teaser": "The latest victims were a woman, a man and two children. Rescuers were working to determine whether any other migrants remain missing"
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.67,
+    "score": 3.52,
     "items": [
      {
-      "title": "Trump Says He Plans to Meet North Korea’s Kim Jong-un ‘Sometime Next Year’",
-      "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html",
-      "source": "New York Times (Politik)",
-      "date": "2026-12-19T01:48+00:00",
-      "teaser": "During a meeting with South Korea’s president, Mr. Trump threatened to remove U.S. troops if the South did not spend more on its defense."
+      "title": "The nation’s cartoonists on the week in politics",
+      "url": "https://www.politico.com/gallery/2026/12/18/the-nations-cartoonists-on-the-week-in-politics-01220245",
+      "source": "Politico",
+      "date": "2026-12-18T05:00-05:00",
+      "teaser": "Every week political cartoonists throughout the country and across the political spectrum apply their ink-stained skills to capture the foibles, memes, hypocrisies and other head-slapping events in the world of politics. The fruits of these labors are hundreds of cartoons that entertain and enrage r"
      },
      {
-      "title": "Trump says to meet North Korea's Kim Jong Un 'sometime next year'",
-      "url": "https://www.thehindu.com/news/international/trump-says-to-meet-north-koreas-kim-jong-un-sometime-next-year/article71834357.ece",
-      "source": "The Hindu",
-      "date": "2026-12-19T15:38+05:30",
-      "teaser": ""
+      "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia",
+      "source": "NPR (Politik)",
+      "date": "2026-12-19T07:37-05:00",
+      "teaser": "Congress overrode President Trump's veto of the Epstein Files Transparency Act, after he accused them of having the \"Epstein yips.\" And Commerce Secretary Howard Lutnick had a rough hearing on Nvidia."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.63,
+    "score": 3.4,
     "items": [
      {
-      "title": "Venezuela: US-Elitesoldat wegen Betrugs nach Maduro-Wetten verurteilt",
-      "url": "https://www.spiegel.de/ausland/mit-insiderwissen-auf-maduro-sturz-gewettet-us-elitesoldat-wegen-betrugs-verurteilt-a-d73a2c20-6300-4428-a0e2-31fa3694006d#ref=rss",
+      "title": "Südkorea: Donald Trump droht mit Truppenabzug wegen Militärkosten und Defizit",
+      "url": "https://www.spiegel.de/ausland/donald-trump-hofft-auf-treffen-mit-nordkoreas-diktator-und-droht-suedkorea-a-b7b90bb6-152c-4170-b31c-d29c7f999e08#ref=rss",
       "source": "Spiegel",
-      "date": "2026-12-19T05:49+01:00",
-      "teaser": "Er wusste vorab, dass Maduros Tage als Präsident Venezuelas gezählt sind und wollte mit Wetten darauf viel Geld verdienen. Dafür wurde ein US-Soldat nun in New York verurteilt. Den Vorwurf des Insiderhandels ließ das Gericht fallen."
+      "date": "2026-12-19T03:46+01:00",
+      "teaser": "Der US-Präsident möchte Nordkoreas Machthaber Kim Jong Un im nächsten Jahr unbedingt treffen. Südkorea drohte er wegen der aufwendigen US-Militärpräsenz und des hohen Handelsdefizits mit einem Truppenabzug."
      },
      {
-      "title": "US-Soldat wegen Insiderwette vor Maduro-Sturz verurteilt",
-      "url": "https://www.dw.com/de/us-soldat-wegen-insiderwette-vor-maduro-sturz-verurteilt/a-80265674?maca=de-rss-de-all-1119-xml-mrss",
+      "title": "Präsident Trump droht Südkorea mit US-Truppenabzug",
+      "url": "https://www.dw.com/de/präsident-trump-droht-südkorea-mit-us-truppenabzug/a-80265835?maca=de-rss-de-all-1119-xml-mrss",
       "source": "Deutsche Welle",
-      "date": "2026-12-19T09:40+00:00",
-      "teaser": "Der Angehörige einer US-Spezialeinheit war selbst an dem Einsatz beteiligt, der zur Gefangennahme des venezolanischen Präsidenten führte. Er hatte zuvor vertrauliche Informationen erhalten."
+      "date": "2026-12-19T11:11+00:00",
+      "teaser": "In seinem Handelsstreit mit zahlreichen Ländern nimmt der US-Präsident jetzt Südkorea ins Visier. Vor Journalisten richtet Trump an den wichtigen Verbündeten markige Worte."
      }
     ]
    }
   ],
   "Deutschland": [
    {
-    "sourceCount": 3,
-    "score": 5.98,
+    "sourceCount": 4,
+    "score": 7.77,
     "items": [
+     {
+      "title": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten vorsorglich fest",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-19T16:33+01:00",
+      "teaser": "Zehn Jahre nach dem Anschlag auf den Weihnachtsmarkt an der Gedächtniskirche herrscht in Berlin erhöhte Alarmbereitschaft. Ein Gefährder soll trotz Auflagen Weihnachtsmärkte besucht haben und wurde nun festgenommen."
+     },
      {
       "title": "10 Jahre nach Anschlag am Breitscheidplatz: Berliner Polizei nimmt islamistischen Gefährder fest",
       "url": "https://www.sueddeutsche.de/politik/weihnachtsmarkt-anschlag-gefaehrder-berlin-2026-li.3598900",
@@ -287,21 +287,14 @@
       "title": "Polizei nimmt islamistischen Gefährder vorsorglich fest",
       "url": "https://www.zdfheute.de/politik/deutschland/festnahme-islamist-anschlag-100.html",
       "source": "ZDF",
-      "date": "2026-12-19T13:58+01:00",
+      "date": "2026-12-19T15:06+01:00",
       "teaser": "Die Berliner Polizei hat einen Mann aus der islamistischen Szene vorsorglich festgenommen. Er soll Weihnachtsmärkte besucht haben, obwohl ihm das verboten sei."
-     },
-     {
-      "title": "Sorge vor Anschlag: Polizei nimmt islamistischen Gefährder vorsorglich fest",
-      "url": "https://www.faz.net/aktuell/politik/inland/weihnachtsmaerkte-besucht-polizei-nimmt-islamistischen-gefaehrder-fest-accg-201791573.html",
-      "source": "FAZ",
-      "date": "2026-12-19T13:25+00:00",
-      "teaser": "Trotz eines Betretungsverbotes soll der Mann Weihnachtsmärkte aufgesucht haben. Die Auswertung seines Handys soll nun klären, ob er einen Anschlag plante."
      }
     ]
    },
    {
     "sourceCount": 3,
-    "score": 5.85,
+    "score": 5.33,
     "items": [
      {
       "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
@@ -318,46 +311,6 @@
       "teaser": "Der Terroranschlag am Berliner Breitscheidplatz jährt sich zum zehnten Mal. Wer tritt bei den Freien Wählern die Aiwanger-Nachfolge an? Die Deutschen trinken etwas weniger. Das ist die Lage am Samstagmorgen."
      },
      {
-      "title": "Zehn Jahre Breitscheidplatz-Anschlag",
-      "url": "https://www.zdfheute.de/video/zdfheute-xpress/breitscheidplatz-anschlag-jahrestag-video-100.html",
-      "source": "ZDF",
-      "date": "2026-12-18T17:05+01:00",
-      "teaser": "Zehn Jahre nach dem islamistischen Anschlag auf den Breitscheidplatz berichten Opfer, Hinterbliebene und Retter über den schrecklichen Tag. Sie alle kämpfen gegen das Vergessen."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.8,
-    "items": [
-     {
-      "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html",
-      "source": "Tagesschau",
-      "date": "2026-12-18T20:25+01:00",
-      "teaser": "Der Bundesrat fordert die Bundesregierung auf, eine Arbeitsgruppe zum rechtlichen Umgang mit der AfD einzurichten. Innenminister Dobrindt hält diese aber für \"wenig sinnvoll\" - und will der Forderung offenbar nicht nachkommen."
-     },
-     {
-      "title": "Deutschland Liveblog: Dobrindt will Arbeitsgruppe zu AfD-Verbot nicht einberufen",
-      "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-dobrindt-will-arbeitsgruppe-zu-afd-verbot-nicht-einberufen-faz-110093143.html",
-      "source": "FAZ",
-      "date": "2026-12-19T11:42+00:00",
-      "teaser": "Nach Bundesratsvotum müsse nun diskutiert werden +++ Islamisten stellen laut BKA weiter die meisten Gefährder +++ Hessens Ministerpräsident schließt Koalition mit AfD aus +++ alle Entwicklungen im Liveblog"
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.69,
-    "items": [
-     {
-      "title": "Manuela Schwesig: Warum die designierte SPD-Chefin an der Koalition mit CDU festhält",
-      "url": "https://www.spiegel.de/politik/deutschland/spd-kuenftige-parteispitzen-schwesig-und-heil-bekennen-sich-zur-koalition-mit-der-cdu-a-b1bfc4bc-4b46-45ac-a6c0-daa36cb83a9c#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-18T15:48+01:00",
-      "teaser": "Mit Manuela Schwesig rückt eine Frau an die Spitze der Sozialdemokraten, die in der Vergangenheit hart gegen den Kanzler ausgeteilt hat. Nun gibt sie sich gemeinsam mit ihrem künftigen Co-Vorsitzenden Hubertus Heil friedfertiger."
-     },
-     {
       "title": "Manuela Schwesig: Zerbricht jetzt die Koalition?",
       "url": "https://www.faz.net/aktuell/politik/inland/manuela-schwesig-bricht-jetzt-die-koalition-accg-201777511.html",
       "source": "FAZ",
@@ -368,7 +321,47 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.51,
+    "score": 3.99,
+    "items": [
+     {
+      "title": "Deutschland Liveblog: Steinmeier: Staat war nicht ausreichend auf Terror vorbereitet",
+      "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-steinmeier-staat-war-nicht-ausreichend-auf-terror-vorbereitet-faz-110093143.html",
+      "source": "FAZ",
+      "date": "2026-12-19T18:18+00:00",
+      "teaser": "Bundespräsident gedenkt Opfern des Anschlags auf dem Breitscheidplatz +++ SPD-Gremien nominieren erweiterte Parteiführung +++ Dobrindt will Arbeitsgruppe zu AfD-Verbot nicht einberufen +++ alle Entwicklungen im Liveblog"
+     },
+     {
+      "title": "Steinmeier: Staat war \"nicht ausreichend\" auf Terror vorbereitet",
+      "url": "https://www.zdfheute.de/politik/deutschland/breitscheidplatz-steinmeier-gedenken-berlin-100.html",
+      "source": "ZDF",
+      "date": "2026-12-19T19:00+01:00",
+      "teaser": "Zehn Jahre nach dem Anschlag auf den Berliner Weihnachtsmarkt hat Bundespräsident Steinmeier der Opfer gedacht. Der Staat habe sein Sicherheitsversprechen nicht einlösen können."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.93,
+    "items": [
+     {
+      "title": "Freie Wähler Bayern: Fabian Mehring und Sonja Rahm führen Freie Wähler als Doppelspitze",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/freie-waehler-bayern-fabian-mehring-sonja-rahm-hubert-aiwanger-gxe",
+      "source": "Zeit",
+      "date": "2026-12-19T17:35+00:00",
+      "teaser": "Nach dem plötzlichen Tod von Hubert Aiwanger stellen sich die Freien Wähler in Bayern mit einer Doppelspitze neu auf. Fabian Mehring und Sonja Rahm wurden gewählt."
+     },
+     {
+      "title": "Parteitag in München: Mehring und Rahm führen Freie Wähler",
+      "url": "https://www.faz.net/aktuell/politik/inland/freie-waehler-bayern-fabian-mehring-und-sonja-rahm-fuehren-die-partei-als-doppelspitze-201791861.html",
+      "source": "FAZ",
+      "date": "2026-12-19T17:09+00:00",
+      "teaser": "Die Freien Wähler wollen den Verlust Aiwangers durch eine Doppelspitze kompensieren. Die neuen Vorsitzenden bekamen jeweils mehr als 90 Prozent."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.16,
     "items": [
      {
       "title": "SPD-Kandidatenduo bekennt sich zur Koalition mit der Union",
@@ -387,313 +380,15 @@
     ]
    },
    {
-    "sourceCount": 2,
-    "score": 2.4,
-    "items": [
-     {
-      "title": "Aigner offiziell für Amt der Bundespräsidentin vorgeschlagen",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html",
-      "source": "Tagesschau",
-      "date": "2026-12-18T19:53+01:00",
-      "teaser": "Ilse Aigner soll Frank-Walter Steinmeier nachfolgen: Die Spitzen von Union, SPD und Grünen haben Bayerns Landtagspräsidentin offiziell für das Bundespräsidentenamt vorgeschlagen. Ihre Wahl am 30. Januar gilt als sicher."
-     },
-     {
-      "title": "Ilse Aigner: CSU-Politikerin ist nun offiziell Kandidatin für das Amt der Bundespräsidentin",
-      "url": "https://www.spiegel.de/politik/deutschland/ilse-aigner-ist-nun-auch-offiziell-kandidatin-fuer-das-amt-der-bundespraesidentin-a-fd5da770-2e64-4374-a5ab-888ae098318d#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-18T17:44+01:00",
-      "teaser": "Im Januar soll die CSU-Politikerin Aigner von der Bundesversammlung in das höchste Amt im Staat gewählt werden. In einem Brief loben die Spitzen der Koalitionsparteien und der Grünen ihren »klaren Kompass«."
-     }
-    ]
-   },
-   {
     "sourceCount": 1,
-    "score": 1.99,
+    "score": 1.97,
     "items": [
      {
-      "title": "Beim Nikolaus mit sechs Fingern kippt die Stimmung: Warum es immer mehr KI-generierte Bilder auf Weihnachtsmärkten gibt",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/ki-slop-weihnachtsmaerkten-bw-100.html",
-      "source": "SWR",
-      "date": "2026-12-19T14:58+01:00",
-      "teaser": "Bratwurst, Glühwein und Co. bewerben - aber viel zu perfekt, nicht mehr authentisch. Der Grund: Viele nutzen KI-Bilder auf dem Weihnachtsmarkt. Das sorgt für Kritik."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.94,
-    "items": [
-     {
-      "title": "Schlagzeilen",
-      "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
-      "source": "ZDF",
-      "date": "2026-12-19T14:23+01:00",
-      "teaser": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.93,
-    "items": [
-     {
-      "title": "Skurriles Ziel für 2026: Tübinger lief jede Straße seiner Stadt ab",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/tuebingen/besondere-challenge-zu-fuss-alle-strassen-der-stadt-abgelaufen-100.html",
-      "source": "SWR",
-      "date": "2026-12-19T14:13+01:00",
-      "teaser": "Durch jede Gasse, jeden Hang rauf oder runter, sogar in alle Industriegebiete: Ein Tübinger hatte sich dieses Jahr vorgenommen, alle Straßen seiner Heimatstadt abzulaufen."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.91,
-    "items": [
-     {
-      "title": "Großbritannien: Hat Burnham wirklich einen Plan?",
-      "url": "https://www.faz.net/aktuell/politik/ausland/andy-burnhams-zehnjahresplan-fuer-grossbritannien-visionaer-oder-kurzatmig-201785953.html",
-      "source": "FAZ",
-      "date": "2026-12-19T13:04+00:00",
-      "teaser": "Andy Burnhams Zehnjahresplan für Großbritannien: Visionär oder kurzatmig?"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.91,
-    "items": [
-     {
-      "title": "Hund sitzt mit auf dem Fahrersitz - und hupt",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/friedrichshafen/hund-sitzt-mit-auf-dem-fahrersitz-und-hupt-100.html",
-      "source": "SWR",
-      "date": "2026-12-19T14:03+01:00",
-      "teaser": "In Ochsenhausen zog ein Autofahrer die Aufmerksamkeit der Polizei auf sich - genauer gesagt: sein tierischer Mitfahrer. Laut Polizei saß der Hund während der Fahrt auf seinem Schoß."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.89,
-    "items": [
-     {
-      "title": "AfD-Verbotsverfahren: Linke ruft Länder zu eigenständiger Prüfung eines AfD-Verbots auf",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbotsverfahren-alexander-dobrindt-clara-buenger-csu-gxe",
+      "title": "Anschlagsplan auf Weihnachtsmarkt: Ermittler nehmen Berliner Islamisten aus Sorge vor Anschlag fest",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/anschlag-weihnachtsmarkt-islamistischer-gefaehrder-festnahme-berlin",
       "source": "Zeit",
-      "date": "2026-12-19T12:44+00:00",
-      "teaser": "Die Linken-Fraktionschefin Bünger hält Dobrindt wegen seiner Ablehnung einer Prüfung eines AfD-Verbots für »respektlos«. Sie fordert die Länder zu eigenem Handeln auf."
-     }
-    ]
-   }
-  ],
-  "Polen": [
-   {
-    "sourceCount": 2,
-    "score": 3.89,
-    "items": [
-     {
-      "title": "Karol Nawrocki zabrał głos ws. ułaskawień. Prezydent mówi o pomówieniach",
-      "url": "https://www.rp.pl/polityka/art45661111-karol-nawrocki-zabral-glos-ws-ulaskawien-prezydent-mowi-o-pomowieniach",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-19T11:59+01:00",
-      "teaser": "– To jest jednocześnie i śmieszne, i tragiczne – powiedział prezydent Karol Nawrocki, odnosząc się w rozmowie z Kanałem Zero do doniesień Onetu, który przytoczył zeznania osoby mówiącej o mającym rzekomo funkcjonować mechanizmie załatwiania ułaskawień w Kancelarii Prezydenta poprzez wpłaty na Fundac"
-     },
-     {
-      "title": "Karol Nawrocki zabrał głos na temat doniesień o ułaskawieniach: Tragikomedia",
-      "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33187954,karol-nawrocki-zabral-glos-na-temat-doniesien-o-ulaskawieniach.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "source": "Gazeta Wyborcza",
-      "date": "2026-12-19T12:46+00:00",
-      "teaser": "- Zapewniam, że za ułaskawienie nikt nie jest w stanie zapłacić - powiedział w Kanale Zero prezydent Karol Nawrocki, odnosząc się do doniesień na temat wpłat na fundację jego żony \"Blisko ludzkich spraw\". Stwierdził też, że pomawianie organizacji jest \"niegodne pracy dziennikarskiej\"."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.99,
-    "items": [
-     {
-      "title": "„My tu żyjemy”. Trwa pikieta obrońców szpitala w Lesku",
-      "url": "https://www.rp.pl/ochrona-zdrowia/art45661241-my-tu-zyjemy-trwa-pikieta-obroncow-szpitala-w-lesku",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-19T15:00+01:00",
-      "teaser": "„Równy dostęp do leczenia”, „Nie zgadzamy się” i „My tu żyjemy” - to hasła protestujących mieszkańców Leska, obawiających się zamknięcia ich szpitala. Placówka jest zadłużona na 130 mln zł."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.99,
-    "items": [
-     {
-      "title": "Elektroniczna tarcza dla polskich F-16. Kontrakt na Viper Shield już podpisany",
-      "url": "https://radar.rp.pl/modernizacja-sil-zbrojnych/art45658601-elektroniczna-tarcza-dla-polskich-f-16-kontrakt-na-viper-shield-juz-podpisany",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-19T15:00+01:00",
-      "teaser": "Lockheed Martin zamówił w koncernie L3Harris systemy walki radioelektronicznej Viper Shield o wartości 544 mln dolarów. Trafią one m.in. na modernizowane polskie F-16. Doświadczenia z Ukrainy pokazują, jak ważne są te samoloty w obronie przed rakietami manewrującymi i dronami, a także jak bardzo pot"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.99,
-    "items": [
-     {
-      "title": "Udana kąpiel leśna jak lek na receptę. „Kluczowa jest praktyka uważności”",
-      "url": "https://www.rp.pl/plus-minus/art45659411-udana-kapiel-lesna-jak-lek-na-recepte-kluczowa-jest-praktyka-uwaznosci",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-19T15:00+01:00",
-      "teaser": "Lekarze coraz poważniej traktują coś, co przez lata wydawało się zwykłą przyjemnością: leśny spacer. A badania naukowe dostarczają im nowych argumentów."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.99,
-    "items": [
-     {
-      "title": "Litwa. Przemytnicze balony uderzył w samolot Ryanair na lotnisku. Ładunek spadł obok maszyny",
-      "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33187952,litwa-przemytnicze-balony-uderzyl-w-samolot-ryanair-na-lotnisku.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "source": "Gazeta Wyborcza",
-      "date": "2026-12-19T13:57+00:00",
-      "teaser": "Dwa balony przemytnicze zderzyły się w nocy z zaparkowanym samolotem pasażerskim należącym do linii Ryanair na litewskim lotnisku w Kownie. Do incydentu doszło w nocy z piątku na sobotę (z 18 na 19 grudnia)."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.98,
-    "items": [
-     {
-      "title": "„Chodzony autobus” ma zapewnić bezpieczeństwo w centrum angielskiego miasta",
-      "url": "https://www.rp.pl/spoleczenstwo/art45661021-chodzony-autobus-ma-zapewnic-bezpieczenstwo-w-centrum-angielskiego-miasta",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-19T14:52+01:00",
-      "teaser": "Przewodnicy w różowych kamizelkach, za nimi chętni do pieszego przemieszczania się w grupach – tak wygląda „chodzony autobus”, który ma zwiększyć bezpieczeństwo w piątkowe i sobotnie noce w centrum Brighton."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.95,
-    "items": [
-     {
-      "title": "Maciej Zaborowski: W poszukiwaniu straconego klienta",
-      "url": "https://www.rp.pl/rzecz-o-prawie/art45636691-maciej-zaborowski-w-poszukiwaniu-straconego-klienta",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-19T14:27+01:00",
-      "teaser": "Ostatnio, na wewnętrzne potrzeby, policzyliśmy w kancelarii, ile trafia do nas spraw, które już wcześniej prowadził prawnik z innej kancelarii. Jak się okazało, w skali roku, na ponad 500 nowych klientów te przejęte po kimś stanowią około 36 proc."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.93,
-    "items": [
-     {
-      "title": "Elektrownie wodne niszczą europejskie rzeki. Niepokojące wyniki śledztwa na Bałkanach",
-      "url": "https://klimat.rp.pl/woda/art45646451-elektrownie-wodne-niszcza-europejskie-rzeki-niepokojace-wyniki-sledztwa-na-balkanach",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-19T14:16+01:00",
-      "teaser": "Wysychające koryta rzek, masowe wymieranie ryb i spadek bioróżnorodności to niektóre z konsekwencji działalności elektrowni wodnych na Bałkanach. Jak informuje Interia, międzynarodowe śledztwo dziennikarskie wykazało, że przepisy mające chronić rzeczne ekosystemy są w wielu przypadkach całkowicie ig"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.92,
-    "items": [
-     {
-      "title": "Krakowscy urzędnicy odpowiadają Mentzenowi. Zawiadamiają sejmową komisję",
-      "url": "https://www.rp.pl/samorzad/art45661191-krakowscy-urzednicy-odpowiadaja-mentzenowi-zawiadamiaja-sejmowa-komisje",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-19T14:11+01:00",
-      "teaser": "Urzędnicy z Krakowa zarzucają Sławomirowi Mentzenowi publiczne dyskredytowanie i podważanie rzetelności całej grupy zawodowej – wynika z pisma skierowanego do Marszałka Sejmu i komisji etyki. Lider Konfederacji stwierdził wcześniej, że pracownikom urzędów „odbiło” i że powinno zastąpić ich AI."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.89,
-    "items": [
-     {
-      "title": "„Bardzo ścisła współpraca”. Szymon Hołownia zapowiada umowę Polski 2050 i PSL",
-      "url": "https://www.rp.pl/polityka/art45661181-bardzo-scisla-wspolpraca-szymon-holownia-zapowiada-umowe-polski-2050-i-psl",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-19T13:49+01:00",
-      "teaser": "Kluby PSL i Polski 2050 podpiszą wkrótce umowę o bardzo ścisłej współpracy – zapowiedział wicemarszałek Sejmu Szymon Hołownia."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.87,
-    "items": [
-     {
-      "title": "Obudził się w kostnicy, ale wrócił na front. Co Putin zrobił z Rosją?",
-      "url": "https://www.rp.pl/konflikty-zbrojne/art45660311-obudzil-sie-w-kostnicy-ale-wrocil-na-front-co-putin-zrobil-z-rosja",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-19T13:35+01:00",
-      "teaser": "Władimir Putin przez dekady swoich rządów doprowadził do drastycznego rozwarstwienia społecznego, a następnie zaoferował najbiedniejszym Rosjanom sposób na wyrwanie się z nędzy. Jest nim wojna z Ukrainą. Historia 28-letniego Sergieja pokazuje, jak działa ten mechanizm."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.8,
-    "items": [
-     {
-      "title": "„Der Spiegel”: polska działaczka radzi Niemcom, jak walczyć z AfD",
-      "url": "https://www.dw.com/pl/der-spiegel-polska-działaczka-radzi-niemcom-jak-walczyć-z-afd/a-80266012?maca=pol-rss-pol-all-1492-xml-mrss",
-      "source": "Deutsche Welle (Polen)",
-      "date": "2026-12-19T11:39+00:00",
-      "teaser": "W rozmowie z tygodnikiem „Der Spiegel” polska aktywistka Dominika Lasota radzi Niemcom, jak skutecznie zwalczać wpływy prawicowych populistów. Jej zdaniem delegalizacja AfD nie jest dobrym pomysłem."
-     }
-    ]
-   }
-  ],
-  "Wirtschaft & Börse": [
-   {
-    "sourceCount": 2,
-    "score": 3.18,
-    "items": [
-     {
-      "title": "Hausärzte kritisieren Regeln zur Teilkrankschreibung als »realitätsfern«",
-      "url": "https://www.spiegel.de/wirtschaft/hausaerzte-kritisieren-regeln-zur-teilkrankschreibung-als-realitaetsfern-a-38a6cea2-afb2-427d-8d9c-d6f4346709a3#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-19T05:16+01:00",
-      "teaser": "Kaum hat die Schwarz-rote Koalition die Regeln für die Teilkrankschreibung festgelegt, gibt es heftige Kritik von den Hausärzten. Ein Funktionär spricht von »Formular-Wahnsinn«."
-     },
-     {
-      "title": "„Formular-Wahnsinn“: Hausärzte kritisieren Teilkrankschreibung als realitätsfern",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/hausaerzte-kritisieren-regeln-zur-teilkrankschreibung-als-realitaetsfern-accg-201790971.html",
-      "source": "FAZ",
-      "date": "2026-12-19T03:05+00:00",
-      "teaser": "Die neuen Regeln für eine Teilkrankschreibung seien „ein Bürokratieturbo für unsere Praxen“, klagt der Hausärzteverband. Die Pläne würden „enorm viel Zeit fressen“."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.99,
-    "items": [
-     {
-      "title": "AfD-Verbot: Dobrindt bremst, die AfD schafft Fakten",
-      "url": "https://www.handelsblatt.com/politik/deutschland/afd-verbot-dobrindt-bremst-die-afd-schafft-fakten/100279152.html",
-      "source": "Handelsblatt",
-      "date": "2026-12-19T13:58+00:00",
-      "teaser": "Bundesinnenminister Dobrindt stößt mit seinen Vorbehalten gegen die Prüfung eines AfD-Verbots auf heftige Kritik. In Sachsen-Anhalt lockert die AfD bereits die Extremismusprüfungen."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.98,
-    "items": [
-     {
-      "title": "Gewerkschaften: DGB-Chefin sieht Lohnkosten nicht als Standortnachteil für Deutschland",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/yasmin-fahimi-dgb-arbeitskosten-industrie-tarifvertraege-gxe",
-      "source": "Zeit",
-      "date": "2026-12-19T13:48+00:00",
-      "teaser": "Dass die Wirtschaft wegen hoher Arbeitskosten schwächele, hält Gewerkschaftschefin Yasmin Fahimi für »ausgedacht«. Sie fordert Zugeständnisse von den Betrieben."
+      "date": "2026-12-19T18:02+00:00",
+      "teaser": "Trotz Verbots besuchte Fayes F. Weihnachtsmärkte in Berlin und Dortmund. Um einen möglichen Anschlag zu verhindern, kam er nach ZEIT-Informationen in Präventivhaft."
      }
     ]
    },
@@ -702,11 +397,11 @@
     "score": 1.97,
     "items": [
      {
-      "title": "+++ Ukraine-Krieg +++: Ukrainischer Ex-Armeechef Saluschnyj tritt als Botschafter in London zurück",
-      "url": "https://www.handelsblatt.com/politik/international/ukraine-ex-armeechef-saluschnyj-tritt-als-botschafter-in-london-zurueck/27982126.html",
-      "source": "Handelsblatt",
-      "date": "2026-12-19T13:48+00:00",
-      "teaser": "Ukraine macht Russen für Anschlag in Kiew verantwortlich +++ Russland meldet sieben Tote bei Brand von Krankenhaus +++ Japan stellt Ukraine 3,5 Milliarden Dollar bereit +++ Der Newsblog."
+      "title": "Zehnter Jahrestag: Berlin gedenkt der Opfer des Breitscheidplatz-Anschlags",
+      "url": "https://www.sueddeutsche.de/politik/breitscheidplatz-attentat-steinmeier-berlin-gedenken-li.3598938",
+      "source": "Süddeutsche",
+      "date": "2026-12-19T17:59+00:00",
+      "teaser": "Betroffene, Politiker und Religionsvertreter setzen ein Zeichen gegen Terrorismus. Vor zehn Jahren tötete ein Attentäter mit einem Lkw 13 Besucher des Weihnachtsmarkts auf dem Berliner Breitscheidplatz."
      }
     ]
    },
@@ -715,76 +410,50 @@
     "score": 1.96,
     "items": [
      {
-      "title": "Cyberattacken auf Aldi – Filialen in Australien betroffen",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/cyberattacken-auf-aldi-filialen-in-australien-betroffen-a-e20bd149-9c41-4012-a227-c44446ee24ea#ref=rss",
+      "title": "Freie Wähler: Eine Nachfolgerin von Hubert Aiwanger spielt Akkordeon",
+      "url": "https://www.spiegel.de/politik/deutschland/freie-waehler-eine-nachfolgerin-von-hubert-aiwanger-spielt-akkordeon-a-03b4f9a2-bb8d-465b-8b71-8d1946e22fb3#ref=rss",
       "source": "Spiegel",
-      "date": "2026-12-19T14:37+01:00",
-      "teaser": "Die Welle an Hackerangriffen geht weiter, nun ist auch Aldi betroffen. Der Lebensmitteldiscounter meldete einen Sicherheitsvorfall in Australien. Ein Konkurrent hat ebenfalls Probleme."
+      "date": "2026-12-19T18:54+01:00",
+      "teaser": "Nach dem Tod ihres allmächtigen Vorsitzenden Hubert Aiwanger stellen sich die Freien Wähler neu auf. Sie setzen auf ein Führungsteam – darunter eine weitgehend unbekannte Kommunalpolitikerin und Musikerin."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.96,
+    "score": 1.93,
     "items": [
      {
-      "title": "Sparkasse Gelsenkirchen: Ihr Einbrecher, kommet!",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/sparkasse-gelsenkirchen-einbruch-gutachten-tresor",
-      "source": "Zeit",
-      "date": "2026-12-19T13:34+00:00",
-      "teaser": "Ein Jahr nach dem Coup in der Sparkasse Gelsenkirchen: Ein Gutachter, der den Tresorraum inspizierte, bescheinigt der Bank vor allem eines – Leichtsinn."
+      "title": "Schlagzeilen",
+      "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+      "source": "ZDF",
+      "date": "2026-12-19T18:30+01:00",
+      "teaser": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.94,
+    "score": 1.9,
     "items": [
      {
-      "title": "Holiday Catalogs Don’t Have Prices. Why?",
-      "url": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
-      "source": "New York Times",
-      "date": "2026-12-19T13:26+00:00",
-      "teaser": "Retailers like Amazon and Target are printing QR codes rather than prices, making it difficult for shoppers to know whether they are getting a bargain."
+      "title": "Chinas Rechenzentren-Boom",
+      "url": "https://www.zdfheute.de/politik/ausland/ki-china-usa-rechenzentrum-wettlauf-100.html",
+      "source": "ZDF",
+      "date": "2026-12-19T18:09+01:00",
+      "teaser": "Mit dem KI-Boom wächst der Bedarf an Datenzentren. Während der Westen über Strompreise und Datenschutz streitet, nutzt China günstige, grüne Energie und duldet keinen Widerstand."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.91,
+    "score": 1.85,
     "items": [
      {
-      "title": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
-      "url": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
-      "source": "The Guardian",
-      "date": "2026-12-19T13:00+00:00",
-      "teaser": "Olivier Janssens wants to build a ‘Monaco-Dubai’ for 30,000 people on an island of just 13,500, but residents of Nevis fear the Destiny project would be a ‘state within a state’, with its own criminal procedure and private security Palatial villas cascade down the mountainside to meet the ocean, eac"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.91,
-    "items": [
-     {
-      "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
-      "url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
-      "source": "New York Times",
-      "date": "2026-12-19T13:00+00:00",
-      "teaser": "The effects of the climate pattern will continue rippling through the economy well into the new year."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.87,
-    "items": [
-     {
-      "title": "+++ Newsblog USA +++: Republikaner-Staat Oklahoma verklagt US-Regierung wegen Epstein-Akten",
-      "url": "https://www.handelsblatt.com/politik/international/usa-oklahoma-verklagt-us-regierung-wegen-epstein-akten/29669594.html",
-      "source": "Handelsblatt",
-      "date": "2026-12-19T12:35+00:00",
-      "teaser": "Demokraten planen Untersuchung zu Trumps Iran-Krieg +++ US-Regierung bringt Waffenlieferungen für Israel auf den Weg +++ Trump droht Südkorea mit Truppenabzug +++ Der Newsblog."
+      "title": "Ski-Ass Dominik Paris wird im Sommer zum Metal-Sänger",
+      "url": "https://www.zdfheute.de/sport/video/wintersport-dominik-paris-skirennlauf-metal-100.html",
+      "source": "ZDF",
+      "date": "2026-12-19T17:35+01:00",
+      "teaser": "Olympia-Bronzesieger Dominik Paris hat eine ganz besondere Leidenschaft: Der Skirennläufer ist im Sommer Frontman der Metal-Band \"Rise of Voltage\"."
      }
     ]
    },
@@ -793,11 +462,262 @@
     "score": 1.84,
     "items": [
      {
-      "title": "Nach Preisexplosion: Welche Weihnachtsprodukte wieder günstiger sind",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/welche-weihnachtsprodukte-im-supermarkt-wieder-guenstiger-sind-accg-201786658.html",
+      "title": "Luigi Mangione: Ein Mörder, stilisiert zum Idol",
+      "url": "https://www.zdfheute.de/politik/ausland/luigi-mangione-haft-35-jahre-versicherungschef-erschossen-100.html",
+      "source": "ZDF",
+      "date": "2026-12-19T17:31+01:00",
+      "teaser": "35 Jahre Haft für Luigi Mangione: Der Fall des getöteten US-Krankenversicherungschefs Brian Thompson erzählt auch von einem Land, in dem die Wut auf das Gesundheitssystem wächst."
+     }
+    ]
+   }
+  ],
+  "Polen": [
+   {
+    "sourceCount": 1,
+    "score": 1.99,
+    "items": [
+     {
+      "title": "Court orders birth certificate with same-sex parents to be recognised in Poland for first time",
+      "url": "https://notesfrompoland.com/2026/12/19/court-orders-birth-certificate-with-same-sex-parents-to-be-recognised-in-poland-for-first-time/",
+      "source": "Notes from Poland",
+      "date": "2026-12-19T18:18+00:00",
+      "teaser": "LGBT+ rights groups hailed the decision as groundbreaking for same-sex couples."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "Proste gry sprawiają najwięcej frajdy. Polowanie na korki i uciekanie przed kubkiem",
+      "url": "https://www.rp.pl/plus-minus/art45657391-proste-gry-sprawiaja-najwiecej-frajdy-polowanie-na-korki-i-uciekanie-przed-kubkiem",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-19T19:02+01:00",
+      "teaser": "Skoro budowanie napięcia sprawdza się w kinie, to czemu nie miałoby działać w planszówce?"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "Zygmunt Berdychowski: Nowa elita nie chce już gonić Zachodu",
+      "url": "https://www.rp.pl/publicystyka/art45650211-zygmunt-berdychowski-nowa-elita-nie-chce-juz-gonic-zachodu",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-19T19:00+01:00",
+      "teaser": "W życiu publicznym pojawiła się grupa bardzo wpływowych menedżerów i właścicieli ok. 2,9 mln firm, którzy nie chcieli już w prosty sposób naśladować zachodnie firmy. Rozmowa o wspólnej Europie przestała mieć charakter ideowy i polityczny, a stała się rozmową o interesach i gospodarce, w której ambic"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.94,
+    "items": [
+     {
+      "title": "Ukraina ma problem z obroną powietrzną. „Rosja znalazła nasz słaby punkt”",
+      "url": "https://www.rp.pl/konflikty-zbrojne/art45661781-ukraina-ma-problem-z-obrona-powietrzna-rosja-znalazla-nasz-slaby-punkt",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-19T18:39+01:00",
+      "teaser": "Niedobór pocisków do systemów obrony powietrznej staje się jednym z najpoważniejszych problemów Ukrainy. – Znaleźli nasz słaby punkt – przyznał Wadym Kusznikow, dyrektor wykonawczy portalu Militarnyi, w rozmowie z Interią.pl."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.94,
+    "items": [
+     {
+      "title": "Niemcy: mniej kas chorych i więcej profilaktyki",
+      "url": "https://www.dw.com/pl/niemcy-mniej-kas-chorych-i-więcej-profilaktyki/a-80266545?maca=pol-rss-pol-all-1492-xml-mrss",
+      "source": "Deutsche Welle (Polen)",
+      "date": "2026-12-19T17:40+00:00",
+      "teaser": "Niemiecki minister zdrowia zapowiada zmniejszenie liczby kas chorych i większy nacisk na profilaktykę. W planach jest też szybszy dostęp do specjalistów, a 4,6 mln ubezpieczonych może zapłacić niższe składki."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.92,
+    "items": [
+     {
+      "title": "Polscy turyści utknęli na Dominikanie. Awaria samolotu LOT-u opóźniła powrót",
+      "url": "https://www.rp.pl/transport/art45661591-polscy-turysci-utkneli-na-dominikanie-awaria-samolotu-lot-u-opoznila-powrot",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-19T18:27+01:00",
+      "teaser": "Awaria samolotu LOT-u przedłuża pobyt polskich turystów na Dominikanie. Według Zero.pl pasażerowie nadal nie mają pewności, czy maszyna wystartuje w wyznaczonym terminie. Wcześniej przez kilkanaście godzin oczekiwali na lotnisku."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.92,
+    "items": [
+     {
+      "title": "Kacper Tomasiak błysnął w Engelbergu. Pierwsze w karierze podium Pucharu Świata",
+      "url": "https://sport.rp.pl/skoki-narciarskie/art45662281-kacper-tomasiak-blysnal-w-engelbergu-pierwsze-w-karierze-podium-pucharu-swiata",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-19T18:26+01:00",
+      "teaser": "Kacper Tomasiak stanął na podium Pucharu Świata w Engelbergu. Przegrał tylko z bezkonkurencyjnym Norwegiem Mariusem Lindvikem oraz z Japończykiem Renem Nikaido."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.89,
+    "items": [
+     {
+      "title": "Lektura obowiązkowa dla zainteresowanych historią komunistycznego totalitaryzmu",
+      "url": "https://www.rp.pl/plus-minus/art45656701-lektura-obowiazkowa-dla-zainteresowanych-historia-komunistycznego-totalitaryzmu",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-19T18:02+01:00",
+      "teaser": "Z całą pewnością jest to obowiązkowa pozycja na liście każdego zainteresowanego historią komunistycznego totalitaryzmu."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.88,
+    "items": [
+     {
+      "title": "Arkadiusz Sobczyk: Czy Kodeks pracy ma monopol na dyrektywę o czasie pracy?",
+      "url": "https://www.rp.pl/rzecz-o-prawie/art45636681-arkadiusz-sobczyk-czy-kodeks-pracy-ma-monopol-na-dyrektywe-o-czasie-pracy",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-19T17:56+01:00",
+      "teaser": "Istnieją poważne argumenty przemawiające za tym, że kodeks pracy nie ma monopolu na wdrożenie dyrektywy o czasie pracy, a sama dyrektywa dostarcza znacznych możliwości dostosowania prawa do potrzeb zakładu pracy, a tym samym potrzeb społecznych."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.85,
+    "items": [
+     {
+      "title": "Pilny komunikat RCB dla Lubelszczyzny i Podkarpacia. „Znajdź bezpieczne miejsce”",
+      "url": "https://www.rp.pl/bezpieczenstwo/art45661581-pilny-komunikat-rcb-dla-lubelszczyzny-i-podkarpacia-znajdz-bezpieczne-miejsce",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-19T17:34+01:00",
+      "teaser": "„UWAGA! UWAGA! UWAGA! Zagrożenie atakiem z powietrza” – alert o takiej treści Rządowe Centrum Bezpieczeństwa wysłało w sobotę o godz. 17.28 do mieszkańców części województw lubelskiego i podkarpackiego. Po 13 minutach alarm został odwołany."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.84,
+    "items": [
+     {
+      "title": "Bestie niejedno mają imię. Wystawa w Muzeum Narodowym",
+      "url": "https://www.rp.pl/plus-minus/art45659571-bestie-niejedno-maja-imie-wystawa-w-muzeum-narodowym",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-19T17:30+01:00",
+      "teaser": "Prawda o jednorożcach była skrywana przez aptekarzy, handlarzy i wielorybników, bo zapewniały one godziwy zarobek. Handlowano sproszkowanymi ich rogami traktowanymi jako panaceum, a królowie za fortunę kupowali całe okazy. Tymczasem były to kły narwali. Rozmowa z Grażyną Bastek, historyczką sztuki."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.84,
+    "items": [
+     {
+      "title": "Policjanci, którzy zatrzymali zamachowca w Krakowie, po raz pierwszy pojawili się publicznie",
+      "url": "https://wiadomosci.gazeta.pl/polska/7,198072,33188139,policjanci-ktorzy-zatrzymali-zamachowca-w-krakowie-po-raz.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "source": "Gazeta Wyborcza",
+      "date": "2026-12-19T16:24+00:00",
+      "teaser": "Jakub Kulik i Artur Morański, policjanci, którzy zatrzymali zamachowca, wzięli udział w wieczorze kolędowym w Krakowie. Za ich poświęcenie dziękował premier Donald Tusk: - Ratując ludziom życie i narażając własne, daliście nam nadzieję, że ludzi dobrej woli naprawdę jest więcej."
+     }
+    ]
+   }
+  ],
+  "Wirtschaft & Börse": [
+   {
+    "sourceCount": 1,
+    "score": 1.95,
+    "items": [
+     {
+      "title": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
+      "url": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
+      "source": "The Guardian",
+      "date": "2026-12-19T17:46+00:00",
+      "teaser": "Residents of Nevis say plans for a ‘Monaco-Dubai’, with its own criminal procedure and security, would create a ‘state within a state’ Palatial villas cascade down the mountainside to meet the ocean, each with its own pool and floor-to-ceiling windows overlooking the sea. This is the Destiny project"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.94,
+    "items": [
+     {
+      "title": "Selektive Berichterstattung?: Was Ökonomen verschweigen",
+      "url": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/was-oekonomen-verschweigen-studie-von-edward-miguel-deckt-schwaechen-auf-201775135.html",
       "source": "FAZ",
-      "date": "2026-12-19T12:09+00:00",
-      "teaser": "In den vergangenen Jahren stiegen die Preise für Schokoladenprodukte wie Weihnachtsmänner stark an. Einige sind nun gefallen. Aber es gibt Unterschiede zwischen Dominosteinen und gefüllten Lebkuchenherzen."
+      "date": "2026-12-19T17:39+00:00",
+      "teaser": "Forschungsergebnisse verschwinden oft in der Schublade. Womöglich hat das problematische Gründe."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.93,
+    "items": [
+     {
+      "title": "Partner aus Fernost: Wie ein chinesischer Autohersteller Opel kapert",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/leapmotor-und-opel-wird-die-deutsche-traditionsmarke-von-chinesen-gekapert-201733176.html",
+      "source": "FAZ",
+      "date": "2026-12-19T17:35+00:00",
+      "teaser": "Keine chinesische Automarke ist dieses Jahr in Europa so stark gewachsen wie Leapmotor. Maßgeblich dazu beigetragen hat ein Bündnis mit der Opel-Mutter Stellantis."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.9,
+    "items": [
+     {
+      "title": "Gesundheitssystem: Die Revolution kommt auf Seite 255",
+      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/gesundheitsreform-was-auf-seite-255-des-gutachtens-wirklich-steckt-201785234.html",
+      "source": "FAZ",
+      "date": "2026-12-19T17:10+00:00",
+      "teaser": "Alle reden vom Alkoholverbot für Kioske und Tankstellen. Dabei gibt es viel wichtigere Reformvorschläge für das Gesundheitssystem."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.89,
+    "items": [
+     {
+      "title": "Parteitag in München: Mehring und Rahm – Bayerns Freie Wähler haben Führungsduo",
+      "url": "https://www.handelsblatt.com/politik/international/parteitag-mehring-und-rahm-bayerns-freie-waehler-haben-fuehrungsduo/100279169.html",
+      "source": "Handelsblatt",
+      "date": "2026-12-19T17:01+00:00",
+      "teaser": "Seit gut sechs Wochen ist Hubert Aiwanger jetzt tot. Die Freien Wähler suchen seither den Weg zurück in den Alltag – und stellen nun die bayerische Parteispitze neu auf."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.89,
+    "items": [
+     {
+      "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+      "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+      "source": "The Guardian",
+      "date": "2026-12-19T17:00+00:00",
+      "teaser": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive warning of a “very rough year” ahead for compan"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.86,
+    "items": [
+     {
+      "title": "SPD: SPD-Gremien nominieren Team um Schwesig und Heil",
+      "url": "https://www.handelsblatt.com/politik/deutschland/spd-spd-gremien-nominieren-team-um-schwesig-und-heil/100279173.html",
+      "source": "Handelsblatt",
+      "date": "2026-12-19T16:43+00:00",
+      "teaser": "Nach der Entscheidung für Manuela Schwesig und Hubertus Heil als Doppelspitze sind nun auch sechs Stellvertreterinnen und Stellvertreter nominiert. Eine Position im Präsidium ist ganz neu."
      }
     ]
    },
@@ -806,11 +726,63 @@
     "score": 1.83,
     "items": [
      {
-      "title": "From cyber-attacks to natural disasters, how to be prepared for any emergency",
-      "url": "https://www.theguardian.com/society/2026/dec/19/how-to-be-prepared-for-any-emergency-cyber-attacks-natural-disasters",
-      "source": "The Guardian",
-      "date": "2026-12-19T12:00+00:00",
-      "teaser": "Governments around the world are advising citizens to put together an emergency kit. Here’s what you need to know Governments around the world have been advising their citizens to put together a kit to help them survive an emergency. This week New Zealand’s national emergency management agency sugge"
+      "title": "KI: Verschlüsselung in Gefahr: Droht dem Internet der Enigma-Moment?",
+      "url": "https://www.handelsblatt.com/technik/ki/ki-verschluesselung-in-gefahr-droht-dem-internet-der-enigma-moment/100277709.html",
+      "source": "Handelsblatt",
+      "date": "2026-12-19T16:23+00:00",
+      "teaser": "Niemand sieht sie, alle vertrauen ihr: Kryptografie schützt Onlinebanking, Chats und Software-Updates. Technische Durchbrüche durch KI stellen das infrage. Die Zeit wird knapp."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.75,
+    "items": [
+     {
+      "title": "Unternehmer des Jahres: „Er will an die Weltspitze“ – So tickt der Mann hinter Isar Aerospace",
+      "url": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-der-mann-der-deutschland-ins-weltall-bringt/100275632.html",
+      "source": "Handelsblatt",
+      "date": "2026-12-19T15:23+00:00",
+      "teaser": "Daniel Metzler will nicht beweisen, dass Europa mit Amerika mithalten kann, er will Weltmarktführer werden. Mit Isar Aerospace eröffnet er Europa neue Perspektiven."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.75,
+    "items": [
+     {
+      "title": "AfD-Verbot: Dobrindt bremst, die AfD schafft Fakten",
+      "url": "https://www.handelsblatt.com/politik/deutschland/afd-verbot-dobrindt-bremst-die-afd-schafft-fakten/100279152.html",
+      "source": "Handelsblatt",
+      "date": "2026-12-19T15:20+00:00",
+      "teaser": "Bundesinnenminister Dobrindt stößt mit seinen Vorbehalten gegen die Prüfung eines AfD-Verbots auf heftige Kritik. In Sachsen-Anhalt lockert die AfD bereits die Extremismusprüfungen."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.75,
+    "items": [
+     {
+      "title": "Holiday Catalogs Don’t Have Prices. Why?",
+      "url": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
+      "source": "New York Times",
+      "date": "2026-12-19T15:23+00:00",
+      "teaser": "Retailers like Amazon and Target are printing QR codes rather than prices, making it difficult for shoppers to know whether they are getting a bargain."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.74,
+    "items": [
+     {
+      "title": "Automobilkrise: Warum der Mercedes-Deal den Industriestandort nicht rettet",
+      "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/mercedes-einigung-warum-der-deal-den-industriestandort-deutschland-nicht-rettet-201781768.html",
+      "source": "FAZ",
+      "date": "2026-12-19T15:16+00:00",
+      "teaser": "Unternehmen und Arbeitnehmer haben für beide Seiten schmerzhafte Kompromisse vereinbart. Die Probleme löst der Abschluss aber nicht."
      }
     ]
    }
@@ -818,76 +790,69 @@
   "Sport": [
    {
     "sourceCount": 1,
-    "score": 7.8100000000000005,
+    "score": 7.96,
     "favorite": true,
     "items": [
      {
-      "title": "Aitana y Graham Hansen, dudas para la Copa",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004264899/aitana-graham-hansen-dudas-copa.html",
+      "title": "La deseada renovación de Patri, al caer",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265011/deseada-renovacion-patri-caer.html",
       "source": "Mundo Deportivo (Barça)",
-      "date": "2026-12-19T12:52+01:00",
-      "teaser": "El Barcelona tendrá mañana la oportunidad de sacarse el mal sabor de boca tras la derrota del pasado miércoles ante el Bayern . El equipo, aseguró Pere Romeu , ya ha pasado página. Este domingo, disputará los octavos de final de la Copa de la Reina , a partido único, en Logroño . Aitana y Graham Han"
+      "date": "2026-12-19T18:51+01:00",
+      "teaser": "La capitana azulgrana Patri Guijarro (28 años) está muy cerca de renovar su contrato con el FC Barcelona , que finaliza el próximo 30 de junio de 2027. La centrocampista balear ya había manifestado recientemente que los culés podrían estar tranquilos con su continuidad y desde 'Sport' adelantaron es"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 7.78,
+    "score": 7.9399999999999995,
     "favorite": true,
     "items": [
      {
-      "title": "El Valencia quiere llevarse a una promesa del Barça Atlètic",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004264891/valencia-quiere-llevarse-promesa-barca.html",
+      "title": "El agente de Livakovic desmiente que el portero piense en salir: \"Está muy feliz allí\"",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265013/agente-livakovic-desmiente-portero-piense-salir-feliz.html",
       "source": "Mundo Deportivo (Barça)",
-      "date": "2026-12-19T12:26+01:00",
-      "teaser": "El Valencia tiene apuntado el nombre de un canterano azulgrana para reforzar el equipo. Se trata de Òscar Gistau (18 años), según contó el periodista Héctor Gómez. La voluntad del club sería incorporarlo para el filial, pero mantenerlo en dinámica de primer equipo. Este curso, Gistau está contando c"
+      "date": "2026-12-19T18:40+01:00",
+      "teaser": "El agente de Dominik Livakovic (31 años), Andy Bara , quiso salir al paso de los rumores que han aparecido en Croacia acerca de la situación del guardameta en el Barça . Varios medios del país croata publicaron este sábado que Livakovic se planteaba salir del club azulgrana este próximo mes de enero"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 7.32,
+    "score": 7.88,
     "favorite": true,
     "items": [
      {
-      "title": "El probable once del Barça ante la Real Sociedad",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004264732/probable-once-barca-real-sociedad.html",
-      "source": "Mundo Deportivo (Barça)",
-      "date": "2026-12-19T06:45+01:00",
-      "teaser": "Hansi Flick sumará dos nuevos efectivos para afrontar el último partido del 2026. Xavi Espar t, que se ejercitó por tercera vez, y Pedri , que repitió trabajo con el grupo por segundo día consecutivo, recibirán hoy el alta médica y entrarán en la convocatoria para recibir esta noche a la Real Socied"
-     }
-    ]
-   },
-   {
-    "sourceCount": 3,
-    "score": 3.95,
-    "items": [
-     {
-      "title": "Kompassmodell kommt: DFB beschließt Regionalliga-Reform",
-      "url": "https://www.faz.net/aktuell/sport/fussball/kompassmodell-dfb-beschliesst-regionalliga-reform-accg-201788833.html",
-      "source": "FAZ",
-      "date": "2026-12-18T11:12+00:00",
-      "teaser": "Nach langem und zähem Ringen sorgt der DFB für mehr Gerechtigkeit im Amateur-Fußball. Das Kompassmodell erhält eine breite Zustimmung. Künftig werden damit alle Regionalligameister aufsteigen."
-     },
-     {
-      "title": "Fußball-Regionalliga: Kompassmodell beschlossen – Meister steigen sicher auf",
-      "url": "https://www.spiegel.de/sport/fussball/fussball-regionalliga-kompassmodell-beschlossen-meister-steigen-sicher-auf-a-3c8745ad-522c-435c-8383-32b618268496#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-18T12:48+01:00",
-      "teaser": "Meister steigen auf – das ist der Kern der nun vom DFB beschlossenen Regionalligareform. Wieso das Thema den deutschen Fußball jahrelang spaltete und was es mit dem Kompassmodell auf sich hat."
-     },
-     {
-      "title": "Fußball: DFB beschließt Regionalliga-Reform",
-      "url": "https://www.zeit.de/sport/2026-12/dfb-regionalliga-reform-kompassmodell-aufstieg-3-liga-gxe",
-      "source": "Zeit",
-      "date": "2026-12-18T13:31+00:00",
-      "teaser": "Der DFB hat beschlossen, dass es künftig nur noch vier statt fünf Regionalligen geben soll. Mit der Reform ist dem Meister der jeweiligen Liga der Aufstieg sicher."
+      "title": "European football: Afonso Moreira double sends Leverkusen top and puts pressure on Dortmund",
+      "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
+      "source": "The Guardian",
+      "date": "2026-12-19T16:57+00:00",
+      "teaser": "Borussia Dortmund can reclaim two-point lead later at Leipzig Barcelona seeking to go 11pts clear at Real Sociedad Afonso Moreira scored twice to help lift Bayer Leverkusen to the top of the Bundesliga by beating Eintracht Frankfurt 4-1. Borussia Dortmund can reclaim their two-point lead at the top "
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.74,
+    "score": 3.99,
+    "items": [
+     {
+      "title": "Liverpool v Tottenham: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
+      "source": "The Guardian",
+      "date": "2026-12-19T18:14+00:00",
+      "teaser": "⚽ Premier League updates from the 5.30pm GMT kick-off ⚽ Brentford 1-4 Newcastle report | Live scores | Mail Scott Roberto De Zerbi talks to Sky Sports. “[Mateus Fernandes] is a good player like Rodrigo Bentancur … they are both good players … I have decided before the game what type the game will be"
+     },
+     {
+      "title": "Jaissle's improving Newcastle are Premier League's best away team",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-19T17:35+00:00",
+      "teaser": "Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.38,
     "items": [
      {
       "title": "Fußball-Bundesliga: FC Bayern München beendet turbulentes Jahr mit 2:0 gegen Bremen",
@@ -907,99 +872,99 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.5,
+    "score": 2.28,
     "items": [
      {
-      "title": "Thomas Müller feiert Titel in der MLS: Oh, wie schön ist Kanada",
-      "url": "https://www.spiegel.de/sport/fussball/thomas-mueller-feiert-titel-in-der-mls-oh-wie-schoen-ist-kanada-a-f0621e0a-3fae-4f02-b14d-555d83c0a69d#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-19T09:04+01:00",
-      "teaser": "Thomas Müller hat sich in Kanada den 36. Titel seiner Karriere gesichert. Eine weitere Saison wird er noch dranhängen. Doch wie geht es danach für den Weltmeister und »Raumdeuter« weiter? Und wie für seinen Club?"
+      "title": "Bayern München findet gegen Werder Bremen zurück in die Spur",
+      "url": "https://www.sportschau.de/fussball/bundesliga/die-bayern-finden-gegen-bremen-zurueck-in-die-spur,spielbericht-bayern-muenchen-werder-bremen-112.html",
+      "source": "Sportschau",
+      "date": "2026-12-18T22:22+01:00",
+      "teaser": "Der zuletzt taumelnde FC Bayern München beendet das Fußballjahr 2026 versöhnlich. Den Sieg gegen Bremen ermöglichen auch zwei Startelf-Rückkehrer."
      },
      {
-      "title": "Major League Soccer: Titel und Tränen: Müller feiert Meister-Coup in der MLS",
-      "url": "https://www.faz.net/aktuell/sport/fussball/thomas-mueller-und-vancouver-whitecaps-gewinnen-erstmals-mls-titel-accg-201791067.html",
-      "source": "FAZ",
-      "date": "2026-12-19T05:32+00:00",
-      "teaser": "Thomas Müller erweitert seine Trophäen-Sammlung. Der langjährige Münchner und Weltmeister von 2014 gewinnt mit den Vancouver Whitecaps die Meisterschaft in Nordamerika - und wird danach emotional."
+      "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-18T21:46+00:00",
+      "teaser": "Watch highlights as Bayern Munich end 2026 with a comfortable home win over Werder Bremen in the Bundesliga."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 2.43,
+    "score": 1.98,
     "items": [
      {
-      "title": "Live hören: VfL Bochum gegen 1. FC Magdeburg - 2. Bundesliga",
-      "url": "https://www.sportschau.de/fussball/bundesliga2/vfl-bochum-gegen-1-fc-magdeburg,audiostream-vfl-bochum-gegen-1-fc-magdeburg-102.html",
-      "source": "Sportschau (alle Sportarten)",
-      "date": "2026-12-19T20:15+01:00",
-      "teaser": "16. Spieltag: Anpfiff des Spiels ist am 19.12.2026 um 20:30 Uhr. 1. FC Magdeburg spielt in Bochum. Reporter: Sara Schwedmann"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 2.01,
-    "items": [
-     {
-      "title": "Live hören: Die Konferenz - 14. Spieltag | Fußball Bundesliga",
-      "url": "https://www.sportschau.de/fussball/bundesliga/14-spieltag-die-konferenz,audiostream-14-spieltag-die-konferenz-140.html",
-      "source": "Sportschau",
-      "date": "2026-12-19T15:10+01:00",
-      "teaser": "Bundesliga live - alle Spiele am 19.12.2026 um 15:30 Uhr in der Konferenz."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 2.01,
-    "items": [
-     {
-      "title": "Live hören: Bayer Leverkusen gegen Eintracht Frankfurt - Bundesliga",
-      "url": "https://www.sportschau.de/fussball/bundesliga/bayer-leverkusen-gegen-eintracht-frankfurt,audiostream-bayer-leverkusen-gegen-eintracht-frankfurt-108.html",
-      "source": "Sportschau",
-      "date": "2026-12-19T15:15+01:00",
-      "teaser": "14. Spieltag: Anpfiff des Spiels ist am 19.12.2026 um 15:30 Uhr. Eintracht Frankfurt spielt in Leverkusen. Reporter: Christian Schulze"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.99,
-    "items": [
-     {
-      "title": "KSC holt 1:3 auf und verliert doch - Hertha im Stile eines Spitzenreiters",
-      "url": "https://www.kicker.de/ksc-holt-1-3-auf-und-verliert-doch-hertha-im-stile-eines-spitzenreiters-1281370/artikel#omrss",
+      "title": "Osasuna - Villarreal: Tor zum 1:3 durch Mikautadze in der 35. Minute",
+      "url": "https://www.kicker.de/osasuna-villarreal-tor-zum-1-3-durch-mikautadze-in-der-35-minute-1282643/video#omrss",
       "source": "kicker",
-      "date": "2026-12-19T13:56+00:00",
-      "teaser": "In Karlsruhe ließ das Schlusslicht der 2. Liga wichtige Punkte gegen Dynamo Dresden liegen. Wolfsburg holte im Heimspiel gegen Bielefeld nur ein Remis, während Hertha nach zwei sieglosen Spielen auf St. Pauli wieder einen Dreier feierte."
+      "date": "2026-12-19T18:11+00:00",
+      "teaser": "Szene aus dem Spiel CA Osasuna - FC Villarreal (La Liga 2026/27, 17. Spieltag)."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.99,
+    "score": 1.98,
     "items": [
      {
-      "title": "Beide Alpin-Rennen am Samstag abgesagt",
-      "url": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-      "source": "Sportschau (alle Sportarten)",
-      "date": "2026-12-19T15:00+01:00",
-      "teaser": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27."
+      "title": "Mintzlaff über Gadou: \"Sicherlich eine Fehleinschätzung\"",
+      "url": "https://www.kicker.de/mintzlaff-ueber-gadou-sicherlich-eine-fehleinschaetzung-1282635/artikel#omrss",
+      "source": "kicker",
+      "date": "2026-12-19T18:09+00:00",
+      "teaser": "Seit diesem Sommer spielt Joane Gadou bei Borussia Dortmund und hat seinen Marktwert dabei ordentlich nach oben geschraubt. Im RB-Kosmos rutschte der Franzose durch die Maschen, was Aufsichtsratschef Oliver Mintzlaff ärgert."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.99,
+    "score": 1.98,
     "items": [
      {
-      "title": "2. Bundesliga: Tabellenführer Hertha BSC gewinnt deutlich beim FC St. Pauli",
-      "url": "https://www.sportschau.de/fussball/bundesliga2/herthas-linke-seite-ist-zu-viel-fuer-st-pauli,spielbericht-st-pauli-hertha-bsc-100.html",
-      "source": "Sportschau (alle Sportarten)",
-      "date": "2026-12-19T15:02+01:00",
-      "teaser": "Spitzenreiter Hertha BSC hat in der 2. Liga nach zwei Unentschieden in Serie wieder gewonnen. Gegen einen durchaus mithaltenden FC St. Pauli entschied die linke Seite der Berliner die Partie."
+      "title": "Man City 'deserved' to win against 'complicated' Hull - Maresca",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-19T18:09+00:00",
+      "teaser": "Manchester City manager Enzo Maresca believes his side \"deserved\" their 2-1 Premier League win against Hull City, but admits the visitors caused his team problems at the Etihad Stadium."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "Sakamoto grabs late point for Coventry as Bournemouth’s struggles continue",
+      "url": "https://www.theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report",
+      "source": "The Guardian",
+      "date": "2026-12-19T17:57+00:00",
+      "teaser": "Will Bournemouth’s season of wild fluctuations continue? Bookending an 11-game winning run, two winless sequences, and the latest now extends to six matches. Dogged, determined Coventry dug out a late leveller to Antonio Silva’s header via Tatsuhiro Sakamoto. It added to another statistical anomaly "
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.95,
+    "items": [
+     {
+      "title": "Shapourzadeh platzt der Kragen: \"Rotzige scheiß Fehlentscheidungen seit zweieinhalb Jahren\"",
+      "url": "https://www.kicker.de/shapourzadeh-platzt-der-kragen-rotzige-scheiss-fehlentscheidungen-seit-zweieinhalb-jahren-1282632/video#omrss",
+      "source": "kicker",
+      "date": "2026-12-19T17:49+00:00",
+      "teaser": "Amir Shapourzadeh kritisierte die Schiedsrichter der 3. Liga nach dem 0:1 von Hansa Rostock gegen Preußen Münster heftig."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.95,
+    "items": [
+     {
+      "title": "\"Verstehen uns blind\": Köster bewertet seinen Doppelpack",
+      "url": "https://www.kicker.de/verstehen-uns-blind-koester-bewertet-seinen-doppelpack-1282631/video#omrss",
+      "source": "kicker",
+      "date": "2026-12-19T17:49+00:00",
+      "teaser": "Louis Köster traf beim 3:3 von Alemannia Aachen gegen den MSV Duisburg doppelt und bewertete im Interview danach seine Tore."
      }
     ]
    }
@@ -1007,7 +972,85 @@
   "Tech & KI": [
    {
     "sourceCount": 1,
-    "score": 1.99,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "source": "The Verge",
+      "date": "2026-12-19T13:00-05:00",
+      "teaser": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, "
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.83,
+    "items": [
+     {
+      "title": "OpenAI stellt GPT-Live-1.2 vor: Wie dir das neue KI-Modell den Alltag erleichtern soll",
+      "url": "https://t3n.de/news/openai-stellt-gpt-live-1-2-vor-wie-dir-das-neue-ki-modell-den-alltag-erleichtern-soll-1779402/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "source": "t3n",
+      "date": "2026-12-19T17:22+01:00",
+      "teaser": "Dank des Vollduplex-Modells können Nutzer:innen ein Live-Video starten und ChatGPT ihre Umgebung zeigen. So soll der Chatbot beispielsweise Speisekarten übersetzen oder dabei helfen, einen Reifen zu wechseln. weiterlesen auf t3n.de"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.72,
+    "items": [
+     {
+      "title": "The Verge’s 2026 holiday gift guide for kids",
+      "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+      "source": "The Verge",
+      "date": "2026-12-19T10:00-05:00",
+      "teaser": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying […]"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.72,
+    "items": [
+     {
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge",
+      "date": "2026-12-19T10:00-05:00",
+      "teaser": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.7,
+    "items": [
+     {
+      "title": "Radlader auf zwei Reifen: Wie KI einem Baufahrzeug das Balancieren beibringt",
+      "url": "https://t3n.de/news/radlader-faehrt-auf-zwei-reifen-wie-ki-einem-baufahrzeug-tricks-beibringt-1778505/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "source": "t3n",
+      "date": "2026-12-19T15:45+01:00",
+      "teaser": "Ein Team der ETH Zürich hat einem Radlader mithilfe künstlicher Intelligenz beigebracht, selbstständig auf zwei Rädern zu fahren. Die akrobatischen Kunststücke sollen zeigen, wie sich schwere Maschinen autonom steuern lassen. weiterlesen auf t3n.de"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.67,
+    "items": [
+     {
+      "title": "Weihnachtsurlaub: Warum ständige Erreichbarkeit die Erholung stören kann",
+      "url": "https://t3n.de/news/weihnachtsurlaub-warum-staendige-erreichbarkeit-die-erholung-stoeren-kann-1779396/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "source": "t3n",
+      "date": "2026-12-19T15:28+01:00",
+      "teaser": "Den meisten ist bewusst, wie wichtig es ist, im Urlaub abzuschalten – trotzdem sind viele auch zwischen den Jahren beruflich erreichbar. Das kann Gesundheit und Leistungsfähigkeit langfristig beeinträchtigen. weiterlesen auf t3n.de"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.64,
     "items": [
      {
       "title": "Of course AI can’t make GTA VI",
@@ -1020,7 +1063,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.99,
+    "score": 1.64,
     "items": [
      {
       "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
@@ -1033,7 +1076,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.96,
+    "score": 1.6,
     "items": [
      {
       "title": "Helium: Google ersetzt Hydrogen nach einem Monat",
@@ -1046,7 +1089,20 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.91,
+    "score": 1.59,
+    "items": [
+     {
+      "title": "Biologische Lichtquelle als Werkstoff: Wie ein Pilz Holz zum Leuchten bringt",
+      "url": "https://t3n.de/news/biologische-lichtquelle-als-werkstoff-wie-ein-pilz-holz-zum-leuchten-bringt-1778431/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "source": "t3n",
+      "date": "2026-12-19T14:30+01:00",
+      "teaser": "Forschende untersuchen die Leuchtkräfte von holzzersetzenden Pilzen. Ihr Ziel sind innovative, umweltfreundliche Lichtquellen. weiterlesen auf t3n.de"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.55,
     "items": [
      {
       "title": "Anzeige: IT-Jobs in ERP-Beratung, Systemadministration und Datenanalyse",
@@ -1059,7 +1115,7 @@
    },
    {
     "sourceCount": 1,
-    "score": 1.91,
+    "score": 1.55,
     "items": [
      {
       "title": "Our favorite Installer things of 2026",
@@ -1067,97 +1123,6 @@
       "source": "The Verge",
       "date": "2026-12-19T08:00-05:00",
       "teaser": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone "
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.91,
-    "items": [
-     {
-      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-      "source": "Wired",
-      "date": "2026-12-19T13:00+00:00",
-      "teaser": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.9,
-    "items": [
-     {
-      "title": "Node.js 26.15.1 wird zum kritischen Sicherheitsupdate",
-      "url": "https://www.heise.de/news/Node-js-26-15-1-schliesst-kritische-Sicherheitsluecke-11566952.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "heise online",
-      "date": "2026-12-19T13:51+01:00",
-      "teaser": "Das Node.js-Projekt sieht sich gezwungen, während der Randzeiten die neue Version 26.15.1 zum kritischen Sicherheitsupdate zu erklären."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.87,
-    "items": [
-     {
-      "title": "KI-Revolution bei Festplatten: Wie neue Materialien Speicherriesen schaffen",
-      "url": "https://t3n.de/news/festplatten-zukunft-ki-materialforschung-1777665/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "source": "t3n",
-      "date": "2026-12-19T13:35+01:00",
-      "teaser": "Die jährlich generierten Datenmengen steigen stetig an, aber die Optimierung der Speicherdichte gestaltet sich schwierig. Haben japanische Forscher:innen jetzt eine Lösung für dieses Problem gefunden? weiterlesen auf t3n.de"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.87,
-    "items": [
-     {
-      "title": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
-      "url": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/",
-      "source": "Wired",
-      "date": "2026-12-19T12:30+00:00",
-      "teaser": "Denis Villeneuve’s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.85,
-    "items": [
-     {
-      "title": "FAA: Flugsicherung in den USA bereitet offenbar umfassenden KI-Einsatz vor",
-      "url": "https://www.golem.de/news/faa-flugsicherung-in-den-usa-bereitet-offenbar-umfassenden-ki-einsatz-vor-2612-216571.html",
-      "source": "Golem",
-      "date": "2026-12-19T13:17+01:00",
-      "teaser": "Die FAA plant, in der Flugsicherung umfangreich KI einzusetzen. Dabei sollen Menschen nur noch in Notfällen eingreifen. ( Luftfahrt , KI )"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.85,
-    "items": [
-     {
-      "title": "Trump aims to cement lax methane rules for oil and gas",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-      "source": "Ars Technica",
-      "date": "2026-12-19T12:15+00:00",
-      "teaser": "The administration hopes to end a long battle over emissions from oilfield infrastructure."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.82,
-    "items": [
-     {
-      "title": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
-      "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
-      "source": "Wired",
-      "date": "2026-12-19T12:00+00:00",
-      "teaser": "Start gaming, reading, and texting on the move while using these new features baked into Android and iOS."
      }
     ]
    }
@@ -1336,7 +1301,7 @@
    "topic": "Polen",
    "source": "Notes from Poland",
    "ok": true,
-   "items": 3
+   "items": 4
   },
   {
    "topic": "Polen",
@@ -1360,7 +1325,7 @@
    "topic": "Wirtschaft & Börse",
    "source": "Tagesschau",
    "ok": true,
-   "items": 10
+   "items": 9
   },
   {
    "topic": "Wirtschaft & Börse",
@@ -1438,19 +1403,19 @@
    "topic": "Sport",
    "source": "Spiegel",
    "ok": true,
-   "items": 6
+   "items": 7
   },
   {
    "topic": "Sport",
    "source": "Zeit",
    "ok": true,
-   "items": 6
+   "items": 7
   },
   {
    "topic": "Sport",
    "source": "FAZ",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "topic": "Sport",
@@ -1492,7 +1457,7 @@
    "topic": "Tech & KI",
    "source": "heise online",
    "ok": true,
-   "items": 10
+   "items": 8
   },
   {
    "topic": "Tech & KI",
@@ -1510,13 +1475,13 @@
    "topic": "Tech & KI",
    "source": "BBC",
    "ok": true,
-   "items": 6
+   "items": 5
   },
   {
    "topic": "Tech & KI",
    "source": "New York Times",
    "ok": true,
-   "items": 4
+   "items": 3
   },
   {
    "topic": "Tech & KI",
