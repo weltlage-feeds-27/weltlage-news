@@ -1,24 +1,145 @@
 {
- "fetchedAt": "2026-12-21T16:53:40+00:00",
+ "fetchedAt": "2026-12-21T23:33:30+00:00",
  "topics": {
   "Welt & Politik": [
    {
-    "sourceCount": 1,
-    "score": 7.72,
-    "favorite": true,
+    "sourceCount": 5,
+    "score": 9.96,
     "items": [
      {
-      "title": "Santa gets sporty ahead of Christmas",
-      "url": "https://www.france24.com/en/video/20261221-santa-gets-sporty-ahead-of-christmas",
-      "source": "France 24",
-      "date": "2026-12-21T13:28+00:00",
-      "teaser": "With Christmas just around the corner, Santa is getting into the festive spirit through a series of sporting events around the world. From Christmas-themed motorbike rides in Bulgaria to Santa runs through the streets of Barcelona and paddleboarding off the coast of Greece, Santas are finding all so"
+      "title": "WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate",
+      "url": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate",
+      "source": "PBS NewsHour",
+      "date": "2026-12-21T18:05-05:00",
+      "teaser": "The House on Monday approved legislation designed to prevent foreign adversaries from gaining access to American companies' most advanced computer chips, a priority after members of both parties have raised concerns that the Trump administration was slow to respond to Nvidia's technology making its "
+     },
+     {
+      "title": "US Congress passes sweeping chip export controls targeting China, pending Trump’s signature",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
+      "source": "South China Morning Post",
+      "date": "2026-12-21T22:41+00:00",
+      "teaser": "The US Congress stepped up efforts to tighten Beijing’s access to advanced semiconductors by passing a sweeping export-control bill on Monday and sending it to President Donald Trump for his signature, amid heightened tensions over Nvidia and allegations of chip diversion to China. The package, know"
+     },
+     {
+      "title": "US Senate passes export-control bill amid Nvidia concerns",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+      "source": "The Guardian",
+      "date": "2026-12-21T00:19+00:00",
+      "teaser": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chip"
      }
     ]
    },
    {
     "sourceCount": 3,
-    "score": 5.87,
+    "score": 5.95,
+    "items": [
+     {
+      "title": "SpaceX Starship blasts off on a test flight re-do, booster returns to pad this time",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378906/spacex-launches-starship-rocket-eyeing-first-double-catch",
+      "source": "South China Morning Post",
+      "date": "2026-12-21T21:37+00:00",
+      "teaser": "SpaceX’s enormous Starship blasted into orbit on Monday with Elon Musk closer than ever to achieving a double catch back at the launch pad for the first time. The first-stage booster pulled a perfect U-turn shortly after lift-off from Texas. It flew back at nearly the speed of sound before slowly lo"
+     },
+     {
+      "title": "WATCH: SpaceX's Starship blasts off on test flight redo, with successful booster return",
+      "url": "https://www.pbs.org/newshour/science/spacexs-starship-blasts-off-on-test-flight-redo-with-booster-returning-to-pad-this-time",
+      "source": "PBS NewsHour",
+      "date": "2026-12-21T17:56-05:00",
+      "teaser": "SpaceX's enormous Starship blasted into orbit Monday with Elon Musk closer than ever to achieving a double catch back at the launch pad for the first time."
+     },
+     {
+      "title": "SpaceX Starship blasts off on a test flight redo, aiming for a double catch back at the pad",
+      "url": "https://www.thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece",
+      "source": "The Hindu",
+      "date": "2026-12-22T03:06+05:30",
+      "teaser": "SpaceX scrapped Sunday’s (December 20, 2026) launch attempt when fuel started leaking from ground equipment"
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.93,
+    "items": [
+     {
+      "title": "Security Council picks top official Catherine Pollard as interim UN chief",
+      "url": "https://www.thehindu.com/news/international/security-council-picks-top-official-catherine-pollard-as-interim-un-chief/article71842843.ece",
+      "source": "The Hindu",
+      "date": "2026-12-22T02:57+05:30",
+      "teaser": "On Saturday, the UNSC recommended senior UN official Catherine Pollard as interim-SG for two months afterafter another inconclusive meeting on the issue taken up by UNSC members on the sidelines of G-20"
+     },
+     {
+      "title": "UN recommends Catherine Pollard as interim secretary-general",
+      "url": "https://www.abc.net.au/news/2026-12-22/un-secretary-general-interim-catherine-pollard/107526688",
+      "source": "ABC Australia",
+      "date": "2026-12-21T21:44+00:00",
+      "teaser": "The Security Council unanimously recommended Catherine Pollard, the first woman to lead the UN, as caretaker secretary-general after it failed to choose a new chief for the first time since 1961."
+     },
+     {
+      "title": "Security Council picks top official Pollard as interim UN chief",
+      "url": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
+      "source": "France 24",
+      "date": "2026-12-21T22:46+00:00",
+      "teaser": "The United Nations Security Council voted Monday to name Catherine Pollard, a top UN official, as the world body's interim leader after the Council was unable to select a new permanent chief."
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.86,
+    "items": [
+     {
+      "title": "UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin",
+      "url": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-21T22:55+01:00",
+      "teaser": "Monatelang haben die Staaten im UN-Sicherheitsrat versucht, sich auf einen neuen Generalsekretär zu einigen. Nun gibt es eine Übergangslösung. Die langjährige UN-Diplomatin Pollard soll das Amt ab Januar für zwei Monate übernehmen."
+     },
+     {
+      "title": "Uno-Sicherheitsrat nominiert erstmals vorläufige Generalsekretärin",
+      "url": "https://www.spiegel.de/ausland/uno-sicherheitsrat-nominiert-erstmals-vorlaeufige-generalsekretaerin-a-23ed0b30-39ea-4a7b-bc21-b7b50fd8f078#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-12-21T22:56+01:00",
+      "teaser": "Nach einer monatelangen Hängepartie um die Nachfolge von António Guterres hat der Sicherheitsrat eine Übergangsleitung bestimmt. Denn der war bislang nicht in der Lage, den Chefposten zu besetzen."
+     },
+     {
+      "title": "UN-Generalsekretär: UN-Sicherheitsrat nominiert vorläufige Generalsekretärin",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/un-generalsekretaer-nachfolge-catherine-pollard-antonio-guterres",
+      "source": "Zeit",
+      "date": "2026-12-21T21:38+00:00",
+      "teaser": "Die Suche nach einer Nachfolge für António Guterres bleibt schwierig. Nun soll die Diplomatin Catherine Pollard die Vereinten Nationen zwei Monate kommissarisch führen."
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.85,
+    "items": [
+     {
+      "title": "Trump Administration Proposes Paying Married Stay-at-Home Parents",
+      "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html",
+      "source": "New York Times (Politik)",
+      "date": "2026-12-21T21:48+00:00",
+      "teaser": "The rules, a priority for Vice President JD Vance, would use a fund for low-income working parents. They would also cut off American children with immigrant parents from the benefits."
+     },
+     {
+      "title": "Trump administration wants to pay some parents to stay at home with their children",
+      "url": "https://www.pbs.org/newshour/health/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children",
+      "source": "PBS NewsHour",
+      "date": "2026-12-21T14:46-05:00",
+      "teaser": "Announced by Health and Human Services on Monday, the proposal aims to encourage traditional family roles by supporting married couples with one parent at home."
+     },
+     {
+      "title": "Trump administration wants to pay some parents to stay at home with their children",
+      "url": "https://www.thehindu.com/news/international/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children/article71842566.ece",
+      "source": "The Hindu",
+      "date": "2026-12-21T22:21+05:30",
+      "teaser": "The proposal which subsidises childcare for low-income working families — to pay stay-at-home parents instead"
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.32,
     "items": [
      {
       "title": "Serbien: Ex-Ministerpräsident Miloš Vučević wegen Korruption festgenommen",
@@ -44,69 +165,22 @@
     ]
    },
    {
-    "sourceCount": 3,
-    "score": 5.74,
-    "items": [
-     {
-      "title": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
-      "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
-      "source": "Tagesschau",
-      "date": "2026-12-21T14:45+01:00",
-      "teaser": "In Polen sind laut Innenminister Siemoniak vier mutmaßliche Agenten festgenommen worden. Die polnischen Staatsbürger sollen Brandanschläge für das russische Militär geplant haben. Auch ein Italiener war demnach beteiligt."
-     },
-     {
-      "title": "Polen will mutmaßlich russischen Brandanschlag verhindert haben",
-      "url": "https://www.spiegel.de/ausland/polen-will-mutmasslich-russischen-brandanschlag-verhindert-haben-a-c129f384-bf16-4d7f-8aaa-73760c5434e3#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-21T10:51+01:00",
-      "teaser": "Sie wollten offenbar ein Lager mit Reifen für die ukrainische Armee anzünden: In Polen sind mehrere Personen wegen eines geplanten Brandanschlags festgenommen worden. Warschau zufolge handelten sie im Auftrag Russlands."
-     },
-     {
-      "title": "Spionage: Polen nimmt mutmaßliche russische Agenten fest",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/polen-geheimdienst-russland-agenten-festnahme-gxe",
-      "source": "Zeit",
-      "date": "2026-12-21T09:44+00:00",
-      "teaser": "Der polnische Geheimdienst hat wohl einen Anschlag vereitelt. Die Behörde hat zwei Verdächtige festgenommen, die im Auftrag Russlands einen Angriff geplant haben sollen."
-     }
-    ]
-   },
-   {
     "sourceCount": 2,
-    "score": 3.99,
+    "score": 3.95,
     "items": [
      {
-      "title": "Lance Henriksen, star of Aliens and The Terminator, dead at 86",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378898/lance-henriksen-star-aliens-and-terminator-dead-86",
+      "title": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot talks",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3378910/board-peace-says-gaza-demilitarisation-has-chance-succeed-after-eisenkot-talks",
       "source": "South China Morning Post",
-      "date": "2026-12-21T16:47+00:00",
-      "teaser": "Lance Henriksen, who starred in the Alien film franchise, The Terminator and Close Encounters of the Third Kind, has died at the age of 86. The versatile US actor had a long and varied career in both film and television – he played Frank Black in the television series Millennium – and accumulated mo"
+      "date": "2026-12-21T22:56+00:00",
+      "teaser": "US President Donald Trump’s Board of Peace said on Monday that efforts to demilitarise Gaza through diplomatic means would have a “genuine, time-bound opportunity to succeed” after a meeting with Israeli Prime Minister Gadi Eisenkot. The disarmament of Hamas remains a major sticking point in efforts"
      },
      {
-      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
-      "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "date": "2026-12-21T13:01+00:00",
-      "teaser": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.94,
-    "items": [
-     {
-      "title": "Lebanon arrests ex-army chief, senior officers over 2020 Beirut port blast",
-      "url": "https://www.thehindu.com/news/international/lebanon-arrests-ex-army-chief-senior-officers-over-2020-beirut-port-blast/article71842405.ece",
-      "source": "The Hindu",
-      "date": "2026-12-21T21:39+05:30",
-      "teaser": "No one has yet been punished for the disaster, which authorities say was sparked by a fire in a warehouse where tonnes of ammonium nitrate fertiliser had been stored haphazardly for years, despite warnings to senior official"
-     },
-     {
-      "title": "🔴 Ex-president Aoun among senior officials targeted as Lebanese judge issues indictment over 2020 Beirut port blast",
-      "url": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
-      "source": "France 24",
-      "date": "2026-12-21T15:11+00:00",
-      "teaser": ""
+      "date": "2026-12-21T22:44+00:00",
+      "teaser": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building."
      }
     ]
    },
@@ -115,138 +189,98 @@
     "score": 3.91,
     "items": [
      {
-      "title": "UK man who raped wife in Pelicot-like case given life sentence",
-      "url": "https://www.france24.com/en/europe/20261221-uk-man-who-raped-wife-in-pelicot-like-case-given-life-sentence",
-      "source": "France 24",
-      "date": "2026-12-21T14:11+00:00",
-      "teaser": "A British man who raped his unconscious wife and invited strangers found online to sexually abuse her was sentenced by a British judge on Monday to \"life imprisonment\" with no early release. In a case with echoes of the Gisèle Pelicot case in France, Philip Young, a former Conservative councillor, a"
+      "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+      "source": "NPR (Politik)",
+      "date": "2026-12-21T17:29-05:00",
+      "teaser": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment."
      },
      {
-      "title": "UK man who raped wife in Pelicot-like case gets life sentence",
-      "url": "https://www.scmp.com/news/world/europe/article/3378897/uk-man-who-raped-wife-pelicot-case-gets-life-sentence",
-      "source": "South China Morning Post",
-      "date": "2026-12-21T15:51+00:00",
-      "teaser": "A British man who raped his unconscious wife and invited strangers found online to sexually abuse her was told on Monday by a British judge sentencing him that he would receive “life imprisonment”. In a case with echoes of the Gisèle Pelicot case in France, Philip Young, a former Conservative counci"
+      "title": "China und KI: Ach ja, die Nvidia-Affäre hat auch mit Peking zu tun",
+      "url": "https://www.faz.net/aktuell/politik/ausland/chinas-methoden-die-nvidia-affaere-sollte-deutschland-eine-warnung-sein-201787140.html",
+      "source": "FAZ",
+      "date": "2026-12-20T16:07+00:00",
+      "teaser": "Auch Deutschland sollte aus der Nvidia-Affäre lernen. Sie zeigt ein Muster chinesischer Einflussoperationen. KI steht an oberster Stelle."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.9,
+    "score": 3.84,
     "items": [
+     {
+      "title": "Aserbaidschan: Journalist in U-Haft gestorben",
+      "url": "https://www.spiegel.de/ausland/aserbaidschan-journalist-in-u-haft-gestorben-a-5da5d315-fec5-4c42-a52e-8c55b22cb9db#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-12-21T22:08+01:00",
+      "teaser": "Ein regierungskritischer Journalist ist in einem Gefängnis in Aserbaidschan gestorben. Das autoritär regierte Land geht seit Jahren verstärkt gegen die Pressefreiheit vor."
+     },
+     {
+      "title": "Pressefreiheit: Aserbaidschanischer Journalist stirbt in U-Haft",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/aserbaidschan-natiq-cavadli-tod-journalist-meydan-tv",
+      "source": "Zeit",
+      "date": "2026-12-21T21:41+00:00",
+      "teaser": "Der Journalist Natiq Cavadli ist in Aserbaidschan in Untersuchungshaft gestorben. Vor seiner Festnahme war er für den regierungskritischen Exil-Sender Meydan tätig."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.77,
+    "items": [
+     {
+      "title": "Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-sprengstofffabrik-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-21T21:51+01:00",
+      "teaser": "Nach der verheerenden Explosion in einer serbischen Sprengstofffabrik und Hinweisen auf eine mögliche russische Beteiligung, verhält sich die serbische Regierung auffallend ruhig. Das hat nicht nur wirtschaftliche Gründe. Von Oliver Soos."
+     },
      {
       "title": "Serbien: Steckt Russlands Militärgeheimdienst hinter der Explosion?",
       "url": "https://www.dw.com/de/serbien-steckt-russlands-militärgeheimdienst-hinter-der-explosion/a-80270849?maca=de-rss-de-all-1119-xml-mrss",
       "source": "Deutsche Welle",
       "date": "2026-12-21T15:39+00:00",
       "teaser": "Laut \"New York Times\" verdächtigen US-Geheimdienste den russischen GRU, hinter den Explosionen von Baric zu stecken. Worauf sich der Verdacht stützt, ist unklar. Für Serbiens künftige Regierung steht viel auf dem Spiel."
-     },
-     {
-      "title": "Serbien: Steckt der Kreml hinter dem Inferno? Viele Serben halten Russland für einen Freund, noch immer",
-      "url": "https://www.spiegel.de/ausland/serbien-steckt-der-kreml-hinter-dem-inferno-viele-serben-halten-russland-fuer-einen-freund-noch-immer-a-b51e9f76-4da1-46f0-afd2-586d631a827c#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-21T15:40+01:00",
-      "teaser": "Russland hat die Sprengstofffabrik bei Belgrad zerstört, sagen US-Medien. Serbien reagiert bisher auffällig vorsichtig – denn die künftige Regierung ist in einer Zwangslage."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.9,
+    "score": 3.77,
     "items": [
      {
-      "title": "Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says",
-      "url": "https://www.pbs.org/newshour/world/rail-traffic-resumes-on-crimeas-kerch-bridge-a-day-after-ukrainian-attack-russian-official-says",
-      "source": "PBS NewsHour",
-      "date": "2026-12-21T10:38-05:00",
-      "teaser": "Rail traffic on a landmark bridge linking Russia to the illegally annexed Crimean Peninsula resumed Monday after Ukrainian drone and rocket strikes damaged the structure a day earlier, Russian authorities said."
-     },
-     {
-      "title": "Russia to transport passengers to occupied Crimea by ferry following Ukrainian attack on Crimean Bridge",
-      "url": "https://kyivindependent.com/russia-to-transport-passengers-to-occupied-crimea-by-ferry-following-ukrainian-attack-on-crimean-bridge/",
-      "source": "Kyiv Independent",
-      "date": "2026-12-21T11:29+00:00",
-      "teaser": "The announcement comes a day after Ukraine's military said it had disabled the bridge's railway section."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.87,
-    "items": [
-     {
-      "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+      "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
+      "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
       "source": "The Guardian",
-      "date": "2026-12-20T23:07+00:00",
-      "teaser": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake Ontario to Lake America. Amid an escalating trade war"
+      "date": "2026-12-21T16:37+00:00",
+      "teaser": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Monday aged "
      },
      {
-      "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-21T15:23+00:00",
-      "teaser": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism."
+      "title": "Egyptian music legend Mohamed Mounir dies at 72",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-21T20:50+00:00",
+      "teaser": "El Malik (The King) and Egyptian music legend Mohamed Mounir has died at the age of 72."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.87,
+    "score": 3.76,
     "items": [
      {
-      "title": "British man sentenced to life in prison for drugging and raping ex-wife, advertising her for abuse online",
-      "url": "https://www.cbc.ca/news/world/british-man-sentenced-joanne-young-9.7470128?cmp=rss",
+      "title": "Man who killed 10 people in Buffalo supermarket because they were Black convicted of hate crimes",
+      "url": "https://www.cbc.ca/news/world/buffalo-supermarket-shooting-conviction-9.7470720?cmp=rss",
       "source": "CBC",
-      "date": "2026-12-21T10:19-05:00",
-      "teaser": "Philip Young, ex-husband of Joanne Young, pleaded guilty to 56 counts of offences, including rape, administering a substance with intent to stupefy and voyeurism. He published intimate images of her online and advertised her for sex."
+      "date": "2026-12-21T15:41-05:00",
+      "teaser": "A man who killed 10 people at a Buffalo, N.Y., grocery store in 2022 because they were Black was convicted of racial hate crimes Monday, a verdict that could lead to the federal death penalty."
      },
      {
-      "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife Along With Others",
-      "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
-      "source": "New York Times",
-      "date": "2026-12-21T14:52+00:00",
-      "teaser": "Philip Young invited men to sexually assault his unconscious wife, Joanne Young, for over a decade. The case echoed that of Gisèle Pelicot in France."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.83,
-    "items": [
-     {
-      "title": "OpenAI shuts down experiment after agents stage wedding and create 'daughter'",
-      "url": "https://www.abc.net.au/news/2026-12-22/open-ai-model-builds-virtual-wedding/107526134",
-      "source": "ABC Australia",
-      "date": "2026-12-21T13:47+00:00",
-      "teaser": "OpenAI shuts down an experiment after a group of AI agents began pursuing their own goals, including building a virtual world for a wedding and asking to run indefinitely."
-     },
-     {
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-21T14:53+00:00",
-      "teaser": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.82,
-    "items": [
-     {
-      "title": "Trump's 'made in China' comments on Taiwanese chips raise questions about U.S. policy",
-      "url": "https://www.pbs.org/newshour/politics/trumps-made-in-china-comments-on-taiwanese-chips-raise-questions-about-u-s-policy",
+      "title": "Man who killed 10 Black people at Buffalo market is convicted of hate crimes, could get death sentence",
+      "url": "https://www.pbs.org/newshour/nation/man-who-killed-10-black-people-at-buffalo-market-is-convicted-of-hate-crimes-could-get-death-sentence",
       "source": "PBS NewsHour",
-      "date": "2026-12-21T09:46-05:00",
-      "teaser": "U.S. President Trump describes chips made in Taiwan as \"made in China,\" sparking confusion. His comments on Friday have led some to question whether it was a slip or a shift in U.S. policy toward Taiwan. Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China."
-     },
-     {
-      "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-      "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-      "source": "NPR",
-      "date": "2026-12-21T07:00-05:00",
-      "teaser": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\""
+      "date": "2026-12-21T15:34-05:00",
+      "teaser": "The same jury that returned a guilty verdict on more than 20 charges will return to U.S. District Court early next year to decide whether Payton Gendron, 23, will receive a death sentence."
      }
     ]
    }
@@ -254,105 +288,47 @@
   "Deutschland": [
    {
     "sourceCount": 2,
-    "score": 3.9,
+    "score": 3.87,
     "items": [
      {
-      "title": "IG Metall will Warnstreiks ab Jahresanfang",
-      "url": "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html",
-      "source": "SWR",
-      "date": "2026-12-21T16:45+01:00",
-      "teaser": "Die Fronten im Tarifkonflikt bei Volkswagen sind verhärtet. Der Konzern plant harte Einschnitte. Die IG Metall fordert dagegen mehr Gehalt für die Beschäftigten. Nun will die Gewe…"
+      "title": "Kosten für Pflegeheime deutlich gestiegen",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/pflegeheim-kosten-anstieg-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-21T18:26+01:00",
+      "teaser": "Etwa 800.000 Menschen in Deutschland leben in Pflegeheimen. Nur einen Teil der Kosten für ihre Versorgung übernimmt die Pflegeversicherung, den Rest zahlen sie selbst. Dieser Eigenanteil ist zuletzt deutlich gestiegen."
      },
      {
-      "title": "IG Metall ruft zu Warnstreiks bei Volkswagen auf",
-      "url": "https://www.zdfheute.de/wirtschaft/unternehmen/vw-volkswagen-warnstreik-2027-ig-metall-100.html",
-      "source": "ZDF",
-      "date": "2026-12-21T16:25+01:00",
-      "teaser": "Im Tarifstreit mit VW will die IG Metall nach Ablauf der Friedenspflicht am 31. Dezember zu Warnstreiks aufrufen. Das habe die Tarifkommission einstimmig beschlossen."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.96,
-    "items": [
-     {
-      "title": "SZ am Abend: Nachrichten vom 21. Dezember 2026",
-      "url": "https://www.sueddeutsche.de/politik/news-vw-streik-afd-verbot-mers-china-li.3599852",
+      "title": "Vollstationäre Betreuung: Studie: Kosten für Platz in Pflegeheim deutlich gestiegen",
+      "url": "https://www.sueddeutsche.de/politik/pflegeheim-platz-kosten-deutlich-gestiegen-studie-li.3599898",
       "source": "Süddeutsche",
-      "date": "2026-12-21T16:23+00:00",
-      "teaser": "Was heute wichtig war."
+      "date": "2026-12-21T21:57+00:00",
+      "teaser": "Heimbewohner müssen laut einer Analyse aktuell erheblich mehr zahlen als noch vor zwei Jahren. Die regionalen Unterschiede sind enorm. Am teuersten ist es demnach in Düsseldorf."
      }
     ]
    },
    {
-    "sourceCount": 1,
-    "score": 1.96,
+    "sourceCount": 2,
+    "score": 3.7,
     "items": [
      {
-      "title": "Baum stürzt bei Leutkirch auf Auto - zwei Schwerverletzte",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/friedrichshafen/baum-stuerzt-auf-auto-bei-leutkirch-wie-kam-es-dazu-100.html",
-      "source": "SWR",
-      "date": "2026-12-21T17:27+01:00",
-      "teaser": "Bei der Vorbereitung von Baumfällarbeiten nahe Leutkirch fiel ein Baum auf ein Auto. Zwei Insassen wurden schwer verletzt, ein Gutachter soll den Unfallhergang klären."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.94,
-    "items": [
+      "title": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100.html",
+      "source": "Tagesschau",
+      "date": "2026-12-21T17:53+01:00",
+      "teaser": "Der Bundesrat fordert eine Arbeitsgruppe, um die Erfolgschancen eines AfD-Verbotsverfahrens auszuloten. Bundesinnenminister Dobrindt hält das für wenig sinnvoll. Mehrere Länder drängen dennoch auf ein abgestimmtes Vorgehen. Von Dagmar Pepping."
+     },
      {
-      "title": "Glosse: Das Streiflicht: Julia Siegmund und die Bären",
-      "url": "https://www.sueddeutsche.de/politik/streiflicht-julia-siegmund-ulrich-siegmund-baer-afd-li.3599476",
-      "source": "Süddeutsche",
-      "date": "2026-12-21T16:11+00:00",
-      "teaser": "Die Gattin des AfD-Ministerpräsidenten von Sachsen-Anhalt nennt ihren Mann gern „Bär“. Was dies über den Zustand der AfD, des Landes und der Petze dieser Welt verrät."
+      "title": "AfD-Verbot: Alexander Dobrindt bewegt sich doch",
+      "url": "https://www.spiegel.de/politik/deutschland/afd-verbot-alexander-dobrindt-bewegt-sich-doch-a-efd15043-15ac-41cf-aae6-850606c73668#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-12-21T20:56+01:00",
+      "teaser": "Blockiert der Innenminister die Prüfung eines AfD-Verbots, obwohl ein Dutzend Bundesländer und die SPD dafür sind? Der Eindruck entstand zuletzt. Aber er ist falsch."
      }
     ]
    },
    {
-    "sourceCount": 1,
-    "score": 1.94,
-    "items": [
-     {
-      "title": "Nach Anschlag auf Israelladen: Brüdergemeinde in Korntal betet auch für den Täter",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/stuttgart/korntal-anschlag-israel-laden-tagdanach-100.html",
-      "source": "SWR",
-      "date": "2026-12-21T17:13+01:00",
-      "teaser": "Nach dem Anschlag in Korntal konzentriert sich die Polizei auf die Spurenauswertung. In der evangelischen Brüdergemeinde hält man an der Solidarität mit Israel fest."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.93,
-    "items": [
-     {
-      "title": "Medizin-Fortschritt: „Wenn China gute Medikamente entwickelt, verdient jeder Patient Zugang dazu“",
-      "url": "https://www.sueddeutsche.de/politik/medizin-china-fortschritt-supermacht-gesundheit-ruby-wang-interview-li.3592814",
-      "source": "Süddeutsche",
-      "date": "2026-12-21T16:02+00:00",
-      "teaser": "Der schnelle Aufstieg Chinas zur Supermacht im Gesundheitswesen sei für die Welt eine gute Nachricht, sagt die Ärztin und Analystin Ruby Wang. In einem Punkt müssten andere Länder aber unabhängig bleiben."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.92,
-    "items": [
-     {
-      "title": "Krieg in Nahost: Mehr als sechs Jahre nach Hafenexplosion in Beirut: Haftbefehle erlassen",
-      "url": "https://www.sueddeutsche.de/politik/liveblog-nahost-hafenexplosion-beirut-2020-haftbefehle-li.3591188",
-      "source": "Süddeutsche",
-      "date": "2026-12-21T15:55+00:00",
-      "teaser": "Bei der Explosion am 4. August 2020 kamen mehr als 200 Menschen ums Leben, rund 6000 weitere wurden verletzt. Nun werden Haftbefehle gegen ehemalige Sicherheitsbeamte und hochrangige Justizvertreter erlassen."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.91,
+    "sourceCount": 2,
+    "score": 3.35,
     "items": [
      {
       "title": "News des Tages: Streit über AfD-Verbot, Durchsuchung bei »Zeit« war rechtswidrig, Student stellt Epstein-Akten",
@@ -360,151 +336,13 @@
       "source": "Spiegel",
       "date": "2026-12-21T16:49+01:00",
       "teaser": "Die Koalition ist uneins über ein mögliches AfD-Verbotsverfahren. Die Durchsuchung in der »Zeit«-Redaktion wegen des Block-Prozesses war rechtswidrig. Und ein Student kriegt hin, was das FBI nicht schafft. Das ist die Lage am Montagabend."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.91,
-    "items": [
+     },
      {
-      "title": "AfD-Verbotsverfahren: Wie geht es weiter nach der Bundesrat-Forderung?",
-      "url": "https://www.faz.net/aktuell/politik/inland/afd-pruefung-wie-geht-es-nach-dem-bundesratsbeschluss-weiter-201794970.html",
-      "source": "FAZ",
-      "date": "2026-12-21T15:49+00:00",
-      "teaser": "Die Mehrheit der Länder war deutlich: Sie wollen eine Bund-Länder-Arbeitsgruppe zum Umgang mit der AfD. Doch um die Einsetzung wird noch gerungen."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.91,
-    "items": [
-     {
-      "title": "AfD-Verbot: Warum machen es die Länder nicht ohne den Bund?",
-      "url": "https://www.faz.net/aktuell/politik/inland/afd-verbot-die-spd-will-cdu-und-csu-in-haftung-nehmen-201796112.html",
-      "source": "FAZ",
-      "date": "2026-12-21T15:47+00:00",
-      "teaser": "Die Länder könnten auch allein eine Arbeitsgruppe zum AfD-Verbot einsetzen. Angeblich brauchen sie den Bund. Aber das ist nur ein vorgeschobenes Argument."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.87,
-    "items": [
-     {
-      "title": "Frau drückt am Flughafen Memmingen Notfallknopf und rennt über Vorfeld",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/friedrichshafen/64-jaehrige-sprintet-am-flughafen-memmingen-aufs-vorfeld-100.html",
-      "source": "SWR",
-      "date": "2026-12-21T16:21+01:00",
-      "teaser": "Um ihren Flug doch noch zu erreichen, legte eine Frau einen Sprint über das Vorfeld des Flughafens hin. Zuvor hatte sie offenbar unerlaubt einen Notfallknopf gedrückt."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.85,
-    "items": [
-     {
-      "title": "Für wen lohnt sich das neue Altersvorsorgedepot?",
-      "url": "https://www.swr.de/swraktuell/altersvorsorgedepot-faq-riester-rente-foerderung-100.html",
-      "source": "SWR",
-      "date": "2026-12-21T16:02+01:00",
-      "teaser": "Ab 2027 ersetzt das Altersvorsorgedepot die Riester-Rente. Wie die neue Förderung funktioniert, welche Zuschüsse möglich sind und wann sich ein Wechsel lohnt."
-     }
-    ]
-   }
-  ],
-  "Polen": [
-   {
-    "sourceCount": 1,
-    "score": 1.99,
-    "items": [
-     {
-      "title": "Spór o Iran zablokował ustawę obronną. Trump atakuje demokratów",
-      "url": "https://www.rp.pl/konflikty-zbrojne/art45669811-spor-o-iran-zablokowal-ustawe-obronna-trump-atakuje-demokratow",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-21T17:43+01:00",
-      "teaser": "Kongres nie zdołał uchwalić tegorocznej ustawy NDAA, która określa politykę obronną i limity wydatków Pentagonu. Prezydent USA Donald Trump zarzucił demokratom, że ich sprzeciw osłabia pozycję Stanów Zjednoczonych w konflikcie z Iranem."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.99,
-    "items": [
-     {
-      "title": "\"W dobrym pruskim duchu\" ma odmienić Bundeswehrę. Właśnie sięga po wiedzę Ukraińców",
-      "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33190391,w-dobrym-pruskim-duchu-ma-odmienic-bundeswehre-wlasnie-siega.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "source": "Gazeta Wyborcza",
-      "date": "2026-12-21T16:45+00:00",
-      "teaser": "Niemieckie wojsko ma wejść na wyższy poziom współpracy z Ukraińcami i przyswajania ich wojennych doświadczeń. Generał wyznaczony na nowego szefa Bundeswehry wrócił właśnie z wizyty w Ukrainie. Charakterystyczny \"Panzergenerał\" albo \"Youtube-generał\" wydaje się zdeterminowany, aby uczyć się od Ukraiń"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.98,
-    "items": [
-     {
-      "title": "Trump nazwał jezioro Ontario „jeziorem Ameryka”. Władze Rochester poszły do sądu",
-      "url": "https://www.rp.pl/polityka/art45669841-trump-nazwal-jezioro-ontario-jeziorem-ameryka-wladze-rochester-poszly-do-sadu",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-21T17:40+01:00",
-      "teaser": "Władze Rochester i hrabstwa Monroe pozwały administrację Donalda Trumpa w związku ze zmianą amerykańskiej nazwy jeziora Ontario na jezioro Ameryka. Zarzucają jej naruszenie federalnych przepisów i wskazują, że spór może kosztować lokalną gospodarkę miliony dolarów."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.98,
-    "items": [
-     {
-      "title": "Bank włączony w biznes",
-      "url": "https://www.rp.pl/banki/art45670201-bank-wlaczony-w-biznes",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-21T17:38+01:00",
-      "teaser": "Elektroniczne faktury i automatyzacja zmieniają sposób prowadzenia firm. Nawet mniejsze przedsiębiorstwa coraz częściej potrzebują narzędzi, które pozwalają im sprawniej zarządzać finansami – mówi Rafał Zając, dyrektor Departamentu Rozwoju Nowoczesnej Bankowości Klienta Biznesowego w Alior Banku."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.97,
-    "items": [
-     {
-      "title": "Łukasz Mejza przegrał w sądzie z internautą. Zapadł prawomocny wyrok w sprawie o zniesławienie",
-      "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33190479,lukasz-mejza-przegral-w-sadzie-z-internauta-zapadl-prawomocny.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "source": "Gazeta Wyborcza",
-      "date": "2026-12-21T16:35+00:00",
-      "teaser": "Sąd Okręgowy w Poznaniu prawomocnie uniewinnił Jakuba Wróblewskiego, którego poseł Łukasz Mejza pozwał o zniesławienie. Sprawa ciągnęła się od 2021 roku, gdy oskarżony był jeszcze w liceum. Orzeczenie jest prawomocne."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.96,
-    "items": [
-     {
-      "title": "Mieszka tu zaledwie 13 osób. Zbudowali największą na świecie łapkę na muchy",
-      "url": "https://www.rp.pl/spoleczenstwo/art45669781-mieszka-tu-zaledwie-13-osob-zbudowali-najwieksza-na-swiecie-lapke-na-muchy",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-21T17:22+01:00",
-      "teaser": "Australijska osada znalazła nietypowy sposób na przyciągnięcie turystów. Pomysł na nową atrakcję narodził się przy piwie w miejscowym pubie."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.96,
-    "items": [
-     {
-      "title": "Niebezpieczne zabawki dla dzieci. Uwaga na substancje chemiczne",
-      "url": "https://www.dw.com/pl/niebezpieczne-zabawki-dla-dzieci-uwaga-na-substancje-chemiczne/a-80272300?maca=pol-rss-pol-all-1492-xml-mrss",
-      "source": "Deutsche Welle (Polen)",
-      "date": "2026-12-21T16:28+00:00",
-      "teaser": "Prezenty świąteczne powinny sprawiać radość. Tymczasem wiele z nich może stanowić zagrożenie dla zdrowia dzieci. Dlaczego eksperci biją na alarm i na co dorośli powinni zwracać uwagę, kupując prezenty dla najmłodszych?"
+      "title": "Streit über AfD-Verbot: Wer sich wie positioniert",
+      "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-pruefung-verfahren-vorschlaege-union-100.html",
+      "source": "ZDF",
+      "date": "2026-12-21T14:48+01:00",
+      "teaser": "Die meisten Bundesländer wollen ein AfD-Verbotsverfahren durch eine Arbeitsgruppe prüfen lassen, Innenminister Dobrindt blockiert. Mehrere Länder-Chefs drängen auf eine Einigung."
      }
     ]
    },
@@ -513,11 +351,150 @@
     "score": 1.95,
     "items": [
      {
-      "title": "Nowy rekord zatrudnienia cudzoziemców. Bez ułatwień dla deficytowych zawodów",
-      "url": "https://www.rp.pl/rynek-pracy/art45667651-nowy-rekord-zatrudnienia-cudzoziemcow-bez-ulatwien-dla-deficytowych-zawodow",
+      "title": "Kommissarische UN-Generalsekretärin: Sie soll als erste Frau an der Spitze der Vereinten Nationen stehen",
+      "url": "https://www.sueddeutsche.de/politik/catherine-pollard-un-kommissarische-generalsekretaerin-portraet-sicherheitsrat-vereinte-nationen-li.3599756",
+      "source": "Süddeutsche",
+      "date": "2026-12-21T22:55+00:00",
+      "teaser": "Catherine Pollard arbeitet seit mehr als drei Jahrzehnten für die UN. Wer ist die Kandidatin, auf die sich der Sicherheitsrat für eine Übergangsphase einigen konnte?"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.92,
+    "items": [
+     {
+      "title": "Guterres-Nachfolge: UN-Sicherheitsrat nominiert vorläufige Generalsekretärin",
+      "url": "https://www.sueddeutsche.de/politik/un-generalsekretaer-guterres-nachfolge-catherine-pollard-li.3599737",
+      "source": "Süddeutsche",
+      "date": "2026-12-21T21:40+00:00",
+      "teaser": "Monatelang versuchten die Staaten im UN-Sicherheitsrat, sich auf einen neuen Generalsekretär zu einigen. Nun reicht es nur für eine Übergangslösung. Catherine Pollard soll die Vereinten Nationen von Januar an für zwei Monate kommissarisch führen."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.88,
+    "items": [
+     {
+      "title": "Bundespolitik: CSU-Landesgruppenchef schlägt Ländern AfD-Prüfung ohne den Bund vor",
+      "url": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-afd-verbot-verfahren-csu-landesgruppenchef-li.3587609",
+      "source": "Süddeutsche",
+      "date": "2026-12-21T22:09+00:00",
+      "teaser": "„Der Bund ist nicht die Problemhalde der Länder“, sagt Alexander Hoffmann. Diese hätten selbst die Möglichkeit, ein Verbotsverfahren einzuleiten und auch eine Arbeitsgruppe einzusetzen."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.78,
+    "items": [
+     {
+      "title": "Berlin: Polizei nimmt Dutzende Vermummte an ‚Rigaer 94‘ fest",
+      "url": "https://www.faz.net/aktuell/politik/inland/polizei-in-berlin-nimmt-dutzende-vermummte-an-rigaer-94-fest-201797568.html",
+      "source": "FAZ",
+      "date": "2026-12-21T20:55+00:00",
+      "teaser": "Knapp eine Woche ist seit der Räumung der Rigaer Straße 94 vergangen. Doch noch immer kommt es zu gewaltsamen Auseinandersetzungen mit linksextremen Aktivisten."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.77,
+    "items": [
+     {
+      "title": "Bistum Magdeburg: Sternsinger kommen nicht in Staatskanzlei von AfD-Landesregierung",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/sternsinger-magdeburg-afd-bistum-kirche-ulrich-siegmund",
+      "source": "Zeit",
+      "date": "2026-12-21T20:46+00:00",
+      "teaser": "Das Bistum Magdeburg will öffentliche Termine mit der AfD-Landesregierung meiden. Die Sternsinger blieben daher der Staatskanzlei fern, sagt ein Kirchenvertreter."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.75,
+    "items": [
+     {
+      "title": "Grausame Verbrechen gehören zu seinem Alltag: Warum Kriminologe Jörg Kinzig trotzdem optimistisch bleibt",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/tuebingen/kriminologe-joerg-kinzig-privat-100.html",
+      "source": "SWR",
+      "date": "2026-12-21T21:34+01:00",
+      "teaser": "Mord, Totschlag und andere schwere Straftaten: Damit kennt sich der Tübinger Kriminologe Kinzig aus. Wie er abseits der Kameras lebt - und was er sich fürs nächste Jahr wünscht."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.74,
+    "items": [
+     {
+      "title": "Streit mit Trump: Grönlands Premier fürchtete, wie Maduro vom US-Militär entführt zu werden",
+      "url": "https://www.sueddeutsche.de/politik/groenland-trump-entfuehrung-nielsen-nato-maduro-li.3599878",
+      "source": "Süddeutsche",
+      "date": "2026-12-21T20:25+00:00",
+      "teaser": "Nachdem Trump Venezuelas Staatschef von Elite-Soldaten nach New York bringen ließ, habe er sich auf solch ein Szenario vorbereitet, sagt Jens-Frederik Nielsen. Dänemark schickte Blutkonserven, Soldaten und Sprengstoff."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.7,
+    "items": [
+     {
+      "title": "Diese Noten gibt Klopp sich und dem Team",
+      "url": "https://www.zdfheute.de/sport/video/juergen-klopp-nationalmannschaft-schulnoten-100.html",
+      "source": "ZDF",
+      "date": "2026-12-21T20:55+01:00",
+      "teaser": "Zeugnisvergabe beim Bundestrainer: Im ZDF-Interview verrät der Jürgen Klopp, welche Schulnoten er sich und der DFB-Elf geben würde."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.68,
+    "items": [
+     {
+      "title": "Stuttgarter Stadtbahnbetreiber: Falschfahrer im Tunnel nicht typisch",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/stuttgart/falschfahrer-stadtbahn-ssb-sicherheit-100.html",
+      "source": "SWR",
+      "date": "2026-12-21T20:45+01:00",
+      "teaser": "Ein Auto fährt durch die unterirdischen Stadtbahnhaltestellen in Stuttgart - das Handyvideo dazu ging viral. Jetzt äußern sich Stadtbahnbetreiber und Polizei zu Sicherheitsfragen."
+     }
+    ]
+   }
+  ],
+  "Polen": [
+   {
+    "sourceCount": 2,
+    "score": 3.63,
+    "items": [
+     {
+      "title": "33-latek przebrał się za pracownika i uciekł z aresztu w Krakowie. Trwa obława",
+      "url": "https://wiadomosci.gazeta.pl/polska/7,198073,33190661,33-latek-przebral-sie-za-pracownika-i-uciekl-z-aresztu-w-krakowie.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "source": "Gazeta Wyborcza",
+      "date": "2026-12-21T19:04+00:00",
+      "teaser": "Z aresztu śledczego przy ulicy Montelupich w Krakowie uciekł 33-letni osadzony. Według wstępnych ustaleń mężczyzna wprowadził w błąd funkcjonariusza Służby Więziennej i prawdopodobnie opuścił teren jednostki razem z grupą pracowników firmy zewnętrznej - potwierdził Gazeta.pl rzecznik małopolskiej po"
+     },
+     {
+      "title": "Obława za osadzonym, który uciekł z aresztu w Krakowie. Zmylił funkcjonariusza",
+      "url": "https://www.rp.pl/przestepczosc/art45671121-oblawa-za-osadzonym-ktory-uciekl-z-aresztu-w-krakowie-zmylil-funkcjonariusza",
       "source": "Rzeczpospolita",
-      "date": "2026-12-21T17:20+01:00",
-      "teaser": "Zaostrzenie polityki migracyjnej nie zatrzymało napływu pracowników z zagranicy. Mocno utrudnia za to działalność firm, które bazują na trudno dostępnych w Polsce fachowcach i specjalistach."
+      "date": "2026-12-21T19:27+01:00",
+      "teaser": "Z aresztu śledczego przy ulicy Montelupich w Krakowie uciekł osadzony. Do zdarzenia doszło w poniedziałek około godziny 16. Służba Więzienna podała, że mężczyzna zmylił funkcjonariusza co do swojej tożsamości. Trwają poszukiwania, w które zaangażowano również policję."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.95,
+    "items": [
+     {
+      "title": "Artysta – zajęcie dla ryzykantów czy uprzywilejowanych?",
+      "url": "https://www.rp.pl/kultura-przyszlosci/art45668311-artysta-zajecie-dla-ryzykantow-czy-uprzywilejowanych",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-22T00:00+01:00",
+      "teaser": "Tytuł magistra sztuki, dziesięć lat doświadczenia, prestiżowe wystawy w portfolio – i status bezrobotnego przez cztery miesiące w roku. Zawody kreatywne w Polsce wciąż traktowane są jak kosztowne hobby, a nie pełnoprawna praca."
      }
     ]
    },
@@ -526,58 +503,163 @@
     "score": 1.94,
     "items": [
      {
-      "title": "Owner of escape room in Poland where fire killed five teens sees prison sentence more than tripled",
-      "url": "https://notesfrompoland.com/2026/12/21/owner-of-escape-room-in-poland-where-fire-killed-five-teens-sees-prison-sentence-more-than-tripled/",
-      "source": "Notes from Poland",
-      "date": "2026-12-21T16:12+00:00",
-      "teaser": "The deaths of the five 15-year-old girls prompted shock in 2019."
+      "title": "Od lat szukali grobowca syna Ramzesa II. Egipt ogłosił niezwykłe odkrycie",
+      "url": "https://www.rp.pl/spoleczenstwo/art45671711-od-lat-szukali-grobowca-syna-ramzesa-ii-egipt-oglosil-niezwykle-odkrycie",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-21T23:50+01:00",
+      "teaser": "Egipscy archeolodzy odnaleźli trzy sarkofagi sprzed około 3200 lat. Dwa z nich noszą imię syna jednego z najpotężniejszych faraonów starożytnego Egiptu. Książę sam uznawany jest za pierwszego egiptologa w historii."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.94,
+    "score": 1.87,
     "items": [
      {
-      "title": "Bogusław Chrabota: Polska 2050 w ramionach PSL",
-      "url": "https://www.rp.pl/opinie-polityczno-spoleczne/art45668671-boguslaw-chrabota-polska-2050-w-ramionach-psl",
+      "title": "Manchester United spędzi święta na dnie Premier League. Bruno Fernandes: nie spadniemy",
+      "url": "https://sport.rp.pl/pilka-nozna/art45671631-manchester-united-spedzi-swieta-na-dnie-premier-league-bruno-fernandes-nie-spadniemy",
       "source": "Rzeczpospolita",
-      "date": "2026-12-21T17:13+01:00",
-      "teaser": "PSL buduje blok pod mityczne centrum. Próba ma sens, bo w przypadku niepowodzenia tej misji zawsze jest jeszcze ścieżka wspólnej listy."
+      "date": "2026-12-21T23:02+01:00",
+      "teaser": "Takiego sezonu nie pamiętają najstarsi kibice. Manchester United w tradycyjny maraton świąteczno-noworoczny w Anglii wkracza na ostatnim miejscu w tabeli."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.93,
+    "score": 1.87,
     "items": [
      {
-      "title": "Polska gospodarka i giełda liderami wzrostu. Globalny ranking „The Economist”",
-      "url": "https://www.rp.pl/gospodarka/art45666771-polska-gospodarka-i-gielda-liderami-wzrostu-globalny-ranking-the-economist",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-21T17:00+01:00",
-      "teaser": "Wśród 38 rozwiniętych gospodarek świata ocenionych przez „The Economist” najwyższy wzrost PKB w kończącym się 2026 r. miała Polska. Ale najlepszą gospodarką może pochwalić się Słowenia, przed Koreą Płd. i Portugalią."
+      "title": "Administracja Trumpa inwestuje w prywatne firmy. W grę wchodzi niemal 31 mld dolarów",
+      "url": "https://wiadomosci.gazeta.pl/polityka/7,198013,33190754,wsj-administracja-trumpa-inwestuje-w-prywatne-firmy-w-gre.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "source": "Gazeta Wyborcza",
+      "date": "2026-12-21T22:02+00:00",
+      "teaser": "Rząd Donalda Trumpa pospiesznie przejmuje udziały w prywatnych firmach, płacąc pieniędzmi podatników. Osiem z 42 takich przedsiębiorstw ma powiązania z obecnymi lub byłymi członkami administracji. Finansowanie jest nieprzejrzyste, nie ma też podstaw prawnych - poinformował w poniedziałek \"Washington"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.93,
+    "score": 1.83,
     "items": [
      {
-      "title": "Ceny żywności ruszyły w górę. Czy święta będą drogie? Niezupełnie",
-      "url": "https://pro.rp.pl/magazyn-o-biznesie/art45669621-ceny-zywnosci-ruszyly-w-gore-czy-swieta-beda-drogie-niezupelnie",
+      "title": "Obserwowali pasażerów czekających na pociąg. Odkryli zaskakującą prawidłowość",
+      "url": "https://www.rp.pl/spoleczenstwo/art45671541-obserwowali-pasazerow-czekajacych-na-pociag-odkryli-zaskakujaca-prawidlowosc",
       "source": "Rzeczpospolita",
-      "date": "2026-12-21T17:00+01:00",
-      "teaser": "Czy czekają nas rekordowo drogie święta? Może tak, ale… przyszłe. – W drugiej połowie przyszłego roku dynamika cen żywności najprawdopodobniej przekroczy 7 proc. – mówi Jakub Olipra, starszy ekonomista Credit Agricole, w „Magazynie o Biznesie” w rozmowie z Aleksandrą Ptak-Iglewską."
+      "date": "2026-12-21T22:27+01:00",
+      "teaser": "Zachowanie ludzi oczekujących na peronie można opisać za pomocą tych samych modeli matematycznych, które fizycy wykorzystują do badania oddziaływań między cząsteczkami. Co ciekawe, im większy tłok, tym dokładniejsze są przewidywania naukowców."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.81,
+    "items": [
+     {
+      "title": "Elon Musk wspiera program Donalda Trumpa. Na dziecięce konta trafią miliardy dolarów",
+      "url": "https://cyfrowa.rp.pl/globalne-interesy/art45671581-elon-musk-wspiera-program-donalda-trumpa-na-dzieciece-konta-trafia-miliardy-dolarow",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-21T22:17+01:00",
+      "teaser": "Elon Musk angażuje się w jeden z największych projektów filantropijnych w historii. Wraz ze SpaceX przekaże akcje o wartości przekraczającej 20 mld dolarów na specjalne konta inwestycyjne amerykańskich dzieci."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.79,
+    "items": [
+     {
+      "title": "Spór wokół fundacji Marty Nawrockiej. Giertych: Panie Bogucki, proszę ujawnić te wpłaty",
+      "url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33190686,spor-wokol-fundacji-marty-nawrockiej-giertych-panie-bogucki.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "source": "Gazeta Wyborcza",
+      "date": "2026-12-21T21:00+00:00",
+      "teaser": "- Proszę ujawnić wpłaty, a nie jakieś bzdury, jak lista ułaskawionych - skomentował poseł KO Roman Giertych konferencję prasową Zbigniewa Boguckiego. Szef Kancelarii Prezydenta RP krytykował doniesienia medialne o prezydenckich ułaskawieniach i ujawnił listę wszystkich osób, wobec których Karol Nawr"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.78,
+    "items": [
+     {
+      "title": "Żurek odpowiada na słowa Kapińskiego. „To nie jest zaproszenie na nocowanie kolegów do SN”",
+      "url": "https://www.rp.pl/polityka/art45671481-zurek-odpowiada-na-slowa-kapinskiego-to-nie-jest-zaproszenie-na-nocowanie-kolegow-do-sn",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-21T21:52+01:00",
+      "teaser": "Zbigniew Kapiński w rozmowie z „Rzeczpospolitą” ostrzegł przed możliwą próbą siłowego przejęcia Sądu Najwyższego. Sędziowie mają pełnić dyżury w jego siedzibie. Minister sprawiedliwości Waldemar Żurek odrzucił obawy o „zamach” i skrytykował plan I prezesa SN. -To nie jest zaproszenie na nocowanie ko"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.76,
+    "items": [
+     {
+      "title": "40 osób czekało na świąteczne przesyłki. Wszystkie dostały to samo zdjęcie",
+      "url": "https://www.rp.pl/spoleczenstwo/art45671491-40-osob-czekalo-na-swiateczne-przesylki-wszystkie-dostaly-to-samo-zdjecie",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-21T21:40+01:00",
+      "teaser": "Mieszkańcy jednego z brytyjskich osiedli otrzymali od firmy kurierskiej potwierdzenia dostarczenia zamówionych paczek. Kiedy zaczęli porównywać wiadomości, odkryli, że coś jest nie tak. Sprawa trafiła na policję."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.74,
+    "items": [
+     {
+      "title": "Polacy bezbronni wobec fake newsów. Czas na nowe RODO?",
+      "url": "https://cyfrowa.rp.pl/it/art45669411-polacy-bezbronni-wobec-fake-newsow-czas-na-nowe-rodo",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-21T21:24+01:00",
+      "teaser": "Aż 45 proc. Polaków nie ma pewności, czy potrafi odróżnić prawdę od fake newsa – to najgorszy wynik w całej UE. Wobec zalewu treści generowanych przez AI Bruksela analizuje nowe narzędzia ochrony."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.72,
+    "items": [
+     {
+      "title": "Hakerzy zaatakowali dostawcę sieci IKEA. Dane polskich klientów wyciekły",
+      "url": "https://www.rp.pl/handel/art45671421-hakerzy-zaatakowali-dostawce-sieci-ikea-dane-polskich-klientow-wyciekly",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-21T21:11+01:00",
+      "teaser": "IKEA potwierdziła, że w wyniku cyberataku na dostawcę sieci skradziono dane uczestników programu lojalnościowego IKEA Family. Incydent objął również część klientów w Polsce."
      }
     ]
    }
   ],
   "Wirtschaft & Börse": [
    {
-    "sourceCount": 4,
-    "score": 7.88,
+    "sourceCount": 3,
+    "score": 5.7,
+    "items": [
+     {
+      "title": "E-Autos: EU und Großbritannien wenden Zölle erneut ab",
+      "url": "https://www.spiegel.de/wirtschaft/e-autos-eu-und-grossbritannien-wenden-zoelle-erneut-ab-a-36ec7aab-6ccf-457f-a424-091192e67312#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-12-21T20:57+01:00",
+      "teaser": "Mit neuen Ursprungsregeln wollten die EU und Großbritannien dafür sorgen, dass mehr heimische Batterien in E-Autos verbaut werden. Doch weil die Produktion schleppend läuft, werden die Vorgaben gelockert."
+     },
+     {
+      "title": "Autohersteller: EU und Großbritannien wenden Zölle auf E-Autos vorerst ab",
+      "url": "https://www.faz.net/aktuell/wirtschaft/eu-und-grossbritannien-wenden-zoelle-auf-e-autos-vorerst-ab-201797494.html",
+      "source": "FAZ",
+      "date": "2026-12-21T16:10+00:00",
+      "teaser": "Großbritannien ist für europäische Elektroautos der größte Exportmarkt. Doch ab Januar drohen zehn Prozent Zoll. Kurz vor knapp wird eine Erleichterung für Hersteller beschlossen."
+     },
+     {
+      "title": "Brexit-Regeln für E-Autos: EU und Großbritannien verschieben Brexit-Zölle auf E-Autos",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/brexit-e-autos-zoll-ursprungsregeln-grossbritannien-batterien",
+      "source": "Zeit",
+      "date": "2026-12-21T17:23+00:00",
+      "teaser": "Zum 1. Januar sollten Zölle von zehn Prozent auf Exporte von E-Autos fällig werden. Die Regierung in London einigt sich mit der EU auf einen Aufschub."
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.33,
     "items": [
      {
       "title": "IG Metall will zum Jahresanfang zu Warnstreiks bei VW aufrufen",
@@ -594,24 +676,84 @@
       "teaser": "Bei den Tarifverhandlungen liegen VW und die IG Metall weit auseinander. Nach einem Treffen der Tarifkommission stehen die Zeichen nun auf Streik. Die Friedenspflicht endet an Silvester."
      },
      {
-      "title": "Autobauer: IG Metall macht Weg für Warnstreiks bei Volkswagen frei",
-      "url": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-ig-metall-macht-weg-fuer-warnstreiks-bei-volkswagen-frei/100279510.html",
-      "source": "Handelsblatt",
-      "date": "2026-12-21T15:20+00:00",
-      "teaser": "Die Tarifverhandlungen bei Volkswagen sind ins Stocken geraten. Die Arbeitnehmer wollen jetzt mit Streiks reagieren. Es könnte die ersten Arbeitsniederlegungen seit zwei Jahren werden."
+      "title": "Volkswagen in der Krise: IG Metall kündigt Warnstreiks bei Volkswagen für Januar an",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/ig-metall-macht-weg-fuer-warnstreiks-bei-volkswagen-frei",
+      "source": "Zeit",
+      "date": "2026-12-21T15:00+00:00",
+      "teaser": "In den Tarifverhandlungen mit VW bahnt sich ein Arbeitskampf an. Die IG Metall spricht sich für Warnstreiks aus. Wann gestreikt wird, werde zu Jahresbeginn verkündet."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.92,
+    "score": 3.94,
+    "items": [
+     {
+      "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+      "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+      "source": "The Guardian",
+      "date": "2026-12-21T12:35+00:00",
+      "teaser": "Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internet OpenAI has hastily shut down an internal model after software tasked with mundane technical problems began composing songs, writing poems and creating artworks and even s"
+     },
+     {
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-21T22:46+00:00",
+      "teaser": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.87,
+    "items": [
+     {
+      "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
+      "url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
+      "source": "New York Times",
+      "date": "2026-12-21T21:06+00:00",
+      "teaser": "Elon Musk, the world’s richest man, is making his largest charitable donation by contributing shares in his company to Trump accounts for children."
+     },
+     {
+      "title": "Musk and SpaceX donation to Trump Accounts could top $20bn",
+      "url": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "date": "2026-12-21T21:59+00:00",
+      "teaser": "Gifted shares in aerospace company stand to become second-largest philanthropic gift on record"
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.66,
+    "items": [
+     {
+      "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+      "source": "The Guardian",
+      "date": "2026-12-21T16:32+00:00",
+      "teaser": "Miner says it has halted discharges that it blamed on Andes snowmelt and is working to stop more spills into waterway The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river in Chile, which it blamed on high levels of s"
+     },
+     {
+      "title": "Anglo American shuts Chilean copper mine as pollution crisis deepens",
+      "url": "https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "date": "2026-12-21T19:28+00:00",
+      "teaser": "Ten-day suspension at the Los Bronces facility comes after intervention by environmental regulator"
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.36,
     "items": [
      {
       "title": "Tobacco firm Imperial Brands rejects fresh £29bn bid from US and Japanese rivals",
       "url": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
       "source": "The Guardian",
       "date": "2026-12-21T15:27+00:00",
-      "teaser": "FTSE 100 company that owns Davidoff cigarettes has rejected three offers from Altria and Japan Tobacco Business live – latest updates Imperial Brands has rejected a fourth takeover offer from its rivals Altria and Japan Tobacco, saying their £29bn bid “significantly undervalues” the business. The FT"
+      "teaser": "FTSE 100 company that owns Davidoff cigarettes has rejected three offers from Altria and Japan Tobacco Nils Pratley: Imperial Brands can afford to tell bidders to cough up a proper price or go away Imperial Brands has rejected a fourth takeover offer from its rivals Altria and Japan Tobacco, saying "
      },
      {
       "title": "Imperial Brands rejects new £29bn takeover proposal",
@@ -624,7 +766,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.88,
+    "score": 3.33,
     "items": [
      {
       "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
@@ -644,7 +786,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.83,
+    "score": 3.28,
     "items": [
      {
       "title": "Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall",
@@ -664,47 +806,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.83,
-    "items": [
-     {
-      "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
-      "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
-      "source": "The Guardian",
-      "date": "2026-12-21T12:35+00:00",
-      "teaser": "Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internet OpenAI has hastily shut down an internal model after software tasked with mundane technical problems began composing songs, writing poems and creating artworks and even s"
-     },
-     {
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-21T14:53+00:00",
-      "teaser": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.82,
-    "items": [
-     {
-      "title": "Pflege: Die Heimkosten steigen unaufhaltsam",
-      "url": "https://www.faz.net/aktuell/wirtschaft/pflegeatlas-des-iw-ein-heimplatz-kostet-16-prozent-mehr-als-vor-zwei-jahren-accg-201781294.html",
-      "source": "FAZ",
-      "date": "2026-12-21T07:42+00:00",
-      "teaser": "3361 Euro Eigenanteil im Monat musste ein Bewohner im vergangenen Jahr im Mittel zahlen. Für viele alte Menschen ist das eine Überforderung. Besserung ist nicht in Sicht."
-     },
-     {
-      "title": "Stationäre Pflege: Kosten für Pflegeplätze steigen laut Studie seit 2024 deutlich",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/kosten-pflegeheime-pflegeatlas-institut-deutsches-wirtschaft",
-      "source": "Zeit",
-      "date": "2026-12-21T14:44+00:00",
-      "teaser": "Im Schnitt 461 Euro mehr müssen im Vergleich zu 2024 für Pflegeheimplätze zugezahlt werden. Am meisten bezahlt man in Baden-Württemberg, am wenigsten in Sachsen-Anhalt."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.74,
+    "score": 3.18,
     "items": [
      {
       "title": "Telekom plant riesiges KI-Rechenzentrum",
@@ -724,66 +826,40 @@
    },
    {
     "sourceCount": 1,
-    "score": 2.0,
-    "items": [
-     {
-      "title": "Nscale: Stahlträger eingestürzt: Rechenzentrum für Anthropic schon vor Baustopp beschädigt – Aktie verliert zweistellig",
-      "url": "https://www.handelsblatt.com/technik/ki/nscale-rechenzentrum-fuer-anthropic-schon-vor-baustopp-beschaedigt/100279354.html",
-      "source": "Handelsblatt",
-      "date": "2026-12-21T16:50+00:00",
-      "teaser": "Der Projektentwickler Nscale scheint große Probleme beim Aufbau neuer Kapazitäten zu haben. Beim Bau eines Rechenzentrums für Anthropic soll es zu einem schwerwiegenden Vorfall gekommen sein."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.98,
-    "items": [
-     {
-      "title": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
-      "url": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html",
-      "source": "New York Times",
-      "date": "2026-12-21T16:37+00:00",
-      "teaser": "A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protections."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.98,
-    "items": [
-     {
-      "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
-      "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
-      "source": "New York Times",
-      "date": "2026-12-21T16:37+00:00",
-      "teaser": "The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.98,
-    "items": [
-     {
-      "title": "Capital One to buy Cars.com for about $993 million",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "source": "CNBC",
-      "date": "2026-12-21T16:36+00:00",
-      "teaser": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
     "score": 1.97,
     "items": [
      {
-      "title": "Anglo American mine’s toxic spill into Chile river prompts environmental crisis",
-      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-      "source": "The Guardian",
-      "date": "2026-12-21T16:32+00:00",
-      "teaser": "Miner says it has halted discharges that it blamed on Andes snowmelt and is working to stop more spills contaminating waterway The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river in Chile, which it blamed on high le"
+      "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
+      "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "date": "2026-12-21T23:11+00:00",
+      "teaser": "Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.94,
+    "items": [
+     {
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-21T22:52+00:00",
+      "teaser": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.92,
+    "items": [
+     {
+      "title": "Tech: US-Kongress beschließt Gesetze zu Chiplieferungen nach China",
+      "url": "https://www.handelsblatt.com/politik/international/tech-us-kongress-beschliesst-gesetze-zu-chiplieferungen-nach-china/100279582.html",
+      "source": "Handelsblatt",
+      "date": "2026-12-21T22:33+00:00",
+      "teaser": "Die Kontroverse um Nvidia-Chef Jensen Huang rückte den Zugang Chinas zu KI-Chips aus den USA in den Fokus. Der US-Kongress greift nun durch."
      }
     ]
    }
@@ -791,49 +867,69 @@
   "Sport": [
    {
     "sourceCount": 1,
-    "score": 7.96,
+    "score": 7.91,
     "favorite": true,
     "items": [
      {
-      "title": "Mensaje desde Alemania: \"Lo de Flick en Barcelona merece más reconocimiento\"",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261221/1004265724/mensaje-alemania-flick-barcelona-merece-reconocimiento.html",
+      "title": "El Barça, ante una visita clave",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261221/1004265825/barca-visita-clave.html",
       "source": "Mundo Deportivo (Barça)",
-      "date": "2026-12-21T17:24+01:00",
-      "teaser": "Hansi Fli ck está reconquistando con su espectacular trabajo como entrenador en el FC Barcelona el elogio que mereció al ganar el sextete con el Bayern y que fue perdiendo cuando dirigió a la selección alemana en una época convulsa. Bild , medio con gran audiencia en Alemania, eligió al técnico alem"
+      "date": "2026-12-21T23:28+01:00",
+      "teaser": "El Barça disputa este martes ante el Noia (20.45 horas / Esport3, DAZN) el partido aplazado de la cuarta jornada. En caso de ganar, el conjunto de Javi Rodríguez se consolidaría como segundo del Torneo Apertura y, consecuentemente, estaría más cerca de jugar los playoffs a final de temporada."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 7.9,
+    "score": 7.75,
     "favorite": true,
     "items": [
      {
-      "title": "Vinculan a 'Kvara' jr. al Barça",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261221/1004265701/vinculan-kvara-jr-barca.html",
+      "title": "Laporta celebra las fiestas con el deporte base: \"Sois el presente y el futuro del Barça\"",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261221/1004265794/laporta-celebra-fiestas-deporte-base-sois-presente-futuro-barca.html",
       "source": "Mundo Deportivo (Barça)",
-      "date": "2026-12-21T16:41+01:00",
-      "teaser": "El mercado nunca para, al menos en lo que atañe al rastreo de jugadores interesantes, por cierto cada vez más jóvenes. Los grandes clubs quieren detectar el talento cuanto antes. Según informó Matteo Maretto en Marca, el FC Barcelona está atento a Tornike Kvaratskhelia , hermano de Khvicha , crack d"
+      "date": "2026-12-21T21:31+01:00",
+      "teaser": "Joan Laporta pasó la tarde con 650 entrenadores y jugadores del deporte base del FC Barcelona y aprovechó para felicitarles las fiestas. El presidente azulgrana se desplazó a la Ciutat Esportiva , ofreció un discurso en el pabellón de baloncesto y pasó un buen rato con los deportistas, con quienes s"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 7.84,
+    "score": 7.61,
     "favorite": true,
     "items": [
      {
-      "title": "Un mito del United señala a Rashford: \"¿Por qué no se lo quedó el Barça?\"",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261221/1004265670/mito-united-senala-rashford-no-quedo-barca.html",
+      "title": "Ya hay horario para el Sporting-Barça de Copa",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261221/1004265775/hay-horario-sporting-barca-copa-rey.html",
       "source": "Mundo Deportivo (Barça)",
-      "date": "2026-12-21T15:58+01:00",
-      "teaser": "Marcus Rashford completó una de las mejores temporadas de su carrera en el FC Barcelona , aportando 14 goles y 14 asistencias para ganar Liga y Supercopa. Sin embargo, el club azulgrana decidió no activar el pasado verano la cláusula de compra que pactó con el Manchester United para oficializar la c"
+      "date": "2026-12-21T19:53+01:00",
+      "teaser": "La Real Federación Española de Fútbol ( RFEF ) ha hecho oficiales este lunes los horarios de los octavos de final de la Copa del Rey. El FC Barcelona ya conoce cuándo tendrá que afrontar su primer compromiso copero de 2027: será el jueves 7 de enero, a las 21 horas, en su visita al Sporting de Gijón"
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.68,
+    "score": 3.93,
+    "items": [
+     {
+      "title": "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
+      "url": "https://www.theguardian.com/football/2026/dec/21/manchester-city-appeal-hearing-finished-verdict-expected-january-premier-league",
+      "source": "The Guardian",
+      "date": "2026-12-21T22:40+00:00",
+      "teaser": "Premier League due to publish decision within 30 days Date for verdict may be affected by Christmas period Manchester City’s appeal against a ruling finding them guilty of serious financial misconduct has ended, according to the Times, with a verdict expected in January. City’s lawyer David Pannick "
+     },
+     {
+      "title": "Man City appeal hearing concludes with outcome expected in January",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-21T21:09+00:00",
+      "teaser": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.13,
     "items": [
      {
       "title": "Holger Stanislawski arbeitet nach 13 Jahren wieder als Trainer",
@@ -853,7 +949,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 3.48,
+    "score": 2.92,
     "items": [
      {
       "title": "Schalke 04 schießt bei spätem Sieg gegen Borussia Mönchengladbach erste Heim-Tore",
@@ -873,7 +969,7 @@
    },
    {
     "sourceCount": 2,
-    "score": 2.64,
+    "score": 2.08,
     "items": [
      {
       "title": "Premier League: Manchester United stürzt nach Arsenal-Pleite ans Tabellenende",
@@ -892,74 +988,15 @@
     ]
    },
    {
-    "sourceCount": 2,
-    "score": 2.36,
-    "items": [
-     {
-      "title": "Handball-EM: Deutschland verliert EM-Finale gegen Frankreich",
-      "url": "https://www.sportschau.de/handball/frauen-em/deutschland-,spielbericht-frankreich-deutschland-106.html",
-      "source": "Sportschau (alle Sportarten)",
-      "date": "2026-12-20T22:14+01:00",
-      "teaser": "Deutschlands Handballerinnen haben es verpasst, zum ersten Mal in der 32-jährigen EM-Geschichte den Titel zu gewinnen. Eine ganz schwache erste Halbzeit gegen Frankreich kostete die Goldmedaille."
-     },
-     {
-      "title": "Handball-Europameisterschaft: Deutsche Handballerinnen verlieren EM-Finale gegen Frankreich",
-      "url": "https://www.zeit.de/sport/2026-12/deutsche-handballerinnen-verlieren-em-finale-gegen-frankreich",
-      "source": "Zeit",
-      "date": "2026-12-20T19:24+00:00",
-      "teaser": "Im Finale der Handball-EM hat Deutschland den Sieg gegen das starke Team aus Frankreich verpasst. Bronze sicherte sich Ungarn gegen den Titelverteidiger Norwegen."
-     }
-    ]
-   },
-   {
     "sourceCount": 1,
-    "score": 1.98,
+    "score": 1.95,
     "items": [
      {
-      "title": "LIVE! Wolfsburg empfängt zum Jahresabschluss schwächelnde Berlinerinnen",
-      "url": "https://www.kicker.de/wolfsburg-gegen-union-berlin-2026-frauen-bundesliga-5243521/spielbericht#omrss",
+      "title": "Wolfsburg und Werder qualifizieren sich für Finalserie der U-21-Liga",
+      "url": "https://www.kicker.de/wolfsburg-und-werder-qualifizieren-sich-fuer-finalserie-der-u-21-liga-1283477/artikel#omrss",
       "source": "kicker",
-      "date": "2026-12-21T16:36+00:00",
-      "teaser": "Im letzten Spiel der Frauen-Bundesliga des Jahres 2026 empfangen die Wölfinnen am Montagabend ab 18 Uhr den 1. FC Union Berlin, der sich zuletzt formschwach präsentierte. Der VfL Wolfsburg hingegen könnte bis auf sechs Punkte wieder an Tabellenführer FC Bayern aufschließen."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.98,
-    "items": [
-     {
-      "title": "Jetzt live - Wer schlägt Braathen im Slalom von Alta Badia?",
-      "url": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co794/alta-badia/ma12539490/liveticker-list",
-      "source": "Sportschau (alle Sportarten)",
-      "date": "2026-12-21T17:42+01:00",
-      "teaser": "Zum Abschluss des Weltcups in Alta Badia geht es für die Techniker am Montag noch einmal durch den Stangenwald. Wer schlägt Lucas Pinheiro Braathen?"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.95,
-    "items": [
-     {
-      "title": "Spiel der Extreme: „In der Form habe ich es noch nicht erlebt“",
-      "url": "https://www.faz.net/aktuell/sport/fussball/schalke-nach-sieg-gegen-gladbach-der-untergang-als-wendepunkt-201796525.html",
-      "source": "FAZ",
-      "date": "2026-12-21T16:16+00:00",
-      "teaser": "Selten war ein Abstiegskampf so früh in der Saison so stark von Emotionen geprägt wie beim Spiel der Gladbacher auf Schalke. Das späte Tor kann für beide Teams ein weitreichender Moment gewesen sein."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.95,
-    "items": [
-     {
-      "title": "Manchester United and the reality of being bottom at Christmas",
-      "url": "https://www.theguardian.com/sport/2026/dec/21/manchester-united-bottom-premier-league-christmas",
-      "source": "The Guardian",
-      "date": "2026-12-21T16:15+00:00",
-      "teaser": "History tells us United’s position isn’t a guarantee of doom, but their final Premier League matches before the new year now feel even more important Sign up for our free newsletter here There are times when statistics in sport take on a weird superstitious element. No one has ever won the Masters a"
+      "date": "2026-12-21T23:01+00:00",
+      "teaser": "Die erste Halbserie der zu dieser Saison eingeführten Bundesliga Talent Series ist abgeschlossen: Mit dem VfL Wolfsburg und Werder Bremen stehen zwei Teams bereits in der Finalserie."
      }
     ]
    },
@@ -968,11 +1005,50 @@
     "score": 1.94,
     "items": [
      {
-      "title": "Málaga forget their tortoise teachings to be left Europe’s slowest starters",
-      "url": "https://www.theguardian.com/football/2026/dec/21/malaga-forget-their-tortoise-teachings-to-be-left-europes-slowest-starters",
-      "source": "The Guardian",
-      "date": "2026-12-21T16:08+00:00",
-      "teaser": "The only team in top five leagues yet to win have their faces rubbed in it as the scoreboard shows otherwise at Vallecas Málaga abandoned the learnings of a thousand-year-old cartoon tortoise and turned to a new teacher but nothing changed, not yet. They tried a new sporting director and a new coach"
+      "title": "Berufung nach Urteil: Entscheidung über City-Finanzverstöße im Januar",
+      "url": "https://www.kicker.de/berufung-nach-urteil-entscheidung-ueber-city-finanzverstoesse-im-januar-1283482/artikel#omrss",
+      "source": "kicker",
+      "date": "2026-12-21T22:52+00:00",
+      "teaser": "Im Finanzskandal um Manchester City ist bis Ende Januar mit einer Entscheidung über die Berufung zu rechnen. Die entsprechende Verhandlung wurde am Montag abgeschlossen, gemäß den Regeln der Premier League hat das Berufungsgremium nun 30 Tage Zeit, um sein Urteil zu fällen."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.94,
+    "items": [
+     {
+      "title": "Der Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
+      "url": "https://www.sportschau.de/darts/der-spielplan-der-darts-wm,spielplan-darts-wm-100.html",
+      "source": "Sportschau (alle Sportarten)",
+      "date": "2026-12-21T23:52+01:00",
+      "teaser": "Von Littler bis van Gerwen, von Clemens bis Schindler - wer spielt wann gegen wen bei der Darts-WM?"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.9,
+    "items": [
+     {
+      "title": "Meillard gewinnt den Nachtslalom, Straßer enttäuscht",
+      "url": "https://www.sportschau.de/regional/br/br-slalom-in-alta-badia-meillard-triumphiert-strasser-enttaeuscht-102.html",
+      "source": "Sportschau (alle Sportarten)",
+      "date": "2026-12-21T23:19+01:00",
+      "teaser": "Beim Nachtslalom in Alta Badia war der deutsche Skirennfahrer Linus Straßer ratlos. Auf der Gran Risa wurde er Letzter und blieb weit hinter der Spitze um Sieger Loic Meillard zurück."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.87,
+    "items": [
+     {
+      "title": "Im VAR-Pech: Glückloses Chelsea verliert in Überzahl gegen Aston Villa",
+      "url": "https://www.kicker.de/chelsea-gegen-villa-2026-premier-league-5213424/spielbericht#omrss",
+      "source": "kicker",
+      "date": "2026-12-21T21:58+00:00",
+      "teaser": "Nach zuletzt drei Spielen ohne Niederlage musste der von Xabi Alonso trainierte FC Chelsea im Heimspiel gegen Aston Villa einen Rückschlag einstecken. Dank des doppelten Vorlagengebers Manzambi und zwei Treffern von Alysson bezwang Villa extrem glücklose Londoner, die unter anderem mit dem VAR hader"
      }
     ]
    }
@@ -980,27 +1056,14 @@
   "Tech & KI": [
    {
     "sourceCount": 1,
-    "score": 1.98,
-    "items": [
-     {
-      "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
-      "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
-      "source": "New York Times",
-      "date": "2026-12-21T16:37+00:00",
-      "teaser": "The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
     "score": 1.96,
     "items": [
      {
-      "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-      "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
-      "source": "Wired",
-      "date": "2026-12-21T16:23+00:00",
-      "teaser": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers."
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "source": "The Verge",
+      "date": "2026-12-21T18:05-05:00",
+      "teaser": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Ch"
      }
     ]
    },
@@ -1009,128 +1072,141 @@
     "score": 1.94,
     "items": [
      {
-      "title": "EUDI-Wallet d-you: Bundesregierung reagiert auf Bedrohungen für Verschlüsselung",
-      "url": "https://www.heise.de/news/EUDI-Wallet-d-you-Bundesregierung-reagiert-auf-Bedrohungen-fuer-Verschluesselung-11568380.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "heise online",
-      "date": "2026-12-21T17:07+01:00",
-      "teaser": "Vor dem Start der Wallet-App d-you wachsen die Zweifel an den kryptografischen Verfahren. Nun erklärt der Bund, wann er auf Alternativen umsteigen will."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.93,
-    "items": [
-     {
-      "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
-      "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
-      "source": "New York Times",
-      "date": "2026-12-21T16:06+00:00",
-      "teaser": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.93,
-    "items": [
-     {
-      "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
-      "url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
-      "source": "Ars Technica",
-      "date": "2026-12-21T16:00+00:00",
-      "teaser": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.92,
-    "items": [
-     {
-      "title": "Spiele auf Discs: Playstation löscht romantisierendes Weihnachtsposting nach Shitstorm",
-      "url": "https://www.golem.de/news/spiele-auf-discs-playstation-loescht-romantisierendes-weihnachtsposting-nach-shitstorm-2612-216626.html",
-      "source": "Golem",
-      "date": "2026-12-21T16:53+01:00",
-      "teaser": "Sony will ab 2028 keine neuen Playstation-Spiele auf Discs veröffentlichen - erinnert in einem Weihnachtsposting aber an alte Zeiten. ( Playstation , Sony )"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.92,
-    "items": [
-     {
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "date": "2026-12-21T15:54+00:00",
-      "teaser": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
+      "date": "2026-12-21T22:46+00:00",
+      "teaser": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.91,
+    "score": 1.92,
     "items": [
      {
-      "title": "Wettbewerb: EU-Kommission prüft Nvidias Milliardenübernahme von Hugging Face",
-      "url": "https://www.heise.de/news/Wettbewerb-EU-Kommission-prueft-Nvidias-Milliardenuebernahme-von-Hugging-Face-11568524.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "heise online",
-      "date": "2026-12-21T16:50+01:00",
-      "teaser": "Die EU-Kommission prüft Nvidias Kauf der KI-Plattform Hugging Face – auf eigenen Wunsch des Chipkonzerns."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.91,
-    "items": [
-     {
-      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-      "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
       "source": "The Verge",
-      "date": "2026-12-21T10:45-05:00",
-      "teaser": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" show the controller with multiple faceplate styles. The images appear to confirm"
+      "date": "2026-12-21T17:37-05:00",
+      "teaser": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vot"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.9,
+    "score": 1.89,
     "items": [
      {
-      "title": "Anzeige: USB-C-Sicherheitsschlüssel mit NFC von Yubico für unter 35 Euro bei Amazon",
-      "url": "https://www.golem.de/news/anzeige-usb-c-sicherheitsschluessel-mit-nfc-von-yubico-fuer-unter-35-euro-bei-amazon-2612-216613.html",
-      "source": "Golem",
-      "date": "2026-12-21T16:40+01:00",
-      "teaser": "Der Security Key C NFC von Yubico ermöglicht auch die Anmeldung ohne Passwort. Am Smartphone funktioniert das sogar kontaktlos. ( Technik/Hardware , Amazon )"
+      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "source": "Ars Technica",
+      "date": "2026-12-21T22:11+00:00",
+      "teaser": "A clever workaround strips AI summaries while preserving useful search tools."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.9,
+    "score": 1.86,
     "items": [
      {
-      "title": "The AirPods Max 2 are still down to their lowest price",
-      "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "source": "Wired",
+      "date": "2026-12-21T21:52+00:00",
+      "teaser": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.85,
+    "items": [
+     {
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "source": "Ars Technica",
+      "date": "2026-12-21T21:44+00:00",
+      "teaser": "Developers are turning free data export into shareable cards."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.85,
+    "items": [
+     {
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
       "source": "The Verge",
-      "date": "2026-12-21T10:42-05:00",
-      "teaser": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still s"
+      "date": "2026-12-21T16:42-05:00",
+      "teaser": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux "
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.88,
+    "score": 1.83,
     "items": [
      {
-      "title": "Fortnite: Epic wirft Palworld aus dem Store und verschenkt es an Käufer",
-      "url": "https://www.golem.de/news/fortnite-epic-wirft-palworld-aus-dem-store-und-verschenkt-es-an-kaeufer-2612-216625.html",
-      "source": "Golem",
-      "date": "2026-12-21T16:25+01:00",
-      "teaser": "Nur drei Tage nach der Veröffentlichung ist Palworld nicht mehr im Epic Games Store. Eine Zusammenarbeit mit Fortnite ist geplatzt. ( Palworld , Epic Games )"
+      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+      "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+      "source": "Ars Technica",
+      "date": "2026-12-21T21:31+00:00",
+      "teaser": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.8,
+    "items": [
+     {
+      "title": "When AI can outthink us, what still makes humans special?",
+      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+      "source": "Ars Technica",
+      "date": "2026-12-21T21:08+00:00",
+      "teaser": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.77,
+    "items": [
+     {
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-21T20:46+00:00",
+      "teaser": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.77,
+    "items": [
+     {
+      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+      "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+      "source": "The Verge",
+      "date": "2026-12-21T15:50-05:00",
+      "teaser": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where t"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.75,
+    "items": [
+     {
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "source": "Ars Technica",
+      "date": "2026-12-21T20:29+00:00",
+      "teaser": "One robot can install 600 solar panels per day in tandem with a human coworker."
      }
     ]
    }
@@ -1219,7 +1295,7 @@
    "topic": "Welt & Politik",
    "source": "Politico",
    "ok": true,
-   "items": 1
+   "items": 3
   },
   {
    "topic": "Welt & Politik",
@@ -1237,7 +1313,7 @@
    "topic": "Welt & Politik",
    "source": "CBC",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "topic": "Welt & Politik",
@@ -1369,7 +1445,7 @@
    "topic": "Wirtschaft & Börse",
    "source": "BBC",
    "ok": true,
-   "items": 10
+   "items": 9
   },
   {
    "topic": "Wirtschaft & Börse",
@@ -1465,7 +1541,7 @@
    "topic": "Tech & KI",
    "source": "heise online",
    "ok": true,
-   "items": 8
+   "items": 10
   },
   {
    "topic": "Tech & KI",
@@ -1483,19 +1559,19 @@
    "topic": "Tech & KI",
    "source": "BBC",
    "ok": true,
-   "items": 2
+   "items": 3
   },
   {
    "topic": "Tech & KI",
    "source": "New York Times",
    "ok": true,
-   "items": 3
+   "items": 5
   },
   {
    "topic": "Tech & KI",
    "source": "Ars Technica",
    "ok": true,
-   "items": 5
+   "items": 10
   },
   {
    "topic": "Tech & KI",
