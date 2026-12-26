@@ -1,10 +1,10 @@
 {
- "fetchedAt": "2026-12-26T09:51:03+00:00",
+ "fetchedAt": "2026-12-26T16:19:22+00:00",
  "topics": {
   "Welt & Politik": [
    {
     "sourceCount": 4,
-    "score": 7.94,
+    "score": 7.92,
     "items": [
      {
       "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
@@ -14,24 +14,51 @@
       "teaser": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash. The heavy toll comes amid a"
      },
      {
-      "title": "Boko Haram attack kills more than 50 Chadian soldiers",
-      "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
-      "source": "France 24",
-      "date": "2026-12-26T07:15+00:00",
-      "teaser": "A Boko Haram attack on a Chadian military patrol in the Lake Chad region killed 56 soldiers and wounded 145, the army said on Friday. Army spokesman General Chanane Issakha Acheikh said more than 200 of the group’s militants had been killed in the fighting."
+      "title": "Boko Haram militants fled to Niger after killing 56 soldiers, Chadian president says",
+      "url": "https://www.cbc.ca/news/world/boko-haram-attack-chad-9.7474969?cmp=rss",
+      "source": "CBC",
+      "date": "2026-12-26T05:49-05:00",
+      "teaser": "The president of Chad, Mahamat Idriss Déby, said on Saturday that Boko Haram militants who killed 56 Chadian soldiers and wounded 145 others had fled to Niger."
      },
      {
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
       "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "date": "2026-12-26T08:34+00:00",
+      "date": "2026-12-26T15:19+00:00",
       "teaser": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
      }
     ]
    },
    {
     "sourceCount": 4,
-    "score": 7.9,
+    "score": 7.83,
+    "items": [
+     {
+      "title": "Russia restarts strikes across Ukraine",
+      "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
+      "source": "France 24",
+      "date": "2026-12-26T14:18+00:00",
+      "teaser": "The brief Christmas ceasefire between Russia and Ukraine has come to an end, with fresh Russian attacks reported on Kyiv. Ukrainian authorities say at least one person has been killed and 13 wounded in overnight strikes on the capital. The 48-hour truce had raised hopes of a temporary pause in the f"
+     },
+     {
+      "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
+      "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828?cmp=rss",
+      "source": "CBC",
+      "date": "2026-12-25T07:11-05:00",
+      "teaser": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce."
+     },
+     {
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-26T13:05+00:00",
+      "teaser": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa."
+     }
+    ]
+   },
+   {
+    "sourceCount": 4,
+    "score": 7.61,
     "items": [
      {
       "title": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
@@ -58,34 +85,7 @@
    },
    {
     "sourceCount": 4,
-    "score": 7.8,
-    "items": [
-     {
-      "title": "At least 14 die in retirement home fire in Brazil",
-      "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-      "source": "The Guardian",
-      "date": "2026-12-26T05:27+00:00",
-      "teaser": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said it responded to the "
-     },
-     {
-      "title": "Retirement home fire kills 14, injures eight in Brazil",
-      "url": "https://www.thehindu.com/news/international/brazil-retirement-home-fire-deaths-injury-december-26-2026/article71858440.ece",
-      "source": "The Hindu",
-      "date": "2026-12-26T11:57+05:30",
-      "teaser": "The Santa Catarina Military Fire Department responded to the fire in southern Brazil, reporting that the fire \"is now under control\""
-     },
-     {
-      "title": "At least 14 people killed in retirement home fire in southern Brazil",
-      "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
-      "source": "Al Jazeera",
-      "date": "2026-12-26T07:30+00:00",
-      "teaser": "At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover."
-     }
-    ]
-   },
-   {
-    "sourceCount": 4,
-    "score": 7.1,
+    "score": 6.56,
     "items": [
      {
       "title": "News Wrap: Finland says object shot down in its airspace was likely a Russian missile",
@@ -112,34 +112,88 @@
    },
    {
     "sourceCount": 3,
-    "score": 5.94,
+    "score": 5.99,
     "items": [
      {
-      "title": "Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends",
-      "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+      "title": "Ex PM Hasina to return to Bangladesh on Monday",
+      "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
       "source": "France 24",
-      "date": "2026-12-26T06:05+00:00",
-      "teaser": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Follow our liveblog for the latest deve"
+      "date": "2026-12-26T09:36+00:00",
+      "teaser": "Supporters of former Bangladeshi prime minister Sheikh Hasina have taken to the streets ahead of her planned return to the country, with some demonstrators throwing Molotov cocktails. Hasina, who has spent the past two years in exile in India, is facing a death sentence in Bangladesh over her role i"
      },
      {
-      "title": "Russian missiles target Kyiv after Christmas truce ends",
-      "url": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
+      "title": "Sheikh Hasina vows to return to Bangladesh, says death warrant will not deter her",
+      "url": "https://www.thehindu.com/news/international/sheikh-hasina-vows-to-return-to-bangladesh-says-death-warrant-will-not-deter-her/article71858967.ece",
       "source": "The Hindu",
-      "date": "2026-12-26T08:26+05:30",
-      "teaser": "At least two explosions were heard on either side of midnight (2200 GMT) in the Ukrainian capital, about an hour after the 48-hour truce had finished"
+      "date": "2026-12-26T17:37+05:30",
+      "teaser": "Hasina’s remarks came a day after the Awami League announced that she will return home on the morning of December 28 through the Benapole land port on the India-Bangladesh border; however, it is not immediately clear how she will travel without the necessary travel documents"
      },
      {
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-      "source": "NPR",
-      "date": "2026-12-26T04:09-05:00",
-      "teaser": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city."
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-26T16:14+00:00",
+      "teaser": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return."
      }
     ]
    },
    {
     "sourceCount": 3,
     "score": 5.93,
+    "items": [
+     {
+      "title": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
+      "url": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
+      "source": "South China Morning Post",
+      "date": "2026-12-26T15:25+00:00",
+      "teaser": "A fire at a retirement ⁠home killed at least 14 people on Christmas Day in Porto Belo, a coastal city in southern Brazil’s Santa Catarina state, the local authorities said. The fire was reported at 7.24pm local time, according to the state’s fire department, which ‌said seven people had been rescued"
+     },
+     {
+      "title": "At least 14 die in retirement home fire in Brazil",
+      "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+      "source": "The Guardian",
+      "date": "2026-12-26T05:27+00:00",
+      "teaser": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said it responded to the "
+     },
+     {
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-26T12:10+00:00",
+      "teaser": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say."
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.8,
+    "items": [
+     {
+      "title": "Liveblog Nahost: Pro-iranische Miliz droht indirekt mit Angriff auf US-Botschaft in Bagdad",
+      "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-pro-iranische-miliz-droht-mit-angriff-auf-us-botschaft-in-bagdad-faz-200583539.html",
+      "source": "FAZ",
+      "date": "2026-12-26T13:53+00:00",
+      "teaser": "Kataib Hizbullah warnt Anwohner nahe US-Botschaft in Bagdad +++ Tanker nahe der Straße von Hormus in Brand geraten +++ Israels Präsident verspricht Christen des Landes Beistand +++ alle Entwicklungen im Liveblog"
+     },
+     {
+      "title": "Proiranische Miliz droht mit Angriff auf US-Botschaft in Bagdad",
+      "url": "https://www.spiegel.de/ausland/pro-iranische-miliz-droht-mit-angriff-auf-us-botschaft-in-bagdad-a-f32393e3-4aae-495c-aa49-3b105c12b147#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-12-26T14:46+01:00",
+      "teaser": "Die mit Iran verbündete Miliz Kataib Hisbollah hat dazu aufgerufen, das Gelände um die US-Botschaft in Iraks Hauptstadt Bagdad zu evakuieren. Dahinter steckt ein Machtkampf zwischen Iran und den USA."
+     },
+     {
+      "title": "Irankrieg: Irakische Miliz droht mit Angriffen auf US-Botschaft in Bagdad",
+      "url": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live",
+      "source": "Zeit",
+      "date": "2026-12-26T13:01+00:00",
+      "teaser": "Die Miliz Kataib Hisbollah hat Anwohner der US-Botschaft in Bagdad dazu aufgefordert, die Gegend zu verlassen. Zuvor attackierte sie eine US-Basis in Kuwait. Das Liveblog"
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.39,
     "items": [
      {
       "title": "Mindestens 115 Tote bei Überschwemmungen in Kinshasa",
@@ -156,98 +210,11 @@
       "teaser": "In Ecuador haben starke Regenfälle zu mehreren Erdrutschen geführt. Dabei sind nach offiziellen Angaben mindestens 17 Menschen gestorben. Mehrere südamerikanische Länder leiden an den Folgen von El Niño."
      },
      {
-      "title": "Ecuador: Mindestens 17 Tote durch Erdrutsche",
-      "url": "https://www.spiegel.de/ausland/ecuador-mindestens-17-tote-durch-erdrutsche-a-5ee968aa-cddb-4c89-adc6-b233111be7e6#ref=rss",
+      "title": "Ecuador: Viele Tote durch Erdrutsche nach schwerem Regen",
+      "url": "https://www.spiegel.de/ausland/ecuador-viele-tote-durch-erdrutsche-nach-schwerem-regen-a-5ee968aa-cddb-4c89-adc6-b233111be7e6#ref=rss",
       "source": "Spiegel",
       "date": "2026-12-26T08:02+01:00",
       "teaser": "Im Norden Ecuadors ist es nach schwerem Regen zu Erdrutschen gekommen. Mindestens 17 Menschen starben, wie die Regierung mitteilte. Rettungskräfte sind im Einsatz."
-     }
-    ]
-   },
-   {
-    "sourceCount": 3,
-    "score": 5.75,
-    "items": [
-     {
-      "title": "Ukraine-Krieg: Weihnachts-Waffenruhe offiziell beendet",
-      "url": "https://www.spiegel.de/ausland/ukraine-krieg-weihnachts-waffenruhe-offiziell-beendet-a-834859b8-cf08-4e01-8c7f-ea9a941a1862#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-26T00:05+01:00",
-      "teaser": "Die von den USA vermittelte Waffenruhe hat den Menschen in der Ukraine nur vorübergehend Erleichterung gebracht. Rund eine Stunde nach dem offiziellen Ende der Feuerpause meldet Kyjiws Bürgermeister Klitschko Angriffe mit ballistischen Raketen."
-     },
-     {
-      "title": "Kurze Waffenruhe im Ukraine-Krieg vorbei - Kyjiw unter Beschuss",
-      "url": "https://www.dw.com/de/kurze-waffenruhe-im-ukraine-krieg-vorbei-kyjiw-unter-beschuss/a-80297048?maca=de-rss-de-all-1119-xml-mrss",
-      "source": "Deutsche Welle",
-      "date": "2026-12-26T06:53+00:00",
-      "teaser": "Kaum ist die zwischen Russland und der Ukraine vereinbarte Weihnachtswaffenruhe beendet, nimmt Moskau wieder Kyjiw ins Visier. Die Feuerpause war ohnehin von Verstößen geprägt."
-     },
-     {
-      "title": "Krieg in der Ukraine: Luftalarm und Angriffe auf Kyjiw nach Ende der Waffenruhe",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/waffenruhe-ukraine-russland-feuerpause-angriffe",
-      "source": "Zeit",
-      "date": "2026-12-26T03:47+00:00",
-      "teaser": "Kurz nach Ende der ersten Waffenruhe hat Russland die ukrainische Hauptstadt mit Raketen angegriffen. Ein Wohnblock wurde getroffen und die Wasserversorgung unterbrochen."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.98,
-    "items": [
-     {
-      "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
-      "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828?cmp=rss",
-      "source": "CBC",
-      "date": "2026-12-25T07:11-05:00",
-      "teaser": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce."
-     },
-     {
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-26T09:35+00:00",
-      "teaser": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.98,
-    "items": [
-     {
-      "title": "Ex PM Hasina to return to Bangladesh on Monday",
-      "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
-      "source": "France 24",
-      "date": "2026-12-26T09:36+00:00",
-      "teaser": "Supporters of former Bangladeshi prime minister Sheikh Hasina have taken to the streets ahead of her planned return to the country, with some demonstrators throwing Molotov cocktails. Hasina, who has spent the past two years in exile in India, is facing a death sentence in Bangladesh over her role i"
-     },
-     {
-      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-25T00:22+00:00",
-      "teaser": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.98,
-    "items": [
-     {
-      "title": "Peru mudslide death toll rises to 73",
-      "url": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73",
-      "source": "France 24",
-      "date": "2026-12-26T09:37+00:00",
-      "teaser": "The death toll from a mudslide linked to the El Niño weather phenomenon in southeastern Peru has risen to 73, with dozens still missing. The disaster struck on Monday night, crushing, overturning and burying vehicles along a highway around 1,400 kilometres southeast of Lima. According to official re"
-     },
-     {
-      "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-      "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-      "source": "The Guardian",
-      "date": "2026-12-26T07:27+00:00",
-      "teaser": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73. The climate phenomenon – in which the eastern Pacific warms ev"
      }
     ]
    },
@@ -256,404 +223,93 @@
     "score": 3.97,
     "items": [
      {
-      "title": "Suspected Russian plane near Porvoo",
-      "url": "https://www.france24.com/en/suspected-russian-plane-near-porvoo",
-      "source": "France 24",
-      "date": "2026-12-26T09:31+00:00",
-      "teaser": "Finland has accused Russia of violating its airspace for the second time in a week. The Finnish Defence Ministry said a Russian military aircraft was detected over the Gulf of Finland, near the southern city of Porvoo. The incident came hours after President Alexander Stubb said an object shot down "
+      "title": "Selenskyj warnt vor neuen russischen Angriffen",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
+      "source": "Tagesschau",
+      "date": "2026-12-26T16:56+01:00",
+      "teaser": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an."
      },
      {
-      "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
-      "url": "https://www.thehindu.com/news/international/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/article71858326.ece",
-      "source": "The Hindu",
-      "date": "2026-12-26T08:03+05:30",
-      "teaser": "The Defence Ministry said the plane was monitored over the Gulf of Finland near the southern city of Porvoo"
+      "title": "Krieg gegen die Ukraine: Selenskyj erwartet neuen russischen Großangriff vor Jahresende",
+      "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+      "source": "Zeit",
+      "date": "2026-12-26T15:10+00:00",
+      "teaser": "Jeder vierte Wohnblock in Kyjiw kann nach russischen Angriffen nicht beheizt werden. Vor der nächsten Feuerpause geht Selenskyj von weiteren Attacken aus. Das Liveblog"
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.89,
+    "score": 3.97,
     "items": [
      {
-      "title": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
-      "url": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
-      "source": "Tagesschau",
-      "date": "2026-12-26T08:21+01:00",
-      "teaser": "Bis zu einem Meter Neuschnee, dazu eine hohe Lawinengefahr - in Österreich sind deswegen einige Orte nicht mehr mit dem Auto zu erreichen. Am Dachstein wurden zwei Skifahrer verschüttet, konnten aber gerettet werden."
+      "title": "Israeli forces kill four in Gaza: Civil defence",
+      "url": "https://www.thehindu.com/news/international/israeli-forces-kill-people-in-gaza-civil-defence/article71859466.ece",
+      "source": "The Hindu",
+      "date": "2026-12-26T19:44+05:30",
+      "teaser": "According to Gaza's civil defence agency, which operates under the authority of the militant group Hamas, two people were killed by Israeli shelling to the west of Beit Lahia"
      },
      {
-      "title": "Österreich: Starker Schneefall und Lawinengefahr – mehrere Regionen sperren Straßen",
-      "url": "https://www.spiegel.de/ausland/oesterreich-starker-schneefall-und-lawinengefahr-mehrere-regionen-sperren-strassen-a-97574f26-3281-425c-bc50-0e406558a0f6#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-26T09:35+01:00",
-      "teaser": "Große Mengen Neuschnee erhöhen in Teilen Österreichs die Lawinengefahr. Mehrere Straßen wurden gesperrt. Betroffen sind unter anderem Strecken im Zillertal."
+      "title": "Israeli strikes kill 8 in Gaza, Palestinian Civil Defence says",
+      "url": "https://www.cbc.ca/news/world/israeli-strikes-gaza-9.7475012?cmp=rss",
+      "source": "CBC",
+      "date": "2026-12-26T10:54-05:00",
+      "teaser": "Israeli strikes killed eight Palestinians, including one child, in Gaza on Saturday, according to the Palestinian Civil Defence in Gaza."
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.95,
+    "items": [
+     {
+      "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+      "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+      "source": "New York Times",
+      "date": "2026-12-26T10:54+00:00",
+      "teaser": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan."
+     },
+     {
+      "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-26T15:46+00:00",
+      "teaser": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau"
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.95,
+    "items": [
+     {
+      "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+      "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+      "source": "New York Times",
+      "date": "2026-12-26T15:45+00:00",
+      "teaser": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and holiday packages."
+     },
+     {
+      "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+      "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-26T15:43+00:00",
+      "teaser": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar."
      }
     ]
    }
   ],
   "Deutschland": [
    {
-    "sourceCount": 2,
-    "score": 3.92,
-    "items": [
-     {
-      "title": "Russland greift Kiew nach Weihnachtswaffenruhe an",
-      "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html",
-      "source": "ZDF",
-      "date": "2026-12-26T08:39+01:00",
-      "teaser": "Nachdem die Waffenruhe mit Moskau ausgelaufen ist, meldet Kiews Bürgermeister einen Angriff mit ballistischen Raketen. Die Militärverwaltung spricht von mindestens elf Verletzten."
-     },
-     {
-      "title": "Krieg in der Ukraine: Nach Ende der Waffenruhe: Russische Luftangriffe auf die Ukraine, Kiew meldet Opfer",
-      "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-ende-angriffe-russland-li.3597521",
-      "source": "Süddeutsche",
-      "date": "2026-12-26T08:55+00:00",
-      "teaser": "In der Hauptstadt ist nach ukrainischen Angaben ein Mensch getötet worden, mehrere weitere wurden verletzt. Auch die Energieinfrastruktur des Landes nahm schweren Schaden."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 3.77,
-    "items": [
-     {
-      "title": "Deutschland Liveblog: Melnyk nennt AfD „fünfte Kolonne“ Putins in Deutschland",
-      "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-melnyk-nennt-afd-fuenfte-kolonne-putins-in-deutschland-faz-110093143.html",
-      "source": "FAZ",
-      "date": "2026-12-26T05:33+00:00",
-      "teaser": "Melnyk vermutet, dass die AfD auch finanziell aus Moskau unterstützt wird +++ DGB-Chefin warnt vor chinesischen Dumpingprodukten +++Hubig verteidigt Kandidatur-Sperre nach Volksverhetzung +++ alle Entwicklungen im Liveblog"
-     },
-     {
-      "title": "Andrij Melnyk nennt AfD »fünfte Kolonne« Putins in Deutschland",
-      "url": "https://www.spiegel.de/politik/deutschland/andrij-melnyk-nennt-afd-fuenfte-kolonne-putins-in-deutschland-a-1b985ee3-70ae-4371-8bab-6fadd2eb5ee3#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-26T08:04+01:00",
-      "teaser": "»Diese Aussicht raubt mir den Schlaf«: Der ukrainische Uno-Botschafter Andrij Melnyk sorgt sich um Europas Unterstützung für die Ukraine und warnt vor der AfD."
-     }
-    ]
-   },
-   {
-    "sourceCount": 2,
-    "score": 2.15,
-    "items": [
-     {
-      "title": "Koalitionsverhandlungen in Berlin: Elif Eralp will Ausgaben senken und erwägt Steuererhöhungen",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/elif-eralp-koalitionsverhandlungen-berlin-rot-gruen-rot-haushalt-gxe",
-      "source": "Zeit",
-      "date": "2026-12-25T11:40+00:00",
-      "teaser": "Linke, Grüne und SPD verhandeln weiter über eine mögliche Regierungskoalition in Berlin. Laut Elif Eralp gibt es noch keine Einigung über einen Haushalt."
-     },
-     {
-      "title": "Berlin: Eralp kündigt Steuererhöhungen an",
-      "url": "https://www.sueddeutsche.de/politik/elif-eralp-die-linke-berlin-spd-gruene-koalition-steuer-haushalt-li.3601151",
-      "source": "Süddeutsche",
-      "date": "2026-12-25T09:07+00:00",
-      "teaser": "Die Koalitionsverhandlungen zwischen Linke, Grünen und SPD in Berlin gehen in die entscheidende Phase. Noch keine Einigung gibt es beim Haushalt."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.98,
-    "items": [
-     {
-      "title": "Wie der Obdachlose \"Schwalbe\" aus Stuttgart zum bundesweiten Vorbild wurde",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/stuttgart/obdachloser-schwalbe-ein-jahr-spaeter-bekannt-vorbild-schwalbennest-stiftung-100.html",
-      "source": "SWR",
-      "date": "2026-12-26T10:39+01:00",
-      "teaser": "Der Obdachlose \"Schwalbe\" hat letztes Jahr 200 Euro an alleinerziehende Mütter gespendet. Eine Geste, aus der ein Jahr später eine Spendensumme von 200.000 Euro entstanden ist."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.98,
-    "items": [
-     {
-      "title": "Polizei im Großeinsatz: Drei Verletzte nach Gewalt in Karlsruhe-Mühlburg",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/karlsruhe/polizeieinsatz-verletzte-karlsruhe-muehlburg-100.html",
-      "source": "SWR",
-      "date": "2026-12-26T10:40+01:00",
-      "teaser": "Im Karlsruher Stadtteil Mühlburg wurden in der Nacht auf Samstag drei Menschen verletzt. Ursache war laut Polizei eine Auseinandersetzung im privaten Umfeld."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.94,
-    "items": [
-     {
-      "title": "Start-up gibt ausrangierten Kinderwagen ein neues Leben",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/ulm/zweites-leben-fuer-kinderwagen-100.html",
-      "source": "SWR",
-      "date": "2026-12-26T10:10+01:00",
-      "teaser": "Zwei französische Maschinenbauer hauchen in Elchingen bei Ulm gebrauchten Kinderwagen neues Leben ein. Die alten Wagen kommen aus ganz Deutschland und Österreich."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.94,
-    "items": [
-     {
-      "title": "Kohlenmonoxid-Vergiftung: Frau bewusstlos in Badezimmer gefunden",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/stuttgart/goeppingen-grosseinsatz-kohlenmonoxid-vergiftung-100.html",
-      "source": "SWR",
-      "date": "2026-12-26T10:04+01:00",
-      "teaser": "Polizei und Rettungskräfte waren an Weihnachten in Göppingen gefordert: In einem Mehrfamilienhaus erleidet eine Frau eine CO-Vergiftung."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.94,
-    "items": [
-     {
-      "title": "Diese Weihnachtsmärkte in Baden-Württemberg haben auch nach Weihnachten noch geöffnet",
-      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/weihnachtsmaerkte-nach-weihnachten-noch-offen-uebersicht-100.html",
-      "source": "SWR",
-      "date": "2026-12-26T10:10+01:00",
-      "teaser": "Auch nach Weihnachten noch Lust auf Glühwein, Bratwurst und Co.? Einige Weihnachtsmärkte im Land haben auch nach den Feiertagen noch geöffnet - teilweise bis ins neue Jahr."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.79,
-    "items": [
-     {
-      "title": "Ayşe war obdachlos - heute hilft sie anderen",
-      "url": "https://www.zdfheute.de/video/panorama-obdachlosenhilfe-istanbul-100.html",
-      "source": "ZDF",
-      "date": "2026-12-26T08:22+01:00",
-      "teaser": "Ayşe Tükrükçü weiß selbst, wie es ist, auf Hilfe angewiesen zu sein. In ihrem Restaurant \"Hayata Sarıl\" in Istanbul bekommen obdachlose Menschen an sechs Tagen pro Woche Essen."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.76,
-    "items": [
-     {
-      "title": "Baden-Württemberg: Der Ehrgeiz war groß, der Spielraum nicht",
-      "url": "https://www.faz.net/aktuell/politik/inland/baden-wuerttemberg-gruene-und-cdu-streiten-ueber-klimaschutz-accg-201776767.html",
-      "source": "FAZ",
-      "date": "2026-12-26T06:57+00:00",
-      "teaser": "Baden-Württemberg könnte seine ehrgeizigen Klimaziele verfehlen. Der Verwaltungsgerichtshof fordert die Regierung zum Handeln auf. Die hofft auf einen anderen Ausweg."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.73,
-    "items": [
-     {
-      "title": "Wetter am zweiten Weihnachtstag: Mild und windig",
-      "url": "https://www.zdfheute.de/wissen/wetter-weihnachten-2026-mild-regen-100.html",
-      "source": "ZDF",
-      "date": "2026-12-26T07:36+01:00",
-      "teaser": "Weihnachten klingt mild aus, doch die warme Luft bleibt nicht lange. In der Nacht zum Sonntag zieht eine Kaltfront durch. Im Schwarzwald und an den Alpen wird es dann auch weiß."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.71,
-    "items": [
-     {
-      "title": "Künstliche Intelligenz: Wildberger warnt vor Abhängigkeit von USA und China",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html",
-      "source": "Tagesschau",
-      "date": "2026-12-26T07:21+01:00",
-      "teaser": "Bei KI-Entwicklung legen die USA und China ein hohes Tempo vor. Digitalminister Wildberger warnte aber davor, durch zu viel Regulierung die Entwicklung in Europa auszubremsen. Dann verliere man den Anschluss - und gefährde Jobs."
-     }
-    ]
-   }
-  ],
-  "Polen": [
-   {
-    "sourceCount": 2,
-    "score": 3.85,
-    "items": [
-     {
-      "title": "Pożar hali w Bochni opanowany. To jednak nie koniec akcji",
-      "url": "https://www.rp.pl/wypadki/art45683401-pozar-hali-w-bochni-opanowany-to-jednak-nie-koniec-akcji",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-26T09:04+01:00",
-      "teaser": "Straż pożarna dogasza pożar hali produkcyjno-magazynowej w Bochni (woj. małopolskie). Nie ma nowych zarzewi ognia. Strażacy wydobywają materiały z terenu zakładu – poinformował w sobotę rano PAP Paweł Opach z Państwowej Straży Pożarnej w Bochni."
-     },
-     {
-      "title": "Strażacy opanowali wielki pożar hali w Bochni",
-      "url": "https://wiadomosci.gazeta.pl/polska/7,198073,33194282,strazacy-opanowali-wielki-pozar-hali-w-bochni.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "source": "Gazeta Wyborcza",
-      "date": "2026-12-26T07:41+00:00",
-      "teaser": "Straż pożarna dogasza pożar hali produkcyjno-magazynowej w Bochni (Małopolskie). Nie ma nowych zarzewi ognia. Strażacy wydobywają materiały z terenu zakładu - poinformował w sobotę rano Paweł Opach z Państwowej Straży Pożarnej w Bochni."
-     }
-    ]
-   },
-   {
     "sourceCount": 1,
     "score": 1.99,
     "items": [
      {
-      "title": "Kim Dzong Un otworzył luksusowy ośrodek narciarski. Uwagę przyciągnęła jego córka",
-      "url": "https://www.rp.pl/biznes/art45683381-kim-dzong-un-otworzyl-luksusowy-osrodek-narciarski-uwage-przyciagnela-jego-corka",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-26T10:43+01:00",
-      "teaser": "Kim Dzong Un otworzył nowoczesny ośrodek narciarski w Korei Północnej. Gwiazdą uroczystości była jego nastoletnia córka, typowana na następczynię przywódcy. Nowa inwestycja ma przyciągnąć zagranicznych turystów, przede wszystkim z Chin i Rosji."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.99,
-    "items": [
-     {
-      "title": "Ile gotówki trzymać w domu? Eksperci wskazują konkretne kwoty",
-      "url": "https://pieniadze.rp.pl/oszczednosci/art45683231-ile-gotowki-trzymac-w-domu-eksperci-wskazuja-konkretne-kwoty",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-26T10:42+01:00",
-      "teaser": "Wystarczy 500 zł na osobę, a może lepiej odłożyć 2 tys. zł na rodzinę? Po cyberataku na Orlen i problemach z płatnościami temat gotówki w domu wraca z nową siłą. Zapytaliśmy ekspertów, ile pieniędzy warto mieć pod ręką na wypadek awarii."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.92,
-    "items": [
-     {
-      "title": "Korea Południowa rozpoczyna prace nad okrętem podwodnym z napędem jądrowym",
-      "url": "https://radar.rp.pl/przemysl-obronny/art45683451-korea-poludniowa-rozpoczyna-prace-nad-okretem-podwodnym-z-napedem-jadrowym",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-26T09:54+01:00",
-      "teaser": "Korea Południowa wkrótce rozpocznie budowę swojego pierwszego okrętu podwodnego z napędem atomowym – zapowiedział prezydent kraju Lee Jae-myung. Seul kontynuuje negocjacje ze Stanami Zjednoczonymi w sprawie dostaw paliwa jądrowego dla projektu."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.91,
-    "items": [
-     {
-      "title": "Mateusz Morawiecki, Jarosław Kaczyński, Marcin Kierwiński. Najwięksi przegrani 2026 roku",
-      "url": "https://www.rp.pl/polityka/art45672561-mateusz-morawiecki-jaroslaw-kaczynski-marcin-kierwinski-najwieksi-przegrani-2026-roku",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-26T09:49+01:00",
-      "teaser": "Polska prawica jest podzielona najmocniej od pierwszej połowy lat 90., ale i tak ma większe szanse na przejęcie władzy w 2027 r. niż obóz Donalda Tuska na jej utrzymanie. Najwięksi przegrani w 2026 roku w polskiej polityce, wymienieni poniżej, jesienią mogą triumfować, jeśli tylko będą potrafili się"
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.91,
-    "items": [
-     {
-      "title": "Aleksander Zieliński: Granice kulinarnych inspiracji",
-      "url": "https://www.rp.pl/rzecz-o-prawie/art45668141-aleksander-zielinski-granice-kulinarnych-inspiracji",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-26T09:43+01:00",
-      "teaser": "Spór wokół książki Michała Korkosza pokazuje, jak trudno oddzielić dozwoloną inspirację od naruszającego prawa autorskie wykorzystania cudzej twórczości."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.89,
-    "items": [
-     {
-      "title": "Samotne Boże Narodzenie. Jak wpływa na zdrowie i relacje z ludźmi?",
-      "url": "https://www.dw.com/pl/samotne-boże-narodzenie-jak-wpływa-na-zdrowie-i-relacje-z-ludźmi/a-80295114?maca=pol-rss-pol-all-1492-xml-mrss",
-      "source": "Deutsche Welle (Polen)",
-      "date": "2026-12-26T08:29+00:00",
-      "teaser": "Święta mogą szczególnie boleśnie przypominać o samotności. Badania pokazują jej związek z bólem fizycznym i nieufnością, a społeczne inicjatywy pomagają znaleźć towarzystwo. Problem dotyczy także młodych ludzi."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.88,
-    "items": [
-     {
-      "title": "Gucci zamyka sklepy, Dior traci obroty. Francuski luksus przeżywa kryzys",
-      "url": "https://www.rp.pl/spoleczenstwo/art44913291-gucci-zamyka-sklepy-dior-traci-obroty-francuski-luksus-przezywa-kryzys",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-26T09:22+01:00",
-      "teaser": "Paryż kontroluje aż 1/3 światowej sprzedaży luksusowych perfum, klejnotów, kreacji mody czy wyrobów skórzanych. Ale sprzedaż spada po części z powodu załamania obrazu kraju."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.88,
-    "items": [
-     {
-      "title": "Tysiące policjantów na drogach. W pierwszy dzień świąt zatrzymano 191 kierowców po alkoholu",
-      "url": "https://www.rp.pl/przestepczosc/art45683371-tysiace-policjantow-na-drogach-w-pierwszy-dzien-swiat-zatrzymano-191-kierowcow-po-alkoholu",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-26T09:21+01:00",
-      "teaser": "W pierwszy dzień świąt Bożego Narodzenia policjanci zatrzymali w całej Polsce 191 kierujących po alkoholu - wynika z policyjnych statystyk z ostatniej doby."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.86,
-    "items": [
-     {
-      "title": "Amerykański okręt wojenny u wybrzeży Kuby. Zauważyli go pasażerowie wycieczkowca",
-      "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33194275,amerykanski-okret-wojenny-u-wybrzezy-kuby-zauwazyli-go-pasazerowie.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
-      "source": "Gazeta Wyborcza",
-      "date": "2026-12-26T08:08+00:00",
-      "teaser": "Pasażerowie statku wycieczkowego zauważyli u wybrzeży Kuby amerykański okręt wojenny - donosi agencja Reutera. Na rządzonej przez komunistyczne władze wyspie narastają obawy przed możliwym amerykańskim atakiem militarnym."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.81,
-    "items": [
-     {
-      "title": "Koniec zawieszenia broni. Rosja wznowiła ostrzały, rakiety spadły na Kijów",
-      "url": "https://www.rp.pl/konflikty-zbrojne/art45683341-koniec-zawieszenia-broni-rosja-wznowila-ostrzaly-rakiety-spadly-na-kijow",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-26T08:36+01:00",
-      "teaser": "Po zakończeniu świątecznego rozejmu Rosjanie rozpoczęli ostrzał Ukrainy, zaatakowany został m.in. Kijów. Rosja z kolei poinformowała o zestrzeleniu kilkudziesięciu dronów."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.81,
-    "items": [
-     {
-      "title": "Najważniejsze orzeczenia wydane w 2026 r. w sprawach pracowniczych i ZUS",
-      "url": "https://pro.rp.pl/orzecznictwo/art45659491-najwazniejsze-orzeczenia-wydane-w-2026-r-w-sprawach-pracowniczych-i-zus",
-      "source": "Rzeczpospolita",
-      "date": "2026-12-26T08:35+01:00",
-      "teaser": "Orzecznictwo SN i TSUE obejmowało w 2026 r. granice uprawnień ZUS i obowiązki pracodawców, ochronę pracowników przed dyskryminacją oraz zasady zatrudniania w organizacjach religijnych i prawa cudzoziemców."
-     }
-    ]
-   }
-  ],
-  "Wirtschaft & Börse": [
-   {
-    "sourceCount": 2,
-    "score": 2.09,
-    "items": [
-     {
-      "title": "China: KfW-Chefvolkswirt fordert Importquoten und Zölle für die Volksrepublik",
-      "url": "https://www.spiegel.de/wirtschaft/china-kfw-chefvolkswirt-fordert-importquoten-und-zoelle-fuer-die-volksrepublik-a-88903e57-5ccb-4240-a076-26126db52233#ref=rss",
-      "source": "Spiegel",
-      "date": "2026-12-25T09:44+01:00",
-      "teaser": "Zölle oder Importquoten – die EU soll stärker gegen chinesische Waren zu Dumpingpreisen vorgehen, fordert der Chefvolkswirt der staatlichen Förderbank KfW. Europa müsse China auf Abstand halten."
-     },
-     {
-      "title": "Handelskonflikt mit China: KfW-Chefvolkswirt fordert härteres Vorgehen der EU gegen China",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/handelskonflikt-china-eu-dirk-schumacher-kfw-zoelle-gxe",
+      "title": "Flughafen München: Bundesinnenministerium bestätigt Abschiebung nach Syrien",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/rueckschiebung-syrien-flughafen-muenchen-mutter-kind-pro-asyl",
       "source": "Zeit",
-      "date": "2026-12-25T10:53+00:00",
-      "teaser": "China überschwemme den Weltmarkt mit seinen Produkten, sagt KfW-Chefvolkswirt Dirk Schumacher. Neben Zöllen sprach er sich für Importquoten auf chinesische Produkte aus."
+      "date": "2026-12-26T16:12+00:00",
+      "teaser": "Zwei Personen am Münchner Flughafen sind nach Syrien ausgewiesen worden, bestätigt das Bundesinnenministerium. Dabei dürfte es sich um eine Frau und ihre Tochter handeln."
      }
     ]
    },
@@ -662,24 +318,11 @@
     "score": 1.98,
     "items": [
      {
-      "title": "Schokolade: Und ab wann verzichten Sie auf Schokolade?",
-      "url": "https://www.zeit.de/2026/56/schokolade-preise-absatz-ritter-sport-lindt-milka-kakao",
-      "source": "Zeit",
-      "date": "2026-12-26T09:34+00:00",
-      "teaser": "Lindt, Ritter Sport und Milka haben die Preise so stark erhöht, dass viele Kunden nicht mehr mitmachen. Nun sollen Sonderangebote helfen. Dabei steht mehr auf dem Spiel."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.97,
-    "items": [
-     {
-      "title": "Standort: Lage in der Industrie spitzt sich zu – Produktion geht zurück",
-      "url": "https://www.handelsblatt.com/politik/deutschland/industrie-lage-spitzt-sich-zu-produktion-geht-zurueck/100280305.html",
-      "source": "Handelsblatt",
-      "date": "2026-12-26T09:25+00:00",
-      "teaser": "Zum fünften Mal in Folge sinkt die Produktion in der deutschen Industrie. Immer mehr Betriebe schließen und jetzt stellen sich große Fragen um den Produktionsstandort Deutschland."
+      "title": "Schlagzeilen",
+      "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+      "source": "ZDF",
+      "date": "2026-12-26T17:02+01:00",
+      "teaser": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker"
      }
     ]
    },
@@ -688,37 +331,202 @@
     "score": 1.96,
     "items": [
      {
-      "title": "Industrie: Industrieverband warnt vor Abwanderung von Produktion",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/industrie-krise-bdi-tanja-goenner-produktion-gxe",
-      "source": "Zeit",
-      "date": "2026-12-26T09:20+00:00",
-      "teaser": "»Einmal verlorene Produktion kommt nicht mehr zurück«: Der BDI sieht die deutsche Industrie in einer Existenzkrise. Die Produktion ging das fünfte Mal in Folge zurück."
+      "title": "Umgang mit Familien: Was kann ich den Kindern bringen?",
+      "url": "https://www.faz.net/aktuell/politik/inland/wie-die-politik-prokrastiniert-wenn-es-um-kinder-geht-accg-201759562.html",
+      "source": "FAZ",
+      "date": "2026-12-26T15:52+00:00",
+      "teaser": "An Weihnachten feiern wir das Kind in der Krippe. Unsere eigenen Kinder werden von Politik und Gesellschaft aber viel zu oft übersehen."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.93,
+    "score": 1.96,
     "items": [
      {
-      "title": "Versicherung: Zu knapp kalkuliert – Cyberversicherer müssen Preise erhöhen",
-      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-zu-knapp-kalkuliert-cyberversicherer-muessen-preise-erhoehen/100278511.html",
-      "source": "Handelsblatt (Finanzen)",
-      "date": "2026-12-26T09:01+00:00",
-      "teaser": "KI-gestützte Angriffe treiben die Schadenzahlen in die Höhe. Das trifft die Cyberversicherer nach jahrelangen Preisrückgängen. Munich Re sieht dennoch „riesiges Wachstumspotenzial“."
+      "title": "Deutschland Liveblog: Syrische Mutter und Tochter aus dem Münchner Transitbereich abgeschoben",
+      "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-syrerinnen-vom-muenchner-flughafen-abgeschoben-faz-110093143.html",
+      "source": "FAZ",
+      "date": "2026-12-26T15:47+00:00",
+      "teaser": "Nach sechs Wochen im Flughafen München sind Mutter und Tochter wohl in Damaskus gelandet +++ DGB-Chefin warnt vor chinesischen Dumpingprodukten +++ alle Entwicklungen im Liveblog"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.93,
+    "score": 1.96,
     "items": [
      {
-      "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
-      "url": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
-      "source": "The Guardian",
-      "date": "2026-12-26T09:00+00:00",
-      "teaser": "Crackdown closes loophole that allows companies with no UK licence to work with top-tier football clubs Unregulated gambling companies will be banned from sponsoring Premier League clubs as part of a government crackdown on “irresponsible and unaccountable” operators. The ban, which will take effect"
+      "title": "Arbeiten im Knast? Warum Tobias Justizvollzugsbeamter werden will",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/heilbronn/jva-schwaebisch-hall-azubis-ausbildung-viele-freie-stellen-im-gefaengnis-100.html",
+      "source": "SWR",
+      "date": "2026-12-26T16:49+01:00",
+      "teaser": "Tobias Lebusga ist Anwärter in der JVA in Schwäbisch Hall. Der 32-Jährige hat dafür spät die Branche gewechselt. Viele Stellen bleiben dort aber unbesetzt."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.95,
+    "items": [
+     {
+      "title": "Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
+      "source": "Tagesschau",
+      "date": "2026-12-26T16:45+01:00",
+      "teaser": "Wochenlang hat eine Syrerin mit ihrem Kind dafür gekämpft, zu ihrem Ehemann nach Deutschland einzureisen - vergeblich. Die Bundespolizei hat die beiden in einen Flieger nach Damaskus gesetzt."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.91,
+    "items": [
+     {
+      "title": "Parfüm: Wie kommt der Duft in den Flakon?",
+      "url": "https://www.zdfheute.de/wissen/parfuem-duft-flakon-100.html",
+      "source": "ZDF",
+      "date": "2026-12-26T16:16+01:00",
+      "teaser": "Bei einem Parfüm ist der Duft entscheidend. Aus welchen Bestandteilen genau er besteht, ist ein streng gehütetes Geheimnis von Marken, Parfümeuren und Duftstoffherstellern."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.87,
+    "items": [
+     {
+      "title": "Waldhof Mannheim hat neuen Cheftrainer: Kai Herdling übernimmt",
+      "url": "https://www.swr.de/sport/fussball/waldhof-mannheim-kai-herdling-neuer-cheftrainer-100.html",
+      "source": "SWR",
+      "date": "2026-12-26T15:47+01:00",
+      "teaser": "Drittligist Waldhof Mannheim hat eine Lösung für die vakante Position des Cheftrainers gefunden: Kai Herdling soll bis zum Saisonende die Profimannschaft des SVW trainieren."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.81,
+    "items": [
+     {
+      "title": "Nach Unfall: Zugverkehr auf der Ammertalbahn früher als erwartet aufgenommen",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/tuebingen/stoerung-zugausfaelle-ammertalbahn-behoben-100.html",
+      "source": "SWR",
+      "date": "2026-12-26T15:02+01:00",
+      "teaser": "Ein betrunkener Autofahrer beschädigte bei Tübingen die Oberleitung der Ammertalbahn. Der Zugverkehr läuft schrittweise wieder an."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.81,
+    "items": [
+     {
+      "title": "Donautalbahn: Stundenlange Streckensperrung wegen Wohnhausbrand",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/ulm/brand-an-bahnstrecke-untermarchtal-100.html",
+      "source": "SWR",
+      "date": "2026-12-26T14:59+01:00",
+      "teaser": "Ein Wohnhausbrand in Untermarchtal hat den Zugverkehr auf der Donautalbahn am Samstag stundenlang lahmgelegt. Warum das Feuer ausbrach, ist unklar. Verletzt wurde niemand."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.79,
+    "items": [
+     {
+      "title": "Schneemassen sorgen in Österreich für Probleme",
+      "url": "https://www.zdfheute.de/video/panorama-oesterreich-tirol-lawinen-100.html",
+      "source": "ZDF",
+      "date": "2026-12-26T14:51+01:00",
+      "teaser": "Schneemassen und Lawinengefahr sorgen in Österreich für Straßensperrungen. Ein Ort in Tirol ist von der Außenwelt abgeschnitten und derzeit nicht erreichbar."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.75,
+    "items": [
+     {
+      "title": "Hendrik Wüst: Wer dem Schattenkanzler aus NRW den Weg nach oben ebnet",
+      "url": "https://www.spiegel.de/politik/deutschland/hendrik-wuest-wer-dem-schattenkanzler-aus-nrw-den-weg-nach-oben-ebnet-a-48e3625e-55bf-44de-aeb7-15fd07971598#ref=rss",
+      "source": "Spiegel",
+      "date": "2026-12-26T14:21+01:00",
+      "teaser": "Hendrik Wüst gibt den unaufgeregten Landesvater. Das funktioniert, weil ihm ein Team alter Vertrauter Hindernisse aus dem Weg räumt – und ihn für höhere Aufgaben in Stellung bringt."
+     }
+    ]
+   }
+  ],
+  "Polen": [
+   {
+    "sourceCount": 2,
+    "score": 3.56,
+    "items": [
+     {
+      "title": "Koniec 48-godzinnego świątecznego zawieszeni broni. Rosjanie zaatakowali Kijów. Co najmniej 11 osób rannych",
+      "url": "https://wiadomosci.gazeta.pl/swiat/7,198077,33194260,koniec-48-godzinnego-swiatecznego-zawieszeni-broni-rosjanie.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "source": "Gazeta Wyborcza",
+      "date": "2026-12-26T07:06+00:00",
+      "teaser": "W nocy z 25 na 26 grudnia rosyjskie rakiety balistyczne uderzyły w Kijów. Według ukraińskich władz rannych zostało 11 osób. Część miasta została pozbawiona dostaw wody."
+     },
+     {
+      "title": "Koniec świątecznego zawieszenia broni. Rosja zaatakowała Kijów",
+      "url": "https://www.dw.com/pl/koniec-świątecznego-zawieszenia-broni-rosja-zaatakowała-kijów/a-80297673?maca=pol-rss-pol-all-1492-xml-mrss",
+      "source": "Deutsche Welle (Polen)",
+      "date": "2026-12-26T11:04+00:00",
+      "teaser": "Zaraz po wygaśnięciu dwudniowego zawieszenia broni w Ukrainie rosyjskie rakiety i drony znów spadły na Kijów i inne ukraińskie miasta."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 2.0,
+    "items": [
+     {
+      "title": "Włochy chcą przyznać pszczołom prawa. Pierwsza taka inicjatywa w Europie",
+      "url": "https://www.rp.pl/spoleczenstwo/art45684101-wlochy-chca-przyznac-pszczolom-prawa-pierwsza-taka-inicjatywa-w-europie",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-26T17:16+01:00",
+      "teaser": "Włoska gmina Sant’Angelo Limosano chce uznać pszczoły za istoty czujące i objąć je szczególną ochroną prawną. Inicjatywa, która narodziła się w Peru, może zapoczątkować zmiany w podejściu do ochrony tych owadów w całej Europie."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.96,
+    "items": [
+     {
+      "title": "Sztuka od kuchni. Przepisy Deptuły kuszą jak kolejne martwe natury",
+      "url": "https://www.rp.pl/plus-minus/art45682321-sztuka-od-kuchni-przepisy-deptuly-kusza-jak-kolejne-martwe-natury",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-26T16:47+01:00",
+      "teaser": "„Wilanów. Galeria smaków” to opowieść, która zachęca do uważnego przyjrzenia się rzeczom z pozoru nieważnym, nabierającym nieoczekiwanego smaku."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.95,
+    "items": [
+     {
+      "title": "Europejskie nawozy nad przepaścią. Podwójny kryzys, widmo bankructw",
+      "url": "https://www.rp.pl/rolnictwo/art45675221-europejskie-nawozy-nad-przepascia-podwojny-kryzys-widmo-bankructw",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-26T16:44+01:00",
+      "teaser": "Ceny nawozów rosną z miesiąca na miesiąc. CBAM i sankcje na Rosję i Białoruś wstrzymały import, a o kryzysie unijnych nawozów pisze nawet „Financial Times”. Rolnicy odkładają zakupy na wiosnę, a Grupa Azoty ostrzega przed kumulacją popytu."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.91,
+    "items": [
+     {
+      "title": "Wołodymyr Zełenski ostrzega: Rosjanie planuje atak, to upokarzanie Amerykanów",
+      "url": "https://www.rp.pl/konflikty-zbrojne/art45684071-wolodymyr-zelenski-ostrzega-rosjanie-planuje-atak-to-upokarzanie-amerykanow",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-26T16:12+01:00",
+      "teaser": "Przed Nowym Rokiem Rosja może przeprowadzić zmasowany atak powietrzny na Ukrainę - oświadczył prezydent Ukrainy, Wołodymyr Zełenski, powołując się na ustalenia ukraińskiego wywiadu wojskowego."
      }
     ]
    },
@@ -727,11 +535,50 @@
     "score": 1.9,
     "items": [
      {
-      "title": "Soziale Medien: „Die Dauer allein definiert keine Sucht“",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/soziale-medien-wann-wird-nutzung-zur-sucht-accg-201760376.html",
-      "source": "FAZ",
-      "date": "2026-12-26T08:39+00:00",
-      "teaser": "Von sozialen Medien sind viele Menschen überfordert. Eine Psychologin erklärt, was man selbst dagegen tun kann und wann professionelle Hilfe notwendig ist."
+      "title": "Będą gasić konflikty w sieci. Policja ma pracę dla młodzieży od 12 do 15 roku życia",
+      "url": "https://www.rp.pl/media/art45684031-beda-gasic-konflikty-w-sieci-policja-ma-prace-dla-mlodziezy-od-12-do-15-roku-zycia",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-26T16:08+01:00",
+      "teaser": "Policja w Wielkiej Brytanii chce zatrudnić młodzież w wieku 12–15 lat do wykrywania i łagodzenia internetowych sporów. Specjalnie przeszkoleni nastolatkowie mają reagować na zaostrzające się spory, zanim przerodzą się one w przemoc w świecie rzeczywistym."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.9,
+    "items": [
+     {
+      "title": "Wielki pożar hali w Bochni. \"Straty są potężne\". Firma liczy na pomoc rządu",
+      "url": "https://wiadomosci.gazeta.pl/polska/7,198073,33194449,wielki-pozar-hali-w-bochni-straty-sa-potezne-firma-liczy.html?utm_source=RSS&utm_medium=RSS&utm_campaign=10199882",
+      "source": "Gazeta Wyborcza",
+      "date": "2026-12-26T15:07+00:00",
+      "teaser": "Strażacy opanowali już pożar w hali produkcyjno-magazynowej firmy przetwórstwa rybnego Contimax. Ogień objął ponad połowę zabudowań na terenie obiektu. Przedsiębiorstwo, do którego należała hala, zapewniło, że zadba w tej trudnej sytuacji o swoich pracowników."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.88,
+    "items": [
+     {
+      "title": "Bogactwo prostoty. Tak Franciszek zaprosił zwierzęta do bożonarodzeniowej szopki",
+      "url": "https://www.rp.pl/plus-minus/art45682311-bogactwo-prostoty-tak-franciszek-zaprosil-zwierzeta-do-bozonarodzeniowej-szopki",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-26T15:51+01:00",
+      "teaser": "Dziś, wobec kryzysu sztuki religijnej, wyraźnie widać jak trudno obrazować myśl teologiczną, czy raczej przeżywanie wiary, wyjść poza opowieść i przedstawianie faktów w przestrzeń symboliczną."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.88,
+    "items": [
+     {
+      "title": "Uczestniczka Powstania Warszawskiego: Martwię się, czy uratujemy kulturę",
+      "url": "https://historia.rp.pl/historia-polski/art45683191-uczestniczka-powstania-warszawskiego-martwie-sie-czy-uratujemy-kulture",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-26T15:50+01:00",
+      "teaser": "Zastanawiam się – choć to straszne, co powiem – czy to, co dziś oglądamy, jest kulturą, bo w telewizji sporo jest amatorszczyzny. Do dziś śpiewa się piosenki z Opola sprzed pół wieku – mówi Danuta Dworakowska, ps. Lena, pianistka i uczestniczka Powstania Warszawskiego."
      }
     ]
    },
@@ -740,11 +587,11 @@
     "score": 1.86,
     "items": [
      {
-      "title": "Miniaturhäuser: Da baut sich was zusammen",
-      "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/book-nooks-warum-die-generation-miete-im-kleinen-baut-accg-201795065.html",
-      "source": "FAZ",
-      "date": "2026-12-26T08:11+00:00",
-      "teaser": "Gartenzimmer und Küchen zum Zusammenkleben, viktorianische Wohnszenen in XXS – vor allem junge Erwachsene begeistern sich für Miniaturhäuser. Erfüllt sich da eine Generation mangels Alternativen ihren Wohntraum im Bücherregal?"
+      "title": "Zabrać biednym, dać wojskowym. Kreml zmienia zasady pomocy socjalnej",
+      "url": "https://www.rp.pl/gospodarka/art45683831-zabrac-biednym-dac-wojskowym-kreml-zmienia-zasady-pomocy-socjalnej",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-26T15:41+01:00",
+      "teaser": "Rosyjskie władze zmniejszyły o jedną trzecią federalne finansowanie programu walki z ubóstwem w Rosji. Regiony, którym już Kreml obciął dofinansowanie, mają pomagać biednym z własnych dochodów."
      }
     ]
    },
@@ -753,11 +600,11 @@
     "score": 1.86,
     "items": [
      {
-      "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
-      "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
-      "source": "The Guardian",
-      "date": "2026-12-26T08:08+00:00",
-      "teaser": "Unsolved theft in Tuscany worth €5m and two smaller raids in Piedmont show how wine is becoming as appealing to criminals as art In the cavernous underground cellar of the Marchesi Antinori wine estate, carved into a hillside in Bargino, a hamlet in Tuscany, are row upon row of oak barrels, their co"
+      "title": "Dramat uchodźców w Jemenie. Huti zaatakowali szkołę, w której chronili się ludzie",
+      "url": "https://www.rp.pl/konflikty-zbrojne/art45683961-dramat-uchodzcow-w-jemenie-huti-zaatakowali-szkole-w-ktorej-chronili-sie-ludzie",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-26T15:35+01:00",
+      "teaser": "Siedmioro cywilów zginęło, a 60 zostało rannych w ataku drona rebeliantów Huti na szkołę w jemeńskim mieście Ta’izz – poinformował rzecznik sił wiernych uznawanemu przez społeczność międzynarodową rządowi Jemenu."
      }
     ]
    },
@@ -766,24 +613,78 @@
     "score": 1.85,
     "items": [
      {
-      "title": "Interview: Metzler-Chef Gerhard Wiesheu: „Wir brauchen noch härtere Rentenreformen“",
-      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/privatbank-metzler-chef-gerhard-wiesheu-ich-sehe-keine-apokalypse/100274007.html",
-      "source": "Handelsblatt",
-      "date": "2026-12-26T08:01+00:00",
-      "teaser": "Der Chef der Frankfurter Privatbank hofft, dass die deutsche Wirtschaft 2026 den Durchbruch geschafft hat. Als größtes Risiko für die Börsen nennt er die ausufernde Staatsverschuldung."
+      "title": "„Piąta kolumna Putina”. Ambasador Ukrainy uderza w niemiecką AfD",
+      "url": "https://www.rp.pl/polityka/art45683931-piata-kolumna-putina-ambasador-ukrainy-uderza-w-niemiecka-afd",
+      "source": "Rzeczpospolita",
+      "date": "2026-12-26T15:31+01:00",
+      "teaser": "Ambasador Ukrainy przy ONZ Andrij Melnyk oskarżył Alternatywę dla Niemiec (AfD) o działanie na rzecz strategicznych interesów Kremla. Zdaniem dyplomaty Rosja odegrała istotną rolę w umocnieniu skrajnie prawicowego ugrupowania."
+     }
+    ]
+   }
+  ],
+  "Wirtschaft & Börse": [
+   {
+    "sourceCount": 1,
+    "score": 1.97,
+    "items": [
+     {
+      "title": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
+      "url": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
+      "source": "The Guardian",
+      "date": "2026-12-26T16:00+00:00",
+      "teaser": "From health to homelessness, vicious trade permeates so many parts of society – and risks undermining Burnham’s 10-year plan Successive governments have run scared of tackling Britain’s drug epidemic, and it’s harming the economy. Drug dealing may be a profitable subject for TV drama, but in every o"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.85,
+    "score": 1.93,
     "items": [
      {
-      "title": "From AI crash to El Niño: five threats to the global economy in 2027",
-      "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+      "title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas.",
+      "url": "https://www.nytimes.com/2026/12/25/business/ai-agent-christmas-shopping.html",
+      "source": "New York Times",
+      "date": "2026-12-26T15:30+00:00",
+      "teaser": "From creative gift ideas to perfectly timed deliveries, it got many things right. But even the agent, from the start-up Instinct, recommends keeping credit card details to yourself."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.91,
+    "items": [
+     {
+      "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
+      "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
       "source": "The Guardian",
-      "date": "2026-12-26T08:00+00:00",
-      "teaser": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can c"
+      "date": "2026-12-26T15:15+00:00",
+      "teaser": "Home Builders Federation says 90% of members experienced problems with water connections over past three years Delays to water infrastructure upgrades are holding up 67,000 new homes in England and Wales, a survey of homebuilders has found. The Home Builders Federation (HBF) said 90% of its members "
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.89,
+    "items": [
+     {
+      "title": "Börse: Warum Strategen auch 2027 auf Japan setzen",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/anleger-tipp-warum-japans-boerse-2027-wieder-top-sein-koennte-auch-wegen-ki/100274829.html",
+      "source": "Handelsblatt (Finanzen)",
+      "date": "2026-12-26T15:00+00:00",
+      "teaser": "Die KI-Euphorie ist verflogen, doch Japans Börse bleibt der heimliche Gewinner des Jahres. Drei Risiken könnten das Bild 2027 trüben. Dennoch erwarten Strategen neue Höchststände."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.89,
+    "items": [
+     {
+      "title": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
+      "url": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
+      "source": "The Guardian",
+      "date": "2026-12-26T15:00+00:00",
+      "teaser": "Brands are turning to older digital creators as they realise the spending power of the women they reach Online influencing is not only a young person’s game as fashion and beauty brands increasingly turn to older women to promote their products thanks to their huge numbers of followers on social med"
      }
     ]
    },
@@ -792,11 +693,89 @@
     "score": 1.83,
     "items": [
      {
-      "title": "Morning Briefing Plus: Geschichten, die noch niemand erzählt hat – eine Bilanz in Storys",
-      "url": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-plus-geschichten-die-noch-niemand-erzaehlt-hat-eine-bilanz-in-storys/100279439.html",
+      "title": "+++ Nahost-Konflikt +++: Irak versetzt Sicherheits- und Streitkräfte in höchste Alarmbereitschaft",
+      "url": "https://www.handelsblatt.com/politik/international/nahost-konflikt-irak-versetzt-streitkraefte-in-hoechste-alarmbereitschaft/100136895.html",
       "source": "Handelsblatt",
-      "date": "2026-12-26T07:47+00:00",
-      "teaser": "Das Handelsblatt hat auch in diesem Jahr viele exklusive Recherchen veröffentlicht. Dazu gab es den Bauplan für ein neues Wirtschaftswunder, drei Podcast-Premieren und ein eigenes Agentensystem."
+      "date": "2026-12-26T14:16+00:00",
+      "teaser": "Miliz Kataib Hisbollah warnt Anwohner nahe US-Botschaft in Bagdad +++ Irakische Miliz reklamiert Angriff auf Kuwait für sich +++ Iran meldet erneute Explosionen an Tankern +++ Der Newsblog."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.81,
+    "items": [
+     {
+      "title": "Silberpreis: Schafft Silber das Comeback nach dem Crash?",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/silberpreis-schafft-silber-das-comeback-nach-dem-crash/100273680.html",
+      "source": "Handelsblatt (Finanzen)",
+      "date": "2026-12-26T14:00+00:00",
+      "teaser": "Der Silberpreis ist 2026 um mehr als 40 Prozent gesunken und damit noch deutlicher als Gold. Dafür gibt es mehrere Gründe. Sie entscheiden auch darüber, wie es im neuen Jahr weitergeht."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.81,
+    "items": [
+     {
+      "title": "Global real house prices suffer longest losing streak since 2008",
+      "url": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "date": "2026-12-26T14:00+00:00",
+      "teaser": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.79,
+    "items": [
+     {
+      "title": "Boxing Day sales off to steady start, early data suggests",
+      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-26T13:45+00:00",
+      "teaser": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.77,
+    "items": [
+     {
+      "title": "Kinderwunsch: »Im ersten Lebensjahr haben wir 15.000 Euro Erspartes aufgebraucht«",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/kinderwunsch-geburtenrate-familie-finanzen-moeglichkeiten",
+      "source": "Zeit",
+      "date": "2026-12-26T13:31+00:00",
+      "teaser": "Sie wünschen sich ein zweites Kind – aber können es sich nicht leisten. Trotz gut bezahlter Jobs. Wie kann das sein? Zwei Familien erzählen."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.76,
+    "items": [
+     {
+      "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
+      "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+      "source": "Financial Times",
+      "date": "2026-12-26T13:23+00:00",
+      "teaser": "At least one person killed and 13 injured as parts of Kyiv were left without power and water"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.72,
+    "items": [
+     {
+      "title": "‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany",
+      "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+      "source": "The Guardian",
+      "date": "2026-12-26T13:00+00:00",
+      "teaser": "German car industry struggles amid fierce Chinese competition, with workers saying Europe has shot itself in the foot “Shattering for the whole city.” Cologne’s lord mayor, Torsten Burmester, summed up the mood bluntly on hearing that the US car manufacturer Ford was to halt all vehicle production a"
      }
     ]
    }
@@ -804,49 +783,96 @@
   "Sport": [
    {
     "sourceCount": 1,
-    "score": 7.46,
+    "score": 7.79,
     "favorite": true,
     "items": [
      {
-      "title": "El último 8 se lo llevó el Huesca",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/barca-goles/20261226/1004266427/ultimo-8-llevo-huesca.html",
+      "title": "Antonio Pérez, tras ser nombrado Mejor jugador del Mundo: \"Quiero la Champions con el Barça\"",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261226/1004266960/antonio-perez-nombrado-mejor-jugador-mundo-quiero-champions-barca.html",
       "source": "Mundo Deportivo (Barça)",
-      "date": "2026-12-26T04:20+01:00",
-      "teaser": "En la larga historia del Barça se contabilizan hasta 39 partidos oficiales en los que el equipo blaugrana marcó 8 goles: desde el 1 de enero de 1902 al Universitari en la Copa Macaya (8-0), hasta el último, el 2 de septiembre de 2018 al Huesca en la Liga (8-2), y eso que fueron los aragoneses los qu"
+      "date": "2026-12-26T14:47+01:00",
+      "teaser": "Antonio Pérez es el jugador del momento del fútbol sala. El cierre del FC Barcelona fue condecorado a inicios de mes como el Mejor jugador del Mundo en la Gala Mundo do futsal celebrada en Foz do Iguaçu (Brasil), convirtiéndose en el primer español que logra el título. El jienense atendió a RTVE par"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 6.64,
+    "score": 7.72,
     "favorite": true,
     "items": [
      {
-      "title": "Lamine Yamal, estrella en el combate de boxeo de Jake Paul",
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261225/1004266815/lamine-yamal-estrella-combate-boxeo-jake-paul.html",
+      "title": "Marotta reitera los contactos culés por Lautaro: \"El Barça fue respetuoso\"",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261226/1004266949/marotta-reitera-contactos-cules-lautaro-barca-respetuoso.html",
       "source": "Mundo Deportivo (Barça)",
-      "date": "2026-12-25T18:33+01:00",
-      "teaser": "Lamine Yamal está disfrutando de sus vacaciones en Dubai y aprovechó para acudir con su pareja Inés García al Coca-Cola Arena, donde vio en directo la pelea de boxeo entre Jake Paul y Cedric Doumbé . El '10' del Barça fue uno de los famosos que no se quiso perder la velada y tuvo un protagonismo des"
+      "date": "2026-12-26T13:58+01:00",
+      "teaser": "\"Queríamos a Lautaro pero respeto a Marotta \" dijo el propio Joan Laporta el pasado septiembre en el marco de la 33ª Asamblea de la European Football Clubs (EFC) en Copenhague. El presidente azulgrana confirmó que el Barça se movió para fichar al delantero argentino después de que el Atlético de Mad"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 6.54,
+    "score": 7.6899999999999995,
     "favorite": true,
     "items": [
      {
-      "title": "Flick setzt Priorität: \"Wenn ich mich für einen Titel entscheiden muss ...\"",
-      "url": "https://www.kicker.de/flick-setzt-prioritaet-wenn-ich-mich-fuer-einen-titel-entscheiden-muss-1284147/artikel#omrss",
-      "source": "kicker",
-      "date": "2026-12-25T16:18+00:00",
-      "teaser": "Der FC Barcelona kann in der laufenden Saison noch vier Titel gewinnen. In einem Interview hat Chefcoach Hansi Flick nun verraten, auf welchem die Priorität liegt."
+      "title": "Balde y Roony, de vacaciones en Dubái entre leones y chimpancés",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261226/1004266938/balde-roony-vacaciones-dubai-chimpances.html",
+      "source": "Mundo Deportivo (Barça)",
+      "date": "2026-12-26T13:36+01:00",
+      "teaser": "Cada uno disfruta del tiempo libre a su forma. Los jugadores del FC Barcelona desde el pasado día 20. Flick dio vacaciones a los futbolistas hasta el próximo 29, que están citados para volver en la tradicional sesión de entrenamiento abierta al público, cuando arrancará la preparación para el derbi "
+     }
+    ]
+   },
+   {
+    "sourceCount": 3,
+    "score": 5.94,
+    "items": [
+     {
+      "title": "Premier League: Slapstick-Eigentor verdirbt Leeds United den Boxing Day",
+      "url": "https://www.faz.net/aktuell/sport/fussball/ilia-gruev-mit-eigentor-am-boxing-day-bei-leeds-united-gegen-aston-villa-accg-201806341.html",
+      "source": "FAZ",
+      "date": "2026-12-26T15:35+00:00",
+      "teaser": "Alle Augen gehen am zweiten Weihnachtstag traditionell zum Fußball nach England. Sie sehen zu Beginn des Boxing Day ein Kuriosum: Ilia Gruev von Leeds United trifft auf besondere Art ins eigene Tor."
+     },
+     {
+      "title": "\"Boxing Day\" - Premier League wieder mit vollem Programm",
+      "url": "https://www.sportschau.de/fussball/premier-league/premier-league-2026-wieder-mit-vollem-weihnachtsprogramm,premier-league-boxing-day-100.html",
+      "source": "Sportschau",
+      "date": "2026-12-25T09:52+01:00",
+      "teaser": "2025 gab es nur ein Spiel am zweiten Weihnachtstag in der Premier League - 2026 finden sieben Partien am \"Boxing Day\" statt. Die TV-Verträge sorgen für die Unterschiede."
+     },
+     {
+      "title": "How to follow the Premier League on the BBC this weekend",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-26T08:39+00:00",
+      "teaser": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC."
      }
     ]
    },
    {
     "sourceCount": 2,
-    "score": 3.93,
+    "score": 3.97,
+    "items": [
+     {
+      "title": "Hull City v Liverpool: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live",
+      "source": "The Guardian",
+      "date": "2026-12-26T16:00+00:00",
+      "teaser": "⚽️ Updates from the 5.30pm (GMT) Boxing Day match ⚽️ Live scores | Premier League table | Top scorers Season’s greetings, soccer fans, and welcome to live coverage of Hull City v Liverpool at the MKM Stadium. Hull find themselves cut adrift at Christmas – but only of the table that shows average pos"
+     },
+     {
+      "title": "Ab 18.30 Uhr live - Liverpool zu Gast bei Hull City",
+      "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153643/hull-city_liverpool-fc/liveticker",
+      "source": "Sportschau (alle Sportarten)",
+      "date": "2026-12-26T16:59+01:00",
+      "teaser": "Am Boxing Day der Premier League trifft der FC Liverpool um Florian Wirtz auf Aufsteiger Hull City. Wer setzt sich durch?"
+     }
+    ]
+   },
+   {
+    "sourceCount": 2,
+    "score": 3.39,
     "items": [
      {
       "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
@@ -865,35 +891,54 @@
     ]
    },
    {
-    "sourceCount": 2,
-    "score": 3.9,
+    "sourceCount": 1,
+    "score": 2.0,
     "items": [
      {
-      "title": "\"Boxing Day\" - Premier League wieder mit vollem Programm",
-      "url": "https://www.sportschau.de/fussball/premier-league/premier-league-2026-wieder-mit-vollem-weihnachtsprogramm,premier-league-boxing-day-100.html",
-      "source": "Sportschau",
-      "date": "2026-12-25T09:52+01:00",
-      "teaser": "2025 gab es nur ein Spiel am zweiten Weihnachtstag in der Premier League - 2026 finden sieben Partien am \"Boxing Day\" statt. Die TV-Verträge sorgen für die Unterschiede."
-     },
-     {
-      "title": "How to follow the Premier League on the BBC this weekend",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-26T08:39+00:00",
-      "teaser": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC."
+      "title": "Boxing Day live - Brighton deklassiert Fulham",
+      "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153640/fulham-fc_brighton--hove-albion/liveticker",
+      "source": "Sportschau (alle Sportarten)",
+      "date": "2026-12-26T17:18+01:00",
+      "teaser": "In England wird traditionell am 2. Weihnachtsfeiertag gespielt. Unter anderem im Einsatz: Der Tabellenzweite Brighton & Hove Albion."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.99,
+    "score": 2.0,
     "items": [
      {
-      "title": "Boxing Day buildup, Roberto Fernández hints at Premier League move – matchday live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
+      "title": "Ab 21 Uhr live - Manchester City in Newcastle gefordert",
+      "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153652/newcastle-united_manchester-city/liveticker",
+      "source": "Sportschau (alle Sportarten)",
+      "date": "2026-12-26T17:18+01:00",
+      "teaser": "Am Boxing Day der Premier League trifft Manchester City auf Newcastle United. Können die Citizens im Meisterschaftskampf mit dem FC Arsenal vorlegen?"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.98,
+    "items": [
+     {
+      "title": "Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
       "source": "The Guardian",
-      "date": "2026-12-26T09:42+00:00",
-      "teaser": "⚽️ Aston Villa v Leeds kicks off top-flight programme ⚽️ Live scores | Premier League table | Top scorers | Mail us The January transfer window is just days away now and United are one of the teams expected to do significant business. It could be make or break for Mauricio Pochettino’s men if they d"
+      "date": "2026-12-26T16:05+00:00",
+      "teaser": "⚽️ Updates from Premier League, EFL and beyond ⚽️ Live scores | Premier League table | Top scorers ⚽️ Share your festive thoughts with Will via email The Championship early kick-offs are into injury time. Can Boro and Burnley salvage something? Sorry Burnley fans, but the glimmer of hope has already"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.98,
+    "items": [
+     {
+      "title": "NBA: LeBron James und Bronny James erleben einmaligen Moment",
+      "url": "https://www.sportschau.de/basketball/nba/einmaliger-moment-fuer-familie-james-und-die-nba,lebron-bronny-james-duell-100.html",
+      "source": "Sportschau (alle Sportarten)",
+      "date": "2026-12-26T17:04+01:00",
+      "teaser": "Zwei Weihnachtsrekorde, vor allem aber ein Moment für die Ewigkeit: Das gab es für Basketball-Superstar am amerikanischen Weihnachtsabend in der NBA."
      }
     ]
    },
@@ -902,76 +947,24 @@
     "score": 1.97,
     "items": [
      {
-      "title": "Angriff auf die Meisterschaft: Ristic übernimmt Heilbronn-Freiberg",
-      "url": "https://www.kicker.de/angriff-auf-die-meisterschaft-ristic-uebernimmt-heilbronn-freiberg-1284204/artikel#omrss",
-      "source": "kicker",
-      "date": "2026-12-26T09:28+00:00",
-      "teaser": "Die Nachfolge von Kushtrim Lushtaku ist geklärt: Regionalligist SGV Heilbronn-Freiberg setzt im Meisterrennen auf Sreto Ristic. Der frühere Bundesliga-Profi übernimmt zur Wintervorbereitung - und startet direkt mit einer kniffligen Mission."
+      "title": "Best of 2026: FC Bayern München mit kuriosem Keeper-Problem: Leon Klanac, der Fast-Profi",
+      "url": "https://www.11freunde.de/international/champions-league/der-fc-bayern-muenchen-und-das-kuriose-keeper-problem-leon-der-fast-profi-a-b469b9e8-acb4-4074-b2a9-8c3be3891b2e#ref=rss",
+      "source": "11 Freunde",
+      "date": "2026-12-26T17:00+01:00",
+      "teaser": "Weil beim FC Bayern alle drei Torhüter angeschlagen waren, hätte in der Champions League die große Stunde von U23-Stammkeeper Leon Klanac schlagen können. Bloß: Klanac war selbst verletzt. Was für ein Pechvogel."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.9,
+    "score": 1.97,
     "items": [
      {
-      "title": "Celtic keen on Gannon-Doak loan return - gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cv6223n5d8lyo?at_medium=RSS&at_campaign=rss",
+      "title": "Pochettino wants Man Utd players to ignore transfer rumours",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "date": "2026-12-26T08:39+00:00",
-      "teaser": "Celtic keen on temporary deal for Scotland winger and expected to bid for France-based midfielder..."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.88,
-    "items": [
-     {
-      "title": "Boxing Day: „Hürzeler hat seinen Weihnachtsfluch überwunden“",
-      "url": "https://www.faz.net/aktuell/sport/fussball/fabian-huerzeler-und-brighton-hove-albion-am-boxing-day-in-premier-league-accg-201804093.html",
-      "source": "FAZ",
-      "date": "2026-12-26T08:26+00:00",
-      "teaser": "Arsenal, Manchester City, Liverpool – und Brighton! Der kleine Klub aus dem Süden Englands mischt in der Premier League ganz oben mit. Das liegt nicht zuletzt am deutschen Trainer Fabian Hürzeler."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.88,
-    "items": [
-     {
-      "title": "Why Donnarumma is struggling - and what Man City should do",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-26T08:28+00:00",
-      "teaser": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.88,
-    "items": [
-     {
-      "title": "'Now it looks a bit spicy' - Hart on keepers, tears and trophies",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmdx1w7r5p7wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-26T08:27+00:00",
-      "teaser": "Joe Hart has seen and done it all, winning trophies in England and Scotland and representing his country at major tournaments. He tells Kelly Somers about his highs and lows."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.72,
-    "items": [
-     {
-      "title": "Who am I? Plus today's other quizzes",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-26T06:27+00:00",
-      "teaser": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+      "date": "2026-12-26T15:56+00:00",
+      "teaser": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures."
      }
     ]
    }
@@ -979,14 +972,27 @@
   "Tech & KI": [
    {
     "sourceCount": 1,
-    "score": 1.98,
+    "score": 2.0,
     "items": [
      {
-      "title": "Speichermedien: Neuer Windows-Treiber soll SSDs schneller machen",
-      "url": "https://www.golem.de/news/speichermedien-neuer-windows-treiber-soll-ssds-schneller-machen-2612-216733.html",
+      "title": "Datenpanne: Newsletter-Versender CleverReach gehackt",
+      "url": "https://www.golem.de/news/datenpanne-newsletter-versender-cleverreach-gehackt-2612-216737.html",
       "source": "Golem",
-      "date": "2026-12-26T10:39+01:00",
-      "teaser": "Ein nativer NVMe-Treiber beschleunigt zufällige Lesezugriffe unter Windows Server um bis zu 65 Prozent - und ist auch für Windows 11 geplant. ( Windows 11 , Microsoft )"
+      "date": "2026-12-26T17:16+01:00",
+      "teaser": "Dritte haben kurzzeitig auf Teile der CleverReach-Systeme zugegriffen, wobei bei dem Newsletter-Versender auch personenbezogene Daten abflossen. ( Datenschutz , Spam )"
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.94,
+    "items": [
+     {
+      "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+      "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+      "source": "New York Times",
+      "date": "2026-12-26T15:35+00:00",
+      "teaser": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers."
      }
     ]
    },
@@ -995,37 +1001,37 @@
     "score": 1.93,
     "items": [
      {
-      "title": "(g+) WebGPU und Datenschutz: Wie die Grafikkarte zum Fingerabdruck wird",
-      "url": "https://www.golem.de/news/webgpu-und-datenschutz-wie-die-grafikkarte-zum-fingerabdruck-wird-2612-216688.html",
-      "source": "Golem",
-      "date": "2026-12-26T10:00+01:00",
-      "teaser": "GPU-Fingerprinting stellt bisherige Schutzmechanismen infrage. Wir zeigen, was Sicherheitsexperten darüber wissen sollten und testen Chrome und Brave. Eine Analyse von Oliver Jessner ( Datenschutz , Grafikkarten )"
+      "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+      "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+      "source": "New York Times",
+      "date": "2026-12-26T15:31+00:00",
+      "teaser": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.85,
+    "score": 1.89,
     "items": [
      {
-      "title": "Home Assistant installieren: So klappt der Einstieg auf Raspberry Pi, NAS und PC",
-      "url": "https://t3n.de/news/home-assistant-installieren-raspberry-pi-nas-pc-1763505/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-      "source": "t3n",
-      "date": "2026-12-26T09:00+01:00",
-      "teaser": "Home Assistant ist ein vielseitiger Grundstein für dein Smarthome. Allerdings kann die Installation gerade Laien vor schier unüberwindbare Hindernisse stellen. weiterlesen auf t3n.de"
+      "title": "Sicherheitsvorfall bei Yotpo betrifft Millionen Onlinekunden weltweit",
+      "url": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "source": "heise online",
+      "date": "2026-12-26T16:02+01:00",
+      "teaser": "IKEA, Flaconi, Patagonia und andere melden den Abfluss von Kundendaten. Millionen sind betroffen. Dahinter steckt ein Vorfall bei einem globalen Dienstleister."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.76,
+    "score": 1.83,
     "items": [
      {
-      "title": "Meeting-Notizen: Warum die KI so oft falsch liegen – und wie ihr es vermeidet",
-      "url": "https://t3n.de/news/ki-meeting-notizen-fehler-1757464/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "title": "Verkaufsstopp für Metas KI-Brillen in den Niederlanden: Warum ein Verbot auch in Deutschland möglich wäre",
+      "url": "https://t3n.de/news/meta-ki-brillen-verkaufsverbot-deutschland-1780005/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
       "source": "t3n",
-      "date": "2026-12-26T08:00+01:00",
-      "teaser": "KI-generierte Meeting-Notizen sind enorm praktisch. Wirklich fehlerfrei arbeiten diese Systeme allerdings nicht. Das ist ein Problem.Egal ob Microsofts Teams, G weiterlesen auf t3n.de"
+      "date": "2026-12-26T15:20+01:00",
+      "teaser": "Wer im Alltag einer Kamerabrille begegnet, soll Aufnahmen bislang an einem kleinen weißen Lämpchen am Gestell erkennen. Doch unabhängige Tests stellen diesen Schutz infrage und bringen den Anbieter in Europa nun in juristische Bedrängnis. weiterlesen auf t3n.de"
      }
     ]
    },
@@ -1034,102 +1040,89 @@
     "score": 1.72,
     "items": [
      {
-      "title": "70 Jahre Metaluna IV antwortet nicht: Ein großes Gehirn und zwei ziemlich unpraktische Klauen",
-      "url": "https://www.golem.de/news/70-jahre-metaluna-iv-antwortet-nicht-ein-grosses-gehirn-und-zwei-ziemlich-unpraktische-klauen-2612-216569.html",
-      "source": "Golem",
-      "date": "2026-12-26T07:30+01:00",
-      "teaser": "Vor 70 Jahren ist ein visuell beeindruckender Sci-Fi-Film mit einer für seine Zeit ungewöhnlichen Botschaft ins Kino gekommen - und mit einem Monster, das der Produzent erst nicht wollte. Von Peter Osteried ( Science-Fiction , Film )"
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "source": "The Verge",
+      "date": "2026-12-26T08:00-05:00",
+      "teaser": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining com"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 1.23,
+    "score": 1.64,
     "items": [
      {
-      "title": "Fehlwarnung vor 40C3: „Hamburg verlassen!” stammt von einem Troll",
-      "url": "https://www.heise.de/news/Fehlwarnung-vor-40C3-Hamburg-verlassen-stammt-von-einem-Troll-11571861.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "source": "heise online",
-      "date": "2026-12-26T01:39+01:00",
-      "teaser": "Vor falscher Gefahr warnen E-Mails mit CCC-Absender. Über 5.000 Adressaten wurden bedrängt, nicht zum 40C3 nach Hamburg zu kommen. Im RT war eine API offen."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 1.2,
-    "items": [
-     {
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "date": "2026-12-26T00:15+00:00",
-      "teaser": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI."
-     }
-    ]
-   },
-   {
-    "sourceCount": 1,
-    "score": 0.76,
-    "items": [
-     {
-      "title": "Dein alter iPod liegt in der Schublade? Mit diesen Tools holst du ihn zurück ins Leben",
-      "url": "https://t3n.de/news/ipod-musik-uebertragen-mac-apps-1769213/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "title": "Lokale KI ohne Cloud: Diese 4 Tools bringen Sprachmodelle auf deinen Rechner",
+      "url": "https://t3n.de/news/okale-ki-modelle-tools-ollama-lm-studio-jan-osaurus-1751464/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
       "source": "t3n",
-      "date": "2026-12-25T20:00+01:00",
-      "teaser": "Alte iPods sind wieder in Mode. Doch sind die Mittel und Wege, Musik via Mac auf die MP3-Player zu spielen, beschränkt. Drei Apps lösen das Problem. Nicht alle weiterlesen auf t3n.de"
+      "date": "2026-12-26T13:00+01:00",
+      "teaser": "Kleinere Aufgaben lassen sich heute auch mit lokalen KI-Modellen erledigen – ganz ohne Cloud. Wir zeigen euch, mit welchen Tools Einsteiger, Fortgeschrittene un weiterlesen auf t3n.de"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 0.6,
+    "score": 1.64,
     "items": [
      {
-      "title": "US-Cyberstrategie: Pentagon holt Privatfirmen in den Cyberkrieg",
-      "url": "https://www.golem.de/news/us-cyberstrategie-pentagon-holt-privatfirmen-in-den-cyberkrieg-2612-216731.html",
-      "source": "Golem",
-      "date": "2026-12-25T18:05+01:00",
-      "teaser": "Die neue Strategie des US-Verteidigungsministeriums setzt stärker auf offensive Cyberoperationen. Private Unternehmen sollen dabei eine größere Rolle spielen. ( Cyberwar , Security )"
+      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "source": "The Verge",
+      "date": "2026-12-26T07:00-05:00",
+      "teaser": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 0.6,
+    "score": 1.64,
     "items": [
      {
-      "title": "(g+) Milliardengeschäfte mit KI-Chips: Warum Elon Musk und Jensen Huang nicht ohne einander können",
-      "url": "https://www.golem.de/news/milliardengeschaefte-mit-ki-chips-warum-elon-musk-und-jensen-huang-nicht-ohne-einander-koennen-2612-216721.html",
-      "source": "Golem",
-      "date": "2026-12-25T18:00+01:00",
-      "teaser": "Als Nvidias Chef Jensen Huang seinen Posten verlor, sprang Elon Musk ihm zur Seite. Die New York Times hat die Gründe recherchiert. Von Grace Kay und Kalley Huang ( Elon Musk , Wirtschaft )"
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "source": "Wired",
+      "date": "2026-12-26T10:00+00:00",
+      "teaser": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying."
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 0.56,
+    "score": 1.61,
     "items": [
      {
-      "title": "Meta Hyperion: Für Meta-Stromleitung sollen Grundstücke enteignet werden",
-      "url": "https://www.golem.de/news/meta-hyperion-fuer-meta-stromleitung-sollen-grundstuecke-enteignet-werden-2612-216730.html",
+      "title": "Kickstarter: Neue Cartridge macht den Game Boy zum Musikplayer",
+      "url": "https://www.golem.de/news/kickstarter-neue-cartridge-macht-den-game-boy-zum-musikplayer-2612-216732.html",
       "source": "Golem",
-      "date": "2026-12-25T17:35+01:00",
-      "teaser": "Für Rechenzentren sollen in den USA neue Hochspannungsleitungen gebaut werden. Das führt zu Konflikten mit Anwohnern, über deren Land sie führen. ( Energie , Rechenzentrum )"
+      "date": "2026-12-26T12:40+01:00",
+      "teaser": "Eine neue Cartridge macht den Game Boy zum Musikplayer und bringt MP3, Flac sowie Albumcover auf das Handheld. ( Game Boy , Spiele )"
      }
     ]
    },
    {
     "sourceCount": 1,
-    "score": 0.52,
+    "score": 1.6,
     "items": [
      {
-      "title": "Nvidia und Super Micro: Serverattrappen sollen Schmuggel von Nvidia-Chip erlaubt haben",
-      "url": "https://www.golem.de/news/nvidia-und-super-micro-serverattrappen-sollen-schmuggel-von-nvidia-chip-erlaubt-haben-2612-216728.html",
-      "source": "Golem",
-      "date": "2026-12-25T17:04+01:00",
-      "teaser": "US-Behörden werfen Beschäftigten von Super Micro vor, Nvidia-Chips über Umwege nach China geschleust zu haben. ( Nvidia , Server )"
+      "title": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
+      "url": "https://www.wired.com/gallery/the-best-puffer-jacket/",
+      "source": "Wired",
+      "date": "2026-12-26T11:31+00:00",
+      "teaser": "Our favorite down puffer jackets will keep you warm in the backcountry and around town."
+     }
+    ]
+   },
+   {
+    "sourceCount": 1,
+    "score": 1.56,
+    "items": [
+     {
+      "title": "Mindmap erstellen: 10 Tools, die du kennen solltest",
+      "url": "https://t3n.de/news/mind-mapping-10-online-tools-568258/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "source": "t3n",
+      "date": "2026-12-26T12:00+01:00",
+      "teaser": "Mittlerweile gibt es eine kaum noch überschaubare Anzahl webbasierter Mindmapping-Software. Damit ihr die Übersicht nicht verliert, haben wir neun der besten Tools herausgesucht. weiterlesen auf t3n.de"
      }
     ]
    }
@@ -1146,7 +1139,7 @@
    "topic": "Welt & Politik",
    "source": "Deutsche Welle",
    "ok": true,
-   "items": 7
+   "items": 10
   },
   {
    "topic": "Welt & Politik",
@@ -1194,19 +1187,19 @@
    "topic": "Welt & Politik",
    "source": "New York Times (Politik)",
    "ok": true,
-   "items": 5
+   "items": 7
   },
   {
    "topic": "Welt & Politik",
    "source": "NPR",
    "ok": true,
-   "items": 4
+   "items": 6
   },
   {
    "topic": "Welt & Politik",
    "source": "NPR (Politik)",
    "ok": true,
-   "items": 1
+   "items": 4
   },
   {
    "topic": "Welt & Politik",
@@ -1236,7 +1229,7 @@
    "topic": "Welt & Politik",
    "source": "CBC",
    "ok": true,
-   "items": 3
+   "items": 7
   },
   {
    "topic": "Welt & Politik",
@@ -1266,13 +1259,13 @@
    "topic": "Deutschland",
    "source": "Tagesschau",
    "ok": true,
-   "items": 4
+   "items": 5
   },
   {
    "topic": "Deutschland",
    "source": "Spiegel",
    "ok": true,
-   "items": 4
+   "items": 5
   },
   {
    "topic": "Deutschland",
@@ -1284,13 +1277,13 @@
    "topic": "Deutschland",
    "source": "FAZ",
    "ok": true,
-   "items": 3
+   "items": 5
   },
   {
    "topic": "Deutschland",
    "source": "Süddeutsche",
    "ok": true,
-   "items": 7
+   "items": 5
   },
   {
    "topic": "Deutschland",
@@ -1326,7 +1319,7 @@
    "topic": "Polen",
    "source": "Deutsche Welle (Polen)",
    "ok": true,
-   "items": 7
+   "items": 10
   },
   {
    "topic": "Wirtschaft & Börse",
@@ -1344,7 +1337,7 @@
    "topic": "Wirtschaft & Börse",
    "source": "Handelsblatt (Finanzen)",
    "ok": true,
-   "items": 5
+   "items": 8
   },
   {
    "topic": "Wirtschaft & Börse",
@@ -1356,7 +1349,7 @@
    "topic": "Wirtschaft & Börse",
    "source": "Spiegel",
    "ok": true,
-   "items": 5
+   "items": 6
   },
   {
    "topic": "Wirtschaft & Börse",
@@ -1368,7 +1361,7 @@
    "topic": "Wirtschaft & Börse",
    "source": "BBC",
    "ok": true,
-   "items": 4
+   "items": 6
   },
   {
    "topic": "Wirtschaft & Börse",
@@ -1380,7 +1373,7 @@
    "topic": "Wirtschaft & Börse",
    "source": "New York Times",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "topic": "Wirtschaft & Börse",
@@ -1410,7 +1403,7 @@
    "topic": "Sport",
    "source": "Spiegel",
    "ok": true,
-   "items": 2
+   "items": 3
   },
   {
    "topic": "Sport",
@@ -1422,25 +1415,25 @@
    "topic": "Sport",
    "source": "FAZ",
    "ok": true,
-   "items": 1
+   "items": 3
   },
   {
    "topic": "Sport",
    "source": "11 Freunde",
    "ok": true,
-   "items": 3
+   "items": 6
   },
   {
    "topic": "Sport",
    "source": "BBC",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "topic": "Sport",
    "source": "The Guardian",
    "ok": true,
-   "items": 8
+   "items": 9
   },
   {
    "topic": "Sport",
@@ -1464,7 +1457,7 @@
    "topic": "Tech & KI",
    "source": "heise online",
    "ok": true,
-   "items": 1
+   "items": 2
   },
   {
    "topic": "Tech & KI",
@@ -1488,7 +1481,7 @@
    "topic": "Tech & KI",
    "source": "New York Times",
    "ok": true,
-   "items": 2
+   "items": 4
   },
   {
    "topic": "Tech & KI",
@@ -1500,13 +1493,13 @@
    "topic": "Tech & KI",
    "source": "The Verge",
    "ok": true,
-   "items": 3
+   "items": 5
   },
   {
    "topic": "Tech & KI",
    "source": "Wired",
    "ok": true,
-   "items": 6
+   "items": 10
   }
  ]
 }
